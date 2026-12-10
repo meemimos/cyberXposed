@@ -7,6 +7,7 @@
 <meta name="claude:search" content="cyberXposed is an open-source cyber attack portal and sister site to PQXposed. Check whether a company you use was breached, read the latest verified incidents, filter by country, sector and status, and get plain-English steps to stay safe. Black hacker-terminal look with a glitching red X.">
 <meta name="description" content="Open-source tracker of cyber attacks and data breaches, from hit date to disclosure, with plain-English steps to stay safe.">
 <meta name="theme-color" content="#000000">
+<script>try { if (localStorage.getItem("cx-effects") === "off") document.documentElement.classList.add("calm"); } catch (e) {}</script>
 <link rel="icon" href="__FAV__" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -216,7 +217,7 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .c-dt{text-align:right;font-size:14px;color:#c7c7cc;display:flex;flex-direction:column-reverse}
 .c-dt span{margin:0 0 4px}
 .c-src{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:14px;font-size:12px;color:#5f5f66}
-.c-src a{color:#8a8a93;text-decoration:none}.c-src a:hover,.c-src a:focus-visible{color:#f5f5f7}
+.c-src a{color:#8a8a93;text-decoration:none;display:inline-flex;align-items:center;min-height:24px}.c-src a:hover,.c-src a:focus-visible{color:#f5f5f7}
 /* hover: the logo's glitch runs on the card's border only; text never moves */
 .card::before,.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid transparent}
 .card:hover::before,.card:focus-within::before{border-color:rgba(255,61,94,.35);animation:bglitch .5s steps(1) 1}
@@ -332,6 +333,12 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
 @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand,.foot-grid>div:last-child{grid-column:1/-1}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+/* "Reduce effects" toggle: same as reduced motion, plus no scanner sweep, glitch copies or ticker scroll, whatever the OS setting */
+html.calm{scroll-behavior:auto}html.calm *,html.calm *::before,html.calm *::after{animation:none!important;transition:none!important}
+html.calm .sweep,html.calm .lg-x{display:none!important}
+html.calm .marq-in{transform:none}
+.fx{background:none;border:1px solid var(--line);border-radius:99px;color:var(--mute);font:500 12px var(--mono);padding:4px 10px;min-height:28px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.fx:hover,.fx:focus-visible{color:var(--ink);border-color:#3a3a40}.fx[aria-pressed=true]{color:var(--green);border-color:var(--green)}
 @media(max-width:980px){.hg,.sg{grid-template-columns:minmax(0,1fr)}.og{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.nrow{padding-block:6px}.links{flex-wrap:nowrap;order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:0 18px}.links a{white-space:nowrap;flex:none;font-size:14px}.gh-btn span{display:none}.pb-src{display:none}.tr,.axis{grid-template-columns:110px minmax(0,1fr) 44px}.check{flex-direction:column}}
 @media(max-width:600px){.kpis{grid-template-columns:1fr 1fr}.k b{font-size:28px}
@@ -365,6 +372,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
   <span class="pb-live"><span class="dot"></span>Live</span>
   <div class="marq" aria-hidden="true"><div class="marq-in" id="marq"></div></div>
   <span class="pb-src" id="clock">--:-- AEDT</span>
+  <button type="button" class="fx" id="fxBtn" aria-pressed="false"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2 6h8M2 3h8M2 9h5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Reduce effects</button>
 </div></div><div class="wrap nrow">
   <a class="nav-logo" href="#top"><span class="lg"><img class="logo-img" src="__LOGO__" alt="cyberXposed" width="720" height="141"><img class="lg-x lg-x1" src="__LOGO__" alt="" aria-hidden="true"><img class="lg-x lg-x2" src="__LOGO__" alt="" aria-hidden="true"><span class="lg-cur" aria-hidden="true"></span></span></a>
   <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a></div>
@@ -404,7 +412,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
     <div class="hglass" aria-hidden="true"></div>
     <div class="hbar"><div class="hud hud-tl"><b id="hmapT">GLOBAL HIT MAP</b><span id="hmapN">-- hits plotted</span></div>
     <div class="hud hud-tr" role="group" aria-label="Map view"><button type="button" class="hv" data-v="world" aria-pressed="true">World</button><button type="button" class="hv" data-v="au" aria-pressed="false">Australia</button></div></div>
-    <svg id="hsvg" viewBox="0 0 360 138" preserveAspectRatio="xMidYMid meet" role="img" aria-label="World map with a marker for each tracked cyber incident">
+    <svg id="hsvg" viewBox="0 0 360 138" preserveAspectRatio="xMidYMid meet" role="group" aria-label="World map with a marker for each tracked cyber incident. The same incidents are listed in the incident tracker table." aria-describedby="hmapAlt">
       <defs>
         <radialGradient id="hglow"><stop offset="0" stop-color="#ff3d5e" stop-opacity=".55"/><stop offset="1" stop-color="#ff3d5e" stop-opacity="0"/></radialGradient>
         <linearGradient id="hsweep" x1="0" x2="1"><stop offset="0" stop-color="#2ee6f2" stop-opacity="0"/><stop offset=".85" stop-color="#2ee6f2" stop-opacity=".16"/><stop offset="1" stop-color="#2ee6f2" stop-opacity=".45"/></linearGradient><linearGradient id="hsweepR" x1="0" x2="1"><stop offset="0" stop-color="#ff3d5e" stop-opacity="0"/><stop offset=".8" stop-color="#ff3d5e" stop-opacity=".22"/><stop offset="1" stop-color="#ff3d5e" stop-opacity=".7"/></linearGradient>
@@ -419,6 +427,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
     <div class="hud hud-br mono" id="hcoord" aria-hidden="true">LAT --.-- LON ---.--</div>
     <div class="hfoot"><span class="lg-st" id="hleg"></span><span id="hww"></span></div>
     <div class="htip" id="htip" role="tooltip" hidden></div>
+    <p class="sr" id="hmapAlt">Keyboard and screen reader users: every marker is also a row in the incident tracker table further down the page.</p>
     <figcaption class="sr">Markers sit on each organisation's head office city (approximate). Use the tracker table below for the full list.</figcaption>
   </figure>
 </div></header>
@@ -498,7 +507,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
     <div><h3>Fix or update</h3><p>Status changed? A date is wrong? Send a pull request with the source. Every change is reviewed.</p></div>
     <div><h3>Build a feature</h3><p>Plain HTML, CSS and JS, plus one tiny Python build script. Ideas: more countries, RSS, charts by sector, per-incident pages.</p></div>
   </div>
-  <div class="term"><div class="term-top"><i></i><i></i><i></i><span>run it locally</span><button class="copy" type="button" id="copyBtn">Copy</button></div><pre><code id="runcode">git clone https://github.com/meemimos/cyberXposed
+  <div class="term"><div class="term-top"><i></i><i></i><i></i><span>run it locally</span><button class="copy" type="button" id="copyBtn">Copy</button></div><pre tabindex="0" aria-label="Commands to run cyberXposed locally"><code id="runcode">git clone https://github.com/meemimos/cyberXposed
 cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</code></pre></div>
 </div></section>
 </main>
@@ -560,7 +569,7 @@ const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)
 const initials = (s) => s.replace(/\(.*?\)/g, "").split(/[\s/&-]+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
 const logo = (r) => r.logo && !r.unverified
   ? `<span class="logo"><img src="${esc(r.logo)}" alt="" loading="lazy"></span>`
-  : `<span class="logo" style="--lc:hsl(${hue(r.organisation)} 70% 62%)" aria-hidden="true">${esc(initials(r.organisation))}</span>`;
+  : `<span class="logo" style="--lc:hsl(${hue(r.organisation)} 80% 74%)" aria-hidden="true">${esc(initials(r.organisation))}</span>`;
 // "Xposed" is always shown as the stamp (same rule as PQXposed). Sizes: l (verdict), m (inline), s (small).
 // The stamp's word is the "Xposed" cut from the official cyberXposed logo (assets/xposed-480.webp).
 const XP = "__XPOSED__";
@@ -647,6 +656,13 @@ function verdict(q) {
       ${srcs(r)}</div>`;
   }).join("");
 }
+/* "Reduce effects": remembered on this device only (localStorage "cx-effects"), never sent anywhere */
+function effects() {
+  const b = $("#fxBtn"), root = document.documentElement;
+  const set = (calm) => { root.classList.toggle("calm", calm); b.setAttribute("aria-pressed", calm); try { localStorage.setItem("cx-effects", calm ? "off" : "on"); } catch (e) {} };
+  b.setAttribute("aria-pressed", root.classList.contains("calm"));
+  b.addEventListener("click", () => { set(!root.classList.contains("calm")); if (!root.classList.contains("calm")) location.reload(); });
+}
 function checker() {
   $("#cf").addEventListener("submit", (e) => { e.preventDefault(); verdict($("#q").value); });
   ["Woolies", "AusPost", "Qantas", "Dan Murphys"].forEach((n) => {
@@ -679,7 +695,7 @@ function feed() {
         <div class="c-num"><b${r.days > 30 ? ' class="slow"' : ""}>${r.days ?? "—"}</b><span>${r.days === 1 ? "day" : "days"} to disclose</span></div>
         <div class="c-dt"><span>Disclosed</span>${esc(fmt(r.date_disclosed))}</div>
       </div>
-      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}" aria-label="${esc(x.label)} (opens in new tab)">${esc(host(x.url))}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>
+      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}" aria-label="${esc(host(x.url))}: ${esc(x.label)} (opens in new tab)">${esc(host(x.url))}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>
     </article>`).join("") || `<p class="lead">No incidents match.</p>`;
   $("#moreBtn").hidden = rows.length <= S.feedN;
 }
@@ -860,7 +876,7 @@ function hitmap() {
 /* scanner: sweeps the visible map; when it reaches hits it locks red and pauses.
    Pause length grows with how many hits sit under the beam at the current zoom. */
 function scanner() {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { $("#sweep").style.display = "none"; return; }
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("calm")) { $("#sweep").style.display = "none"; return; }
   const svg = $("#hsvg"), sw = $("#sweep"), R = $("#sweepR"), L = $("#sweepL"), N = $("#hmapN"), box = $("#hmap");
   const ms = $$(".hm").map((el) => { const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(el.getAttribute("transform")); return { el, x: +m[1], y: +m[2] }; });
   let x = null, last = performance.now(), holdUntil = 0, done = new Set();
@@ -907,7 +923,7 @@ function setView(v, now) {
 function renderAll() { ticker(); kpis(); feed(); tracker(); timeline(); }
 
 tick(); setInterval(tick, 30000);
-countries(); checker(); feedChips(); trackerInit(); safe(); outages(); renderAll(); hitmap();
+effects(); countries(); checker(); feedChips(); trackerInit(); safe(); outages(); renderAll(); hitmap();
 const latest = [...ALL].sort(byDisc).at(0);
 $("#upd").textContent = latest ? `Latest disclosure: ${fmt(latest.date_disclosed)} · ${ALL.length} incidents` : "";
 $("#copyBtn").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("#runcode").textContent); $("#copyBtn").textContent = "Copied"; } catch { $("#copyBtn").textContent = "Select & copy"; } });
