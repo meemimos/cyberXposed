@@ -307,12 +307,16 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .fbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
 .feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
 .card{background:#0e0e10;border:0;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
-.card:hover{background:#131316}
 .ch{display:flex;gap:12px;align-items:center}
 .ch h3{margin:0;font-size:17px;line-height:1.2}
 /* feed card: one focal point (the organisation), quiet metadata, one number */
 .feed{gap:16px}
 .card{position:relative;background:#0f0f11;border-radius:18px;padding:22px 22px 18px;gap:0}
+.card{transition:background .25s ease,transform .25s ease,box-shadow .25s ease}
+.card:hover,.card:focus-within{background:#151518;transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.card.xpost:hover,.card.xpost:focus-within{background:linear-gradient(180deg,#17141c,#111015)}
+@media (prefers-reduced-motion:reduce){.card{transition:background .25s ease}.card:hover,.card:focus-within{transform:none}}
+html.calm .card:hover,html.calm .card:focus-within{transform:none}
 .card.xpost{background:linear-gradient(180deg,#121016,#0d0c10);--sc:#ff2d8a}.card.xpost .c-nm{margin:12px 0 8px}.xp-logo{display:block;height:24px;width:auto;margin:-2px 0 -2px -3px}
 .c-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8a8a93;margin-bottom:18px}
 .c-st{display:inline-flex;align-items:center;gap:8px;color:var(--sc);font-weight:600;letter-spacing:.01em}
@@ -340,8 +344,6 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .c-src a{color:#8a8a93;text-decoration:none;display:inline-flex;align-items:center;min-height:24px}.c-src a:hover,.c-src a:focus-visible{color:#f5f5f7}
 .c-src .c-fix{margin-left:auto;color:#8a8a93}.c-fix .ic,.fix .ic{margin:0 4px 0 0;width:.9em;height:.9em}
 .fix{display:inline-flex;align-items:center;margin-top:8px;font-size:12px;color:#8a8a93;text-decoration:none}.fix:hover,.fix:focus-visible{color:var(--ink)}
-/* hover: the logo's glitch runs on the card's border only; text never moves */
-.card::before,.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid transparent}
 .meta{font:500 12px var(--mono);color:var(--mute)}
 .card p{margin:0;font-size:15px}
 .srcs{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:auto}
