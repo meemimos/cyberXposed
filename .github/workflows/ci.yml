@@ -20,4 +20,4 @@ jobs:
       - name: Built site is up to date
         run: |
           python3 scripts/build.py
-          git diff --exit-code --stat -- index.html || (echo "::error::Run python3 scripts/build.py and commit index.html" && exit 1)
+          git add -N embed && git diff --exit-code --stat -- index.html embed || (echo "::error::Run python3 scripts/build.py and commit index.html" && exit 1)

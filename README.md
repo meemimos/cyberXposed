@@ -44,6 +44,7 @@ Every week another Australian brand gets breached, and most people hear about it
 | **Latest Xposures** | Newest disclosures first, with status (Investigating, Contained, Resolved, Unknown) and the days-to-disclose number front and centre. |
 | **Incident tracker** | Sortable, searchable table with country, year, sector and status filters, plus 10/25/50/100 rows per page. |
 | **"Left in the dark" timeline** | One bar per incident, from the estimated hit date to the first public statement. |
+| **Disclosure scorecard** | Slowest and fastest disclosers, median days to disclose by sector and year, and what the rules (NDB scheme, ransomware payment reporting, SOCI) actually require. Computed at build time; charts download as SVG/PNG or embed with one line. |
 | **Outages** | Big non-attack outages (CrowdStrike, Optus, AWS, Cloudflare, Microsoft 365) on an hours timeline, kept separate from attack stats. |
 | **Stay safe** | A guide written for non-technical people: what to do, what to avoid, what to do per type of data leaked, and who to call (IDCARE, ReportCyber, Scamwatch, OAIC). |
 
