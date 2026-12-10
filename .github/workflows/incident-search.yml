@@ -1,0 +1,96 @@
+name: Weekly incident search
+
+# Runs once a week to keep Actions usage low: Monday 00:00 AEDT (Sunday 13:00 UTC;
+# 23:00 Sunday AEST in winter). Run it any time from the Actions tab ("Run workflow").
+on:
+  schedule:
+    - cron: "0 13 * * 0"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "How many days back to search"
+        default: "8"
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write  # GitHub OIDC token for Anthropic Workload Identity Federation (no API key stored)
+
+concurrency:
+  group: incident-search
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet anthropic
+
+      # Auth: Anthropic Workload Identity Federation. Set these as repository *variables*
+      # (Settings > Secrets and variables > Actions > Variables): ANTHROPIC_FEDERATION_RULE_ID,
+      # ANTHROPIC_ORGANIZATION_ID, ANTHROPIC_SERVICE_ACCOUNT_ID, and ANTHROPIC_WORKSPACE_ID if the rule needs it.
+      - name: Search for new incidents
+        id: find
+        env:
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          WORKSPACE: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-jwt
+          PR_BODY: ${{ runner.temp }}/pr_body.md
+        run: |
+          if [ -z "$ANTHROPIC_FEDERATION_RULE_ID" ] || [ -z "$ANTHROPIC_ORGANIZATION_ID" ]; then
+            echo "::error::Set the ANTHROPIC_FEDERATION_RULE_ID and ANTHROPIC_ORGANIZATION_ID repository variables"; exit 1
+          fi
+          [ -n "$WORKSPACE" ] && export ANTHROPIC_WORKSPACE_ID="$WORKSPACE"
+          fetch_jwt() {
+            curl -sSf -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp"
+            mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+          }
+          fetch_jwt
+          # GitHub OIDC tokens expire after ~5 min; keep the file fresh so the SDK can refresh mid-run.
+          ( while sleep 240; do fetch_jwt || true; done ) &
+          python3 scripts/find_incidents.py --days "${{ inputs.days || '8' }}"
+
+      # PRs opened with GITHUB_TOKEN don't trigger the CI workflow, so run the same checks here.
+      - name: Validate, export CSV, build site
+        if: steps.find.outputs.added != '0'
+        run: |
+          python3 scripts/validate.py
+          python3 scripts/export_csv.py
+          python3 scripts/build.py
+
+      - name: Open PR (and merge it if every safeguard passed)
+        if: steps.find.outputs.added != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AUTO: ${{ steps.find.outputs.auto_merge }}
+          BODY: ${{ runner.temp }}/pr_body.md
+        run: |
+          set -euo pipefail
+          day=$(TZ=Australia/Sydney date +%F)
+          branch="auto/incidents-$day-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/incidents.json data/incidents.csv index.html
+          git commit -m "Weekly incident search $day"
+          git push -u origin "$branch"
+          n=$(gh api repos/${{ github.repository }}/pulls -f head="$branch" -f base=main \
+                -f title="Weekly incident search $day" -F body=@"$BODY" --jq .number)
+          gh api -X PATCH repos/${{ github.repository }}/pulls/$n -f title="CYBX#$n - Weekly incident search $day" >/dev/null
+          gh api repos/${{ github.repository }}/issues/$n/assignees -f "assignees[]=${{ github.repository_owner }}" >/dev/null || true
+          if [ "$AUTO" = "true" ]; then
+            gh api repos/${{ github.repository }}/issues/$n/labels -f "labels[]=enhancement" >/dev/null
+            gh api -X PUT repos/${{ github.repository }}/pulls/$n/merge -f merge_method=squash >/dev/null
+            echo "Merged PR #$n"
+          else
+            gh api repos/${{ github.repository }}/issues/$n/labels -f "labels[]=enhancement" -f "labels[]=needs-review" >/dev/null
+            echo "PR #$n left open for review"
+          fi
