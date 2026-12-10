@@ -26,6 +26,12 @@ Claims that only come from a leak site or threat actor must set `"unverified": t
   - Add **"Hit date approximate"** to `notes`.
 - If a source contradicts an existing date, correct it and explain in your PR.
 
+### Incident pages and slugs
+Every incident has its own page at `/incident/<slug>/` with a share image at `/og/<slug>.png`.
+- New incidents get a `slug` automatically when you run `scripts/build.py` (organisation + disclosure month, e.g. `woolworths-2026-12`).
+- **Never change a published slug**, even if the organisation is renamed: links shared on social media and in the news depend on it.
+- Slugs are lowercase letters, numbers and hyphens, and must be unique (`validate.py` checks this).
+
 ### Status
 One of `Investigating`, `Contained`, `Resolved`, `Unknown`. Use the latest official update.
 
@@ -38,9 +44,11 @@ Only count **Australian** records stated by an official source or a reputable ou
    ```bash
    python3 scripts/validate.py
    python3 scripts/export_csv.py
-   python3 scripts/build.py
+   pip install pillow && python3 scripts/build_og.py   # share image for each incident page
+   python3 scripts/build.py                            # index.html + incident/<slug>/ pages
    ```
-3. Open a pull request titled `data: add <Organisation>` (or `data: update <Organisation>`), and paste your sources in the description.
+3. Commit `data/`, `index.html`, `incident/` and `og/`.
+4. Open a pull request titled `data: add <Organisation>` (or `data: update <Organisation>`), and paste your sources in the description.
 
 Or, if you'd rather not edit JSON, open an issue with the **New incident** template.
 

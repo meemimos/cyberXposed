@@ -1,0 +1,254 @@
+"""Static pages that sit beside the single-page app: one page per incident.
+
+Pages are plain HTML that load without JavaScript (a tiny optional script adds the
+share button). They link the shared stylesheet assets/site.css and are written by
+scripts/build.py, so CI can check they are in sync with data/incidents.json.
+
+Slugs: every incident has a stable `slug` (see CONTRIBUTING.md). The URL is
+/incident/<slug>/ and never changes, even if the organisation is renamed.
+"""
+import hashlib
+import html
+import json
+import re
+import unicodedata
+from datetime import date
+from pathlib import Path
+
+SITE_URL = "https://cyberxposed.vercel.app"
+ROOT = Path(__file__).resolve().parent.parent
+SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+STATUS_COLOUR = {"Investigating": "#ff3d5e", "Unknown": "#ffb020", "Contained": "#6f9bff", "Resolved": "#3dff8f"}
+
+# Same rules as TYPE_RULES in src/index.html: map impact text to guidance.json data types.
+TYPE_RULES = [
+    (r"card|bank|payment", "Card or bank details"), (r"email", "Email address"), (r"phone", "Phone number"),
+    (r"password", "Password"), (r"passport|licen[cs]e|\bID\b|ID doc", "Driver licence / passport"),
+    (r"medicare|health|patient|clinical|treatment", "Medicare / health info"),
+    (r"DOB|date of birth|address", "Date of birth / address"),
+]
+
+
+def esc(s):
+    return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def slugify(org, disclosed):
+    """Suggested slug for a new incident: organisation (no brackets) + disclosure month."""
+    name = re.sub(r"\(.*?\)", "", org)
+    name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    name = re.sub(r"['’]", "", name)
+    words = re.findall(r"[a-z0-9]+", name)[:5]
+    return "-".join(words + [disclosed[:7]])
+
+
+def assign_slugs(rows):
+    """Give every record without a slug a new, unique one. Existing slugs are never changed."""
+    taken = {r["slug"] for r in rows if r.get("slug")}
+    for r in rows:
+        if r.get("slug"):
+            continue
+        base = slugify(r["organisation"], r["date_disclosed"])
+        s, n = base, 2
+        while s in taken:
+            s, n = f"{base}-{n}", n + 1
+        r["slug"] = s
+        taken.add(s)
+    return rows
+
+
+def fmt(iso):
+    if not iso:
+        return "Not disclosed"
+    d = date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%b %Y')}"
+
+
+def days_to_disclose(r):
+    if not (r.get("est_hit_date") and r.get("date_disclosed")):
+        return None
+    return (date.fromisoformat(r["date_disclosed"]) - date.fromisoformat(r["est_hit_date"])).days
+
+
+def url(slug):
+    return f"{SITE_URL}/incident/{slug}/"
+
+
+def headline(r):
+    d = days_to_disclose(r)
+    if d is None:
+        return f"{r['organisation']} cyber incident: hit date not disclosed"
+    if d == 0:
+        return f"{r['organisation']} told the public the same day"
+    return f"{r['organisation']} took {d} day{'s' if d != 1 else ''} to tell the public"
+
+
+def og_fields(r):
+    """The fields drawn on the share image. If these change, the image must be redrawn."""
+    return {k: r.get(k) for k in ("slug", "organisation", "sector", "attack_type", "status", "unverified",
+                                  "est_hit_date", "date_hit_text", "date_disclosed")}
+
+
+def og_hash(r):
+    return hashlib.sha256(json.dumps(og_fields(r), sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
+
+
+def initials(org):
+    words = [w for w in re.split(r"[\s/&-]+", re.sub(r"\(.*?\)", "", org)) if w]
+    return "".join(w[0] for w in words[:2]).upper()
+
+
+def hue(s):
+    h = 0
+    for c in s:
+        h = (h * 31 + ord(c)) % 360
+    return h
+
+
+def todo(r, guidance):
+    types = guidance.get("by_data_type", [])
+    hits = [t for rule, name in TYPE_RULES if re.search(rule, r.get("impact", ""), re.I)
+            for t in types if t["data"] == name]
+    return hits or types[:2]
+
+
+SHARE_JS = """<script>
+document.querySelectorAll("[data-share]").forEach(function (b) {
+  b.hidden = false;
+  b.addEventListener("click", function () {
+    var d = { title: document.title, url: b.dataset.share };
+    if (navigator.share) { navigator.share(d).catch(function () {}); return; }
+    navigator.clipboard.writeText(d.url).then(function () { var t = b.querySelector("span"); var o = t.textContent; t.textContent = "Link copied"; setTimeout(function () { t.textContent = o; }, 1800); });
+  });
+});
+</script>"""
+
+SHARE_ICON = ('<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" '
+              'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+EXT_ICON = ('<svg class="ic" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" '
+            'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
+def shell(*, title, description, canonical, image, body, jsonld=None, depth=2):
+    """Common page frame. `depth` = how many folders below the site root the page lives."""
+    up = "../" * depth
+    ld = f'\n<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    return f"""<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{esc(canonical)}">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="cyberXposed">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{esc(canonical)}">
+<meta property="og:image" content="{esc(image)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(description)}">
+<meta name="twitter:image" content="{esc(image)}">
+<link rel="icon" href="{up}assets/favicon-32.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{up}assets/site.css">{ld}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap row">
+  <a href="{up}" class="brand"><img src="{up}assets/logo-720.png" alt="cyberXposed home" width="720" height="141"></a>
+  <nav aria-label="Main"><a href="{up}#check">Check a company</a><a href="{up}#tracker">Tracker</a><a href="{up}#safe">Stay safe</a></nav>
+</div></header>
+<main id="main">
+{body}
+</main>
+<footer class="foot"><div class="wrap">
+  <p>cyberXposed: free, open-source tracking of cyber attacks that affect Australians. Every incident has two public sources.</p>
+  <p>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed. Code MIT, data CC BY 4.0. <a href="https://github.com/meemimos/cyberXposed">Source on GitHub</a></p>
+</div></footer>
+{SHARE_JS}
+</body>
+</html>
+"""
+
+
+def incident_page(r, guidance):
+    slug, d = r["slug"], days_to_disclose(r)
+    colour = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
+    title = headline(r) + " | cyberXposed"
+    desc = (f"{r['organisation']} ({r['sector']}) disclosed a cyber incident on {fmt(r['date_disclosed'])}: "
+            f"{r['attack_type']}. {r['impact']}")[:300]
+    uv = '<span class="uv">Unverified claim: not confirmed by the organisation</span>' if r.get("unverified") else ""
+    days_txt = "Hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose"
+    rec = f"<div><dt>Records (AU)</dt><dd>{r['records_impacted']:,}</dd></div>" if r.get("records_impacted") else ""
+    when = f"<span>{esc(r['disclosure_time_aedt'])}</span>" if r.get("disclosure_time_aedt") else ""
+    steps = "".join(f"<li><b>{esc(t['data'])}:</b> {esc(t['action'])}</li>" for t in todo(r, guidance))
+    sources = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener noreferrer">{esc(s["label"])} {EXT_ICON}</a></li>'
+                      for s in r.get("sources", []) if str(s.get("url", "")).startswith("https://"))
+    notes = f'<p class="notes">{esc(r["notes"])}</p>' if r.get("notes") else ""
+    body = f"""<article class="inc wrap" style="--sc:{colour}">
+  <p class="crumb"><a href="../../#tracker">Incidents</a> <span aria-hidden="true">/</span> {esc(r['sector'])}</p>
+  <div class="head">
+    <span class="logo" style="--lc:hsl({hue(r['organisation'])} 70% 62%)" aria-hidden="true">{esc(initials(r['organisation']))}</span>
+    <div><h1>{esc(r['organisation'])}</h1><p class="sub">{esc(r['sector'])}<span class="sep" aria-hidden="true">·</span>{esc(r['attack_type'])}</p></div>
+  </div>
+  <p class="badges"><span class="st">{esc(r['status'])}</span> {uv}</p>
+  <div class="big"><b{' class="slow"' if d is not None and d > 30 else ''}>{'?' if d is None else d}</b><span>{esc(days_txt)}</span></div>
+  <dl class="facts">
+    <div><dt>Hit</dt><dd>{esc(fmt(r.get('est_hit_date')))}<span>{esc(r.get('date_hit_text') or '')}</span></dd></div>
+    <div><dt>Disclosed</dt><dd>{esc(fmt(r['date_disclosed']))}{when}</dd></div>
+    <div><dt>Status</dt><dd>{esc(r['status'])}</dd></div>{rec}
+  </dl>
+  <h2>What happened</h2>
+  <p>{esc(r['impact'])}</p>{notes}
+  <h2>What you should do</h2>
+  <ul class="todo">{steps}</ul>
+  <p class="more">Full plain-English guide: <a href="../../#safe">Worried you're affected? Do this.</a></p>
+  <h2>Sources</h2>
+  <ul class="src">{sources}</ul>
+  <p class="actions"><button type="button" class="share" data-share="{esc(url(slug))}" hidden>{SHARE_ICON}<span>Share</span></button>
+  <a href="../../#tracker">All incidents</a></p>
+</article>"""
+    jsonld = {
+        "@context": "https://schema.org", "@type": "NewsArticle",
+        "headline": headline(r), "description": desc, "url": url(slug),
+        "image": [f"{SITE_URL}/og/{slug}.png"], "datePublished": r["date_disclosed"],
+        "about": {"@type": "Organization", "name": r["organisation"]},
+        "publisher": {"@type": "Organization", "name": "cyberXposed", "url": SITE_URL + "/"},
+        "isBasedOn": [s["url"] for s in r.get("sources", [])],
+    }
+    return shell(title=title, description=desc, canonical=url(slug), image=f"{SITE_URL}/og/{slug}.png",
+                 body=body, jsonld=jsonld)
+
+
+def build_incident_pages(rows, guidance, root=ROOT):
+    """Write incident/<slug>/index.html for every record and remove pages for slugs that no longer exist."""
+    out = root / "incident"
+    want = {r["slug"] for r in rows}
+    if out.exists():
+        for p in out.iterdir():
+            if p.is_dir() and p.name not in want:
+                for f in p.iterdir():
+                    f.unlink()
+                p.rmdir()
+    for r in rows:
+        p = out / r["slug"] / "index.html"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(incident_page(r, guidance), encoding="utf-8")
+    return len(rows)
+
+
+def check_og(rows, root=ROOT):
+    """Return problems if any share image is missing or out of date (see scripts/build_og.py)."""
+    man_path = root / "og" / "manifest.json"
+    man = json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else {}
+    bad = [r["slug"] for r in rows if man.get(r["slug"]) != og_hash(r) or not (root / "og" / f"{r['slug']}.png").exists()]
+    return bad

@@ -1,17 +1,42 @@
 #!/usr/bin/env python3
-"""Build the site: inline data/*.json and assets into src/index.html -> index.html (one file, no server needed)."""
-import json, sys
+"""Build the site.
+
+1. Inline data/*.json and assets into src/index.html -> index.html (one file, no server needed).
+2. Write a static page per incident: incident/<slug>/index.html (see scripts/pages.py).
+
+New incidents without a `slug` get one here, written back to data/incidents.json.
+Share images (og/<slug>.png) are drawn by scripts/build_og.py; this script fails if any is missing or stale.
+"""
+import base64
+import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pages import assign_slugs, build_incident_pages, check_og  # noqa: E402
+
 root = Path(__file__).resolve().parent.parent
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "index.html"
-inc = json.loads((root / "data" / "incidents.json").read_text(encoding="utf-8"))
+data = root / "data" / "incidents.json"
+raw = data.read_text(encoding="utf-8")
+inc = json.loads(raw)
+if any(not r.get("slug") for r in inc):
+    inc = [{"slug": r.pop("slug"), **r} for r in assign_slugs(inc)]
+    data.write_text(json.dumps(inc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("Added missing slugs to", data)
 gd = json.loads((root / "data" / "guidance.json").read_text(encoding="utf-8"))
 og = json.loads((root / "data" / "outages.json").read_text(encoding="utf-8"))
 js = ("window.INCIDENTS = " + json.dumps(inc, ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";").replace("</", "<\\/")
-import base64
 def uri(f, mime): return f"data:{mime};base64," + base64.b64encode((root / "assets" / f).read_bytes()).decode()
 html = (root / "src" / "index.html").read_text(encoding="utf-8").replace("__DATA__", js)
 html = html.replace("__LOGO__", uri("logo.webp", "image/webp")).replace("__FAV__", uri("favicon-32.png", "image/png"))
 html = html.replace("__XPOSED__", uri("xposed-480.webp", "image/webp"))
 html = html.replace("__WORLD__", (root / "assets" / "world-dots.txt").read_text().strip()).replace("__AUDOTS__", (root / "assets" / "au-dots.txt").read_text().strip())
 out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="utf-8"); print("Wrote", out)
+
+if len(sys.argv) == 1:
+    print(f"Wrote {build_incident_pages(inc, gd, root)} incident pages to incident/")
+    stale = check_og(inc, root)
+    if stale:
+        print(f"::error::Share images missing or out of date for: {', '.join(stale[:5])}{' and more' if len(stale) > 5 else ''} ({len(stale)}). Run: pip install pillow && python3 scripts/build_og.py")
+        sys.exit(1)
