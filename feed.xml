@@ -18,12 +18,48 @@
 <category>supply-chain</category>
 </item>
 <item>
+<title>Queensland Department of Justice cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Department of Justice (Government / Justice): Phishing (human error). Information may have been obtained by a malicious actor; extent under investigation</description>
+<category>credentials</category>
+<category>government</category>
+<category>vulnerability</category>
+</item>
+<item>
 <title>McPherson's took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/mcphersons-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mcphersons-2026-12/</guid>
 <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
 <description>McPherson's (Consumer goods): Unauthorised IT system access. Unable to fulfil orders placed from 9 Dec; data impact not disclosed; financial impact not yet determined</description>
 <category>financial</category>
+</item>
+<item>
+<title>James Cook University took 16 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected</description>
+</item>
+<item>
+<title>Bunnings (Wesfarmers) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/bunnings-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bunnings-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
+<title>Boost Juice (Retail Zoo) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/boost-juice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/boost-juice-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Boost Juice (Retail Zoo) (Food &amp; beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
 </item>
 <item>
 <title>NAB told the public the same day</title>
@@ -425,43 +461,6 @@
 <description>Nissan Oceania (Automotive / financial services): Ransomware gang intrusion and data theft (Akira claimed; Nissan did not confirm ransomware). Personal data of about 100,000 Nissan and Nissan Financial Services customers, staff and dealers in Australia and NZ stolen, including some Medicare, licence, passport and tax file numbers.</description>
 <category>data-breach</category>
 <category>financial</category>
-<category>government</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>DP World Australia took 1 day to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/</guid>
-<pubDate>Fri, 10 Nov 2023 13:00:00 +0000</pubDate>
-<description>DP World Australia (Transport and logistics (ports)): Network intrusion with data exfiltration (no ransomware deployed). Container terminals in Sydney, Melbourne, Brisbane and Fremantle halted for three days, backlogging about 30,000 containers; current and former employee personal data stolen.</description>
-<category>data-breach</category>
-<category>policy</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Pizza Hut Australia took 19 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</guid>
-<pubDate>Tue, 19 Sep 2023 14:00:00 +0000</pubDate>
-<description>Pizza Hut Australia (Retail / food delivery): Unauthorised access to customer data. Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.</description>
-<category>credentials</category>
-<category>data-breach</category>
-</item>
-<item>
-<title>Dymocks took 99 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/dymocks-2023-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dymocks-2023-09/</guid>
-<pubDate>Thu, 07 Sep 2023 14:00:00 +0000</pubDate>
-<description>Dymocks (Retail): Data breach via external data partner; customer database leaked on hacking forum. Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.</description>
-<category>data-breach</category>
-</item>
-<item>
-<title>Pareto Phone took 143 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</guid>
-<pubDate>Mon, 21 Aug 2023 14:00:00 +0000</pubDate>
-<description>Pareto Phone (Fundraising / telemarketing (charities)): Ransomware gang data theft and leak (LockBit claimed). Personal details of donors to dozens of Australian and NZ charities (e.g. Cancer Council, Canteen, Fred Hollows Foundation) stolen and posted on the dark web.</description>
-<category>data-breach</category>
 <category>government</category>
 <category>ransomware</category>
 </item>

@@ -1,5 +1,149 @@
 [
   {
+    "slug": "bunnings-2026-12",
+    "organisation": "Bunnings (Wesfarmers)",
+    "sector": "Retail",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-10",
+    "status": "Investigating",
+    "disclosure_time_aedt": "5:52 PM (ASX)",
+    "attack_type": "Unauthorised database access",
+    "impact": "~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords",
+    "records_impacted": 70000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Stockwire (Wesfarmers ASX announcement summary)",
+        "url": "https://stockwirex.com/asx-stock-news/consumer-discretionary/wes-wesfarmers-bunnings-cyber-security-incident-december-2026/"
+      },
+      {
+        "label": "ABC News live blog (10 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+      },
+      {
+        "label": "Yahoo Finance AU",
+        "url": "https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html"
+      }
+    ],
+    "notes": "ASX announcement 'Wesfarmers cyber security update' 10 Dec; hit date not disclosed. No service disruption.",
+    "country": "AU",
+    "aliases": [
+      "Bunnings Warehouse",
+      "Wesfarmers"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "boost-juice-2026-12",
+    "organisation": "Boost Juice (Retail Zoo)",
+    "sector": "Food & beverage retail",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-10",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party loyalty provider access",
+    "impact": "~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords",
+    "records_impacted": 15000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ABC News live blog (10 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+      },
+      {
+        "label": "The New Daily (10 Dec)",
+        "url": "https://www.thenewdaily.com.au/news/2026/12/10/cyberhacking-emergency-meeting"
+      }
+    ],
+    "notes": "No official notice found; both outlets quote Retail Zoo. Vibe Rewards operating normally.",
+    "country": "AU",
+    "aliases": [
+      "Retail Zoo",
+      "Vibe Rewards"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "queensland-department-of-justice-2026-12",
+    "organisation": "Queensland Department of Justice",
+    "sector": "Government / Justice",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-10",
+    "status": "Investigating",
+    "disclosure_time_aedt": "~7:00 PM",
+    "attack_type": "Phishing (human error)",
+    "impact": "Information may have been obtained by a malicious actor; extent under investigation",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ABC News (11 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
+      },
+      {
+        "label": "ABC News live blog (10 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+      }
+    ],
+    "notes": "Both sources are ABC, quoting the Qld Government and Minister Steve Minnikin; no standalone official notice found. Not linked to the .NET vulnerability.",
+    "country": "AU",
+    "aliases": [
+      "Qld Department of Justice",
+      "Queensland Justice Department"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "slug": "james-cook-university-2026-12",
+    "organisation": "James Cook University",
+    "sector": "Education",
+    "date_hit_text": "Detected 24 Nov 2026",
+    "est_hit_date": "2026-11-24",
+    "date_disclosed": "2026-12-10",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised database access (automated queries)",
+    "impact": "Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "AsiaOne",
+        "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
+      },
+      {
+        "label": "The Straits Times (via Yahoo News SG)",
+        "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
+      }
+    ],
+    "notes": "No official JCU notice found; both outlets quote JCU's statement. CyberCX engaged; activity consistent with an AI agent. No evidence data was downloaded.",
+    "country": "AU",
+    "aliases": [
+      "JCU",
+      "James Cook University Singapore"
+    ],
+    "location": {
+      "city": "Townsville",
+      "lat": -19.26,
+      "lon": 146.82
+    }
+  },
+  {
     "slug": "mcphersons-2026-12",
     "organisation": "McPherson's",
     "sector": "Consumer goods",
