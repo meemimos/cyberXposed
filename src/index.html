@@ -217,6 +217,8 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .c-dt span{margin:0 0 4px}
 .c-src{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:14px;font-size:12px;color:#5f5f66}
 .c-src a{color:#8a8a93;text-decoration:none}.c-src a:hover,.c-src a:focus-visible{color:#f5f5f7}
+.c-src .c-fix{margin-left:auto;color:#5f5f66}.c-fix .ic,.fix .ic{margin:0 4px 0 0;width:.9em;height:.9em}
+.fix{display:inline-flex;align-items:center;margin-top:8px;font-size:12px;color:#6a6a72;text-decoration:none}.fix:hover,.fix:focus-visible{color:var(--ink)}
 /* hover: the logo's glitch runs on the card's border only; text never moves */
 .card::before,.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid transparent}
 .card:hover::before,.card:focus-within::before{border-color:rgba(255,61,94,.35);animation:bglitch .5s steps(1) 1}
@@ -367,7 +369,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
   <span class="pb-src" id="clock">--:-- AEDT</span>
 </div></div><div class="wrap nrow">
   <a class="nav-logo" href="#top"><span class="lg"><img class="logo-img" src="__LOGO__" alt="cyberXposed" width="720" height="141"><img class="lg-x lg-x1" src="__LOGO__" alt="" aria-hidden="true"><img class="lg-x lg-x2" src="__LOGO__" alt="" aria-hidden="true"><span class="lg-cur" aria-hidden="true"></span></span></a>
-  <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a></div>
+  <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report</a></div>
   <div class="navr">
     <a class="gh-btn" href="https://github.com/meemimos/cyberXposed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Star</span><b class="gh-count">★</b><span class="sr">cyberXposed on GitHub</span></a>
   </div>
@@ -515,6 +517,7 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
       <li><a href="#tracker">Incident tracker</a></li>
       <li><a href="#timeline">Disclosure timeline</a></li>
       <li><a href="#safe">Stay-safe playbook</a></li>
+      <li><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report an incident</a></li>
     </ul></nav>
     <nav aria-label="Resources"><h4>Resources</h4><ul>
       <li><a href="#oss">How we verify (2 sources)</a></li>
@@ -546,9 +549,13 @@ const ORDER = ["Investigating", "Unknown", "Contained", "Resolved"];
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const IC = { ext: '<svg class="ic ic-ext" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', next: '<svg class="ic ic-nx" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4.5 2.5L8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', prev: '<svg class="ic ic-pv" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
+const IC = { edit: '<svg class="ic ic-edit" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5l2 2L4 10H2v-2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>', ext: '<svg class="ic ic-ext" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', next: '<svg class="ic ic-nx" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4.5 2.5L8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', prev: '<svg class="ic ic-pv" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } };
 const safeUrl = (u) => (/^https:\/\//i.test(u || "") ? u : "#");
+/* reader reports: open a prefilled GitHub issue form (no backend, no cookies) */
+const ISSUE = "https://github.com/meemimos/cyberXposed/issues/new";
+const fixUrl = (r) => `${ISSUE}?${new URLSearchParams({ template: "correction.yml", title: `Correction: ${r.organisation}`, organisation: r.organisation, disclosed: r.date_disclosed || "" })}`;
+const fixLink = (r, cls = "fix") => `<a class="${cls}" href="${esc(fixUrl(r))}" target="_blank" rel="noopener noreferrer" aria-label="Suggest a correction to ${esc(r.organisation)} (opens GitHub in a new tab)">${IC.edit}Suggest a correction</a>`;
 const D = (iso) => (iso ? new Date(iso + "T00:00:00Z") : null);
 const days = (a, b) => (a && b ? Math.round((D(b) - D(a)) / 864e5) : null);
 const fmt = (iso) => (iso ? D(iso).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "—");
@@ -644,7 +651,7 @@ function verdict(q) {
       <div>${r.unverified ? `<span class="uv">CLAIMED, NOT CONFIRMED</span>` : stamp("l")}</div>
       <p>${esc(r.impact.replace(/\.\s*$/, ""))}.</p>
       <div class="meta" style="margin-top:10px">WHAT YOU SHOULD DO</div><ul class="todo">${todo}</ul>
-      ${srcs(r)}</div>`;
+      ${srcs(r)}${fixLink(r)}</div>`;
   }).join("");
 }
 function checker() {
@@ -679,7 +686,7 @@ function feed() {
         <div class="c-num"><b${r.days > 30 ? ' class="slow"' : ""}>${r.days ?? "—"}</b><span>${r.days === 1 ? "day" : "days"} to disclose</span></div>
         <div class="c-dt"><span>Disclosed</span>${esc(fmt(r.date_disclosed))}</div>
       </div>
-      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}" aria-label="${esc(x.label)} (opens in new tab)">${esc(host(x.url))}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>
+      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}" aria-label="${esc(x.label)} (opens in new tab)">${esc(host(x.url))}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}${fixLink(r, "c-fix")}</div>
     </article>`).join("") || `<p class="lead">No incidents match.</p>`;
   $("#moreBtn").hidden = rows.length <= S.feedN;
 }
@@ -718,7 +725,7 @@ function tracker() {
     <td data-l="Status">${badge(r)}</td>
     <td data-l="Attack">${esc(r.attack_type)}</td>
     <td data-l="Impact">${esc(r.impact)}</td>
-    <td data-l="Sources">${srcs(r)}</td></tr>`).join("") || `<tr><td colspan="9">No incidents match.</td></tr>`;
+    <td data-l="Sources">${srcs(r)}${fixLink(r)}</td></tr>`).join("") || `<tr><td colspan="9">No incidents match.</td></tr>`;
   $("#tcount").textContent = `${rows.length}/${inCountry().length} shown`;
   document.querySelectorAll("th[data-k]").forEach((th) => th.dataset.k === S.sortK ? th.setAttribute("aria-sort", S.sortD > 0 ? "ascending" : "descending") : th.removeAttribute("aria-sort"));
 }
