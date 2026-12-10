@@ -25,6 +25,47 @@ def parse(d):
     return date.fromisoformat(d)
 
 
+def check_updates(tag, r):
+    """Optional `updates`: dated history entries, oldest first, each with an https source.
+    The top-level `status` must match the most recent update that sets a status."""
+    ups = r.get("updates")
+    if ups is None:
+        return []
+    if not isinstance(ups, list):
+        return [f"{tag}: updates must be a list"]
+    errs, prev, last_status = [], None, None
+    disc = r.get("date_disclosed")
+    for j, u in enumerate(ups):
+        t = f"{tag} update {j + 1}"
+        if not isinstance(u, dict):
+            errs.append(f"{t}: must be an object"); continue
+        try:
+            d = parse(u.get("date"))
+        except ValueError as e:
+            errs.append(f"{t}: {e}"); continue
+        if d is None:
+            errs.append(f"{t}: missing 'date'"); continue
+        if disc and ISO.match(disc) and d < date.fromisoformat(disc):
+            errs.append(f"{t}: dated before date_disclosed")
+        if prev and d < prev:
+            errs.append(f"{t}: updates must be in date order, oldest first")
+        prev = d
+        if not str(u.get("summary") or "").strip():
+            errs.append(f"{t}: missing 'summary'")
+        if "status" in u:
+            if u["status"] not in STATUSES:
+                errs.append(f"{t}: status must be one of {sorted(STATUSES)}")
+            last_status = u["status"]
+        if "time_aedt" in u and not isinstance(u["time_aedt"], str):
+            errs.append(f"{t}: time_aedt must be text, e.g. '9:45 AM (ASX)'")
+        src = u.get("source")
+        if not isinstance(src, dict) or not str(src.get("url", "")).startswith("https://") or not src.get("label"):
+            errs.append(f"{t}: source must be {{label, url}} with an https URL")
+    if last_status and last_status != r.get("status"):
+        errs.append(f"{tag}: status '{r.get('status')}' differs from latest update status '{last_status}'")
+    return errs
+
+
 def main():
     path = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "data" / "incidents.json")
     rows = json.loads(path.read_text(encoding="utf-8"))
@@ -64,6 +105,7 @@ def main():
             ok = isinstance(loc, dict) and isinstance(loc.get("city"), str) and all(isinstance(loc.get(k), (int, float)) for k in ("lat", "lon"))
             if not ok or not (-90 <= loc["lat"] <= 90 and -180 <= loc["lon"] <= 180):
                 errors.append(f"{tag}: location must be null or {{city, lat, lon}} (head office, approximate)")
+        errors += check_updates(tag, r)
         key = (r.get("organisation"), r.get("date_disclosed"))
         if key in seen:
             errors.append(f"{tag}: duplicate organisation + disclosure date")

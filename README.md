@@ -118,9 +118,15 @@ Prefer to do it yourself? Add an object to `data/incidents.json`:
   "notes": "Hit date approximate",
   "country": "AU",                       // AU | NZ | UK | US | CA | GLOBAL
   "aliases": ["Woolies"],                // what people actually type
-  "location": { "city": "Sydney", "lat": -33.87, "lon": 151.21 }  // head office, approximate; null if none
+  "location": { "city": "Sydney", "lat": -33.87, "lon": 151.21 },  // head office, approximate; null if none
+  "updates": [                           // optional, oldest first: what changed after first disclosure
+    { "date": "2026-12-07", "time_aedt": "6:00 PM", "status": "Investigating",   // time_aedt and status optional
+      "summary": "Confirmed customer data was exposed", "source": { "label": "Woolworths Group", "url": "https://..." } }
+  ]
 }
 ```
+
+`updates` drives the **Update history** timeline on each incident. The site shows the status of the latest update that sets one, so `validate.py` checks the top-level `status` matches it.
 
 Then `python3 scripts/validate.py && python3 scripts/export_csv.py && python3 scripts/build.py` and open a PR. The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md).
 

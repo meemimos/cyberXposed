@@ -264,6 +264,25 @@ td[data-l=Hit],td[data-l=Disclosed]{white-space:nowrap}
 .cc{display:inline-block;vertical-align:1px;margin-left:6px;font:600 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#8a8a93;border:1px solid #2a2a30;border-radius:4px;padding:3px 5px}
 td.n.slow{color:var(--red)}
 .note{display:block;font-size:12px;color:var(--mute)}
+/* update history: quiet vertical timeline inside a disclosure */
+.hist{margin:12px 0 0;font-size:12px;color:var(--mute)}
+.hist summary{cursor:pointer;list-style:none;display:block;color:#8a8a93}
+.hist summary::-webkit-details-marker{display:none}
+.hist summary::before{content:"";display:inline-block;vertical-align:.15em;width:6px;height:6px;margin-right:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+.hist[open] summary::before{transform:rotate(45deg)}
+.hist summary:hover,.hist summary:focus-visible{color:var(--ink)}
+.hist .sep{margin:0 6px;color:#4a4a50}
+.hist ol{list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-left:1px solid #26262b}
+.hist li{position:relative;padding:0 0 12px 4px}.hist li:last-child{padding-bottom:2px}
+.hist li::before{content:"";position:absolute;left:-18.5px;top:5px;width:8px;height:8px;border-radius:50%;background:#3a3a40}
+.hist li.now::before{background:var(--sc,var(--mute))}
+.hist time{color:#8a8a93;font-family:var(--mono)}
+.hist .st{margin-left:8px}
+.hist p{margin:3px 0 4px;color:var(--ink);font-size:13px;line-height:1.45}
+.hist a{color:#8a8a93;text-decoration:none}.hist a:hover,.hist a:focus-visible{color:var(--ink)}
+.hist a .ic{margin-left:3px;width:.85em;height:.85em}
+@media (prefers-reduced-motion:no-preference){.hist[open] ol{animation:histin .2s ease-out}}
+@keyframes histin{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
 td .srcs{margin:0}
 
 /* timeline */
@@ -566,9 +585,22 @@ const logo = (r) => r.logo && !r.unverified
 const XP = "__XPOSED__";
 const stamp = (size = "m") => `<span class="stamp stamp-${size}" role="img" aria-label="Xposed"><svg viewBox="0 0 480 160" aria-hidden="true"><g transform="rotate(-6 240 80)"><rect x="12" y="14" width="456" height="132" rx="22" fill="rgba(255,61,94,.06)" stroke="currentColor" stroke-width="11" filter="url(#stampInk)"/><image href="${XP}" x="46" y="18" width="388" height="121" preserveAspectRatio="xMidYMid meet"/></g></svg></span>`;
 const badge = (r) => `<span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Includes claims not confirmed by the organisation">UNVERIFIED</span>` : "");
+const hist = (r) => {
+  const ups = r.updates || [];
+  if (!ups.length) return "";
+  const ev = (ups[0].date === r.date_disclosed ? [] : [{ date: r.date_disclosed, time_aedt: r.disclosure_time_aedt, summary: "First disclosed publicly.", source: (r.sources || [])[0] }]).concat(ups);
+  return `<details class="hist" style="--sc:${SC[r.status] || SC.Unknown}"><summary>Update history<span class="sep" aria-hidden="true">·</span>${ups.length} ${ups.length === 1 ? "update" : "updates"}<span class="sep" aria-hidden="true">·</span>last ${esc(fmt(r.last_updated))}</summary>
+    <ol>${ev.map((u, i) => `<li${i === ev.length - 1 ? ' class="now"' : ""}><time datetime="${esc(u.date)}">${esc(fmt(u.date))}${u.time_aedt ? ` · ${esc(u.time_aedt)}` : ""}</time>${u.status ? `<span class="st" style="--sc:${SC[u.status] || SC.Unknown}">${esc(u.status)}</span>` : ""}<p>${esc(u.summary)}</p>${u.source ? `<a href="${esc(safeUrl(u.source.url))}" target="_blank" rel="noopener noreferrer" title="${esc(u.source.label)}">${esc(host(u.source.url))}${IC.ext}</a>` : ""}</li>`).join("")}</ol></details>`;
+};
 const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ${IC.ext}</a>`).join("")}</div>`;
 
-const ALL = (window.INCIDENTS || []).map((r) => ({ ...r, country: r.country || "AU", days: days(r.est_hit_date, r.date_disclosed) }));
+/* update history: current status comes from the latest update that sets one; last_updated is the newest dated event */
+const withHistory = (r) => {
+  const ups = Array.isArray(r.updates) ? r.updates : [];
+  const st = [...ups].reverse().find((u) => u.status)?.status;
+  return { ...r, status: st || r.status, last_updated: ups.length ? ups[ups.length - 1].date : r.date_disclosed };
+};
+const ALL = (window.INCIDENTS || []).map((r) => ({ ...withHistory(r), country: r.country || "AU", days: days(r.est_hit_date, r.date_disclosed) }));
 const G = window.GUIDANCE || {};
 const S = { country: "ALL", feedStatus: "", feedN: 9, sortK: "date_disclosed", sortD: -1 };
 const byDisc = (a, b) => (b.date_disclosed || "").localeCompare(a.date_disclosed || "");
@@ -642,7 +674,7 @@ function verdict(q) {
       <div class="ch">${logo(r)}<div><div class="meta">${esc(r.sector)} · disclosed ${esc(fmt(r.date_disclosed))}</div><div>${badge(r)}</div></div></div>
       <div class="vbig">${esc(r.organisation)}</div>
       <div>${r.unverified ? `<span class="uv">CLAIMED, NOT CONFIRMED</span>` : stamp("l")}</div>
-      <p>${esc(r.impact.replace(/\.\s*$/, ""))}.</p>
+      <p>${esc(r.impact.replace(/\.\s*$/, ""))}.</p>${hist(r)}
       <div class="meta" style="margin-top:10px">WHAT YOU SHOULD DO</div><ul class="todo">${todo}</ul>
       ${srcs(r)}</div>`;
   }).join("");
@@ -675,6 +707,7 @@ function feed() {
       <div class="c-top"><span class="c-st"><i></i>${esc(r.status)}${r.unverified ? `<span class="sep">·</span><span class="c-uv">Unverified claim</span>` : ""}</span><span class="c-ago">${esc(ago(r.date_disclosed))}</span></div>
       <div class="c-id">${logo(r)}<div class="c-nm"><h3 title="${esc(r.organisation)}">${esc(r.organisation)}</h3><p>${esc(r.sector)}<span class="sep">·</span>${esc(r.attack_type)}</p></div></div>
       <p class="c-imp" title="${esc(r.impact)}">${esc(r.impact)}</p>
+      ${hist(r)}
       <div class="c-ft">
         <div class="c-num"><b${r.days > 30 ? ' class="slow"' : ""}>${r.days ?? "—"}</b><span>${r.days === 1 ? "day" : "days"} to disclose</span></div>
         <div class="c-dt"><span>Disclosed</span>${esc(fmt(r.date_disclosed))}</div>
@@ -713,11 +746,11 @@ function tracker() {
     <td data-l="Organisation"><b>${esc(r.organisation)}</b> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
     <td data-l="Sector">${esc(r.sector)}</td>
     <td data-l="Hit" title="${esc(r.date_hit_text)}">${esc(fmt(r.est_hit_date))}</td>
-    <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}</td>
+    <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}${r.last_updated !== r.date_disclosed ? `<span class="note">Updated ${esc(fmt(r.last_updated))}</span>` : ""}</td>
     <td data-l="Days" class="n${r.days > 30 ? " slow" : ""}">${r.days ?? "—"}</td>
     <td data-l="Status">${badge(r)}</td>
     <td data-l="Attack">${esc(r.attack_type)}</td>
-    <td data-l="Impact">${esc(r.impact)}</td>
+    <td data-l="Impact">${esc(r.impact)}${hist(r)}</td>
     <td data-l="Sources">${srcs(r)}</td></tr>`).join("") || `<tr><td colspan="9">No incidents match.</td></tr>`;
   $("#tcount").textContent = `${rows.length}/${inCountry().length} shown`;
   document.querySelectorAll("th[data-k]").forEach((th) => th.dataset.k === S.sortK ? th.setAttribute("aria-sort", S.sortD > 0 ? "ascending" : "descending") : th.removeAttribute("aria-sort"));
