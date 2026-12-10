@@ -746,12 +746,21 @@ function ticker() {
   $("#marq").innerHTML = items + items;
 }
 
-/* country */
+/* country: options come from the data; ?country=UK in the URL preselects one */
+const CN = { AU: "Australia", CA: "Canada", NZ: "New Zealand", UK: "United Kingdom", US: "United States", GLOBAL: "Global / worldwide" };
+const cname = (c) => CN[c] || c;
 function countries() {
-  const opts = [["ALL", "All countries"], ["AU", "Australia"], ["GLOBAL", "Global / worldwide"], ["NZ", "New Zealand (soon)"], ["UK", "United Kingdom (soon)"], ["US", "United States (soon)"]];
-  $("#country").innerHTML = opts.map(([v, l]) => `<option value="${v}"${["NZ", "UK", "US"].includes(v) ? " disabled" : ""}>${l}</option>`).join("");
+  const n = {}; ALL.forEach((r) => { n[r.country] = (n[r.country] || 0) + 1; });
+  const codes = Object.keys(n).sort((a, b) => (a === "AU" ? -1 : b === "AU" ? 1 : a === "GLOBAL" ? 1 : b === "GLOBAL" ? -1 : cname(a).localeCompare(cname(b))));
+  const want = (new URLSearchParams(location.search).get("country") || "").toUpperCase();
+  if (n[want]) S.country = want;
+  $("#country").innerHTML = [`<option value="ALL">All countries (${ALL.length})</option>`, ...codes.map((c) => `<option value="${esc(c)}">${esc(cname(c))} (${n[c]})</option>`)].join("");
   $("#country").value = S.country;
-  $("#country").addEventListener("change", (e) => { S.country = e.target.value; PG.tracker.page = 1; tracker(); });
+  $("#country").addEventListener("change", (e) => {
+    S.country = e.target.value; PG.tracker.page = 1; tracker();
+    const u = new URL(location.href); S.country === "ALL" ? u.searchParams.delete("country") : u.searchParams.set("country", S.country);
+    history.replaceState(null, "", u);
+  });
 }
 
 /* KPIs */
@@ -1014,7 +1023,7 @@ function tracker() {
     .sort((a, b) => { const x = a[S.sortK], z = b[S.sortK]; if (x == null) return 1; if (z == null) return -1; return (x > z ? 1 : x < z ? -1 : 0) * S.sortD; });
   const view = paginate("tracker", rows, $("#tpg"), tracker, "#tracker");
   $("#tb").innerHTML = view.map((r) => `<tr>
-    <td data-l="Organisation">${hasLogo(r) ? `<img class="t-logo" src="${esc(r.logo)}" alt="" width="20" height="20" loading="lazy">` : ""}<a class="t-link" href="${page(r)}"><b>${esc(r.organisation)}</b></a> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
+    <td data-l="Organisation">${hasLogo(r) ? `<img class="t-logo" src="${esc(r.logo)}" alt="" width="20" height="20" loading="lazy">` : ""}<a class="t-link" href="${page(r)}"><b>${esc(r.organisation)}</b></a> <span class="cc" title="${esc(cname(r.country))}">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
     <td data-l="Sector">${esc(r.sector)}</td>
     <td data-l="Hit" title="${esc(r.date_hit_text)}">${esc(fmt(r.est_hit_date))}</td>
     <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}${r.last_updated !== r.date_disclosed ? `<span class="note">Updated ${esc(fmt(r.last_updated))}</span>` : ""}</td>
@@ -1146,7 +1155,7 @@ function hitmap() {
     $$(".hm.on").forEach((e) => e.classList.remove("on")); el.classList.add("on");
     const c = r.unverified ? "var(--mag)" : SC[r.status];
     tip.style.setProperty("--mc", c);
-    tip.innerHTML = `<div class="meta">${esc(r.location.city.toUpperCase())} · ${esc(r.country === "GLOBAL" ? "GLOBAL" : "AU")}</div><h4>${esc(r.organisation)}</h4><div>${badge(r)}</div>
+    tip.innerHTML = `<div class="meta">${esc(r.location.city.toUpperCase())} · ${esc(r.country === "GLOBAL" ? "GLOBAL" : r.country)}</div><h4>${esc(r.organisation)}</h4><div>${badge(r)}</div>
       <div class="meta" style="margin-top:6px">Disclosed ${esc(fmt(r.date_disclosed))}${r.days != null ? ` · ${r.days} days after the hit` : ""}</div>
       <p><b>${esc(r.attack_type)}.</b> ${esc(r.impact)}</p>${r.records_impacted ? `<div class="meta">${num(r.records_impacted)} records (official)</div>` : ""}<span class="go">${touch ? "TAP AGAIN" : "CLICK OR ENTER"} TO CHECK ${IC.next}</span>`;
     tip.hidden = false;

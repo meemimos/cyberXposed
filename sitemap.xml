@@ -14,7 +14,10 @@
   <url><loc>https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/</loc><lastmod>2026-08-05</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/change-healthcare-2024-02/</loc><lastmod>2024-02-21</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/co-op-2025-04/</loc><lastmod>2025-04-30</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/coles-2026-11/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/colonial-pipeline-2021-05/</loc><lastmod>2021-05-08</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/</loc><lastmod>2024-01-02</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/crown-resorts-2023-03/</loc><lastmod>2023-03-28</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/cs-energy-2021-11/</loc><lastmod>2021-11-30</lastmod></url>
@@ -28,10 +31,13 @@
   <url><loc>https://cyberxposed.vercel.app/incident/genea-2025-02/</loc><lastmod>2025-02-19</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/</loc><lastmod>2023-05-02</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/iinet-2025-08/</loc><lastmod>2025-08-19</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</loc><lastmod>2025-09-02</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/kaseya-vsa-2021-07/</loc><lastmod>2021-07-03</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/latitude-financial-services-2023-03/</loc><lastmod>2023-03-16</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/log4j-log4shell-2021-12/</loc><lastmod>2021-12-10</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</loc><lastmod>2025-12-31</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</loc><lastmod>2025-04-22</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/mcphersons-2026-12/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/medibank-2022-10/</loc><lastmod>2022-10-13</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/medisecure-2024-05/</loc><lastmod>2024-05-16</lastmod></url>
@@ -42,6 +48,7 @@
   <url><loc>https://cyberxposed.vercel.app/incident/nab-2026-12/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/nine-entertainment-2021-03/</loc><lastmod>2021-03-28</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/</loc><lastmod>2023-12-05</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</loc><lastmod>2025-04-28</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</loc><lastmod>2025-09-08</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/</loc><lastmod>2025-03-26</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</loc><lastmod>2025-10-06</lastmod></url>
@@ -53,6 +60,7 @@
   <url><loc>https://cyberxposed.vercel.app/incident/petsure-2026-12/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</loc><lastmod>2023-09-20</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</loc><lastmod>2024-06-25</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/powerschool-2025-01/</loc><lastmod>2025-01-07</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/qantas-2025-07/</loc><lastmod>2025-07-02</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/</loc><lastmod>2026-12-10</lastmod></url>
@@ -61,6 +69,7 @@
   <url><loc>https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</loc><lastmod>2025-09-23</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</loc><lastmod>2024-06-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/st-vincents-health-australia-2023-12/</loc><lastmod>2023-12-22</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/synnovis-2024-06/</loc><lastmod>2024-06-04</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/</loc><lastmod>2024-02-21</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/</loc><lastmod>2023-03-31</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/telstra-2022-10/</loc><lastmod>2022-10-04</lastmod></url>
@@ -71,7 +80,9 @@
   <url><loc>https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</loc><lastmod>2025-01-28</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/vinomofo-2022-10/</loc><lastmod>2022-10-17</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/waikato-dhb-2021-05/</loc><lastmod>2021-05-18</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/</loc><lastmod>2024-05-21</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/westjet-2025-06/</loc><lastmod>2025-06-13</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/woolworths-2026-12/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/</loc><lastmod>2024-03-29</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/2026/</loc><lastmod>2026-12-10</lastmod></url>
@@ -81,6 +92,7 @@
   <url><loc>https://cyberxposed.vercel.app/2022/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/2021/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/sector/aged-care/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/automotive/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/sector/aviation/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/sector/cloud/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/sector/education/</loc><lastmod>2026-12-10</lastmod></url>
