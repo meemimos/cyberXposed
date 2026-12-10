@@ -84,7 +84,7 @@ jobs:
           git push -u origin "$branch"
           n=$(gh api repos/${{ github.repository }}/pulls -f head="$branch" -f base=main \
                 -f title="Weekly incident search $day" -F body=@"$BODY" --jq .number)
-          gh api -X PATCH repos/${{ github.repository }}/pulls/$n -f title="CYBX#$n - Weekly incident search $day" >/dev/null
+          gh api -X PATCH repos/${{ github.repository }}/pulls/$n -f title="CYBX$n - Weekly incident search $day" >/dev/null
           gh api repos/${{ github.repository }}/issues/$n/assignees -f "assignees[]=${{ github.repository_owner }}" >/dev/null || true
           if [ "$AUTO" = "true" ]; then
             gh api repos/${{ github.repository }}/issues/$n/labels -f "labels[]=enhancement" >/dev/null
