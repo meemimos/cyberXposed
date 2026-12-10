@@ -1,0 +1,38 @@
+{
+  "intro": "Plain-English steps for anyone worried their details were caught up in one of these incidents. You don't need to be technical.",
+  "steps": [
+    { "title": "Don't panic, check first", "text": "Look for an email or letter from the company itself. Go to their website by typing the address yourself, not by clicking a link in a message." },
+    { "title": "Change your password", "text": "Change the password for that account. If you used the same password anywhere else, change those too. Use a different password for every account; a password manager makes this easy." },
+    { "title": "Turn on 2-step login", "text": "Switch on multi-factor authentication (a code sent to your phone or an authenticator app) for email, banking, myGov and shopping accounts." },
+    { "title": "Watch your bank and card", "text": "Check your statements for payments you don't recognise. If card details were exposed, call your bank on the number on the back of your card and ask for a new card." },
+    { "title": "Protect your identity", "text": "If ID documents (licence, passport, Medicare) were exposed, contact IDCARE for free help. You can ask a credit reporting agency for a free ban on your credit file so no one can open loans in your name." },
+    { "title": "Expect scam follow-ups", "text": "Scammers use breach news to send fake 'refund', 'compensation' or 'verify your account' messages. Companies will never ask for your password or one-time code." }
+  ],
+  "avoid": [
+    "Clicking links or opening attachments in unexpected texts or emails, even if they mention the breach",
+    "Giving a one-time code, password or PIN to anyone who calls or messages you, including 'the bank' or 'the police'",
+    "Calling back numbers given in a message; use the number on the official website or your card instead",
+    "Paying anyone who claims they can 'delete' your leaked data or 'recover' money for a fee",
+    "Searching for or downloading leaked data from hacker or leak sites: it's risky and often illegal",
+    "Reusing the same password across sites",
+    "Installing apps or remote-access software (like AnyDesk or TeamViewer) because a caller asked you to"
+  ],
+  "by_data_type": [
+    { "data": "Email address", "action": "Watch for phishing emails. Check haveibeenpwned.com to see which breaches include your email." },
+    { "data": "Phone number", "action": "Expect scam calls and texts. Don't trust caller ID; hang up and call the organisation back on its official number." },
+    { "data": "Password", "action": "Change it now, everywhere you used it. Turn on 2-step login." },
+    { "data": "Card or bank details", "action": "Call your bank, ask for a new card, and watch statements closely." },
+    { "data": "Driver licence / passport", "action": "Contact your state road agency or the Passport Office about a replacement, and IDCARE for advice." },
+    { "data": "Medicare / health info", "action": "Contact Services Australia about your Medicare card. Be wary of anyone who mentions your health details to pressure you." },
+    { "data": "Date of birth / address", "action": "Consider a free credit ban, and be suspicious of anyone using these to 'prove' who they are." }
+  ],
+  "help": [
+    { "name": "IDCARE", "detail": "Free identity & cyber support. Phone 1300 432 273", "url": "https://www.idcare.org/" },
+    { "name": "ReportCyber (cyber.gov.au)", "detail": "Report cybercrime and get recovery steps", "url": "https://www.cyber.gov.au/report-and-recover" },
+    { "name": "Scamwatch", "detail": "Report scams and see current scam alerts", "url": "https://www.scamwatch.gov.au/" },
+    { "name": "Services Australia", "detail": "Help if a scam or identity theft affects your myGov, Medicare or Centrelink", "url": "https://www.servicesaustralia.gov.au/help-if-scam-or-identity-theft-has-affected-you" },
+    { "name": "OAIC", "detail": "Your rights after a data breach", "url": "https://www.oaic.gov.au/privacy/data-breaches" },
+    { "name": "Have I Been Pwned", "detail": "Check if your email appears in known breaches", "url": "https://haveibeenpwned.com/" }
+  ],
+  "disclaimer": "General information only, not personal advice. If you've lost money, contact your bank immediately."
+}
