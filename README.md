@@ -72,8 +72,6 @@ Setup (once): connect GitHub Actions under Workload identity in the Claude Conso
 
 ## Run it locally
 
-Vercel deploys `main` only (`vercel.json`), so pull requests get no preview build. To preview a PR, open `index.html` from its branch in a browser; the page needs no server.
-
 ```sh
 git clone https://github.com/meemimos/cyberXposed
 cd cyberXposed
