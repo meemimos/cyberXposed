@@ -178,7 +178,7 @@ def main():
         rows = sorted(added + rows, key=lambda r: r["date_disclosed"], reverse=True)  # stable: newest first
         DATA.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
-    body = [f"Automated incident search for {start} to {today} (AEDT), model `{MODEL}`.", ""]
+    body = [f"Weekly incident search for {start} to {today} (AEDT).", ""]
     lines = [f"- **{r['organisation']}** ({r['country']}, disclosed {r['date_disclosed']}): {r['attack_type']}. "
              + " · ".join(f"[{s['label']}]({s['url']})" for s in r["sources"]) for r in added]
     body += ["### Added", *(lines or ["- none"])]
