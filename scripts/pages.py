@@ -105,6 +105,12 @@ def hue(s):
     return h
 
 
+def related_tags(r):
+    """Tags a future PQXposed feed can match on. The "Related on PQXposed" section stays hidden until that exists."""
+    words = re.findall(r"[a-z0-9]+", f"{r['sector']} {r['attack_type']}".lower())
+    return sorted({r.get("country", "AU").lower(), *words} - {"and", "of", "the", "or", "via"})
+
+
 def todo(r, guidance):
     types = guidance.get("by_data_type", [])
     hits = [t for rule, name in TYPE_RULES if re.search(rule, r.get("impact", ""), re.I)
@@ -214,6 +220,10 @@ def incident_page(r, guidance):
   <p class="more">Full plain-English guide: <a href="../../#safe">Worried you're affected? Do this.</a></p>
   <h2>Sources</h2>
   <ul class="src">{sources}</ul>
+  <section class="related" id="pqx-related" data-tags="{esc(' '.join(related_tags(r)))}" aria-labelledby="pqx-related-h" hidden>
+    <h2 id="pqx-related-h">Related on PQXposed</h2>
+    <ul class="src"></ul>
+  </section>
   <p class="actions"><button type="button" class="share" data-share="{esc(url(slug))}" hidden>{SHARE_ICON}<span>Share</span></button>
   <a href="../../#tracker">All incidents</a></p>
 </article>"""
