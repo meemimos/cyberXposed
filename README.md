@@ -130,7 +130,7 @@ Good places to start are the issues labelled [`enhancement`](https://github.com/
 
 House style:
 - **PRs only.** Nothing is pushed straight to `main`.
-- **Titles** follow `CYBX#<number> - Short title`, for issues and PRs alike.
+- **Titles** follow `CYBX<number> - Short title` (no `#`, e.g. `CYBX14 - Fix footer links`), for issues and PRs alike.
 - **The look** is true black, quiet cards, and neon only where it means something (status, the logo, the map). Respect `prefers-reduced-motion`.
 - **Escape everything** that comes from data (`esc()`, `safeUrl()`).
 
