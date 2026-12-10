@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from statistics import median
 
-from pages import SITE_URL, STATUS_COLOUR, days_to_disclose, esc, fmt, shell
+from pages import SITE_URL, STATUS_COLOUR, days_to_disclose, esc, fmt, ld_json, shell
 
 MIN_SECTOR = 2  # a sector page needs at least this many incidents (thin pages hurt search ranking)
 
@@ -21,7 +21,7 @@ def sector_slug(name):
 
 
 def summary(rows, where):
-    known = [d for d in (days_to_disclose(r) for r in rows) if d is not None]
+    known = [d for d in (days_to_disclose(r) for r in rows if not r.get("unverified")) if d is not None]
     au = sum(1 for r in rows if r.get("country", "AU") == "AU")
     attack = Counter(r["attack_type"] for r in rows).most_common(1)[0][0]
     parts = [f"cyberXposed tracks {len(rows)} cyber incident{'s' if len(rows) != 1 else ''} {where}"
@@ -41,7 +41,8 @@ def listing(rows, up):
         d = days_to_disclose(r)
         c = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
         uv = ' <span class="uv">Unverified</span>' if r.get("unverified") else ""
-        dtxt = "hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose"
+        dtxt = ("claim not confirmed by the organisation" if r.get("unverified") else
+                "hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose")
         items.append(f'<li style="--sc:{c}"><a href="{up}incident/{esc(r["slug"])}/"><b>{esc(r["organisation"])}</b></a>'
                      f'<span class="li-meta"><span class="st">{esc(r["status"])}</span>{uv} {esc(r["sector"])}<span class="sep" aria-hidden="true">·</span>'
                      f'disclosed {esc(fmt(r["date_disclosed"]))}<span class="sep" aria-hidden="true">·</span>'
@@ -116,7 +117,8 @@ def build_landing_pages(rows, root):
 def build_sitemap(rows, landing_paths, root):
     newest = max(r["date_disclosed"] for r in rows)
     urls = [(f"{SITE_URL}/", newest)]
-    urls += [(f"{SITE_URL}/incident/{r['slug']}/", r["date_disclosed"]) for r in sorted(rows, key=lambda r: r["slug"])]
+    urls += [(f"{SITE_URL}/incident/{r['slug']}/", r["date_disclosed"])   # unverified pages are noindex, so not listed
+             for r in sorted(rows, key=lambda r: r["slug"]) if not r.get("unverified")]
     for p in landing_paths:
         urls.append((f"{SITE_URL}/{p}", newest))
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -162,7 +164,7 @@ def home_head(rows):
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITE_URL}/og/home.png">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>"""
+<script type="application/ld+json">{ld_json(ld)}</script>"""
 
 
 def browse_links(rows):

@@ -78,17 +78,19 @@ def draw(r, logo):
     d.text((64, y + 8), sub, font=sf, fill=MUTE)
 
     d.line([(64, 452), (W - 64, 452)], fill=LINE, width=2)
-    days = days_to_disclose(r)
-    big = "?" if days is None else str(days)
+    days = None if r.get("unverified") else days_to_disclose(r)
+    big = "CLAIM" if r.get("unverified") else "?" if days is None else str(days)
     bf = font(92, True)
-    d.text((64, 462), big, font=bf, fill=("#ff3d5e" if days is not None and days > 30 else "#f5f5f7"))
+    d.text((64, 462), big, font=bf, fill=(MAG if r.get("unverified") else "#ff3d5e" if days is not None and days > 30 else "#f5f5f7"))
     bw = d.textlength(big, font=bf)
-    lab = "hit date not disclosed" if days is None else ("day to disclose" if days == 1 else "days to disclose")
+    lab = ("unconfirmed" if r.get("unverified") else "hit date not disclosed" if days is None
+           else ("day to disclose" if days == 1 else "days to disclose"))
     d.text((64 + bw + 20, 514), lab, font=font(28), fill=MUTE)
 
     rf, rb = font(22), font(30, True)
     hit = fmt(r.get("est_hit_date")) if r.get("est_hit_date") else "Not disclosed"
-    for i, (k, v) in enumerate((("HIT", hit), ("DISCLOSED", fmt(r["date_disclosed"])))):
+    for i, (k, v) in enumerate((("CLAIMED HIT" if r.get("unverified") else "HIT", hit),
+                                ("REPORTED" if r.get("unverified") else "DISCLOSED", fmt(r["date_disclosed"])))):
         x = W - 64 - 250 * (1 - i) - 230
         d.text((x, 478), k, font=rf, fill=MUTE)
         d.text((x, 510), v, font=rb, fill=INK)

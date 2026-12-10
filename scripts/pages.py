@@ -8,6 +8,7 @@ Slugs: every incident has a stable `slug` (see CONTRIBUTING.md). The URL is
 /incident/<slug>/ and never changes, even if the organisation is renamed.
 """
 import hashlib
+import shutil
 import html
 import json
 import re
@@ -75,6 +76,8 @@ def url(slug):
 
 
 def headline(r):
+    if r.get("unverified"):   # the organisation has not confirmed anything, so no "took N days" framing
+        return f"{r['organisation']}: unverified leak-site claim"
     d = days_to_disclose(r)
     if d is None:
         return f"{r['organisation']} cyber incident: hit date not disclosed"
@@ -135,17 +138,22 @@ EXT_ICON = ('<svg class="ic" viewBox="0 0 12 12" width="1em" height="1em" aria-h
             'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
-def shell(*, title, description, canonical, image, body, jsonld=None, depth=2):
+def ld_json(data):
+    """JSON for a <script> block: escape <, > and & so data like "</script>" can't end the block."""
+    return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
+def shell(*, title, description, canonical, image, body, jsonld=None, depth=2, noindex=False):
     """Common page frame. `depth` = how many folders below the site root the page lives."""
     up = "../" * depth
-    ld = f'\n<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    ld = f'\n<script type="application/ld+json">{ld_json(jsonld)}</script>' if jsonld else ""
     return f"""<!doctype html>
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
-<meta name="description" content="{esc(description)}">
+<meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex">' if noindex else ''}
 <link rel="canonical" href="{esc(canonical)}">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="article">
@@ -190,10 +198,16 @@ def incident_page(r, guidance):
     slug, d = r["slug"], days_to_disclose(r)
     colour = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
     title = headline(r) + " | cyberXposed"
-    desc = (f"{r['organisation']} ({r['sector']}) disclosed a cyber incident on {fmt(r['date_disclosed'])}: "
-            f"{r['attack_type']}. {r['impact']}")[:300]
+    if r.get("unverified"):
+        desc = (f"Unverified claim, first reported {fmt(r['date_disclosed'])}: {r['attack_type']} involving {r['organisation']} "
+                f"({r['sector']}). Not confirmed by the organisation. {r['impact']}")[:300]
+    else:
+        desc = (f"{r['organisation']} ({r['sector']}) disclosed a cyber incident on {fmt(r['date_disclosed'])}: "
+                f"{r['attack_type']}. {r['impact']}")[:300]
     uv = '<span class="uv">Unverified claim: not confirmed by the organisation</span>' if r.get("unverified") else ""
     days_txt = "Hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose"
+    if r.get("unverified"):
+        days_txt = "Claimed by a leak site or threat actor. The organisation has not confirmed it."
     rec = f"<div><dt>Records (AU)</dt><dd>{r['records_impacted']:,}</dd></div>" if r.get("records_impacted") else ""
     when = f"<span>{esc(r['disclosure_time_aedt'])}</span>" if r.get("disclosure_time_aedt") else ""
     steps = "".join(f"<li><b>{esc(t['data'])}:</b> {esc(t['action'])}</li>" for t in todo(r, guidance))
@@ -207,7 +221,7 @@ def incident_page(r, guidance):
     <div><h1>{esc(r['organisation'])}</h1><p class="sub">{esc(r['sector'])}<span class="sep" aria-hidden="true">·</span>{esc(r['attack_type'])}</p></div>
   </div>
   <p class="badges"><span class="st">{esc(r['status'])}</span> {uv}</p>
-  <div class="big"><b{' class="slow"' if d is not None and d > 30 else ''}>{'?' if d is None else d}</b><span>{esc(days_txt)}</span></div>
+  <div class="big"><b{' class="claim"' if r.get('unverified') else ' class="slow"' if d is not None and d > 30 else ''}>{'Claim' if r.get('unverified') else '?' if d is None else d}</b><span>{esc(days_txt)}</span></div>
   <dl class="facts">
     <div><dt>Hit</dt><dd>{esc(fmt(r.get('est_hit_date')))}<span>{esc(r.get('date_hit_text') or '')}</span></dd></div>
     <div><dt>Disclosed</dt><dd>{esc(fmt(r['date_disclosed']))}{when}</dd></div>
@@ -235,7 +249,7 @@ def incident_page(r, guidance):
         "publisher": {"@type": "Organization", "name": "cyberXposed", "url": SITE_URL + "/"},
         "isBasedOn": [s["url"] for s in r.get("sources", [])],
     }
-    return shell(title=title, description=desc, canonical=url(slug), image=f"{SITE_URL}/og/{slug}.png",
+    return shell(noindex=bool(r.get("unverified")), title=title, description=desc, canonical=url(slug), image=f"{SITE_URL}/og/{slug}.png",
                  body=body, jsonld=jsonld)
 
 
@@ -246,9 +260,7 @@ def build_incident_pages(rows, guidance, root=ROOT):
     if out.exists():
         for p in out.iterdir():
             if p.is_dir() and p.name not in want:
-                for f in p.iterdir():
-                    f.unlink()
-                p.rmdir()
+                shutil.rmtree(p)
     for r in rows:
         p = out / r["slug"] / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
