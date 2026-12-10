@@ -312,6 +312,12 @@ td .srcs{margin:0}
 .og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .og div{background:#0e0e10;border:0;border-radius:14px;padding:16px}
 pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:14px;overflow-x:auto;font:500 14px var(--mono);color:var(--green);margin:16px 0 0}
+.term{margin-top:16px;background:#050505;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.term-top{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#111113;border-bottom:1px solid var(--line);color:#8a8a93;font:500 12px var(--mono)}
+.term-top i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.term-top i+i{background:#febc2e}.term-top i+i+i{background:#28c840}
+.term-top span{margin-left:8px;flex:1}
+.term pre{margin:0;border:0;border-radius:0;background:transparent}
+.term .copy{float:none;padding:2px 10px;font-size:12px}
 .copy{float:right;font:600 13px Overpass,sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer}
 
 /* footer */
@@ -492,8 +498,8 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
     <div><h3>Fix or update</h3><p>Status changed? A date is wrong? Send a pull request with the source. Every change is reviewed.</p></div>
     <div><h3>Build a feature</h3><p>Plain HTML, CSS and JS, plus one tiny Python build script. Ideas: more countries, RSS, charts by sector, per-incident pages.</p></div>
   </div>
-  <pre><button class="copy" type="button" id="copyBtn">Copy</button><code id="runcode">git clone https://github.com/meemimos/cyberXposed
-cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</code></pre>
+  <div class="term"><div class="term-top"><i></i><i></i><i></i><span>run it locally</span><button class="copy" type="button" id="copyBtn">Copy</button></div><pre><code id="runcode">git clone https://github.com/meemimos/cyberXposed
+cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</code></pre></div>
 </div></section>
 </main>
 
