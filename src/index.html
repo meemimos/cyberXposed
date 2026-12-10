@@ -15,6 +15,7 @@ __SEO__
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500;700&family=Share+Tech+Mono&family=Orbitron:wght@900&family=VT323&display=swap" rel="stylesheet">
 <style>
+/*__SCORECARD_CSS__*/
 /* VOICE: incident desk. Plain verdicts, numbers first, sources always shown.
    IDEA: a SOC console that ordinary people can read; each breach is a marked hazard on a live board.
    PICTURE: the "Has a company you trust been Xposed?" checker with a big verdict, and the live incident board.
@@ -400,7 +401,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
   <span class="pb-src" id="clock">--:-- AEDT</span>
 </div></div><div class="wrap nrow">
   <a class="nav-logo" href="#top"><span class="lg"><img class="logo-img" src="__LOGO__" alt="cyberXposed" width="720" height="141"><img class="lg-x lg-x1" src="__LOGO__" alt="" aria-hidden="true"><img class="lg-x lg-x2" src="__LOGO__" alt="" aria-hidden="true"><span class="lg-cur" aria-hidden="true"></span></span></a>
-  <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report</a></div>
+  <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#scorecard">Scorecard</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report</a></div>
   <div class="navr">
     <a class="gh-btn" href="https://github.com/meemimos/cyberXposed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Star</span><b class="gh-count">★</b><span class="sr">cyberXposed on GitHub</span></a>
   </div>
@@ -499,6 +500,8 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
   <nav class="pager" id="tlpg" aria-label="Timeline pages"></nav>
 </div></section>
 
+__SCORECARD__
+
 <section class="band" id="outages"><div class="wrap">
   <p class="kicker">outages<i>//</i>not attacks<i>//</i>still big news</p>
   <h2>When the internet went down</h2>
@@ -547,6 +550,7 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
       <li><a href="#feed">Latest Xposures</a></li>
       <li><a href="#tracker">Incident tracker</a></li>
       <li><a href="#timeline">Disclosure timeline</a></li>
+      <li><a href="#scorecard">Disclosure scorecard</a></li>
       <li><a href="#safe">Stay-safe playbook</a></li>
       <li><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report an incident</a></li>
     </ul></nav>
@@ -830,6 +834,26 @@ function timeline() {
   }).join("");
 }
 
+/* scorecard: figures and charts are built by scripts/scorecard.py; JS only toggles the set and exports charts */
+function scorecard() {
+  const box = $("#scorecard"); if (!box) return;
+  $("#scAll").addEventListener("change", (e) => box.querySelectorAll(".sc-panel").forEach((p) => p.hidden = (p.dataset.set === "all") !== e.target.checked));
+  $("#scEmbed").addEventListener("click", (e) => { const o = $("#scEmbedBox").hidden; $("#scEmbedBox").hidden = !o; e.target.setAttribute("aria-expanded", o); if (o) $("#scCode").select(); });
+  const save = (blob, name) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
+  box.querySelectorAll("[data-dl]").forEach((b) => b.addEventListener("click", () => {
+    box.querySelectorAll(".sc-panel:not([hidden]) .sc-svg").forEach((svg) => {
+      const name = `cyberxposed-${svg.id.replace(/^sc-/, "")}`;
+      const src = new XMLSerializer().serializeToString(svg).replace("<svg ", '<svg style="background:#000" ');
+      const blob = new Blob([src], { type: "image/svg+xml" });
+      if (b.dataset.dl === "svg") return save(blob, name + ".svg");
+      const vb = svg.viewBox.baseVal, img = new Image(), k = 3;
+      img.onload = () => { const c = document.createElement("canvas"); c.width = vb.width * k; c.height = vb.height * k; const x = c.getContext("2d");
+        x.fillStyle = "#000"; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height); c.toBlob((p) => save(p, name + ".png")); };
+      img.src = URL.createObjectURL(blob);
+    });
+  }));
+}
+
 /* guidance */
 function safe() {
   $("#sIntro").textContent = G.intro || "";
@@ -986,7 +1010,7 @@ function setView(v, now) {
 function renderAll() { ticker(); kpis(); feed(); tracker(); timeline(); }
 
 tick(); setInterval(tick, 30000);
-countries(); checker(); feedChips(); trackerInit(); safe(); outages(); renderAll(); hitmap();
+countries(); checker(); feedChips(); trackerInit(); safe(); outages(); scorecard(); renderAll(); hitmap();
 const latest = [...ALL].sort(byDisc).at(0);
 $("#upd").textContent = latest ? `Latest disclosure: ${fmt(latest.date_disclosed)} · ${ALL.length} incidents` : "";
 $("#copyBtn").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("#runcode").textContent); $("#copyBtn").textContent = "Copied"; } catch { $("#copyBtn").textContent = "Select & copy"; } });
