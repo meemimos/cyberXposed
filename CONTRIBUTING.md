@@ -29,6 +29,10 @@ You don't need to add `archive` URLs yourself; the weekly link check adds Intern
   - Add **"Hit date approximate"** to `notes`.
 - If a source contradicts an existing date, correct it and explain in your PR.
 
+### Logos
+Confirmed incidents can show the organisation's official logo instead of initials. Run
+`python3 scripts/add_logo.py "<Organisation>" <official-image-url> <source-page-url>`, which saves a small copy in `assets/logos/`, records the source in `assets/logos/SOURCES.md` and sets `logo` on the matching incidents. Use the organisation's own site or media kit only, keep files under 10 KB, and never add a logo to an unverified incident.
+
 ### What was exposed
 `data_exposed` lists the kinds of personal data the organisation (or, for unverified records, the claim) says were taken. It drives the "Am I affected?" checklist. Use only these values:
 

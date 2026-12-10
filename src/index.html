@@ -287,6 +287,7 @@ th[aria-sort=ascending]::after{content:" \25B2"}th[aria-sort=descending]::after{
 tbody tr:hover td{background:#0d0d0f}
 td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
 td[data-l=Hit],td[data-l=Disclosed]{white-space:nowrap}
+.t-logo{width:20px;height:20px;object-fit:contain;background:#fff;border-radius:5px;padding:2px;vertical-align:-5px;margin-right:8px}
 .cc{display:inline-block;vertical-align:1px;margin-left:6px;font:600 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#8a8a93;border:1px solid #2a2a30;border-radius:4px;padding:3px 5px}
 td.n.slow{color:var(--red)}
 .note{display:block;font-size:12px;color:var(--mute)}
@@ -643,7 +644,9 @@ const today = () => { const p = parts(); return `${p.year}-${p.month}-${p.day}`;
 const ago = (iso) => { const d = days(iso, today()); return d == null ? "" : d <= 0 ? "today" : d === 1 ? "yesterday" : d < 30 ? `${d} days ago` : fmt(iso); };
 const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
 const initials = (s) => s.replace(/\(.*?\)/g, "").split(/[\s/&-]+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
-const logo = (r) => r.logo && !r.unverified
+// logos are inlined by scripts/build.py as data: URIs (see assets/logos/SOURCES.md); anything else is ignored
+const hasLogo = (r) => Boolean(r.logo) && !r.unverified && /^data:image\/(svg\+xml|png|webp);base64,/.test(r.logo);
+const logo = (r) => hasLogo(r)
   ? `<span class="logo"><img src="${esc(r.logo)}" alt="" loading="lazy"></span>`
   : `<span class="logo" style="--lc:hsl(${hue(r.organisation)} 80% 74%)" aria-hidden="true">${esc(initials(r.organisation))}</span>`;
 // "Xposed" is always shown as the stamp (same rule as PQXposed). Sizes: l (verdict), m (inline), s (small).
@@ -890,7 +893,7 @@ function tracker() {
     .sort((a, b) => { const x = a[S.sortK], z = b[S.sortK]; if (x == null) return 1; if (z == null) return -1; return (x > z ? 1 : x < z ? -1 : 0) * S.sortD; });
   const view = paginate("tracker", rows, $("#tpg"), tracker, "#tracker");
   $("#tb").innerHTML = view.map((r) => `<tr>
-    <td data-l="Organisation"><a class="t-link" href="${page(r)}"><b>${esc(r.organisation)}</b></a> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
+    <td data-l="Organisation">${hasLogo(r) ? `<img class="t-logo" src="${esc(r.logo)}" alt="" width="20" height="20" loading="lazy">` : ""}<a class="t-link" href="${page(r)}"><b>${esc(r.organisation)}</b></a> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
     <td data-l="Sector">${esc(r.sector)}</td>
     <td data-l="Hit" title="${esc(r.date_hit_text)}">${esc(fmt(r.est_hit_date))}</td>
     <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}${r.last_updated !== r.date_disclosed ? `<span class="note">Updated ${esc(fmt(r.last_updated))}</span>` : ""}</td>

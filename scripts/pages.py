@@ -269,6 +269,14 @@ def updates_section(r):
     return f'\n  <h2>Update history</h2>\n  <ol class="hist">{"".join(items)}</ol>'
 
 
+def logo_html(r):
+    """Official logo (assets/logos/, see SOURCES.md) for confirmed incidents; initials otherwise."""
+    if r.get("logo") and not r.get("unverified"):
+        return f'<span class="logo" aria-hidden="true"><img src="../../{esc(r["logo"])}" alt="" width="56" height="56"></span>'
+    return (f'<span class="logo" style="--lc:hsl({hue(r["organisation"])} 70% 62%)" aria-hidden="true">'
+            f'{esc(initials(r["organisation"]))}</span>')
+
+
 def incident_page(r, guidance, v=None, posts=()):
     v = v or vocab()
     slug, d = r["slug"], days_to_disclose(r)
@@ -293,7 +301,7 @@ def incident_page(r, guidance, v=None, posts=()):
     body = f"""<article class="inc wrap" style="--sc:{colour}">
   <p class="crumb"><a href="../../#tracker">Incidents</a> <span aria-hidden="true">/</span> {esc(r['sector'])}</p>
   <div class="head">
-    <span class="logo" style="--lc:hsl({hue(r['organisation'])} 70% 62%)" aria-hidden="true">{esc(initials(r['organisation']))}</span>
+    {logo_html(r)}
     <div><h1>{esc(r['organisation'])}</h1><p class="sub">{esc(r['sector'])}<span class="sep" aria-hidden="true">·</span>{esc(r['attack_type'])}</p></div>
   </div>
   <p class="badges"><span class="st">{esc(r['status'])}</span> {uv}</p>

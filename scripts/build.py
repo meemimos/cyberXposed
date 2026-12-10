@@ -31,7 +31,17 @@ gd = json.loads((root / "data" / "guidance.json").read_text(encoding="utf-8"))
 og = json.loads((root / "data" / "outages.json").read_text(encoding="utf-8"))
 tv = vocab(root)
 pqx = [{k: p[k] for k in ("title", "url", "date", "summary", "tags")} for p in load_posts(tv, root)[:6]]
-js = ("window.INCIDENTS = " + json.dumps(inc, ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";\nwindow.PQX = " + json.dumps(pqx, ensure_ascii=False) + ";").replace("</", "<\\/")
+MIME = {".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp"}
+def page_record(r):
+    """Copy of a record for the page payload: logo inlined as a data URI (never written back to incidents.json)."""
+    r = dict(r)
+    if r.get("logo") and not r.get("unverified"):
+        f = root / r["logo"]
+        r["logo"] = f"data:{MIME[f.suffix]};base64," + base64.b64encode(f.read_bytes()).decode()
+    else:
+        r.pop("logo", None)
+    return r
+js = ("window.INCIDENTS = " + json.dumps([page_record(r) for r in inc], ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";\nwindow.PQX = " + json.dumps(pqx, ensure_ascii=False) + ";").replace("</", "<\\/")
 def uri(f, mime): return f"data:{mime};base64," + base64.b64encode((root / "assets" / f).read_bytes()).decode()
 html = (root / "src" / "index.html").read_text(encoding="utf-8").replace("__DATA__", js)
 html = html.replace("__LOGO__", uri("logo.webp", "image/webp")).replace("__FAV__", uri("favicon-32.png", "image/png"))
