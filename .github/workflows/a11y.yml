@@ -4,7 +4,7 @@ name: Accessibility
 # Runs only when the page or its assets change, to keep Actions usage low.
 on:
   pull_request:
-    paths: ["index.html", "src/**", "assets/**", "scripts/pages.py", "scripts/seo.py", "scripts/scorecard.py", "scripts/a11y.mjs", ".github/workflows/a11y.yml"]
+    paths: ["index.html", "src/**", "assets/**", "scripts/pages.py", "scripts/chrome.py", "scripts/seo.py", "scripts/scorecard.py", "scripts/a11y.mjs", ".github/workflows/a11y.yml"]
 
 jobs:
   axe:

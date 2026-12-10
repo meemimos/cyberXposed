@@ -15,7 +15,9 @@ import re
 import unicodedata
 from datetime import date
 from pathlib import Path
+from urllib.parse import urlencode
 
+import chrome
 from crosspost import incident_tags, load_posts, related, vocab
 
 SITE_URL = "https://cyberxposed.vercel.app"
@@ -120,7 +122,7 @@ def related_section(r, v, posts):
                  for p in hits)
     return f"""
   <section class="related" id="pqx-related" data-tags="{esc(' '.join(incident_tags(r, v)))}" aria-labelledby="pqx-related-h">
-    <h2 id="pqx-related-h">Related on PQXposed</h2>
+    <h2 id="pqx-related-h">Related on <img class="pqx-logo" src="../../assets/pqxposed-logo.png" alt="PQXposed" width="78" height="22"></h2>
     <ul class="src">{li}</ul>
   </section>"""
 
@@ -151,9 +153,9 @@ def what_to_do(r, guidance):
     types = sorted((t for t in types if t in dt), key=lambda t: dt[t]["priority"])
     claimed = " (claimed)" if r.get("unverified") else ""
     chips = "".join(f'<li>{esc(dt[t]["label"])}</li>' for t in types)
-    groups = "".join(f'<h3>{esc(dt[t]["label"])}</h3><ol class="todo">{"".join(step_html(st) for st in dt[t]["steps"])}</ol>' for t in types)
+    groups = "".join(f'<div class="step"><h3>{esc(dt[t]["label"])}</h3><ol class="todo">{"".join(step_html(st) for st in dt[t]["steps"])}</ol></div>' for t in types)
     return (f'\n  <h2>What was exposed{claimed}</h2>\n  <ul class="chips">{chips}</ul>'
-            f'\n  <h2>What you should do, most important first</h2>\n  {groups}')
+            f'\n  <h2>What you should do</h2>\n  <p class="hint">Most important first.</p>\n  <div class="steps">{groups}</div>')
 
 
 # Same loader as the home page: live host only, never under Do Not Track / Global Privacy Control.
@@ -220,21 +222,16 @@ def shell(*, title, description, canonical, image, body, jsonld=None, depth=2, n
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{up}assets/chrome.css">
 <link rel="stylesheet" href="{up}assets/site.css">{ld}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap row">
-  <a href="{up}" class="brand"><img src="{up}assets/logo-720.png" alt="cyberXposed home" width="720" height="141"></a>
-  <nav aria-label="Main"><a href="{up}#check">Check a company</a><a href="{up}#tracker">Tracker</a><a href="{up}#safe">Stay safe</a></nav>
-</div></header>
+{chrome.nav(up)}
 <main id="main">
 {body}
 </main>
-<footer class="foot"><div class="wrap">
-  <p>cyberXposed: free, open-source tracking of cyber attacks that affect Australians. Every incident has two public sources.</p>
-  <p>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed. Code MIT, data CC BY 4.0. <a href="https://github.com/meemimos/cyberXposed">Source on GitHub</a></p>
-</div></footer>
+{chrome.footer(up)}
 {ANALYTICS_JS}
 {SHARE_JS}
 </body>
@@ -269,6 +266,10 @@ def updates_section(r):
     return f'\n  <h2>Update history</h2>\n  <ol class="hist">{"".join(items)}</ol>'
 
 
+UV_TIP = "Claimed by a leak site or threat actor. Not confirmed by the organisation."
+UV_ICON = '<svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
+
+
 def logo_html(r):
     """Official logo (assets/logos/, see SOURCES.md) for confirmed incidents; initials otherwise."""
     if r.get("logo") and not r.get("unverified"):
@@ -288,38 +289,51 @@ def incident_page(r, guidance, v=None, posts=()):
     else:
         desc = (f"{r['organisation']} ({r['sector']}) disclosed a cyber incident on {fmt(r['date_disclosed'])}: "
                 f"{r['attack_type']}. {r['impact']}")[:300]
-    uv = '<span class="uv">Unverified claim: not confirmed by the organisation</span>' if r.get("unverified") else ""
-    days_txt = "Hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose"
+    uv = f'<span class="uv" title="{UV_TIP}">{UV_ICON}Unverified claim</span>' if r.get("unverified") else ""
     if r.get("unverified"):
-        days_txt = "Claimed by a leak site or threat actor. The organisation has not confirmed it."
-    rec = f"<div><dt>Records (AU)</dt><dd>{r['records_impacted']:,}</dd></div>" if r.get("records_impacted") else ""
-    when = f"<span>{esc(r['disclosure_time_aedt'])}</span>" if r.get("disclosure_time_aedt") else ""
+        big, big_cls, big_txt = "Claim", "claim", "Claimed by a leak site or threat actor. Not confirmed by the organisation."
+    elif d is None:
+        big, big_cls, big_txt = "?", "", "Hit date not disclosed, so the delay can't be measured."
+    else:
+        big, big_cls, big_txt = str(d), "slow" if d > 30 else "", f"day{'s' if d != 1 else ''} from the attack to public disclosure"
+    facts = [("Attack", esc(fmt(r.get("est_hit_date"))), esc(r.get("date_hit_text") or "")),
+             ("Disclosed", esc(fmt(r["date_disclosed"])), esc(r.get("disclosure_time_aedt") or ""))]
+    if r.get("records_impacted"):
+        facts.append(("Records (AU)", f"{r['records_impacted']:,}", ""))
+    ups = r.get("updates") or []
+    if ups:
+        facts.append(("Last update", esc(fmt(ups[-1].get("date"))), ""))
+    dl = "".join(f"<div><dt>{k}</dt><dd>{v}{f'<span>{sub}</span>' if sub else ''}</dd></div>" for k, v, sub in facts)
     steps = what_to_do(r, guidance)
     sources = "".join(source_item(s) for s in r.get("sources", []) if str(s.get("url", "")).startswith("https://"))
     history = updates_section(r)
-    notes = f'<p class="notes">{esc(r["notes"])}</p>' if r.get("notes") else ""
-    body = f"""<article class="inc wrap" style="--sc:{colour}">
-  <p class="crumb"><a href="../../#tracker">Incidents</a> <span aria-hidden="true">/</span> {esc(r['sector'])}</p>
-  <div class="head">
+    notes = f'<details class="notes"><summary>Notes on this record</summary><p>{esc(r["notes"])}</p></details>' if r.get("notes") else ""
+    fix = esc("https://github.com/meemimos/cyberXposed/issues/new?" + urlencode(
+        {"template": "correction.yml", "title": f"Correction: {r['organisation']}", "organisation": r["organisation"], "disclosed": r["date_disclosed"]}))
+    body = f"""<article class="inc wrap wide" style="--sc:{colour}">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="../../#tracker">Incidents</a><span aria-hidden="true">/</span><span>{esc(r['sector'])}</span></nav>
+  <header class="inc-head">
     {logo_html(r)}
-    <div><h1>{esc(r['organisation'])}</h1><p class="sub">{esc(r['sector'])}<span class="sep" aria-hidden="true">·</span>{esc(r['attack_type'])}</p></div>
-  </div>
-  <p class="badges"><span class="st">{esc(r['status'])}</span> {uv}</p>
-  <div class="big"><b{' class="claim"' if r.get('unverified') else ' class="slow"' if d is not None and d > 30 else ''}>{'Claim' if r.get('unverified') else '?' if d is None else d}</b><span>{esc(days_txt)}</span></div>
-  <dl class="facts">
-    <div><dt>Hit</dt><dd>{esc(fmt(r.get('est_hit_date')))}<span>{esc(r.get('date_hit_text') or '')}</span></dd></div>
-    <div><dt>Disclosed</dt><dd>{esc(fmt(r['date_disclosed']))}{when}</dd></div>
-    <div><dt>Status</dt><dd>{esc(r['status'])}</dd></div>{rec}
-  </dl>
-  <h2>What happened</h2>
-  <p>{esc(r['impact'])}</p>{notes}
+    <div class="inc-title"><p class="eyebrow">{esc(r['sector'])}<span class="sep" aria-hidden="true">·</span>{esc(r['attack_type'])}</p><h1>{esc(r['organisation'])}</h1></div>
+    <div class="inc-tools"><span class="st">{esc(r['status'])}</span>{uv}<button type="button" class="share" data-share="{esc(url(slug))}" hidden>{SHARE_ICON}<span>Share</span></button></div>
+  </header>
+  <section class="glance" aria-label="At a glance">
+    <div class="g-big"><b class="{big_cls}">{big}</b><span>{esc(big_txt)}</span></div>
+    <dl class="facts">{dl}</dl>
+  </section>
+  <div class="inc-grid">
+    <div class="inc-main">
+      <h2>What happened</h2>
+      <p class="impact">{esc(r['impact'])}</p>{notes}
 {steps}
-  <p class="more">Full plain-English guide: <a href="../../#safe">Worried you're affected? Do this.</a></p>
-{history}
-  <h2>Sources</h2>
-  <ul class="src">{sources}</ul>{related_section(r, v, posts)}
-  <p class="actions"><button type="button" class="share" data-share="{esc(url(slug))}" hidden>{SHARE_ICON}<span>Share</span></button>
-  <a href="../../#tracker">All incidents</a></p>
+      <p class="more">New to this? Read the <a href="../../#safe">plain-English stay-safe guide</a>.</p>
+    </div>
+    <aside class="inc-side">{history}
+      <h2>Sources</h2>
+      <ul class="src">{sources}</ul>{related_section(r, v, posts)}
+      <p class="side-links"><a href="../../#tracker">All incidents</a><a href="{fix}" target="_blank" rel="noopener">Suggest a correction</a></p>
+    </aside>
+  </div>
 </article>"""
     jsonld = {
         "@context": "https://schema.org", "@type": "NewsArticle",
