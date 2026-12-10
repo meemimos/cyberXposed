@@ -54,6 +54,11 @@ Every week another Australian brand gets breached, and most people hear about it
 <img src="docs/screenshots/mobile.png" alt="cyberXposed on a phone" width="210">
 </p>
 
+## Feeds
+
+- `feed.xml` (RSS 2.0) and `feed.json` (JSON Feed 1.1): the 50 newest incidents, tagged with the shared vocabulary in `data/tags.json`.
+- Incident pages show **Related on PQXposed** posts, and Latest Xposures mixes in a few labelled **From PQXposed** cards. These are never counted in stats, the map or the tracker. See CONTRIBUTING.md.
+
 ## Our rules for the data
 
 The site is only as good as its sources, so every incident follows the same rules:

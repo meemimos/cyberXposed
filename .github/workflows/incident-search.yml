@@ -75,6 +75,9 @@ jobs:
         run: python3 scripts/check_links.py --archive --max-save 8 --budget 90
 
       # PRs opened with GITHUB_TOKEN don't trigger the CI workflow, so run the same checks here.
+      - name: Refresh PQXposed cross-posts (best effort)
+        run: python3 scripts/crosspost.py fetch || echo "::warning::PQXposed feed unavailable; keeping the last snapshot"
+
       - name: Validate, export CSV, build site
         id: build
         if: (steps.find.outputs.added != '' && steps.find.outputs.added != '0') || (steps.links.outputs.archived != '' && steps.links.outputs.archived != '0')

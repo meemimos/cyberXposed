@@ -99,6 +99,16 @@ How a maintainer verifies a report:
 
 Feature ideas: charts by sector/attack type, RSS feed, per-incident permalinks, export button, dark/light themes, OAIC notifiable breach links, i18n.
 
+## Cross-posts with PQXposed and the shared tags
+
+cyberXposed and its sister site [PQXposed](https://pqxposed.vercel.app/) link to each other's relevant posts using one shared tag vocabulary, `data/tags.json`.
+
+- Each tag has a `weight` and regex `keywords`. Incidents are tagged from their organisation, sector, attack type, impact and notes; PQXposed posts from their title, summary and RSS categories (`pqintel_categories`).
+- An incident page shows up to `max_related` PQXposed posts whose shared tag weight is at least `min_score`, favouring posts close in time. Nothing is shown when nothing clears the bar.
+- `python3 scripts/crosspost.py fetch` refreshes the snapshot `data/pqxposed.json` (the weekly workflow does this too). The build never calls the network.
+- `python3 scripts/crosspost.py show <slug>` prints an incident's tags and its matches, which helps when tuning keywords.
+- Tag ids are public (they appear in `feed.json` and `feed.xml`), so rename or remove one only with a matching change on PQXposed.
+
 ## Code of conduct
 
 Be respectful. No doxxing, no leaked data, no links to stolen datasets or leak sites. Link to reporting **about** an incident, never the stolen data itself.

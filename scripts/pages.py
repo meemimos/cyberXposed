@@ -16,6 +16,8 @@ import unicodedata
 from datetime import date
 from pathlib import Path
 
+from crosspost import incident_tags, load_posts, related, vocab
+
 SITE_URL = "https://cyberxposed.vercel.app"
 ROOT = Path(__file__).resolve().parent.parent
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
@@ -108,10 +110,19 @@ def hue(s):
     return h
 
 
-def related_tags(r):
-    """Tags a future PQXposed feed can match on. The "Related on PQXposed" section stays hidden until that exists."""
-    words = re.findall(r"[a-z0-9]+", f"{r['sector']} {r['attack_type']}".lower())
-    return sorted({r.get("country", "AU").lower(), *words} - {"and", "of", "the", "or", "via"})
+def related_section(r, v, posts):
+    """'Related on PQXposed': up to 3 sister-site posts that share tags (see scripts/crosspost.py). Omitted when nothing matches well."""
+    hits = related(r, posts, v)
+    if not hits:
+        return ""
+    li = "".join(f'<li><a href="{esc(p["url"])}" rel="noopener">{esc(p["title"])} {EXT_ICON}</a>'
+                 f'<span class="rel-meta">{esc(fmt(p["date"]))} · {esc(", ".join(v["tags"][t]["label"] for t in p["tags"] if t in incident_tags(r, v)))}</span></li>'
+                 for p in hits)
+    return f"""
+  <section class="related" id="pqx-related" data-tags="{esc(' '.join(incident_tags(r, v)))}" aria-labelledby="pqx-related-h">
+    <h2 id="pqx-related-h">Related on PQXposed</h2>
+    <ul class="src">{li}</ul>
+  </section>"""
 
 
 def todo(r, guidance):
@@ -221,7 +232,8 @@ def updates_section(r):
     return f'\n  <h2>Update history</h2>\n  <ol class="hist">{"".join(items)}</ol>'
 
 
-def incident_page(r, guidance):
+def incident_page(r, guidance, v=None, posts=()):
+    v = v or vocab()
     slug, d = r["slug"], days_to_disclose(r)
     colour = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
     title = headline(r) + " | cyberXposed"
@@ -261,11 +273,7 @@ def incident_page(r, guidance):
   <p class="more">Full plain-English guide: <a href="../../#safe">Worried you're affected? Do this.</a></p>
 {history}
   <h2>Sources</h2>
-  <ul class="src">{sources}</ul>
-  <section class="related" id="pqx-related" data-tags="{esc(' '.join(related_tags(r)))}" aria-labelledby="pqx-related-h" hidden>
-    <h2 id="pqx-related-h">Related on PQXposed</h2>
-    <ul class="src"></ul>
-  </section>
+  <ul class="src">{sources}</ul>{related_section(r, v, posts)}
   <p class="actions"><button type="button" class="share" data-share="{esc(url(slug))}" hidden>{SHARE_ICON}<span>Share</span></button>
   <a href="../../#tracker">All incidents</a></p>
 </article>"""
@@ -282,6 +290,8 @@ def incident_page(r, guidance):
 
 
 def build_incident_pages(rows, guidance, root=ROOT):
+    v = vocab(root)
+    posts = load_posts(v, root)
     """Write incident/<slug>/index.html for every record and remove pages for slugs that no longer exist."""
     out = root / "incident"
     want = {r["slug"] for r in rows}
@@ -292,7 +302,7 @@ def build_incident_pages(rows, guidance, root=ROOT):
     for r in rows:
         p = out / r["slug"] / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
-        p.write_text(incident_page(r, guidance), encoding="utf-8")
+        p.write_text(incident_page(r, guidance, v, posts), encoding="utf-8")
     return len(rows)
 
 

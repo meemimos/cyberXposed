@@ -14,7 +14,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from pages import assign_slugs, build_incident_pages, check_og  # noqa: E402
+from crosspost import load_posts, own_feeds, vocab  # noqa: E402
+from pages import assign_slugs, build_incident_pages, check_og, headline, url  # noqa: E402
 from seo import browse_links, build_landing_pages, build_sitemap, home_head  # noqa: E402
 
 root = Path(__file__).resolve().parent.parent
@@ -28,7 +29,9 @@ if any(not r.get("slug") for r in inc):
     print("Added missing slugs to", data)
 gd = json.loads((root / "data" / "guidance.json").read_text(encoding="utf-8"))
 og = json.loads((root / "data" / "outages.json").read_text(encoding="utf-8"))
-js = ("window.INCIDENTS = " + json.dumps(inc, ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";").replace("</", "<\\/")
+tv = vocab(root)
+pqx = [{k: p[k] for k in ("title", "url", "date", "summary", "tags")} for p in load_posts(tv, root)[:6]]
+js = ("window.INCIDENTS = " + json.dumps(inc, ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";\nwindow.PQX = " + json.dumps(pqx, ensure_ascii=False) + ";").replace("</", "<\\/")
 def uri(f, mime): return f"data:{mime};base64," + base64.b64encode((root / "assets" / f).read_bytes()).decode()
 html = (root / "src" / "index.html").read_text(encoding="utf-8").replace("__DATA__", js)
 html = html.replace("__LOGO__", uri("logo.webp", "image/webp")).replace("__FAV__", uri("favicon-32.png", "image/png"))
@@ -43,6 +46,9 @@ out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="ut
 
 if len(sys.argv) == 1:
     print(f"Wrote {build_incident_pages(inc, gd, root)} incident pages to incident/")
+    fj, fx = own_feeds(inc, tv, headline, url)
+    (root / "feed.json").write_text(fj, encoding="utf-8"); (root / "feed.xml").write_text(fx, encoding="utf-8")
+    print("Wrote feed.json and feed.xml")
     landing = build_landing_pages(inc, root)
     print(f"Wrote {len(landing)} year and sector pages; sitemap.xml lists {build_sitemap(inc, landing, root)} URLs")
     stale = check_og(inc, root)
