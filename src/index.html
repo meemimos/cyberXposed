@@ -582,7 +582,8 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
       <li><a href="https://pqxposed.vercel.app/" target="_blank" rel="noopener">PQXposed, our sister project</a></li>
     </ul></nav>
     <div><h4>Privacy</h4>
-      <p>No accounts, no cookies, no tracking. The company check runs in your browser against our public data file; nothing you type is sent anywhere.</p>
+      <p>No accounts, no cookies, no tracking pixels. The company check runs in your browser; nothing you type is sent anywhere.</p>
+      <p style="margin-top:8px">We count anonymous page views, referrers and three actions (a check, a share, a source click) with cookieless Vercel Web Analytics. Turn on Do Not Track or Global Privacy Control and nothing is counted.</p>
     </div>
   </div>
   <div class="foot-base">
@@ -593,6 +594,18 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
   <nav class="foot-browse" aria-label="Browse incidents">__BROWSE__</nav>
 </div></footer>
 
+<script>
+/* Privacy-friendly analytics (Vercel Web Analytics): no cookies, no local storage IDs, same-origin requests only.
+   Loads only on the live site, and never when the browser sends Do Not Track or Global Privacy Control.
+   Events carry no personal data and never include what a reader types. See README "Privacy". */
+(function () {
+  var off = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.cxTrack = function (name, data) { if (!off) window.va("event", data ? { name: name, data: data } : { name: name }); };
+  if (off || location.hostname !== "cyberxposed.vercel.app") return;
+  var s = document.createElement("script"); s.defer = true; s.src = "/_vercel/insights/script.js"; document.head.appendChild(s);
+})();
+</script>
 <script>
 __DATA__
 </script>
@@ -779,11 +792,17 @@ function multi() {
   $("#mq").addEventListener("input", draw);
   draw();
 }
+/* anonymous usage events (no query text, no identifiers); see the analytics snippet above */
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[href^='https://']");
+  if (a && a.closest(".srcs, .c-src")) window.cxTrack?.("Source link clicked");
+  if (e.target.closest(".c-share, [data-share]")) window.cxTrack?.("Share clicked");
+});
 function checker() {
-  $("#cf").addEventListener("submit", (e) => { e.preventDefault(); verdict($("#q").value); });
+  $("#cf").addEventListener("submit", (e) => { e.preventDefault(); verdict($("#q").value); window.cxTrack?.("Checker used"); });
   ["Woolies", "AusPost", "Qantas", "Dan Murphys"].forEach((n) => {
     const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = n;
-    b.addEventListener("click", () => { $("#q").value = n; verdict(n); });
+    b.addEventListener("click", () => { $("#q").value = n; verdict(n); window.cxTrack?.("Checker used"); });
     $("#try").appendChild(b);
   });
 }

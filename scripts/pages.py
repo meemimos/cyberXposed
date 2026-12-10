@@ -156,10 +156,22 @@ def what_to_do(r, guidance):
             f'\n  <h2>What you should do, most important first</h2>\n  {groups}')
 
 
+# Same loader as the home page: live host only, never under Do Not Track / Global Privacy Control.
+ANALYTICS_JS = """<script>
+(function () {
+  var off = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.cxTrack = function (name) { if (!off) window.va("event", { name: name }); };
+  if (off || location.hostname !== "cyberxposed.vercel.app") return;
+  var s = document.createElement("script"); s.defer = true; s.src = "/_vercel/insights/script.js"; document.head.appendChild(s);
+})();
+</script>"""
+
 SHARE_JS = """<script>
 document.querySelectorAll("[data-share]").forEach(function (b) {
   b.hidden = false;
   b.addEventListener("click", function () {
+    if (window.cxTrack) window.cxTrack("Share clicked");
     var d = { title: document.title, url: b.dataset.share };
     if (navigator.share) { navigator.share(d).catch(function () {}); return; }
     navigator.clipboard.writeText(d.url).then(function () { var t = b.querySelector("span"); var o = t.textContent; t.textContent = "Link copied"; setTimeout(function () { t.textContent = o; }, 1800); });
@@ -223,6 +235,7 @@ def shell(*, title, description, canonical, image, body, jsonld=None, depth=2, n
   <p>cyberXposed: free, open-source tracking of cyber attacks that affect Australians. Every incident has two public sources.</p>
   <p>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed. Code MIT, data CC BY 4.0. <a href="https://github.com/meemimos/cyberXposed">Source on GitHub</a></p>
 </div></footer>
+{ANALYTICS_JS}
 {SHARE_JS}
 </body>
 </html>

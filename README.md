@@ -33,7 +33,7 @@ $ cyberxposed --check "woolies"
 XPOSED_
 ```
 
-Every week another Australian brand gets breached, and most people hear about it late or never. **cyberXposed** keeps one honest, sourced timeline of those attacks: when the hit happened, when the public was told, what was taken, and the plain-English steps that protect you. No accounts, no cookies, no tracking.
+Every week another Australian brand gets breached, and most people hear about it late or never. **cyberXposed** keeps one honest, sourced timeline of those attacks: when the hit happened, when the public was told, what was taken, and the plain-English steps that protect you. No accounts, no cookies, no tracking pixels.
 
 ## What's inside
 
@@ -84,6 +84,15 @@ The same weekly run also runs `scripts/check_links.py --archive` (standard libra
 - adds an `archive` URL (Internet Archive Wayback Machine) to each source that lacks one, using an existing snapshot or asking Save Page Now for up to 8 new captures per run, and opens an "Archive source links" PR with the additions.
 
 To fill archive links without searching for incidents, run the workflow from the Actions tab with **Only check and archive source links** ticked. When a source is gone for good, set `"dead": true` on it and the site links its archived copy instead.
+
+## Privacy
+
+- **No cookies, no accounts, no tracking pixels.** The company check runs in your browser; nothing you type is sent anywhere.
+- **Anonymous visit counts.** The live site uses [Vercel Web Analytics](https://vercel.com/docs/analytics/privacy-policy), which counts page views and referrers without cookies or stored identifiers. Requests go only to the site's own domain (`/_vercel/insights/`).
+- **Three anonymous actions** are counted: *Checker used*, *Share clicked*, *Source link clicked*. They never include what you typed or which company you checked.
+- **Do Not Track and Global Privacy Control are respected.** If either is on, the analytics script is not loaded at all. It also never loads on local copies or preview deployments.
+
+Maintainers: enable it once in the Vercel dashboard (Project > Analytics > Enable). Custom events need a Vercel Pro plan; on Hobby only page views and referrers are recorded and the event calls do nothing.
 
 ## Run it locally
 
