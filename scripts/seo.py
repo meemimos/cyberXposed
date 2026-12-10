@@ -122,15 +122,19 @@ def landing(title, h1, intro, rows, path, nav, by_month):
     depth = path.strip("/").count("/") + 1
     up = "../" * depth
     charts = wait_chart(rows, up) + timeline(rows, by_month)
-    body = f"""<section class="inc wrap lp">
+    body = f"""<section class="inc wrap wide lp">
   <p class="crumb"><a href="{up}#tracker">Incidents</a> <span aria-hidden="true">/</span> {esc(h1)}</p>
+  <div class="lp-grid">
+  <div class="lp-main">
   <h1>{esc(h1)}</h1>
   {stat_tiles(rows)}
   {f'<div class="lp-charts">{charts}</div>' if charts else ''}
   <h2 class="lp-h">All incidents <span>{len(rows)}</span></h2>
   {listing(rows, up)}
   <p class="lp-about">{esc(intro)}</p>
+  </div>
   <nav class="lp-nav" aria-label="Browse">{nav(up, path)}</nav>
+  </div>
 </section>"""
     canonical = f"{SITE_URL}/{path}"
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "description": intro, "url": canonical,

@@ -105,11 +105,16 @@ a{color:var(--cyan)}a:hover{color:var(--green)}
 .lp-d{text-align:right;font:500 11px/1.25 var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
 .lp-d b{display:block;font:800 26px/1 Overpass,sans-serif;color:#e6e6ea;letter-spacing:-.01em;text-transform:none}.lp-d.hot b{color:var(--red)}.lp-d.na{text-transform:none;letter-spacing:0;font-size:12px}
 .lp-about{color:var(--dim);font-size:14px;max-width:68ch;margin:36px 0 0;line-height:1.6}
-.lp-nav{display:grid;gap:18px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.lp-grid{display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:48px;align-items:start}
+.lp-nav{display:grid;gap:24px;position:sticky;top:96px;padding-top:8px}
 .lp-g h2{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:0 0 10px}
 .lp-chips{display:flex;flex-wrap:wrap;gap:8px}
 .lp-chips a{display:inline-flex;align-items:center;min-height:32px;padding:4px 14px;border-radius:99px;background:var(--panel);color:var(--mute);font-size:14px;text-decoration:none;transition:background .2s,color .2s}
 .lp-chips a:hover{background:var(--panel2);color:#fff}.lp-chips a[aria-current]{background:#f5f5f7;color:#000;font-weight:600}
+@media (max-width:960px){
+  .lp-grid{grid-template-columns:minmax(0,1fr);gap:0}
+  .lp-nav{position:static;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+}
 @media (max-width:700px){
   .lp-tiles{grid-template-columns:1fr 1fr}.lp-tiles>:first-child{grid-column:1/-1}.lp-v{font-size:36px}
   .lp-charts{grid-template-columns:minmax(0,1fr)}
