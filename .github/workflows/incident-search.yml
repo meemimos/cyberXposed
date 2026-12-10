@@ -107,7 +107,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add data/incidents.json data/outages.json data/incidents.csv index.html incident og
+          git add -A
           git commit -m "$title"
           git push -u origin "$branch"
           n=$(gh api repos/${{ github.repository }}/pulls -f head="$branch" -f base=main \
