@@ -238,6 +238,7 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .pager{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-top:14px;font:500 13px var(--mono);color:var(--mute)}
 .pager .pp{display:flex;gap:8px;align-items:center}.pager select{min-height:36px}
 /* dropdowns: quiet filled controls that match the cards; native list kept for accessibility */
+.ic{display:inline-block;vertical-align:-.12em;flex:none}.c-src .ic{margin-left:3px;width:.85em;height:.85em}
 select{-webkit-appearance:none;appearance:none;background:#0f0f11 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%238a8a93' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center;border:1px solid #1d1d21;border-radius:12px;
  padding:0 40px 0 14px;min-height:44px;font:500 14px/1 Overpass,sans-serif;color:#f5f5f7;cursor:pointer;transition:border-color .15s,background-color .15s}
 select:hover{background-color:#141417;border-color:#2a2a30}
@@ -311,6 +312,12 @@ td .srcs{margin:0}
 .og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .og div{background:#0e0e10;border:0;border-radius:14px;padding:16px}
 pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:14px;overflow-x:auto;font:500 14px var(--mono);color:var(--green);margin:16px 0 0}
+.term{margin-top:16px;background:#050505;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.term-top{display:flex;align-items:center;gap:6px;padding:8px 12px;background:#111113;border-bottom:1px solid var(--line);color:#8a8a93;font:500 12px var(--mono)}
+.term-top i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.term-top i+i{background:#febc2e}.term-top i+i+i{background:#28c840}
+.term-top span{margin-left:8px;flex:1}
+.term pre{margin:0;border:0;border-radius:0;background:transparent}
+.term .copy{float:none;padding:2px 10px;font-size:12px}
 .copy{float:right;font:600 13px Overpass,sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer}
 
 /* footer */
@@ -451,7 +458,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
 </div></section>
 
 <section class="band" id="timeline"><div class="wrap">
-  <p class="kicker">timeline<i>//</i>hit &rarr; disclosed</p>
+  <p class="kicker">timeline<i>//</i>hit <svg class="ic ic-r" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M2 6h8M7 3l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> disclosed</p>
   <h2>How long people were left in the dark</h2>
   <p class="lead" id="tllead"></p>
   <div class="axis" aria-hidden="true"><span></span><div id="axis"></div><span>days</span></div>
@@ -491,8 +498,8 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
     <div><h3>Fix or update</h3><p>Status changed? A date is wrong? Send a pull request with the source. Every change is reviewed.</p></div>
     <div><h3>Build a feature</h3><p>Plain HTML, CSS and JS, plus one tiny Python build script. Ideas: more countries, RSS, charts by sector, per-incident pages.</p></div>
   </div>
-  <pre><button class="copy" type="button" id="copyBtn">Copy</button><code id="runcode">git clone https://github.com/meemimos/cyberXposed
-cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</code></pre>
+  <div class="term"><div class="term-top"><i></i><i></i><i></i><span>run it locally</span><button class="copy" type="button" id="copyBtn">Copy</button></div><pre><code id="runcode">git clone https://github.com/meemimos/cyberXposed
+cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</code></pre></div>
 </div></section>
 </main>
 
@@ -539,6 +546,8 @@ const ORDER = ["Investigating", "Unknown", "Contained", "Resolved"];
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const IC = { ext: '<svg class="ic ic-ext" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', next: '<svg class="ic ic-nx" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4.5 2.5L8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', prev: '<svg class="ic ic-pv" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
+const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } };
 const safeUrl = (u) => (/^https:\/\//i.test(u || "") ? u : "#");
 const D = (iso) => (iso ? new Date(iso + "T00:00:00Z") : null);
 const days = (a, b) => (a && b ? Math.round((D(b) - D(a)) / 864e5) : null);
@@ -557,7 +566,7 @@ const logo = (r) => r.logo && !r.unverified
 const XP = "__XPOSED__";
 const stamp = (size = "m") => `<span class="stamp stamp-${size}" role="img" aria-label="Xposed"><svg viewBox="0 0 480 160" aria-hidden="true"><g transform="rotate(-6 240 80)"><rect x="12" y="14" width="456" height="132" rx="22" fill="rgba(255,61,94,.06)" stroke="currentColor" stroke-width="11" filter="url(#stampInk)"/><image href="${XP}" x="46" y="18" width="388" height="121" preserveAspectRatio="xMidYMid meet"/></g></svg></span>`;
 const badge = (r) => `<span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Includes claims not confirmed by the organisation">UNVERIFIED</span>` : "");
-const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.label)} &#8599;</a>`).join("")}</div>`;
+const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ${IC.ext}</a>`).join("")}</div>`;
 
 const ALL = (window.INCIDENTS || []).map((r) => ({ ...r, country: r.country || "AU", days: days(r.est_hit_date, r.date_disclosed) }));
 const G = window.GUIDANCE || {};
@@ -670,7 +679,7 @@ function feed() {
         <div class="c-num"><b${r.days > 30 ? ' class="slow"' : ""}>${r.days ?? "—"}</b><span>${r.days === 1 ? "day" : "days"} to disclose</span></div>
         <div class="c-dt"><span>Disclosed</span>${esc(fmt(r.date_disclosed))}</div>
       </div>
-      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>
+      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}" aria-label="${esc(x.label)} (opens in new tab)">${esc(host(x.url))}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>
     </article>`).join("") || `<p class="lead">No incidents match.</p>`;
   $("#moreBtn").hidden = rows.length <= S.feedN;
 }
@@ -688,7 +697,7 @@ function paginate(key, rows, el, rerender, anchor) {
   for (const n of nums) { if (n - prev > 1) btns += `<span class="gap">…</span>`; btns += `<button type="button" data-p="${n}"${n === st.page ? ' aria-current="page"' : ""} aria-label="Page ${n}">${n}</button>`; prev = n; }
   el.innerHTML = `<div class="pp"><label for="${key}-size">Rows per page</label><select id="${key}-size">${[10, 25, 50, 100].map((n) => `<option${n === st.size ? " selected" : ""}>${n}</option>`).join("")}</select>
     <span>${rows.length ? `${a + 1}–${a + slice.length} of ${rows.length}` : "0 of 0"}</span></div>
-    <div class="pb"><button type="button" data-p="${st.page - 1}"${st.page <= 1 ? " disabled" : ""} aria-label="Previous page">‹</button>${btns}<button type="button" data-p="${st.page + 1}"${st.page >= pages ? " disabled" : ""} aria-label="Next page">›</button></div>`;
+    <div class="pb"><button type="button" data-p="${st.page - 1}"${st.page <= 1 ? " disabled" : ""} aria-label="Previous page">${IC.prev}</button>${btns}<button type="button" data-p="${st.page + 1}"${st.page >= pages ? " disabled" : ""} aria-label="Next page">${IC.next}</button></div>`;
   el.querySelector("select").onchange = (e) => { st.size = +e.target.value; st.page = 1; rerender(); };
   el.querySelectorAll("button[data-p]").forEach((b) => b.onclick = () => { st.page = +b.dataset.p; rerender(); $(anchor).scrollIntoView({ block: "start" }); el.querySelector(`button[data-p="${st.page}"][aria-current]`)?.focus(); });
   return slice;
@@ -748,7 +757,7 @@ function safe() {
   $("#sSteps").innerHTML = (G.steps || []).map((s) => `<li><b>${esc(s.title)}</b>${esc(s.text)}</li>`).join("");
   $("#sAvoid").innerHTML = (G.avoid || []).map((a) => `<li>${esc(a)}</li>`).join("");
   $("#sTypes").innerHTML = (G.by_data_type || []).map((t) => `<div class="ty"><b>${esc(t.data)}</b>${esc(t.action)}</div>`).join("");
-  $("#sHelp").innerHTML = (G.help || []).map((h) => `<a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer"><b>${esc(h.name)} &#8599;</b>${esc(h.detail)}</a>`).join("");
+  $("#sHelp").innerHTML = (G.help || []).map((h) => `<a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer"><b>${esc(h.name)} ${IC.ext}</b>${esc(h.detail)}</a>`).join("");
   $("#sDisc").textContent = G.disclaimer || "";
 }
 
@@ -812,7 +821,7 @@ function hitmap() {
     tip.style.setProperty("--mc", c);
     tip.innerHTML = `<div class="meta">${esc(r.location.city.toUpperCase())} · ${esc(r.country === "GLOBAL" ? "GLOBAL" : "AU")}</div><h4>${esc(r.organisation)}</h4><div>${badge(r)}</div>
       <div class="meta" style="margin-top:6px">Disclosed ${esc(fmt(r.date_disclosed))}${r.days != null ? ` · ${r.days} days after the hit` : ""}</div>
-      <p><b>${esc(r.attack_type)}.</b> ${esc(r.impact)}</p>${r.records_impacted ? `<div class="meta">${num(r.records_impacted)} records (official)</div>` : ""}<span class="go">${touch ? "TAP AGAIN" : "CLICK OR ENTER"} TO CHECK ›</span>`;
+      <p><b>${esc(r.attack_type)}.</b> ${esc(r.impact)}</p>${r.records_impacted ? `<div class="meta">${num(r.records_impacted)} records (official)</div>` : ""}<span class="go">${touch ? "TAP AGAIN" : "CLICK OR ENTER"} TO CHECK ${IC.next}</span>`;
     tip.hidden = false;
     const b = box.getBoundingClientRect(), e = el.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
     let lx = e.left - b.left + e.width / 2 + 14, ly = e.top - b.top - th / 2;
