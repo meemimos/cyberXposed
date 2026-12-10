@@ -75,7 +75,7 @@ jobs:
         run: |
           set -euo pipefail
           day=$(TZ=Australia/Sydney date +%F)
-          branch="auto/incidents-$day-${{ github.run_id }}"
+          branch="feat/incidents-$day-${{ github.run_id }}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
