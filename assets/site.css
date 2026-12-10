@@ -35,6 +35,7 @@ h2{font-size:20px;margin:34px 0 8px}
 .todo{padding-left:20px;margin:0}.todo li{margin-bottom:8px}
 .more{font-size:14px;color:var(--mute)}
 .src{list-style:none;padding:0;margin:0;display:grid;gap:8px}.src a{text-decoration:none}.src a:hover{text-decoration:underline}
+.related{margin-top:28px;padding:16px 18px;border:1px dashed #ff2d8a55;border-radius:12px}.related h2{margin-top:0;color:#ff2d8a}.related li{display:grid;gap:2px}.rel-meta{color:var(--mute);font-size:.85em}
 .ic{vertical-align:-1px}
 .actions{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .share{display:inline-flex;align-items:center;gap:8px;font:600 15px Overpass,sans-serif;color:#fff;background:transparent;border:1px solid #3a3a40;border-radius:99px;padding:8px 16px;min-height:44px;cursor:pointer}

@@ -20,4 +20,4 @@ jobs:
       - name: Built site, pages and sitemap are up to date
         run: |
           python3 scripts/build.py
-          if [ -n "$(git status --porcelain)" ]; then git status --short | head -20; echo "::error::Run python3 scripts/build.py and commit everything it changed (index.html, incident/, year and sector pages, sitemap.xml)"; exit 1; fi
+          if [ -n "$(git status --porcelain)" ]; then git status --short | head -20; echo "::error::Run python3 scripts/build.py and commit everything it changed (index.html, incident/, year and sector pages, sitemap.xml, feed.xml, feed.json)"; exit 1; fi
