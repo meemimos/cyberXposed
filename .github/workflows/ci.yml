@@ -17,7 +17,8 @@ jobs:
         run: |
           python3 scripts/export_csv.py
           git diff --exit-code -- data/incidents.csv || (echo "::error::Run python3 scripts/export_csv.py and commit data/incidents.csv" && exit 1)
-      - name: Built site is up to date
+      - name: Built site and incident pages are up to date
         run: |
           python3 scripts/build.py
-          git diff --exit-code --stat -- index.html || (echo "::error::Run python3 scripts/build.py and commit index.html" && exit 1)
+          git add -N incident og
+          git diff --exit-code --stat -- index.html incident data/incidents.json || (echo "::error::Run python3 scripts/build.py and commit index.html and incident/" && exit 1)

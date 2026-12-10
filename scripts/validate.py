@@ -15,6 +15,7 @@ STATUSES = {"Investigating", "Contained", "Resolved", "Unknown"}
 REQUIRED = ["organisation", "sector", "date_hit_text", "date_disclosed",  # est_hit_date may be null if undisclosed
             "status", "attack_type", "impact", "sources"]
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
 def parse(d):
@@ -69,7 +70,7 @@ def check_updates(tag, r):
 def main():
     path = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "data" / "incidents.json")
     rows = json.loads(path.read_text(encoding="utf-8"))
-    errors, seen = [], set()
+    errors, seen, slugs = [], set(), set()
 
     for i, r in enumerate(rows):
         tag = f"#{i} ({r.get('organisation', '?')})"
@@ -109,6 +110,12 @@ def main():
             ok = isinstance(loc, dict) and isinstance(loc.get("city"), str) and all(isinstance(loc.get(k), (int, float)) for k in ("lat", "lon"))
             if not ok or not (-90 <= loc["lat"] <= 90 and -180 <= loc["lon"] <= 180):
                 errors.append(f"{tag}: location must be null or {{city, lat, lon}} (head office, approximate)")
+        slug = r.get("slug")
+        if not isinstance(slug, str) or not SLUG.match(slug):
+            errors.append(f"{tag}: slug must be lowercase words joined by hyphens (run python3 scripts/build.py to add one)")
+        elif slug in slugs:
+            errors.append(f"{tag}: duplicate slug '{slug}'")
+        slugs.add(slug)
         errors += check_updates(tag, r)
         key = (r.get("organisation"), r.get("date_disclosed"))
         if key in seen:

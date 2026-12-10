@@ -34,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet anthropic
+      - run: pip install --quiet anthropic pillow
 
       # Auth: Anthropic Workload Identity Federation. Set these as repository *variables*
       # (Settings > Secrets and variables > Actions > Variables): ANTHROPIC_FEDERATION_RULE_ID,
@@ -81,6 +81,7 @@ jobs:
         run: |
           python3 scripts/validate.py
           python3 scripts/export_csv.py
+          python3 scripts/build_og.py
           python3 scripts/build.py
 
       - name: Open PR (and merge it if every safeguard passed)
@@ -106,7 +107,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add data/incidents.json data/outages.json data/incidents.csv index.html
+          git add data/incidents.json data/outages.json data/incidents.csv index.html incident og
           git commit -m "$title"
           git push -u origin "$branch"
           n=$(gh api repos/${{ github.repository }}/pulls -f head="$branch" -f base=main \

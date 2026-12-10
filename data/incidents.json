@@ -1,5 +1,6 @@
 [
   {
+    "slug": "mcphersons-2026-12",
     "organisation": "McPherson's",
     "sector": "Consumer goods",
     "date_hit_text": "2026-12-09",
@@ -34,6 +35,7 @@
     }
   },
   {
+    "slug": "tfe-hotels-2026-12",
     "organisation": "TFE Hotels",
     "sector": "Hospitality",
     "date_hit_text": "2026-12-07",
@@ -68,6 +70,7 @@
     }
   },
   {
+    "slug": "nab-2026-12",
     "organisation": "NAB",
     "sector": "Banking",
     "date_hit_text": "2026-12-09",
@@ -102,6 +105,7 @@
     }
   },
   {
+    "slug": "4wd-supacentre-2026-12",
     "organisation": "4WD Supacentre",
     "sector": "Retail",
     "date_hit_text": "30 Nov – 9 Dec 2026",
@@ -137,6 +141,7 @@
     }
   },
   {
+    "slug": "4cyte-pathology-2026-12",
     "organisation": "4Cyte Pathology",
     "sector": "Healthcare",
     "date_hit_text": "Early Dec 2026 (leak post 7 Dec)",
@@ -171,6 +176,7 @@
     }
   },
   {
+    "slug": "mind-australia-2026-12",
     "organisation": "Mind Australia",
     "sector": "Healthcare / Community mental health & NDIS services",
     "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
@@ -210,6 +216,7 @@
     }
   },
   {
+    "slug": "forhealth-group-australia-2026-12",
     "organisation": "ForHealth Group Australia",
     "sector": "Healthcare / Primary care (medical & dental centres)",
     "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
@@ -249,6 +256,7 @@
     }
   },
   {
+    "slug": "estia-health-2026-12",
     "organisation": "Estia Health",
     "sector": "Aged care",
     "date_hit_text": "Early Dec 2026 (leak claim 6 Dec)",
@@ -282,6 +290,7 @@
     }
   },
   {
+    "slug": "australia-post-2026-12",
     "organisation": "Australia Post",
     "sector": "Logistics",
     "date_hit_text": "2026-12-04",
@@ -318,6 +327,7 @@
     }
   },
   {
+    "slug": "megaport-2026-12",
     "organisation": "Megaport (Latitude.sh)",
     "sector": "Cloud / Tech",
     "date_hit_text": "7–8 Dec 2026",
@@ -353,6 +363,7 @@
     }
   },
   {
+    "slug": "petsure-2026-12",
     "organisation": "PetSure",
     "sector": "Insurance",
     "date_hit_text": "2026-12-02",
@@ -387,6 +398,7 @@
     }
   },
   {
+    "slug": "woolworths-2026-12",
     "organisation": "Woolworths",
     "sector": "Retail",
     "date_hit_text": "3–4 Dec 2026 (update 7 Dec)",
@@ -424,6 +436,7 @@
     }
   },
   {
+    "slug": "monash-ivf-2026-12",
     "organisation": "Monash IVF",
     "sector": "Healthcare",
     "date_hit_text": "1–2 Dec 2026",
@@ -457,6 +470,7 @@
     }
   },
   {
+    "slug": "doordash-2026-12",
     "organisation": "DoorDash (Global / AU)",
     "sector": "Food delivery",
     "date_hit_text": "22 Oct – 25 Nov 2026",
@@ -491,6 +505,7 @@
     }
   },
   {
+    "slug": "regis-healthcare-2026-12",
     "organisation": "Regis Healthcare",
     "sector": "Aged care",
     "date_hit_text": "2026-12-01",
@@ -525,6 +540,7 @@
     }
   },
   {
+    "slug": "dan-murphys-2026-12",
     "organisation": "Dan Murphy's (Endeavour Group)",
     "sector": "Retail",
     "date_hit_text": "2026-12-02",
@@ -564,6 +580,7 @@
     }
   },
   {
+    "slug": "village-roadshow-theme-parks-2026-12",
     "organisation": "Village Roadshow Theme Parks (accesso)",
     "sector": "Entertainment",
     "date_hit_text": "2026-11-22",
@@ -603,6 +620,7 @@
     }
   },
   {
+    "slug": "cabrini-health-2026-12",
     "organisation": "Cabrini Health",
     "sector": "Healthcare",
     "date_hit_text": "2026-12-03",
@@ -637,6 +655,7 @@
     }
   },
   {
+    "slug": "albury-wodonga-health-2026-12",
     "organisation": "Albury Wodonga Health",
     "sector": "Healthcare",
     "date_hit_text": "2026-12-01",
@@ -672,6 +691,7 @@
     }
   },
   {
+    "slug": "flight-centre-travel-group-2026-11",
     "organisation": "Flight Centre Travel Group",
     "sector": "Travel",
     "date_hit_text": "2026-11-26",
@@ -707,6 +727,7 @@
     }
   },
   {
+    "slug": "bell-financial-group-2026-11",
     "organisation": "Bell Financial Group",
     "sector": "Financial services",
     "date_hit_text": "Not disclosed",
@@ -741,6 +762,7 @@
     }
   },
   {
+    "slug": "cabcharge-2026-11",
     "organisation": "Cabcharge",
     "sector": "Transport / Payments",
     "date_hit_text": "Early–mid Nov 2026",
@@ -775,6 +797,7 @@
     }
   },
   {
+    "slug": "coles-2026-11",
     "organisation": "Coles",
     "sector": "Retail",
     "date_hit_text": "Mid-Nov 2026",
@@ -811,6 +834,7 @@
     }
   },
   {
+    "slug": "airtasker-2026-11",
     "organisation": "Airtasker",
     "sector": "Online marketplace",
     "date_hit_text": "2026-11-10",
@@ -844,6 +868,7 @@
     }
   },
   {
+    "slug": "vcaa-2026-11",
     "organisation": "VCAA",
     "sector": "Education / Government",
     "date_hit_text": "2026-11-12",
@@ -878,6 +903,7 @@
     }
   },
   {
+    "slug": "nsw-health-2026-11",
     "organisation": "NSW Health (Oral Health Fee For Service Scheme)",
     "sector": "Government / Healthcare",
     "date_hit_text": "29–30 Oct 2026",
@@ -913,6 +939,7 @@
     }
   },
   {
+    "slug": "qantas-amadeus-2026-11",
     "organisation": "Qantas / Amadeus",
     "sector": "Aviation",
     "date_hit_text": "Aug 2023 – Sep 2026 (contained Sep)",
@@ -948,6 +975,7 @@
     }
   },
   {
+    "slug": "chaindrop-npm-worm-2026-08",
     "records_impacted": null,
     "unverified": false,
     "disclosure_time_aedt": null,
@@ -987,6 +1015,7 @@
     }
   },
   {
+    "slug": "origin-energy-2026-07",
     "organisation": "Origin Energy",
     "sector": "Energy",
     "date_hit_text": "Early Jul 2026",
@@ -1020,6 +1049,7 @@
     }
   },
   {
+    "slug": "packagist-2026-05",
     "records_impacted": null,
     "unverified": false,
     "disclosure_time_aedt": null,
@@ -1052,6 +1082,7 @@
     "location": null
   },
   {
+    "slug": "axios-2026-03",
     "records_impacted": null,
     "unverified": false,
     "disclosure_time_aedt": null,
@@ -1089,6 +1120,7 @@
     }
   },
   {
+    "slug": "shai-hulud-npm-worm-2025-09",
     "organisation": "Shai-Hulud npm worm",
     "sector": "Software supply chain",
     "date_hit_text": "Mid-September 2025 (GitHub notified 14 September)",
@@ -1123,6 +1155,7 @@
     }
   },
   {
+    "slug": "npm-chalk-debug-package-hijack-2025-09",
     "organisation": "npm 'chalk' / 'debug' package hijack",
     "sector": "Software supply chain",
     "date_hit_text": "8 September 2025",
@@ -1160,6 +1193,7 @@
     }
   },
   {
+    "slug": "salesloft-drift-salesforce-2025-08",
     "organisation": "Salesloft Drift / Salesforce (UNC6395)",
     "sector": "Cloud / SaaS supply chain",
     "date_hit_text": "8–18 August 2025",
@@ -1196,6 +1230,7 @@
     }
   },
   {
+    "slug": "iinet-2025-08",
     "organisation": "iiNet",
     "sector": "Telecommunications",
     "date_hit_text": "Confirmed Saturday 16 August 2025 (start of access not disclosed)",
@@ -1230,6 +1265,7 @@
     }
   },
   {
+    "slug": "qantas-2025-07",
     "organisation": "Qantas",
     "sector": "Aviation",
     "date_hit_text": "Monday 30 June 2025 (unusual activity detected)",
@@ -1292,6 +1328,7 @@
     ]
   },
   {
+    "slug": "australian-superannuation-funds-2025-04",
     "organisation": "Australian superannuation funds (AustralianSuper, Rest and others)",
     "sector": "Financial services / Superannuation",
     "date_hit_text": "Weekend of 29-30 March 2025",
@@ -1331,6 +1368,7 @@
     }
   },
   {
+    "slug": "nsw-online-registry-2025-03",
     "organisation": "NSW Online Registry (Department of Communities and Justice)",
     "sector": "Government / Justice",
     "date_hit_text": "29 January - 20 March 2025",
@@ -1367,6 +1405,7 @@
     }
   },
   {
+    "slug": "genea-2025-02",
     "organisation": "Genea",
     "sector": "Healthcare (fertility)",
     "date_hit_text": "Mid-February 2025 (phone lines and app down from about 14 Feb)",
@@ -1401,6 +1440,7 @@
     }
   },
   {
+    "slug": "polyfill-io-cdn-2024-06",
     "organisation": "Polyfill.io CDN",
     "sector": "Software supply chain",
     "date_hit_text": "After the domain changed hands in February 2024 (exact start of malicious code unknown)",
@@ -1433,6 +1473,7 @@
     "location": null
   },
   {
+    "slug": "snowflake-customer-accounts-2024-06",
     "organisation": "Snowflake customer accounts (UNC5537)",
     "sector": "Cloud / SaaS",
     "date_hit_text": "From at least mid-April 2024 (earliest logged access 14 April 2024)",
@@ -1469,6 +1510,7 @@
     }
   },
   {
+    "slug": "ticketek-2024-05",
     "organisation": "Ticketek",
     "sector": "Entertainment / Ticketing",
     "date_hit_text": "Not disclosed",
@@ -1504,6 +1546,7 @@
     }
   },
   {
+    "slug": "western-sydney-university-2024-05",
     "organisation": "Western Sydney University",
     "sector": "Education",
     "date_hit_text": "17 May 2023 - January 2024",
@@ -1538,6 +1581,7 @@
     }
   },
   {
+    "slug": "medisecure-2024-05",
     "organisation": "MediSecure",
     "sector": "Healthcare",
     "date_hit_text": "13 April 2024 (suspected ransomware found on a database server)",
@@ -1582,6 +1626,7 @@
     ]
   },
   {
+    "slug": "outabox-2024-05",
     "organisation": "Outabox (NSW & ACT clubs)",
     "sector": "Hospitality / IT services",
     "date_hit_text": "Not disclosed",
@@ -1617,6 +1662,7 @@
     }
   },
   {
+    "slug": "xz-utils-backdoor-2024-03",
     "organisation": "XZ Utils backdoor (liblzma)",
     "sector": "Software supply chain",
     "date_hit_text": "Backdoored releases 5.6.0 and 5.6.1 published in early 2024; caught before reaching most stable Linux releases",
@@ -1650,6 +1696,7 @@
     "location": null
   },
   {
+    "slug": "tangerine-telecom-2024-02",
     "organisation": "Tangerine Telecom",
     "sector": "Telecommunications",
     "date_hit_text": "Sunday 18 February 2024",
@@ -1684,6 +1731,7 @@
     }
   },
   {
+    "slug": "court-services-victoria-2024-01",
     "organisation": "Court Services Victoria",
     "sector": "Government / Justice",
     "date_hit_text": "Detected 21 December 2023; hearing recordings from 1 Nov-21 Dec 2023 accessed",
@@ -1720,6 +1768,7 @@
     }
   },
   {
+    "slug": "st-vincents-health-australia-2023-12",
     "organisation": "St Vincent's Health Australia",
     "sector": "Healthcare",
     "date_hit_text": "Detected Tuesday 19 December 2023",
@@ -1756,6 +1805,7 @@
     }
   },
   {
+    "slug": "nissan-oceania-2023-12",
     "organisation": "Nissan Oceania",
     "sector": "Automotive / financial services",
     "date_hit_text": "Early December 2023",
@@ -1792,6 +1842,7 @@
     }
   },
   {
+    "slug": "dp-world-australia-2023-11",
     "organisation": "DP World Australia",
     "sector": "Transport and logistics (ports)",
     "date_hit_text": "Friday 10 November 2023",
@@ -1827,6 +1878,7 @@
     }
   },
   {
+    "slug": "dymocks-2023-09",
     "organisation": "Dymocks",
     "sector": "Retail",
     "date_hit_text": "Data circulating on Telegram/hacking forums since at least June 2023 (HIBP lists breach date 20 June 2023); Dymocks aware Wednesday 6 September 2023",
@@ -1861,6 +1913,7 @@
     }
   },
   {
+    "slug": "pareto-phone-2023-08",
     "organisation": "Pareto Phone",
     "sector": "Fundraising / telemarketing (charities)",
     "date_hit_text": "April 2023",
@@ -1895,6 +1948,7 @@
     }
   },
   {
+    "slug": "moveit-transfer-2023-05",
     "organisation": "MOVEit Transfer (Progress Software)",
     "sector": "Software supply chain",
     "date_hit_text": "From 27 May 2023 (US Memorial Day weekend)",
@@ -1932,6 +1986,7 @@
     }
   },
   {
+    "slug": "hwl-ebsworth-2023-05",
     "organisation": "HWL Ebsworth",
     "sector": "Legal services",
     "date_hit_text": "Not disclosed; firm became aware on Friday 28 April 2023 of ALPHV/BlackCat claims",
@@ -1966,6 +2021,7 @@
     }
   },
   {
+    "slug": "tasmanian-government-2023-03",
     "organisation": "Tasmanian Government (Department for Education, Children and Young People)",
     "sector": "Government",
     "date_hit_text": "Not disclosed; GoAnywhere MFT vulnerability exploited by Clop in the weeks before late March 2023",
@@ -2002,6 +2058,7 @@
     }
   },
   {
+    "slug": "3cx-desktop-app-2023-03",
     "organisation": "3CX Desktop App (3CX)",
     "sector": "Software supply chain",
     "date_hit_text": "Trojanised installers signed 3 March 2023; security alerts from 22 March 2023",
@@ -2039,6 +2096,7 @@
     }
   },
   {
+    "slug": "latitude-financial-services-2023-03",
     "organisation": "Latitude Financial Services",
     "sector": "Financial services",
     "date_hit_text": "Unusual activity detected \"over the last few days\" before 16 March 2023 (mid-March 2023)",
@@ -2096,6 +2154,7 @@
     ]
   },
   {
+    "slug": "australian-clinical-labs-2022-10",
     "organisation": "Australian Clinical Labs (Medlab Pathology)",
     "sector": "Healthcare / pathology",
     "date_hit_text": "February 2022",
@@ -2132,6 +2191,7 @@
     }
   },
   {
+    "slug": "vinomofo-2022-10",
     "organisation": "Vinomofo",
     "sector": "Retail / e-commerce (wine)",
     "date_hit_text": "Not disclosed at the time; OAIC says it occurred during a 2022 data migration project",
@@ -2166,6 +2226,7 @@
     }
   },
   {
+    "slug": "mydeal-2022-10",
     "organisation": "MyDeal (Woolworths Group)",
     "sector": "Retail / e-commerce",
     "date_hit_text": "Not disclosed",
@@ -2202,6 +2263,7 @@
     }
   },
   {
+    "slug": "medibank-2022-10",
     "organisation": "Medibank",
     "sector": "Health insurance",
     "date_hit_text": "Unusual activity detected on its network on 12 October 2022 (the day before the announcement)",
@@ -2256,6 +2318,7 @@
     ]
   },
   {
+    "slug": "optus-2022-09",
     "organisation": "Optus",
     "sector": "Telecommunications",
     "date_hit_text": "Not disclosed in cited sources; Optus said it shut the attack down immediately upon discovery",
@@ -2318,6 +2381,7 @@
     ]
   },
   {
+    "slug": "log4j-log4shell-2021-12",
     "organisation": "Log4j / Log4Shell (Apache)",
     "sector": "Software supply chain",
     "date_hit_text": "Exploitation attempts seen from 1 December 2021; public alert 10 December 2021",
@@ -2350,6 +2414,7 @@
     "location": null
   },
   {
+    "slug": "kaseya-vsa-2021-07",
     "organisation": "Kaseya VSA (REvil ransomware via MSPs)",
     "sector": "Software supply chain",
     "date_hit_text": "2 July 2021 (US time); early hours of 3 July 2021 (AEST)",
@@ -2386,6 +2451,7 @@
     }
   },
   {
+    "slug": "nine-entertainment-2021-03",
     "organisation": "Nine Entertainment",
     "sector": "Media / broadcasting",
     "date_hit_text": "Weekend of 27-28 March 2021; Sunday morning broadcasts disrupted on 28 March",
@@ -2422,6 +2488,7 @@
     }
   },
   {
+    "slug": "eastern-health-2021-03",
     "organisation": "Eastern Health",
     "sector": "Healthcare / public hospitals",
     "date_hit_text": "Evening of Tuesday 16 March 2021",
@@ -2458,6 +2525,7 @@
     }
   },
   {
+    "slug": "telstra-2022-10",
     "organisation": "Telstra (third-party rewards supplier)",
     "sector": "Telecommunications",
     "date_hit_text": "Not disclosed (dataset dates from 2017; Telstra learned of it the week before disclosure)",
@@ -2491,6 +2559,7 @@
     }
   },
   {
+    "slug": "pizza-hut-australia-2023-09",
     "organisation": "Pizza Hut Australia",
     "sector": "Retail / food delivery",
     "date_hit_text": "Early Sep 2023 (when Pizza Hut became aware)",
@@ -2524,6 +2593,7 @@
     }
   },
   {
+    "slug": "unitingcare-queensland-2021-04",
     "organisation": "UnitingCare Queensland",
     "sector": "Healthcare / Aged care",
     "date_hit_text": "Sunday 25 April 2021",
@@ -2558,6 +2628,7 @@
     }
   },
   {
+    "slug": "cs-energy-2021-11",
     "organisation": "CS Energy",
     "sector": "Energy",
     "date_hit_text": "Saturday 27 November 2021",
@@ -2591,6 +2662,7 @@
     }
   },
   {
+    "slug": "frontier-software-2021-12",
     "organisation": "Frontier Software (SA Government payroll)",
     "sector": "Government / Payroll software",
     "date_hit_text": "Nov 2021",
@@ -2625,6 +2697,7 @@
     }
   },
   {
+    "slug": "crown-resorts-2023-03",
     "organisation": "Crown Resorts",
     "sector": "Entertainment",
     "date_hit_text": "Not disclosed; linked to the GoAnywhere MFT zero-day exploited from late Jan 2023",
@@ -2659,6 +2732,7 @@
     }
   },
   {
+    "slug": "university-of-notre-dame-australia-2025-01",
     "organisation": "University of Notre Dame Australia",
     "sector": "Education",
     "date_hit_text": "Week before 28 Jan 2025 (MFA service incident)",
@@ -2693,6 +2767,7 @@
     }
   },
   {
+    "slug": "the-iconic-2024-01",
     "organisation": "THE ICONIC",
     "sector": "Retail / e-commerce",
     "date_hit_text": "From Nov 2023 (fraudulent orders reported as far back as November)",
@@ -2727,6 +2802,7 @@
     }
   },
   {
+    "slug": "nsw-reconstruction-authority-2025-10",
     "organisation": "NSW Reconstruction Authority",
     "sector": "Government",
     "date_hit_text": "12–15 March 2025",
