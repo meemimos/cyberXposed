@@ -122,7 +122,7 @@ def related_section(r, v, posts):
                  for p in hits)
     return f"""
   <section class="related" id="pqx-related" data-tags="{esc(' '.join(incident_tags(r, v)))}" aria-labelledby="pqx-related-h">
-    <h2 id="pqx-related-h">Related on PQXposed</h2>
+    <h2 id="pqx-related-h">Related on <img class="pqx-logo" src="../../assets/pqxposed-logo.webp" alt="PQXposed" width="84" height="22"></h2>
     <ul class="src">{li}</ul>
   </section>"""
 

@@ -215,7 +215,7 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 /* feed card: one focal point (the organisation), quiet metadata, one number */
 .feed{gap:16px}
 .card{position:relative;background:#0f0f11;border-radius:18px;padding:22px 22px 18px;gap:0}
-.card.xpost{background:#0b0b12;outline:1px dashed #ff2d8a55;outline-offset:-1px;--sc:#ff2d8a}.card.xpost .c-nm{margin:12px 0 8px}
+.card.xpost{background:#0b0b12;outline:1px dashed #ff2d8a55;outline-offset:-1px;--sc:#ff2d8a}.card.xpost .c-nm{margin:12px 0 8px}.xp-logo{display:block;height:20px;width:auto}
 .c-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8a8a93;margin-bottom:18px}
 .c-st{display:inline-flex;align-items:center;gap:8px;color:var(--sc);font-weight:600;letter-spacing:.01em}
 .c-st i{width:7px;height:7px;border-radius:50%;background:var(--sc);box-shadow:0 0 0 3px color-mix(in srgb,var(--sc) 18%,transparent)}
@@ -864,7 +864,7 @@ function feed() {
 }
 function xpost(p) {
   return `<article class="card xpost" aria-label="From PQXposed, our sister site">
-      <div class="c-top"><span class="c-st"><i></i>From PQXposed</span><span class="c-tr"><span class="c-ago">${esc(ago(p.date))}</span></span></div>
+      <div class="c-top"><span class="c-st xp-brand"><img class="xp-logo" src="__PQXLOGO__" alt="PQXposed" width="92" height="24"></span><span class="c-tr"><span class="c-ago">${esc(ago(p.date))}</span></span></div>
       <div class="c-nm"><h3 title="${esc(p.title)}"><a class="c-link" href="${esc(pqxUrl(p.url))}" target="_blank" rel="noopener">${esc(p.title)}</a></h3><p>PQIntel<span class="sep">·</span>post-quantum news</p></div>
       <p class="c-imp">${esc(p.summary)}</p>
       <div class="c-src"><a href="${esc(pqxUrl(p.url))}" target="_blank" rel="noopener" aria-label="pqxposed.vercel.app: read on PQXposed (opens in new tab)">pqxposed.vercel.app${IC.ext}</a></div>
