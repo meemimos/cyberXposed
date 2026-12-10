@@ -262,15 +262,15 @@
     "unverified": true,
     "sources": [
       {
-        "label": "ABC News live",
-        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+        "label": "Ironsights AU breach tracker (6 Dec leak listing)",
+        "url": "https://ironsights.com.au/australian-data-breach-tracker/2026"
       },
       {
-        "label": "Ironsights tracker",
-        "url": "https://ironsights.com.au/australian-data-breach-tracker/2026"
+        "label": "Breachsense (claim reported 7 Dec)",
+        "url": "https://www.breachsense.com/breaches/estia-health-data-breach/"
       }
     ],
-    "notes": "Hit date approximate",
+    "notes": "Hit date approximate. Leak-site claim only: as of 10 Dec 2026 there is no Estia Health statement, ASX announcement or mainstream outlet report.",
     "country": "AU",
     "aliases": [
       "Estia"
