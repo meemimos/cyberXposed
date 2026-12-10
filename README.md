@@ -33,7 +33,7 @@ $ cyberxposed --check "woolies"
 XPOSED_
 ```
 
-Every week another Australian brand gets breached, and most people hear about it late or never. **cyberXposed** keeps one honest, sourced timeline of those attacks: when the hit happened, when the public was told, what was taken, and the plain-English steps that protect you. No accounts, no cookies, no tracking.
+Every week another Australian brand gets breached, and most people hear about it late or never. **cyberXposed** keeps one honest, sourced timeline of those attacks: when the hit happened, when the public was told, what was taken, and the plain-English steps that protect you. No accounts, no cookies, no tracking pixels.
 
 ## What's inside
 
@@ -69,6 +69,15 @@ Once a week (Monday 00:00 AEDT) a GitHub Action, `.github/workflows/incident-sea
 Safeguards: rows need 2 sources from different sites with no dead links, dates inside the search window, and no duplicate of a tracked incident. The PR is merged automatically only when every new row passes, none is UNVERIFIED (leak-site claims), at least one source link per row could be confirmed live, and there are 5 or fewer. Otherwise it stays open with the `needs-review` label. Auto-added rows carry `[auto-added by weekly incident search]` in their notes.
 
 Setup (once): connect GitHub Actions under Workload identity in the Claude Console (no API key is stored). GitHub sends an ID-qualified subject (`repo:meemimos@11740338/cyberXposed@1490709577:ref:refs/heads/main`), so match on that exact string or on claims (`repository`, `repository_owner_id`, `ref = refs/heads/main`) rather than `repo:owner/name:...`. Then add the IDs it gives you as repository variables `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` (and `ANTHROPIC_WORKSPACE_ID` if the rule spans several workspaces), and under Settings > Actions > General enable "Allow GitHub Actions to create and approve pull requests".
+
+## Privacy
+
+- **No cookies, no accounts, no tracking pixels.** The company check runs in your browser; nothing you type is sent anywhere.
+- **Anonymous visit counts.** The live site uses [Vercel Web Analytics](https://vercel.com/docs/analytics/privacy-policy), which counts page views and referrers without cookies or stored identifiers. Requests go only to the site's own domain (`/_vercel/insights/`).
+- **Three anonymous actions** are counted: *Checker used*, *Share clicked*, *Source link clicked*. They never include what you typed or which company you checked.
+- **Do Not Track and Global Privacy Control are respected.** If either is on, the analytics script is not loaded at all. It also never loads on local copies or preview deployments.
+
+Maintainers: enable it once in the Vercel dashboard (Project > Analytics > Enable). Custom events need a Vercel Pro plan; on Hobby only page views and referrers are recorded and the event calls do nothing.
 
 ## Run it locally
 
