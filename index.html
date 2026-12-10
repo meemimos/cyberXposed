@@ -40,8 +40,8 @@ h3{margin:0 0 6px;font-size:18px}
 .pricebar{color:var(--mute);font-size:13px;margin:0 calc(-1 * max(5vw,16px));padding:0 max(5vw,16px);border-bottom:1px solid var(--line)}
 .pb-row{display:flex;align-items:center;gap:6px 22px;min-height:34px;white-space:nowrap}
 .pb-row>*{flex:none}
-.pb-live{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--red);text-transform:uppercase;font-size:11px;letter-spacing:.1em}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(255,61,94,.22);animation:pulse 1.6s ease-in-out infinite}
+.pb-live{display:inline-flex;align-items:center;gap:6px;line-height:1;font-weight:700;color:var(--red);text-transform:uppercase;font-size:11px;letter-spacing:.1em}
+.dot{flex:none;position:relative;top:-1px;width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(255,61,94,.22);animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
 .marq{flex:1 1 auto!important;overflow:hidden;font:500 13px var(--mono);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
 .marq-in{display:inline-flex;gap:28px;white-space:nowrap;animation:scroll 60s linear infinite}
@@ -259,6 +259,8 @@ th{font:700 12px var(--mono);color:var(--cyan);letter-spacing:.04em;white-space:
 th[aria-sort=ascending]::after{content:" \25B2"}th[aria-sort=descending]::after{content:" \25BC"}
 tbody tr:hover td{background:#0d0d0f}
 td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+td[data-l=Hit],td[data-l=Disclosed]{white-space:nowrap}
+.cc{display:inline-block;vertical-align:1px;margin-left:6px;font:600 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#8a8a93;border:1px solid #2a2a30;border-radius:4px;padding:3px 5px}
 td.n.slow{color:var(--red)}
 .note{display:block;font-size:12px;color:var(--mute)}
 td .srcs{margin:0}
@@ -292,7 +294,7 @@ td .srcs{margin:0}
 /* safe */
 .sg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 14px 14px 56px;position:relative}
+.steps li{counter-increment:s;background:#0f0f11;border:0;border-radius:14px;padding:14px 14px 14px 56px;position:relative}
 .steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:14px;top:14px;font:700 18px var(--mono);color:var(--green)}
 .steps b{display:block;margin-bottom:2px}
 .avoid{list-style:none;padding:0;margin:0}
@@ -318,6 +320,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
 .site-foot h4{color:#F5F6FA;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
 .site-foot ul{list-style:none;margin:0;padding:0}.site-foot li{margin-bottom:8px}.site-foot p{margin:0;line-height:1.55}
 .foot-logo img{display:block;height:44px;width:auto}.foot-logo .lg{margin-bottom:14px}
+.upd{flex-basis:100%;font-size:12px;color:#8a8a93}
 .foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
 @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand,.foot-grid>div:last-child{grid-column:1/-1}}
 
@@ -520,7 +523,8 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
   </div>
   <div class="foot-base">
     <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-    <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners. <span class="mono" id="upd"></span></span>
+    <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners.</span>
+    <span class="upd" id="upd"></span>
   </div>
 </div></footer>
 
@@ -574,7 +578,7 @@ function ticker() {
 
 /* country */
 function countries() {
-  const opts = [["ALL", "All countries"], ["AU", "🇦🇺 Australia"], ["GLOBAL", "🌐 Global / worldwide"], ["NZ", "🇳🇿 New Zealand (soon)"], ["UK", "🇬🇧 United Kingdom (soon)"], ["US", "🇺🇸 United States (soon)"]];
+  const opts = [["ALL", "All countries"], ["AU", "Australia"], ["GLOBAL", "Global / worldwide"], ["NZ", "New Zealand (soon)"], ["UK", "United Kingdom (soon)"], ["US", "United States (soon)"]];
   $("#country").innerHTML = opts.map(([v, l]) => `<option value="${v}"${["NZ", "UK", "US"].includes(v) ? " disabled" : ""}>${l}</option>`).join("");
   $("#country").value = S.country;
   $("#country").addEventListener("change", (e) => { S.country = e.target.value; PG.tracker.page = 1; tracker(); });
@@ -699,7 +703,7 @@ function tracker() {
     .sort((a, b) => { const x = a[S.sortK], z = b[S.sortK]; if (x == null) return 1; if (z == null) return -1; return (x > z ? 1 : x < z ? -1 : 0) * S.sortD; });
   const view = paginate("tracker", rows, $("#tpg"), tracker, "#tracker");
   $("#tb").innerHTML = view.map((r) => `<tr>
-    <td data-l="Organisation"><b>${esc(r.organisation)}</b> <span class="meta">${r.country === "GLOBAL" ? "🌐" : "🇦🇺"}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
+    <td data-l="Organisation"><b>${esc(r.organisation)}</b> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
     <td data-l="Sector">${esc(r.sector)}</td>
     <td data-l="Hit" title="${esc(r.date_hit_text)}">${esc(fmt(r.est_hit_date))}</td>
     <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}</td>
