@@ -54,7 +54,7 @@ def draw(r, logo):
     sc = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
     d.rectangle([0, 0, 10, H], fill=sc)
 
-    im.paste(logo, (64, 52))
+    im.paste(logo, (64, 52), logo.convert("L").point(lambda v: 255 if v > 20 else 0))
     status = r["status"].upper()
     f = font(24, True)
     tw = d.textlength(status, font=f)
@@ -96,6 +96,25 @@ def draw(r, logo):
     return im
 
 
+def draw_home(logo):
+    """Share image for the home page and landing pages."""
+    im = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(im)
+    for x in range(0, W, 40):
+        d.line([(x, 0), (x, H)], fill="#08080a")
+    for y in range(0, H, 40):
+        d.line([(0, y), (W, y)], fill="#08080a")
+    d.rectangle([0, 0, 10, H], fill="#ff3d5e")
+    big = logo.resize((640, round(640 * logo.height / logo.width)), Image.LANCZOS)
+    im.paste(big, (64, 120), big.convert("L").point(lambda v: 255 if v > 20 else 0))
+    d.text((64, 300), "Has a company you trust", font=font(54, True), fill="#f5f5f7")
+    d.text((64, 368), "been Xposed?", font=font(54, True), fill="#ff3d5e")
+    d.text((64, 470), "Australian cyber attacks: hit date, disclosure date,", font=font(26), fill=MUTE)
+    d.text((64, 506), "two sources each, plain-English steps to stay safe.", font=font(26), fill=MUTE)
+    d.text((64, H - 34), "cyberxposed.vercel.app", font=font(18), fill="#5f5f66")
+    return im
+
+
 def main():
     rows = assign_slugs(json.loads((ROOT / "data" / "incidents.json").read_text(encoding="utf-8")))
     out = ROOT / "og"
@@ -103,6 +122,7 @@ def main():
     man_path = out / "manifest.json"
     man = {} if "--all" in sys.argv or not man_path.exists() else json.loads(man_path.read_text(encoding="utf-8"))
     logo = Image.open(ROOT / "assets" / "logo-720.png").convert("RGB")
+    full = logo
     logo = logo.resize((300, round(300 * logo.height / logo.width)), Image.LANCZOS)
     drawn = 0
     for r in rows:
@@ -112,11 +132,14 @@ def main():
         draw(r, logo).quantize(colors=64, method=Image.Quantize.MEDIANCUT).save(png, optimize=True)
         man[r["slug"]] = h
         drawn += 1
-    keep = {r["slug"] for r in rows}
+    home = out / "home.png"
+    if "--all" in sys.argv or not home.exists():
+        draw_home(full).quantize(colors=64, method=Image.Quantize.MEDIANCUT).save(home, optimize=True)
+    keep = {r["slug"] for r in rows} | {"home"}
     for p in out.glob("*.png"):
         if p.stem not in keep:
             p.unlink()
-    man = {k: man[k] for k in sorted(man) if k in keep}
+    man = {k: man[k] for k in sorted(man) if k in keep and k != "home"}
     man_path.write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8")
     print(f"Drew {drawn} share image(s); {len(rows)} total in og/")
 
