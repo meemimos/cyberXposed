@@ -697,11 +697,13 @@ function multi() {
     const by = {};
     sel.forEach((r) => (typesOf(r) || []).forEach((t) => (by[t] = by[t] || []).push(r.organisation + (r.unverified ? " (claimed)" : ""))));
     const types = Object.keys(by).sort((a, b) => DT[a].priority - DT[b].priority);
-    const none = sel.filter((r) => !(typesOf(r) || []).length).map((r) => r.organisation);
+    const none = sel.filter((r) => Array.isArray(typesOf(r)) && !typesOf(r).length).map((r) => r.organisation);
+    const unknown = sel.filter((r) => typesOf(r) === null).map((r) => r.organisation);
     $("#mout").innerHTML = `<div class="meta" style="margin-top:6px">YOUR CHECKLIST FOR ${sel.length} ${sel.length === 1 ? "COMPANY" : "COMPANIES"}</div>`
       + (types.length ? chips(types) : "")
       + groups(types.map((t) => [t, `Exposed by ${esc([...new Set(by[t])].join(", "))}`]))
-      + (none.length ? `<p class="meta" style="margin-top:12px">No personal details reported as taken: ${esc(none.join(", "))}.</p>` : "");
+      + (none.length ? `<p class="meta" style="margin-top:12px">No personal details reported as taken: ${esc(none.join(", "))}.</p>` : "")
+      + (unknown.length ? `<p class="meta" style="margin-top:12px">Not yet known what was taken: ${esc(unknown.join(", "))}. Check each company's own notice, and use the <a href="#safe">general steps</a> until then.</p>` : "");
   };
   list.addEventListener("change", (e) => { if (e.target.checked) picked.add(e.target.value); else picked.delete(e.target.value); out(); });
   $("#mq").addEventListener("input", draw);

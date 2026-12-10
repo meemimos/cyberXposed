@@ -9,7 +9,6 @@
     "disclosure_time_aedt": "9:45 AM (ASX)",
     "attack_type": "Unauthorised IT system access",
     "impact": "Unable to fulfil orders placed from 9 Dec; data impact not disclosed; financial impact not yet determined",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -160,7 +159,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access (one device)",
     "impact": "4Cyte: limited to one device; some staff records may be affected; no test results confirmed accessed",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": true,
     "sources": [
@@ -283,7 +281,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Data theft / extortion (claimed)",
     "impact": "2027 Dataleaks claims ~15k sensitive files",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": true,
     "sources": [
@@ -317,7 +314,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access (test & payroll systems)",
     "impact": "~5M customers + 335k current/former staff",
-    "data_exposed": [],
     "records_impacted": 5335000,
     "unverified": false,
     "sources": [
@@ -354,7 +350,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised server access",
     "impact": "20 physical servers accessed (5 compromised); back-office DB with limited customer info; Megaport Network unaffected",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -429,7 +424,6 @@
     "disclosure_time_aedt": "2:06 PM (ASX)",
     "attack_type": "Unauthorised database access",
     "impact": "Customer database of ~14M records; sample posted on dark web",
-    "data_exposed": [],
     "records_impacted": 14000000,
     "unverified": false,
     "sources": [
@@ -711,7 +705,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access",
     "impact": "Internal information accessed; no impact on patient care",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": true,
     "sources": [
@@ -786,7 +779,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access",
     "impact": "Some client data likely accessed across limited IT systems; client assets safe",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1008,7 +1000,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Third-party (Amadeus)",
     "impact": "Bookings possibly exposed; Qantas systems unaffected",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1262,7 +1253,6 @@
     "disclosure_time_aedt": "09:29 (AEST) 27 Aug 2025 – Google Threat Intelligence advisory (19:29 EDT 26 Aug)",
     "attack_type": "Stolen OAuth tokens from third-party chatbot integration used for mass data theft from Salesforce instances",
     "impact": "Hackers used stolen tokens from the Drift chat app to pull data out of hundreds of companies' Salesforce systems, hunting for passwords and cloud keys.",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1533,7 +1523,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion",
     "impact": "Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1802,7 +1791,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware (network intrusion)",
     "impact": "In-court audio-visual recording network breached; recordings of Supreme, County, Magistrates' and Coroners Court hearings potentially stolen",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2035,7 +2023,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Zero-day SQL injection (CVE-2023-34362) mass-exploited for data theft and extortion by CL0P",
     "impact": "The CL0P gang mass-exploited a flaw in a popular file-transfer product to steal data from organisations worldwide, then extorted them.",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2073,7 +2060,6 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware gang data theft and extortion (ALPHV/BlackCat)",
     "impact": "About 4TB claimed stolen and ~1.45TB later leaked, exposing files of many government and corporate clients including federal agencies, state governments and banks.",
-    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [

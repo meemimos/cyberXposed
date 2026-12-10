@@ -31,7 +31,7 @@ Claims that only come from a leak site or threat actor must set `"unverified": t
 
 `name`, `email`, `phone`, `address`, `dob`, `password`, `drivers_licence`, `passport`, `medicare`, `health`, `financial` (card or bank details), `tfn` (tax file number)
 
-Use `[]` when no personal data was reported taken (e.g. an outage or DDoS). Only list what a source states; don't guess. The advice for each value lives in `data_types` in `data/guidance.json`, and every value needs at least one official Australian link (gov.au or IDCARE). Write steps in short, plain sentences (about a Year 8 reading level).
+Use `[]` when a source says no personal data was taken (e.g. an outage or DDoS). Leave the field out while it is not yet known: the site then says so and falls back to the impact text, instead of claiming nothing was taken. Only list what a source states; don't guess. The advice for each value lives in `data_types` in `data/guidance.json`, and every value needs at least one official Australian link (gov.au or IDCARE). Write steps in short, plain sentences (about a Year 8 reading level).
 
 ### Status
 One of `Investigating`, `Contained`, `Resolved`, `Unknown`. Use the latest official update.
