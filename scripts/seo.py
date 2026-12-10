@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from statistics import median
 
-from pages import SITE_URL, STATUS_COLOUR, days_to_disclose, esc, fmt, ld_json, shell
+from pages import SITE_URL, STATUS_COLOUR, UV_ICON, UV_TIP, days_to_disclose, esc, fmt, ld_json, shell
 
 MIN_SECTOR = 2  # a sector page needs at least this many incidents (thin pages hurt search ranking)
 
@@ -40,7 +40,7 @@ def listing(rows, up):
     for r in sorted(rows, key=lambda r: r["date_disclosed"], reverse=True):
         d = days_to_disclose(r)
         c = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
-        uv = ' <span class="uv">Unverified</span>' if r.get("unverified") else ""
+        uv = f' <span class="uv" title="{UV_TIP}">{UV_ICON}Unverified claim</span>' if r.get("unverified") else ""
         dtxt = ("claim not confirmed by the organisation" if r.get("unverified") else
                 "hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose")
         items.append(f'<li style="--sc:{c}"><a href="{up}incident/{esc(r["slug"])}/"><b>{esc(r["organisation"])}</b></a>'

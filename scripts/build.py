@@ -50,7 +50,7 @@ html = html.replace("__SCORECARD__", scorecard.section(inc)).replace("/*__SCOREC
 (root / "embed" / "scorecard").mkdir(parents=True, exist_ok=True)
 (root / "embed" / "scorecard" / "index.html").write_text(scorecard.embed_page(inc, scorecard.CSS), encoding="utf-8")
 html = html.replace("__SEO__", home_head(inc)).replace("__BROWSE__", browse_links(inc))
-html = html.replace("__XPOSED__", uri("xposed-480.webp", "image/webp")).replace("__PQXLOGO__", uri("pqxposed-logo.webp", "image/webp"))
+html = html.replace("__XPOSED__", uri("xposed-480.webp", "image/webp"))
 html = html.replace("__WORLD__", (root / "assets" / "world-dots.txt").read_text().strip()).replace("__AUDOTS__", (root / "assets" / "au-dots.txt").read_text().strip())
 out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="utf-8"); print("Wrote", out)
 

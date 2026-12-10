@@ -190,7 +190,7 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .hv[aria-pressed=true]{border-color:var(--cyan);color:#000;background:var(--cyan)}
 .hud-bl{bottom:14px;left:16px;right:220px;font-weight:500;color:var(--mute)}
 .hfoot .k2{white-space:nowrap}.hfoot .k2 i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--mc);box-shadow:0 0 8px var(--mc)}
-.ww{font:600 12px var(--mono);background:none;border:1px dashed var(--mag);color:var(--mag);border-radius:6px;padding:3px 8px;cursor:help}
+.ww{font:600 12px var(--mono);background:rgba(255,255,255,.06);border:0;color:#c9c9cf;border-radius:99px;padding:4px 10px;min-height:24px;cursor:help}.ww:hover{color:#fff}
 .hud-br{top:62px;right:16px;color:var(--cyan);opacity:.75}
 .htip{position:absolute;z-index:5;width:min(300px,80%);background:rgba(4,10,12,.94);border:1px solid var(--mc,var(--cyan));border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.4;box-shadow:0 0 24px color-mix(in srgb,var(--mc,#2ee6f2) 35%,transparent);pointer-events:none;backdrop-filter:blur(4px)}
 .htip h4{margin:2px 0 4px;font-size:16px}.htip p{margin:6px 0 0;color:#c9c9cf}.htip .meta{color:#8fd8de}
@@ -201,7 +201,8 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 /* badges */
 .st{display:inline-flex;align-items:center;gap:6px;font:700 12px var(--mono);padding:3px 10px;border-radius:99px;white-space:nowrap;color:var(--sc);background:color-mix(in srgb,var(--sc) 14%,transparent)}
 .st::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sc)}
-.uv{font:700 11px var(--mono);color:var(--mag);border:1px dashed var(--mag);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.uv{display:inline-flex;align-items:center;gap:5px;font:600 12px var(--mono);color:#efb3e4;background:color-mix(in srgb,var(--mag) 12%,transparent);border-radius:99px;padding:3px 10px 3px 8px;white-space:nowrap;cursor:help}.uv-i{flex:none;opacity:.85}
+.uv-note{display:flex;gap:8px;align-items:flex-start;margin:6px 0 0;font-size:14px;color:#c9c9cf}.uv-note .uv-i{margin-top:4px;color:#efb3e4}
 .logo{flex:none;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font:800 16px Overpass,sans-serif;color:var(--lc);background:color-mix(in srgb,var(--lc) 14%,#0e0e10)}
 .logo img{width:100%;height:100%;object-fit:contain;border-radius:10px;background:#fff;padding:4px}
 
@@ -215,11 +216,11 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 /* feed card: one focal point (the organisation), quiet metadata, one number */
 .feed{gap:16px}
 .card{position:relative;background:#0f0f11;border-radius:18px;padding:22px 22px 18px;gap:0}
-.card.xpost{background:#0b0b12;outline:1px dashed #ff2d8a55;outline-offset:-1px;--sc:#ff2d8a}.card.xpost .c-nm{margin:12px 0 8px}.xp-logo{display:block;height:20px;width:auto}
+.card.xpost{background:linear-gradient(180deg,#121016,#0d0c10);--sc:#ff2d8a}.card.xpost .c-nm{margin:12px 0 8px}.xp-logo{display:block;height:24px;width:auto;margin:-2px 0 -2px -3px}
 .c-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8a8a93;margin-bottom:18px}
 .c-st{display:inline-flex;align-items:center;gap:8px;color:var(--sc);font-weight:600;letter-spacing:.01em}
 .c-st i{width:7px;height:7px;border-radius:50%;background:var(--sc);box-shadow:0 0 0 3px color-mix(in srgb,var(--sc) 18%,transparent)}
-.c-uv{color:var(--mag);font-weight:500}
+.c-uv{color:#efb3e4;font-weight:500}
 .c-tr{display:inline-flex;align-items:center;gap:8px}
 .c-share{display:inline-grid;place-items:center;width:32px;height:32px;margin:-6px -8px -6px 0;border:0;border-radius:99px;background:transparent;color:#8a8a93;cursor:pointer}
 .c-share:hover,.c-share:focus-visible{color:#f5f5f7;background:#1a1a1e}.c-share.ok{color:var(--green)}
@@ -657,7 +658,7 @@ const logo = (r) => hasLogo(r)
 // The stamp's word is the "Xposed" cut from the official cyberXposed logo (assets/xposed-480.webp).
 const XP = "__XPOSED__";
 const stamp = (size = "m") => `<span class="stamp stamp-${size}" role="img" aria-label="Xposed"><svg viewBox="0 0 480 160" aria-hidden="true"><g transform="rotate(-6 240 80)"><rect x="12" y="14" width="456" height="132" rx="22" fill="rgba(255,61,94,.06)" stroke="currentColor" stroke-width="11" filter="url(#stampInk)"/><image href="${XP}" x="46" y="18" width="388" height="121" preserveAspectRatio="xMidYMid meet"/></g></svg></span>`;
-const badge = (r) => `<span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Includes claims not confirmed by the organisation">UNVERIFIED</span>` : "");
+const badge = (r) => `<span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Claimed by a leak site or threat actor. Not confirmed by the organisation."><svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Unverified claim</span>` : "");
 // per-incident static page (incident/<slug>/, built by scripts/build.py) and share button
 const page = (r) => `incident/${encodeURIComponent(r.slug)}/`;
 const SHARE_IC = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -773,7 +774,7 @@ function verdict(q) {
     return `<div class="vcard" style="--sc:${SC[r.status]}">
       <div class="ch">${logo(r)}<div><div class="meta">${esc(r.sector)} · disclosed ${esc(fmt(r.date_disclosed))}</div><div>${badge(r)}</div></div></div>
       <h2 class="vbig">${esc(r.organisation)}</h2>
-      <div>${r.unverified ? `<span class="uv">CLAIMED, NOT CONFIRMED</span>` : stamp("l")}</div>
+      <div>${r.unverified ? `<p class="uv-note"><svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>Claimed by a leak site or threat actor. ${esc(r.organisation)} has not confirmed it.</span></p>` : stamp("l")}</div>
       <p>${esc(r.impact.replace(/\.\s*$/, ""))}.</p>${hist(r)}
       ${actions(r)}
       ${srcs(r)}${fixLink(r)}<p class="v-more"><a href="${page(r)}">Full incident page ${IC.next}</a></p></div>`;
@@ -864,7 +865,7 @@ function feed() {
 }
 function xpost(p) {
   return `<article class="card xpost" aria-label="From PQXposed, our sister site">
-      <div class="c-top"><span class="c-st xp-brand"><img class="xp-logo" src="__PQXLOGO__" alt="PQXposed" width="92" height="24"></span><span class="c-tr"><span class="c-ago">${esc(ago(p.date))}</span></span></div>
+      <div class="c-top"><span class="c-st xp-brand"><img class="xp-logo" src="assets/pqxposed-logo.png" alt="PQXposed" width="85" height="24" loading="lazy"></span><span class="c-tr"><span class="c-ago">${esc(ago(p.date))}</span></span></div>
       <div class="c-nm"><h3 title="${esc(p.title)}"><a class="c-link" href="${esc(pqxUrl(p.url))}" target="_blank" rel="noopener">${esc(p.title)}</a></h3><p>PQIntel<span class="sep">·</span>post-quantum news</p></div>
       <p class="c-imp">${esc(p.summary)}</p>
       <div class="c-src"><a href="${esc(pqxUrl(p.url))}" target="_blank" rel="noopener" aria-label="pqxposed.vercel.app: read on PQXposed (opens in new tab)">pqxposed.vercel.app${IC.ext}</a></div>

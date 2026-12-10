@@ -122,7 +122,7 @@ def related_section(r, v, posts):
                  for p in hits)
     return f"""
   <section class="related" id="pqx-related" data-tags="{esc(' '.join(incident_tags(r, v)))}" aria-labelledby="pqx-related-h">
-    <h2 id="pqx-related-h">Related on <img class="pqx-logo" src="../../assets/pqxposed-logo.webp" alt="PQXposed" width="84" height="22"></h2>
+    <h2 id="pqx-related-h">Related on <img class="pqx-logo" src="../../assets/pqxposed-logo.png" alt="PQXposed" width="78" height="22"></h2>
     <ul class="src">{li}</ul>
   </section>"""
 
@@ -266,6 +266,10 @@ def updates_section(r):
     return f'\n  <h2>Update history</h2>\n  <ol class="hist">{"".join(items)}</ol>'
 
 
+UV_TIP = "Claimed by a leak site or threat actor. Not confirmed by the organisation."
+UV_ICON = '<svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
+
+
 def logo_html(r):
     """Official logo (assets/logos/, see SOURCES.md) for confirmed incidents; initials otherwise."""
     if r.get("logo") and not r.get("unverified"):
@@ -285,7 +289,7 @@ def incident_page(r, guidance, v=None, posts=()):
     else:
         desc = (f"{r['organisation']} ({r['sector']}) disclosed a cyber incident on {fmt(r['date_disclosed'])}: "
                 f"{r['attack_type']}. {r['impact']}")[:300]
-    uv = '<span class="uv">Unverified claim</span>' if r.get("unverified") else ""
+    uv = f'<span class="uv" title="{UV_TIP}">{UV_ICON}Unverified claim</span>' if r.get("unverified") else ""
     if r.get("unverified"):
         big, big_cls, big_txt = "Claim", "claim", "Claimed by a leak site or threat actor. Not confirmed by the organisation."
     elif d is None:
