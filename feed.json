@@ -25,6 +25,24 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/",
+      "title": "Queensland Department of Justice cyber incident: hit date not disclosed",
+      "summary": "Queensland Department of Justice (Government / Justice): Phishing (human error). Information may have been obtained by a malicious actor; extent under investigation",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "government",
+        "vulnerability"
+      ],
+      "_cyberxposed": {
+        "organisation": "Queensland Department of Justice",
+        "sector": "Government / Justice",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/mcphersons-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/mcphersons-2026-12/",
       "title": "McPherson's took 1 day to tell the public",
@@ -38,6 +56,55 @@
         "sector": "Consumer goods",
         "country": "AU",
         "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/",
+      "title": "James Cook University took 16 days to tell the public",
+      "summary": "James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [],
+      "_cyberxposed": {
+        "organisation": "James Cook University",
+        "sector": "Education",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
+      "title": "Bunnings (Wesfarmers) cyber incident: hit date not disclosed",
+      "summary": "Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "data-breach"
+      ],
+      "_cyberxposed": {
+        "organisation": "Bunnings (Wesfarmers)",
+        "sector": "Retail",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
+      "title": "Boost Juice (Retail Zoo) cyber incident: hit date not disclosed",
+      "summary": "Boost Juice (Retail Zoo) (Food & beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Boost Juice (Retail Zoo)",
+        "sector": "Food & beverage retail",
+        "country": "AU",
+        "status": "Unknown"
       }
     },
     {
@@ -791,75 +858,6 @@
         "sector": "Automotive / financial services",
         "country": "AU",
         "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/",
-      "url": "https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/",
-      "title": "DP World Australia took 1 day to tell the public",
-      "summary": "DP World Australia (Transport and logistics (ports)): Network intrusion with data exfiltration (no ransomware deployed). Container terminals in Sydney, Melbourne, Brisbane and Fremantle halted for three days, backlogging about 30,000 containers; current and former employee personal data stolen.",
-      "date_published": "2023-11-11T00:00:00+11:00",
-      "tags": [
-        "data-breach",
-        "policy",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "DP World Australia",
-        "sector": "Transport and logistics (ports)",
-        "country": "AU",
-        "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
-      "url": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
-      "title": "Pizza Hut Australia took 19 days to tell the public",
-      "summary": "Pizza Hut Australia (Retail / food delivery): Unauthorised access to customer data. Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
-      "date_published": "2023-09-20T00:00:00+10:00",
-      "tags": [
-        "credentials",
-        "data-breach"
-      ],
-      "_cyberxposed": {
-        "organisation": "Pizza Hut Australia",
-        "sector": "Retail / food delivery",
-        "country": "AU",
-        "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
-      "url": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
-      "title": "Dymocks took 99 days to tell the public",
-      "summary": "Dymocks (Retail): Data breach via external data partner; customer database leaked on hacking forum. Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.",
-      "date_published": "2023-09-08T00:00:00+10:00",
-      "tags": [
-        "data-breach"
-      ],
-      "_cyberxposed": {
-        "organisation": "Dymocks",
-        "sector": "Retail",
-        "country": "AU",
-        "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/",
-      "url": "https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/",
-      "title": "Pareto Phone took 143 days to tell the public",
-      "summary": "Pareto Phone (Fundraising / telemarketing (charities)): Ransomware gang data theft and leak (LockBit claimed). Personal details of donors to dozens of Australian and NZ charities (e.g. Cancer Council, Canteen, Fred Hollows Foundation) stolen and posted on the dark web.",
-      "date_published": "2023-08-22T00:00:00+10:00",
-      "tags": [
-        "data-breach",
-        "government",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "Pareto Phone",
-        "sector": "Fundraising / telemarketing (charities)",
-        "country": "AU",
-        "status": "Contained"
       }
     }
   ]
