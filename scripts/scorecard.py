@@ -142,11 +142,11 @@ def embed_page(rows, css):
 <title>Disclosure scorecard | cyberXposed</title><meta name="robots" content="noindex">
 <link rel="canonical" href="{SITE_URL}/#scorecard">
 <style>:root{{color-scheme:dark;--ink:#ededed;--mute:#9a9aa0;--red:#ff3d5e;--cyan:#2ee6f2;--mono:ui-monospace,Menlo,Consolas,monospace}}
-body{{margin:0;padding:16px;background:#000;color:var(--ink);font:15px/1.5 system-ui,sans-serif}}a{{color:var(--cyan)}}h3{{margin:0 0 8px;font-size:16px}}
+body{{margin:0;padding:16px;background:#000;color:var(--ink);font:15px/1.5 system-ui,sans-serif}}a{{color:var(--cyan)}}h2{{margin:0 0 8px;font-size:16px}}
 .sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}{css}</style></head>
-<body><h1 style="font-size:20px;margin:0 0 4px">Who kept people in the dark longest?</h1>
-{panel(au, "au", f"Verified Australian incidents ({len(au)})")}
-<p class="sc-note">Source: <a href="{SITE_URL}/#scorecard" target="_blank" rel="noopener">cyberXposed disclosure scorecard</a>. Public disclosure dates, not compliance findings. Data CC BY 4.0.</p>
+<body><main><h1 style="font-size:20px;margin:0 0 4px">Who kept people in the dark longest?</h1>
+{panel(au, "au", f"Verified Australian incidents ({len(au)})").replace("<h3", "<h2").replace("</h3>", "</h2>")}
+<p class="sc-note">Source: <a href="{SITE_URL}/#scorecard" target="_blank" rel="noopener">cyberXposed disclosure scorecard</a>. Public disclosure dates, not compliance findings. Data CC BY 4.0.</p></main>
 </body></html>
 """
 

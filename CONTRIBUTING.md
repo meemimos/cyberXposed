@@ -103,6 +103,12 @@ How a maintainer verifies a report:
 - Escape any data before inserting it into the page (see `esc()` and `safeUrl()` in `src/index.html`).
 - Respect `prefers-reduced-motion` for new animations.
 - Test on a narrow (mobile) screen too.
+- Accessibility (WCAG 2.2 AA): keep a visible focus ring, label every control, keep text contrast at 4.5:1 or more, and make sure any new effect stops when "Reduce effects" is on (`html.calm`). Check with:
+  ```bash
+  npm install --no-save axe-core playwright-core
+  CHROME_PATH=/path/to/chrome node scripts/a11y.mjs
+  ```
+  CI runs the same check when the page changes.
 
 Feature ideas: charts by sector/attack type, RSS feed, per-incident permalinks, export button, dark/light themes, OAIC notifiable breach links, i18n.
 
