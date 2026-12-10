@@ -32,6 +32,20 @@ You don't need to add `archive` URLs yourself; the weekly link check adds Intern
 ### Status
 One of `Investigating`, `Contained`, `Resolved`, `Unknown`. Use the latest official update.
 
+### Update history
+When an incident changes after it was first disclosed (new figures, containment, a regulator or court action, a class action), add an entry to the optional `updates` list instead of rewriting the record:
+
+```json
+"updates": [
+  { "date": "2022-10-03", "summary": "Confirmed about 2.1 million ID numbers were exposed.",
+    "source": { "label": "Outlet (3 Oct 2022)", "url": "https://..." } }
+]
+```
+
+- Oldest first, each dated on or after `date_disclosed` (AEDT), with one `https://` source.
+- `time_aedt` (e.g. `"9:45 AM (ASX)"`) and `status` are optional. If you set `status` on an update, also update the top-level `status` to match the latest one; `validate.py` checks this.
+- Keep `summary` to one plain sentence. Also refresh `impact` or `records_impacted` if the new figure replaces the old one.
+
 ### Records impacted
 Only count **Australian** records stated by an official source or a reputable outlet. Leave `null` if unknown, or if only a global figure exists (mention the global figure in `impact`).
 
@@ -45,7 +59,17 @@ Only count **Australian** records stated by an official source or a reputable ou
    ```
 3. Open a pull request titled `data: add <Organisation>` (or `data: update <Organisation>`), and paste your sources in the description.
 
-Or, if you'd rather not edit JSON, open an issue with the **New incident** template.
+Or, if you'd rather not edit JSON, open an issue with the **New incident** form, or use **Report** in the site's menu.
+
+## Reports and corrections from readers
+
+Every incident on the site has a **Suggest a correction** link, and the menu and footer have **Report an incident**. Both open a prefilled GitHub issue form (`.github/ISSUE_TEMPLATE/`), so the site needs no backend, cookies or third-party scripts.
+
+How a maintainer verifies a report:
+1. Open the source link given in the report. It must be `https://` and must be about this incident.
+2. Confirm the change against a second source (official statement or ASX announcement preferred, plus a reputable outlet), following the sourcing rules above.
+3. If it checks out, update `data/incidents.json`, run the three scripts and open a PR that closes the issue. Credit the reporter in the README's Contributors section unless they ask not to be named.
+4. If it can't be confirmed, reply on the issue explaining what's missing. Leak-site claims can be added only with `"unverified": true`.
 
 ## Improving the "Stay safe" guidance
 

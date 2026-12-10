@@ -217,6 +217,8 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .c-dt span{margin:0 0 4px}
 .c-src{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:14px;font-size:12px;color:#5f5f66}
 .c-src a{color:#8a8a93;text-decoration:none}.c-src a:hover,.c-src a:focus-visible{color:#f5f5f7}
+.c-src .c-fix{margin-left:auto;color:#5f5f66}.c-fix .ic,.fix .ic{margin:0 4px 0 0;width:.9em;height:.9em}
+.fix{display:inline-flex;align-items:center;margin-top:8px;font-size:12px;color:#6a6a72;text-decoration:none}.fix:hover,.fix:focus-visible{color:var(--ink)}
 /* hover: the logo's glitch runs on the card's border only; text never moves */
 .card::before,.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid transparent}
 .card:hover::before,.card:focus-within::before{border-color:rgba(255,61,94,.35);animation:bglitch .5s steps(1) 1}
@@ -265,6 +267,25 @@ td[data-l=Hit],td[data-l=Disclosed]{white-space:nowrap}
 .cc{display:inline-block;vertical-align:1px;margin-left:6px;font:600 10px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#8a8a93;border:1px solid #2a2a30;border-radius:4px;padding:3px 5px}
 td.n.slow{color:var(--red)}
 .note{display:block;font-size:12px;color:var(--mute)}
+/* update history: quiet vertical timeline inside a disclosure */
+.hist{margin:12px 0 0;font-size:12px;color:var(--mute)}
+.hist summary{cursor:pointer;list-style:none;display:block;color:#8a8a93}
+.hist summary::-webkit-details-marker{display:none}
+.hist summary::before{content:"";display:inline-block;vertical-align:.15em;width:6px;height:6px;margin-right:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+.hist[open] summary::before{transform:rotate(45deg)}
+.hist summary:hover,.hist summary:focus-visible{color:var(--ink)}
+.hist .sep{margin:0 6px;color:#4a4a50}
+.hist ol{list-style:none;margin:10px 0 0;padding:0 0 0 14px;border-left:1px solid #26262b}
+.hist li{position:relative;padding:0 0 12px 4px}.hist li:last-child{padding-bottom:2px}
+.hist li::before{content:"";position:absolute;left:-18.5px;top:5px;width:8px;height:8px;border-radius:50%;background:#3a3a40}
+.hist li.now::before{background:var(--sc,var(--mute))}
+.hist time{color:#8a8a93;font-family:var(--mono)}
+.hist .st{margin-left:8px}
+.hist p{margin:3px 0 4px;color:var(--ink);font-size:13px;line-height:1.45}
+.hist a{color:#8a8a93;text-decoration:none}.hist a:hover,.hist a:focus-visible{color:var(--ink)}
+.hist a .ic{margin-left:3px;width:.85em;height:.85em}
+@media (prefers-reduced-motion:no-preference){.hist[open] ol{animation:histin .2s ease-out}}
+@keyframes histin{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:none}}
 td .srcs{margin:0}
 
 /* timeline */
@@ -368,7 +389,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
   <span class="pb-src" id="clock">--:-- AEDT</span>
 </div></div><div class="wrap nrow">
   <a class="nav-logo" href="#top"><span class="lg"><img class="logo-img" src="__LOGO__" alt="cyberXposed" width="720" height="141"><img class="lg-x lg-x1" src="__LOGO__" alt="" aria-hidden="true"><img class="lg-x lg-x2" src="__LOGO__" alt="" aria-hidden="true"><span class="lg-cur" aria-hidden="true"></span></span></a>
-  <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a></div>
+  <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report</a></div>
   <div class="navr">
     <a class="gh-btn" href="https://github.com/meemimos/cyberXposed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Star</span><b class="gh-count">★</b><span class="sr">cyberXposed on GitHub</span></a>
   </div>
@@ -516,6 +537,7 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
       <li><a href="#tracker">Incident tracker</a></li>
       <li><a href="#timeline">Disclosure timeline</a></li>
       <li><a href="#safe">Stay-safe playbook</a></li>
+      <li><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report an incident</a></li>
     </ul></nav>
     <nav aria-label="Resources"><h4>Resources</h4><ul>
       <li><a href="#oss">How we verify (2 sources)</a></li>
@@ -547,9 +569,13 @@ const ORDER = ["Investigating", "Unknown", "Contained", "Resolved"];
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const IC = { ext: '<svg class="ic ic-ext" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', next: '<svg class="ic ic-nx" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4.5 2.5L8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', prev: '<svg class="ic ic-pv" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
+const IC = { edit: '<svg class="ic ic-edit" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5l2 2L4 10H2v-2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>', ext: '<svg class="ic ic-ext" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', next: '<svg class="ic ic-nx" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4.5 2.5L8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', prev: '<svg class="ic ic-pv" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } };
 const safeUrl = (u) => (/^https:\/\//i.test(u || "") ? u : "#");
+/* reader reports: open a prefilled GitHub issue form (no backend, no cookies) */
+const ISSUE = "https://github.com/meemimos/cyberXposed/issues/new";
+const fixUrl = (r) => `${ISSUE}?${new URLSearchParams({ template: "correction.yml", title: `Correction: ${r.organisation}`, organisation: r.organisation, disclosed: r.date_disclosed || "" })}`;
+const fixLink = (r, cls = "fix") => `<a class="${cls}" href="${esc(fixUrl(r))}" target="_blank" rel="noopener noreferrer" aria-label="Suggest a correction to ${esc(r.organisation)} (opens GitHub in a new tab)">${IC.edit}Suggest a correction</a>`;
 const D = (iso) => (iso ? new Date(iso + "T00:00:00Z") : null);
 const days = (a, b) => (a && b ? Math.round((D(b) - D(a)) / 864e5) : null);
 const fmt = (iso) => (iso ? D(iso).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "—");
@@ -567,12 +593,25 @@ const logo = (r) => r.logo && !r.unverified
 const XP = "__XPOSED__";
 const stamp = (size = "m") => `<span class="stamp stamp-${size}" role="img" aria-label="Xposed"><svg viewBox="0 0 480 160" aria-hidden="true"><g transform="rotate(-6 240 80)"><rect x="12" y="14" width="456" height="132" rx="22" fill="rgba(255,61,94,.06)" stroke="currentColor" stroke-width="11" filter="url(#stampInk)"/><image href="${XP}" x="46" y="18" width="388" height="121" preserveAspectRatio="xMidYMid meet"/></g></svg></span>`;
 const badge = (r) => `<span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Includes claims not confirmed by the organisation">UNVERIFIED</span>` : "");
+const hist = (r) => {
+  const ups = r.updates || [];
+  if (!ups.length) return "";
+  const ev = (ups[0].date === r.date_disclosed ? [] : [{ date: r.date_disclosed, time_aedt: r.disclosure_time_aedt, summary: "First disclosed publicly.", source: (r.sources || [])[0] }]).concat(ups);
+  return `<details class="hist" style="--sc:${SC[r.status] || SC.Unknown}"><summary>Update history<span class="sep" aria-hidden="true">·</span>${ups.length} ${ups.length === 1 ? "update" : "updates"}<span class="sep" aria-hidden="true">·</span>last ${esc(fmt(r.last_updated))}</summary>
+    <ol>${ev.map((u, i) => `<li${i === ev.length - 1 ? ' class="now"' : ""}><time datetime="${esc(u.date)}">${esc(fmt(u.date))}${u.time_aedt ? ` · ${esc(u.time_aedt)}` : ""}</time>${u.status ? `<span class="st" style="--sc:${SC[u.status] || SC.Unknown}">${esc(u.status)}</span>` : ""}<p>${esc(u.summary)}</p>${u.source ? `<a href="${esc(safeUrl(u.source.url))}" target="_blank" rel="noopener noreferrer" title="${esc(u.source.label)}">${esc(host(u.source.url))}${IC.ext}</a>` : ""}</li>`).join("")}</ol></details>`;
+};
 /* a source marked dead links to its Internet Archive copy; live ones offer the copy as a quiet extra link */
 const live = (s) => (s.dead && s.archive ? s.archive : s.url);
 const arch = (s) => (s.archive && !s.dead ? `<a class="arc" href="${esc(safeUrl(s.archive))}" target="_blank" rel="noopener noreferrer" aria-label="Archived copy of ${esc(s.label)}">archived</a>` : "");
 const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<span><a href="${esc(safeUrl(live(s)))}" target="_blank" rel="noopener noreferrer">${esc(s.label)}${s.dead ? " (archived copy)" : ""} ${IC.ext}</a>${arch(s)}</span>`).join("")}</div>`;
 
-const ALL = (window.INCIDENTS || []).map((r) => ({ ...r, country: r.country || "AU", days: days(r.est_hit_date, r.date_disclosed) }));
+/* update history: current status comes from the latest update that sets one; last_updated is the newest dated event */
+const withHistory = (r) => {
+  const ups = Array.isArray(r.updates) ? r.updates : [];
+  const st = [...ups].reverse().find((u) => u.status)?.status;
+  return { ...r, status: st || r.status, last_updated: ups.length ? ups[ups.length - 1].date : r.date_disclosed };
+};
+const ALL = (window.INCIDENTS || []).map((r) => ({ ...withHistory(r), country: r.country || "AU", days: days(r.est_hit_date, r.date_disclosed) }));
 const G = window.GUIDANCE || {};
 const S = { country: "ALL", feedStatus: "", feedN: 9, sortK: "date_disclosed", sortD: -1 };
 const byDisc = (a, b) => (b.date_disclosed || "").localeCompare(a.date_disclosed || "");
@@ -646,9 +685,9 @@ function verdict(q) {
       <div class="ch">${logo(r)}<div><div class="meta">${esc(r.sector)} · disclosed ${esc(fmt(r.date_disclosed))}</div><div>${badge(r)}</div></div></div>
       <div class="vbig">${esc(r.organisation)}</div>
       <div>${r.unverified ? `<span class="uv">CLAIMED, NOT CONFIRMED</span>` : stamp("l")}</div>
-      <p>${esc(r.impact.replace(/\.\s*$/, ""))}.</p>
+      <p>${esc(r.impact.replace(/\.\s*$/, ""))}.</p>${hist(r)}
       <div class="meta" style="margin-top:10px">WHAT YOU SHOULD DO</div><ul class="todo">${todo}</ul>
-      ${srcs(r)}</div>`;
+      ${srcs(r)}${fixLink(r)}</div>`;
   }).join("");
 }
 function checker() {
@@ -679,11 +718,12 @@ function feed() {
       <div class="c-top"><span class="c-st"><i></i>${esc(r.status)}${r.unverified ? `<span class="sep">·</span><span class="c-uv">Unverified claim</span>` : ""}</span><span class="c-ago">${esc(ago(r.date_disclosed))}</span></div>
       <div class="c-id">${logo(r)}<div class="c-nm"><h3 title="${esc(r.organisation)}">${esc(r.organisation)}</h3><p>${esc(r.sector)}<span class="sep">·</span>${esc(r.attack_type)}</p></div></div>
       <p class="c-imp" title="${esc(r.impact)}">${esc(r.impact)}</p>
+      ${hist(r)}
       <div class="c-ft">
         <div class="c-num"><b${r.days > 30 ? ' class="slow"' : ""}>${r.days ?? "—"}</b><span>${r.days === 1 ? "day" : "days"} to disclose</span></div>
         <div class="c-dt"><span>Disclosed</span>${esc(fmt(r.date_disclosed))}</div>
       </div>
-      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(live(x)))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}${x.dead ? " (archived copy)" : ""}" aria-label="${esc(x.label)}${x.dead ? ", archived copy" : ""} (opens in new tab)">${esc(host(x.url))}${x.dead ? " (archived)" : ""}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}</div>
+      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(live(x)))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}${x.dead ? " (archived copy)" : ""}" aria-label="${esc(x.label)}${x.dead ? ", archived copy" : ""} (opens in new tab)">${esc(host(x.url))}${x.dead ? " (archived)" : ""}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}${fixLink(r, "c-fix")}</div>
     </article>`).join("") || `<p class="lead">No incidents match.</p>`;
   $("#moreBtn").hidden = rows.length <= S.feedN;
 }
@@ -717,12 +757,12 @@ function tracker() {
     <td data-l="Organisation"><b>${esc(r.organisation)}</b> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
     <td data-l="Sector">${esc(r.sector)}</td>
     <td data-l="Hit" title="${esc(r.date_hit_text)}">${esc(fmt(r.est_hit_date))}</td>
-    <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}</td>
+    <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}${r.last_updated !== r.date_disclosed ? `<span class="note">Updated ${esc(fmt(r.last_updated))}</span>` : ""}</td>
     <td data-l="Days" class="n${r.days > 30 ? " slow" : ""}">${r.days ?? "—"}</td>
     <td data-l="Status">${badge(r)}</td>
     <td data-l="Attack">${esc(r.attack_type)}</td>
-    <td data-l="Impact">${esc(r.impact)}</td>
-    <td data-l="Sources">${srcs(r)}</td></tr>`).join("") || `<tr><td colspan="9">No incidents match.</td></tr>`;
+    <td data-l="Impact">${esc(r.impact)}${hist(r)}</td>
+    <td data-l="Sources">${srcs(r)}${fixLink(r)}</td></tr>`).join("") || `<tr><td colspan="9">No incidents match.</td></tr>`;
   $("#tcount").textContent = `${rows.length}/${inCountry().length} shown`;
   document.querySelectorAll("th[data-k]").forEach((th) => th.dataset.k === S.sortK ? th.setAttribute("aria-sort", S.sortD > 0 ? "ascending" : "descending") : th.removeAttribute("aria-sort"));
 }
