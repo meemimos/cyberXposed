@@ -22,6 +22,9 @@ from zoneinfo import ZoneInfo
 
 import anthropic
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pages import assign_slugs  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "incidents.json"
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-opus-5-5")
@@ -181,6 +184,7 @@ def main():
 
     if added and not a.dry_run:
         rows = sorted(added + rows, key=lambda r: r["date_disclosed"], reverse=True)  # stable: newest first
+        rows = [{"slug": r.pop("slug"), **r} for r in assign_slugs(rows)]  # stable URL: /incident/<slug>/
         DATA.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     body = [f"Weekly incident search for {start} to {today} (AEDT).", ""]

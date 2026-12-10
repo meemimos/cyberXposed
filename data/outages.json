@@ -170,5 +170,68 @@
       }
     ],
     "notes": "Start is 'about 3am AEDT' per SBS (about midday 4 Oct US Eastern). End is estimated from the six-hour duration."
+  },
+  {
+    "service": "Websites using the Fastly CDN (news, government, retail and streaming sites)",
+    "provider": "Fastly",
+    "start_aedt": "2021-06-08T19:47",
+    "end_aedt": "2021-06-08T20:36",
+    "end_approx": true,
+    "end_text": "Most services recovered from about 8:36pm AEST and nearly all by 9pm; Fastly marked it resolved at 10:44pm.",
+    "cause": "Not a cyber attack. A valid customer configuration change triggered a software bug deployed on 12 May, making 85% of Fastly's network return errors.",
+    "impact": "Major sites worldwide went down for about 45 minutes on Tuesday evening, including the ABC and Sydney Morning Herald in Australia.",
+    "sources": [
+      {
+        "label": "Fastly: Summary of June 8 outage",
+        "url": "https://fastly.com/blog/summary-of-june-8-outage"
+      },
+      {
+        "label": "Information Age (ACS, 9 Jun 2021)",
+        "url": "https://ia.acs.org.au/article/2021/fastly-cdn-mishap-knocks-out-internet.html"
+      }
+    ],
+    "notes": "Times converted from UTC (09:47 to 10:36) to AEST (UTC+10, no daylight saving in June)."
+  },
+  {
+    "service": "Bank, airline and other websites using Akamai Prolexic DDoS protection",
+    "provider": "Akamai",
+    "start_aedt": "2021-06-17T14:20",
+    "end_aedt": "2021-06-17T18:47",
+    "end_approx": true,
+    "end_text": "Akamai reported service restored by about 6:47pm AEST; most sites came back sooner.",
+    "cause": "Not a cyber attack. A routing table value in Akamai's Prolexic Routed 3.0 DDoS protection service was inadvertently exceeded.",
+    "impact": "Commonwealth Bank, Westpac, St.George, Bankwest, Bank of Melbourne and other Australian sites were unreachable on Thursday afternoon.",
+    "sources": [
+      {
+        "label": "The Register (17 Jun 2021)",
+        "url": "https://www.theregister.com/2021/06/17/akamai_prolexic_australia_outage/"
+      },
+      {
+        "label": "ITPro: Australia internet banking outage blamed on DDoS mitigation service",
+        "url": "https://www.itpro.com/business-strategy/it-infrastructure/359912/australia-internet-outage-blamed-on-ddos-mitigation"
+      }
+    ],
+    "notes": "Times converted from UTC (04:20 to 08:47) to AEST. This is the Akamai outage that hit Australian banks; the separate 22 Jul 2021 Akamai Edge DNS outage is not listed because its Australian impact is not documented in the sources found."
+  },
+  {
+    "service": "Azure Front Door and dependent services (Microsoft 365, Outlook, Teams, Xbox, Azure Portal)",
+    "provider": "Microsoft",
+    "start_aedt": "2025-10-30T02:45",
+    "end_aedt": "2025-10-30T11:05",
+    "end_approx": true,
+    "end_text": "Microsoft confirmed mitigation at about 11:05am AEDT on 30 Oct; intermittent failures continued for some users during recovery.",
+    "cause": "Not a cyber attack. An inadvertent configuration change to Azure Front Door's global control plane stopped nodes loading correctly; Microsoft rolled back to the last known good configuration.",
+    "impact": "Microsoft 365, Outlook, Teams, Xbox, the Azure Portal and websites fronted by Azure Front Door failed worldwide, overnight and into the morning of 30 Oct in Australia.",
+    "sources": [
+      {
+        "label": "ThousandEyes: Azure Front Door outage analysis (29 Oct 2025)",
+        "url": "https://www.thousandeyes.com/blog/microsoft-azure-front-door-outage-analysis-october-29-2025"
+      },
+      {
+        "label": "The Register (29 Oct 2025)",
+        "url": "https://theregister.com/2025/10/29/microsoft_azure_outage/"
+      }
+    ],
+    "notes": "Times converted from UTC (15:45 on 29 Oct to 00:05 on 30 Oct) to AEDT (UTC+11)."
   }
 ]

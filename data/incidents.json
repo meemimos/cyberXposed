@@ -1,5 +1,6 @@
 [
   {
+    "slug": "mcphersons-2026-12",
     "organisation": "McPherson's",
     "sector": "Consumer goods",
     "date_hit_text": "2026-12-09",
@@ -34,6 +35,7 @@
     }
   },
   {
+    "slug": "tfe-hotels-2026-12",
     "organisation": "TFE Hotels",
     "sector": "Hospitality",
     "date_hit_text": "2026-12-07",
@@ -73,6 +75,7 @@
     }
   },
   {
+    "slug": "nab-2026-12",
     "organisation": "NAB",
     "sector": "Banking",
     "date_hit_text": "2026-12-09",
@@ -108,6 +111,7 @@
     }
   },
   {
+    "slug": "4wd-supacentre-2026-12",
     "organisation": "4WD Supacentre",
     "sector": "Retail",
     "date_hit_text": "30 Nov – 9 Dec 2026",
@@ -150,6 +154,7 @@
     }
   },
   {
+    "slug": "4cyte-pathology-2026-12",
     "organisation": "4Cyte Pathology",
     "sector": "Healthcare",
     "date_hit_text": "Early Dec 2026 (leak post 7 Dec)",
@@ -184,6 +189,7 @@
     }
   },
   {
+    "slug": "mind-australia-2026-12",
     "organisation": "Mind Australia",
     "sector": "Healthcare / Community mental health & NDIS services",
     "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
@@ -228,6 +234,7 @@
     }
   },
   {
+    "slug": "forhealth-group-australia-2026-12",
     "organisation": "ForHealth Group Australia",
     "sector": "Healthcare / Primary care (medical & dental centres)",
     "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
@@ -272,6 +279,7 @@
     }
   },
   {
+    "slug": "estia-health-2026-12",
     "organisation": "Estia Health",
     "sector": "Aged care",
     "date_hit_text": "Early Dec 2026 (leak claim 6 Dec)",
@@ -285,15 +293,15 @@
     "unverified": true,
     "sources": [
       {
-        "label": "ABC News live",
-        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+        "label": "Ironsights AU breach tracker (6 Dec leak listing)",
+        "url": "https://ironsights.com.au/australian-data-breach-tracker/2026"
       },
       {
-        "label": "Ironsights tracker",
-        "url": "https://ironsights.com.au/australian-data-breach-tracker/2026"
+        "label": "Breachsense (claim reported 7 Dec)",
+        "url": "https://www.breachsense.com/breaches/estia-health-data-breach/"
       }
     ],
-    "notes": "Hit date approximate",
+    "notes": "Hit date approximate. Leak-site claim only: as of 10 Dec 2026 there is no Estia Health statement, ASX announcement or mainstream outlet report.",
     "country": "AU",
     "aliases": [
       "Estia"
@@ -305,6 +313,7 @@
     }
   },
   {
+    "slug": "australia-post-2026-12",
     "organisation": "Australia Post",
     "sector": "Logistics",
     "date_hit_text": "2026-12-04",
@@ -341,6 +350,7 @@
     }
   },
   {
+    "slug": "megaport-2026-12",
     "organisation": "Megaport (Latitude.sh)",
     "sector": "Cloud / Tech",
     "date_hit_text": "7–8 Dec 2026",
@@ -376,6 +386,7 @@
     }
   },
   {
+    "slug": "petsure-2026-12",
     "organisation": "PetSure",
     "sector": "Insurance",
     "date_hit_text": "2026-12-02",
@@ -415,6 +426,7 @@
     }
   },
   {
+    "slug": "woolworths-2026-12",
     "organisation": "Woolworths",
     "sector": "Retail",
     "date_hit_text": "3–4 Dec 2026 (update 7 Dec)",
@@ -452,6 +464,7 @@
     }
   },
   {
+    "slug": "monash-ivf-2026-12",
     "organisation": "Monash IVF",
     "sector": "Healthcare",
     "date_hit_text": "1–2 Dec 2026",
@@ -491,6 +504,7 @@
     }
   },
   {
+    "slug": "doordash-2026-12",
     "organisation": "DoorDash (Global / AU)",
     "sector": "Food delivery",
     "date_hit_text": "22 Oct – 25 Nov 2026",
@@ -531,6 +545,7 @@
     }
   },
   {
+    "slug": "regis-healthcare-2026-12",
     "organisation": "Regis Healthcare",
     "sector": "Aged care",
     "date_hit_text": "2026-12-01",
@@ -568,6 +583,7 @@
     }
   },
   {
+    "slug": "dan-murphys-2026-12",
     "organisation": "Dan Murphy's (Endeavour Group)",
     "sector": "Retail",
     "date_hit_text": "2026-12-02",
@@ -613,6 +629,7 @@
     }
   },
   {
+    "slug": "village-roadshow-theme-parks-2026-12",
     "organisation": "Village Roadshow Theme Parks (accesso)",
     "sector": "Entertainment",
     "date_hit_text": "2026-11-22",
@@ -659,6 +676,7 @@
     }
   },
   {
+    "slug": "cabrini-health-2026-12",
     "organisation": "Cabrini Health",
     "sector": "Healthcare",
     "date_hit_text": "2026-12-03",
@@ -696,6 +714,7 @@
     }
   },
   {
+    "slug": "albury-wodonga-health-2026-12",
     "organisation": "Albury Wodonga Health",
     "sector": "Healthcare",
     "date_hit_text": "2026-12-01",
@@ -731,6 +750,7 @@
     }
   },
   {
+    "slug": "flight-centre-travel-group-2026-11",
     "organisation": "Flight Centre Travel Group",
     "sector": "Travel",
     "date_hit_text": "2026-11-26",
@@ -770,6 +790,7 @@
     }
   },
   {
+    "slug": "bell-financial-group-2026-11",
     "organisation": "Bell Financial Group",
     "sector": "Financial services",
     "date_hit_text": "Not disclosed",
@@ -804,6 +825,7 @@
     }
   },
   {
+    "slug": "cabcharge-2026-11",
     "organisation": "Cabcharge",
     "sector": "Transport / Payments",
     "date_hit_text": "Early–mid Nov 2026",
@@ -841,6 +863,7 @@
     }
   },
   {
+    "slug": "coles-2026-11",
     "organisation": "Coles",
     "sector": "Retail",
     "date_hit_text": "Mid-Nov 2026",
@@ -878,6 +901,7 @@
     }
   },
   {
+    "slug": "airtasker-2026-11",
     "organisation": "Airtasker",
     "sector": "Online marketplace",
     "date_hit_text": "2026-11-10",
@@ -918,6 +942,7 @@
     }
   },
   {
+    "slug": "vcaa-2026-11",
     "organisation": "VCAA",
     "sector": "Education / Government",
     "date_hit_text": "2026-11-12",
@@ -953,6 +978,7 @@
     }
   },
   {
+    "slug": "nsw-health-2026-11",
     "organisation": "NSW Health (Oral Health Fee For Service Scheme)",
     "sector": "Government / Healthcare",
     "date_hit_text": "29–30 Oct 2026",
@@ -991,6 +1017,7 @@
     }
   },
   {
+    "slug": "qantas-amadeus-2026-11",
     "organisation": "Qantas / Amadeus",
     "sector": "Aviation",
     "date_hit_text": "Aug 2023 – Sep 2026 (contained Sep)",
@@ -1026,6 +1053,7 @@
     }
   },
   {
+    "slug": "chaindrop-npm-worm-2026-08",
     "records_impacted": null,
     "unverified": false,
     "disclosure_time_aedt": null,
@@ -1066,6 +1094,7 @@
     }
   },
   {
+    "slug": "origin-energy-2026-07",
     "organisation": "Origin Energy",
     "sector": "Energy",
     "date_hit_text": "Early Jul 2026",
@@ -1100,6 +1129,7 @@
     }
   },
   {
+    "slug": "packagist-2026-05",
     "records_impacted": null,
     "unverified": false,
     "disclosure_time_aedt": null,
@@ -1133,6 +1163,7 @@
     "location": null
   },
   {
+    "slug": "axios-2026-03",
     "records_impacted": null,
     "unverified": false,
     "disclosure_time_aedt": null,
@@ -1171,6 +1202,7 @@
     }
   },
   {
+    "slug": "shai-hulud-npm-worm-2025-09",
     "organisation": "Shai-Hulud npm worm",
     "sector": "Software supply chain",
     "date_hit_text": "Mid-September 2025 (GitHub notified 14 September)",
@@ -1206,6 +1238,7 @@
     }
   },
   {
+    "slug": "npm-chalk-debug-package-hijack-2025-09",
     "organisation": "npm 'chalk' / 'debug' package hijack",
     "sector": "Software supply chain",
     "date_hit_text": "8 September 2025",
@@ -1244,6 +1277,7 @@
     }
   },
   {
+    "slug": "salesloft-drift-salesforce-2025-08",
     "organisation": "Salesloft Drift / Salesforce (UNC6395)",
     "sector": "Cloud / SaaS supply chain",
     "date_hit_text": "8–18 August 2025",
@@ -1280,6 +1314,7 @@
     }
   },
   {
+    "slug": "iinet-2025-08",
     "organisation": "iiNet",
     "sector": "Telecommunications",
     "date_hit_text": "Confirmed Saturday 16 August 2025 (start of access not disclosed)",
@@ -1319,6 +1354,7 @@
     }
   },
   {
+    "slug": "qantas-2025-07",
     "organisation": "Qantas",
     "sector": "Aviation",
     "date_hit_text": "Monday 30 June 2025 (unusual activity detected)",
@@ -1357,9 +1393,37 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "updates": [
+      {
+        "date": "2025-07-02",
+        "status": "Contained",
+        "summary": "Reported a cyber attack on a third-party platform used by a contact centre; said the attack was contained.",
+        "source": {
+          "label": "Qantas ASX announcement (2 Jul 2025)",
+          "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+        }
+      },
+      {
+        "date": "2025-07-09",
+        "summary": "Confirmed 5.7 million unique customer records were in the affected system.",
+        "source": {
+          "label": "SBS News (9 Jul 2025)",
+          "url": "https://www.sbs.com.au/news/article/nearly-six-million-qantas-records-held-in-hacked-system-airline-says/6vgwy3x0b"
+        }
+      },
+      {
+        "date": "2025-10-12",
+        "summary": "Confirmed the stolen data had been released online; a court injunction bars anyone accessing or sharing it.",
+        "source": {
+          "label": "Insurance Journal (14 Oct 2025)",
+          "url": "https://www.insurancejournal.com/news/international/2025/10/14/843545.htm"
+        }
+      }
+    ]
   },
   {
+    "slug": "australian-superannuation-funds-2025-04",
     "organisation": "Australian superannuation funds (AustralianSuper, Rest and others)",
     "sector": "Financial services / Superannuation",
     "date_hit_text": "Weekend of 29-30 March 2025",
@@ -1403,6 +1467,7 @@
     }
   },
   {
+    "slug": "nsw-online-registry-2025-03",
     "organisation": "NSW Online Registry (Department of Communities and Justice)",
     "sector": "Government / Justice",
     "date_hit_text": "29 January - 20 March 2025",
@@ -1442,6 +1507,7 @@
     }
   },
   {
+    "slug": "genea-2025-02",
     "organisation": "Genea",
     "sector": "Healthcare (fertility)",
     "date_hit_text": "Mid-February 2025 (phone lines and app down from about 14 Feb)",
@@ -1481,6 +1547,7 @@
     }
   },
   {
+    "slug": "polyfill-io-cdn-2024-06",
     "organisation": "Polyfill.io CDN",
     "sector": "Software supply chain",
     "date_hit_text": "After the domain changed hands in February 2024 (exact start of malicious code unknown)",
@@ -1514,6 +1581,7 @@
     "location": null
   },
   {
+    "slug": "snowflake-customer-accounts-2024-06",
     "organisation": "Snowflake customer accounts (UNC5537)",
     "sector": "Cloud / SaaS",
     "date_hit_text": "From at least mid-April 2024 (earliest logged access 14 April 2024)",
@@ -1550,6 +1618,7 @@
     }
   },
   {
+    "slug": "ticketek-2024-05",
     "organisation": "Ticketek",
     "sector": "Entertainment / Ticketing",
     "date_hit_text": "Not disclosed",
@@ -1590,6 +1659,7 @@
     }
   },
   {
+    "slug": "western-sydney-university-2024-05",
     "organisation": "Western Sydney University",
     "sector": "Education",
     "date_hit_text": "17 May 2023 - January 2024",
@@ -1627,6 +1697,7 @@
     }
   },
   {
+    "slug": "medisecure-2024-05",
     "organisation": "MediSecure",
     "sector": "Healthcare",
     "date_hit_text": "13 April 2024 (suspected ransomware found on a database server)",
@@ -1664,9 +1735,20 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "updates": [
+      {
+        "date": "2024-07-18",
+        "summary": "MediSecure said about 12.9 million people may have had personal and health information exposed.",
+        "source": {
+          "label": "iTnews (18 Jul 2024)",
+          "url": "https://www.itnews.com.au/news/medisecure-data-breach-affects-about-129-million-australians-609924"
+        }
+      }
+    ]
   },
   {
+    "slug": "outabox-2024-05",
     "organisation": "Outabox (NSW & ACT clubs)",
     "sector": "Hospitality / IT services",
     "date_hit_text": "Not disclosed",
@@ -1707,6 +1789,7 @@
     }
   },
   {
+    "slug": "xz-utils-backdoor-2024-03",
     "organisation": "XZ Utils backdoor (liblzma)",
     "sector": "Software supply chain",
     "date_hit_text": "Backdoored releases 5.6.0 and 5.6.1 published in early 2024; caught before reaching most stable Linux releases",
@@ -1741,6 +1824,7 @@
     "location": null
   },
   {
+    "slug": "tangerine-telecom-2024-02",
     "organisation": "Tangerine Telecom",
     "sector": "Telecommunications",
     "date_hit_text": "Sunday 18 February 2024",
@@ -1782,6 +1866,7 @@
     }
   },
   {
+    "slug": "court-services-victoria-2024-01",
     "organisation": "Court Services Victoria",
     "sector": "Government / Justice",
     "date_hit_text": "Detected 21 December 2023; hearing recordings from 1 Nov-21 Dec 2023 accessed",
@@ -1818,6 +1903,7 @@
     }
   },
   {
+    "slug": "st-vincents-health-australia-2023-12",
     "organisation": "St Vincent's Health Australia",
     "sector": "Healthcare",
     "date_hit_text": "Detected Tuesday 19 December 2023",
@@ -1855,6 +1941,7 @@
     }
   },
   {
+    "slug": "nissan-oceania-2023-12",
     "organisation": "Nissan Oceania",
     "sector": "Automotive / financial services",
     "date_hit_text": "Early December 2023",
@@ -1898,6 +1985,7 @@
     }
   },
   {
+    "slug": "dp-world-australia-2023-11",
     "organisation": "DP World Australia",
     "sector": "Transport and logistics (ports)",
     "date_hit_text": "Friday 10 November 2023",
@@ -1936,6 +2024,7 @@
     }
   },
   {
+    "slug": "dymocks-2023-09",
     "organisation": "Dymocks",
     "sector": "Retail",
     "date_hit_text": "Data circulating on Telegram/hacking forums since at least June 2023 (HIBP lists breach date 20 June 2023); Dymocks aware Wednesday 6 September 2023",
@@ -1977,6 +2066,7 @@
     }
   },
   {
+    "slug": "pareto-phone-2023-08",
     "organisation": "Pareto Phone",
     "sector": "Fundraising / telemarketing (charities)",
     "date_hit_text": "April 2023",
@@ -2014,6 +2104,7 @@
     }
   },
   {
+    "slug": "moveit-transfer-2023-05",
     "organisation": "MOVEit Transfer (Progress Software)",
     "sector": "Software supply chain",
     "date_hit_text": "From 27 May 2023 (US Memorial Day weekend)",
@@ -2051,6 +2142,7 @@
     }
   },
   {
+    "slug": "hwl-ebsworth-2023-05",
     "organisation": "HWL Ebsworth",
     "sector": "Legal services",
     "date_hit_text": "Not disclosed; firm became aware on Friday 28 April 2023 of ALPHV/BlackCat claims",
@@ -2085,6 +2177,7 @@
     }
   },
   {
+    "slug": "tasmanian-government-2023-03",
     "organisation": "Tasmanian Government (Department for Education, Children and Young People)",
     "sector": "Government",
     "date_hit_text": "Not disclosed; GoAnywhere MFT vulnerability exploited by Clop in the weeks before late March 2023",
@@ -2125,6 +2218,7 @@
     }
   },
   {
+    "slug": "3cx-desktop-app-2023-03",
     "organisation": "3CX Desktop App (3CX)",
     "sector": "Software supply chain",
     "date_hit_text": "Trojanised installers signed 3 March 2023; security alerts from 22 March 2023",
@@ -2163,6 +2257,7 @@
     }
   },
   {
+    "slug": "latitude-financial-services-2023-03",
     "organisation": "Latitude Financial Services",
     "sector": "Financial services",
     "date_hit_text": "Unusual activity detected \"over the last few days\" before 16 March 2023 (mid-March 2023)",
@@ -2204,9 +2299,28 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "updates": [
+      {
+        "date": "2023-03-27",
+        "summary": "Revised the number of stolen records from about 328,000 to about 14 million across Australia and New Zealand.",
+        "source": {
+          "label": "Latitude cybercrime update (27 Mar 2023)",
+          "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-27-03-2023.html"
+        }
+      },
+      {
+        "date": "2023-04-11",
+        "summary": "Received an extortion demand and said it would not pay a ransom.",
+        "source": {
+          "label": "Latitude cybercrime update (11 Apr 2023)",
+          "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-11-04-2023.html"
+        }
+      }
+    ]
   },
   {
+    "slug": "australian-clinical-labs-2022-10",
     "organisation": "Australian Clinical Labs (Medlab Pathology)",
     "sector": "Healthcare / pathology",
     "date_hit_text": "February 2022",
@@ -2249,6 +2363,7 @@
     }
   },
   {
+    "slug": "vinomofo-2022-10",
     "organisation": "Vinomofo",
     "sector": "Retail / e-commerce (wine)",
     "date_hit_text": "Not disclosed at the time; OAIC says it occurred during a 2022 data migration project",
@@ -2290,6 +2405,7 @@
     }
   },
   {
+    "slug": "mydeal-2022-10",
     "organisation": "MyDeal (Woolworths Group)",
     "sector": "Retail / e-commerce",
     "date_hit_text": "Not disclosed",
@@ -2333,6 +2449,7 @@
     }
   },
   {
+    "slug": "medibank-2022-10",
     "organisation": "Medibank",
     "sector": "Health insurance",
     "date_hit_text": "Unusual activity detected on its network on 12 October 2022 (the day before the announcement)",
@@ -2370,9 +2487,28 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "updates": [
+      {
+        "date": "2022-11-07",
+        "summary": "Confirmed data of about 9.7 million current and former customers was accessed, and said it would not pay a ransom.",
+        "source": {
+          "label": "Medibank cybercrime update (7 Nov 2022)",
+          "url": "https://www.medibank.com.au/livebetter/newsroom/post/medibank-cybercrime-update%207%20November"
+        }
+      },
+      {
+        "date": "2024-06-05",
+        "summary": "The OAIC began civil penalty proceedings against Medibank in the Federal Court.",
+        "source": {
+          "label": "OAIC (5 Jun 2024)",
+          "url": "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank"
+        }
+      }
+    ]
   },
   {
+    "slug": "optus-2022-09",
     "organisation": "Optus",
     "sector": "Telecommunications",
     "date_hit_text": "Not disclosed in cited sources; Optus said it shut the attack down immediately upon discovery",
@@ -2415,9 +2551,36 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "updates": [
+      {
+        "date": "2022-10-03",
+        "summary": "Confirmed about 2.1 million customers had an ID document number exposed (about 1.2 million current, 900,000 expired).",
+        "source": {
+          "label": "InDaily (3 Oct 2022)",
+          "url": "https://www.indailysa.com.au/news/archive/2022/10/03/optus-confirms-extent-of-personal-data-hack"
+        }
+      },
+      {
+        "date": "2024-05-23",
+        "summary": "The ACMA filed Federal Court proceedings alleging Optus failed to protect customers' personal information.",
+        "source": {
+          "label": "iTnews (23 May 2024)",
+          "url": "https://www.itnews.com.au/news/optus-to-face-acma-filed-court-case-over-data-breach-608235"
+        }
+      },
+      {
+        "date": "2025-08-08",
+        "summary": "The OAIC filed civil penalty proceedings in the Federal Court over the breach.",
+        "source": {
+          "label": "iTnews (8 Aug 2025)",
+          "url": "https://www.itnews.com.au/news/optus-to-answer-privacy-court-case-stemming-from-2022-data-breach-619417"
+        }
+      }
+    ]
   },
   {
+    "slug": "log4j-log4shell-2021-12",
     "organisation": "Log4j / Log4Shell (Apache)",
     "sector": "Software supply chain",
     "date_hit_text": "Exploitation attempts seen from 1 December 2021; public alert 10 December 2021",
@@ -2451,6 +2614,7 @@
     "location": null
   },
   {
+    "slug": "kaseya-vsa-2021-07",
     "organisation": "Kaseya VSA (REvil ransomware via MSPs)",
     "sector": "Software supply chain",
     "date_hit_text": "2 July 2021 (US time); early hours of 3 July 2021 (AEST)",
@@ -2488,6 +2652,7 @@
     }
   },
   {
+    "slug": "nine-entertainment-2021-03",
     "organisation": "Nine Entertainment",
     "sector": "Media / broadcasting",
     "date_hit_text": "Weekend of 27-28 March 2021; Sunday morning broadcasts disrupted on 28 March",
@@ -2525,6 +2690,7 @@
     }
   },
   {
+    "slug": "eastern-health-2021-03",
     "organisation": "Eastern Health",
     "sector": "Healthcare / public hospitals",
     "date_hit_text": "Evening of Tuesday 16 March 2021",
@@ -2559,6 +2725,318 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
+    }
+  },
+  {
+    "slug": "telstra-2022-10",
+    "organisation": "Telstra (third-party rewards supplier)",
+    "sector": "Telecommunications",
+    "date_hit_text": "Not disclosed (dataset dates from 2017; Telstra learned of it the week before disclosure)",
+    "est_hit_date": null,
+    "date_disclosed": "2022-10-04",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party supplier data breach",
+    "impact": "Names and email addresses of about 30,000 current and former Telstra employees, from a 2017 rewards program dataset, posted online; no Telstra systems or customer data affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Telstra Exchange: Employee data breach, what you need to know (4 Oct 2022)",
+        "url": "https://www.telstra.com.au/exchange/employee-data-breach--what-you-need-to-know"
+      },
+      {
+        "label": "Cyber Daily (4 Oct 2022)",
+        "url": "https://www.cyberdaily.au/critical-infrastructure/8319-new-data-breach-targets-telstra-employees"
+      }
+    ],
+    "notes": "The ~30,000 figure is from Cyber Daily; Telstra's own post gives no count, so records_impacted is null. Supplier not named. Hit date not disclosed.",
+    "country": "AU",
+    "aliases": [
+      "Telstra employee breach"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "pizza-hut-australia-2023-09",
+    "organisation": "Pizza Hut Australia",
+    "sector": "Retail / food delivery",
+    "date_hit_text": "Early Sep 2023 (when Pizza Hut became aware)",
+    "est_hit_date": "2023-09-01",
+    "date_disclosed": "2023-09-20",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to customer data",
+    "impact": "Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
+    "records_impacted": 193000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Yahoo Finance AU (20 Sep 2023)",
+        "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
+      },
+      {
+        "label": "Cyber Daily (20 Sep 2023)",
+        "url": "https://www.cyberdaily.au/security/9587-pizza-hut-warns-customers-of-possible-data-breach"
+      }
+    ],
+    "notes": "Hit date approximate. Disclosed by email to customers on 20 Sep 2023; no official web statement found, so two outlets quoting the email are used. ShinyHunters claimed 30M+ order records and 1M+ customers (unverified claim; not counted).",
+    "country": "AU",
+    "aliases": [
+      "Pizza Hut"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    }
+  },
+  {
+    "slug": "unitingcare-queensland-2021-04",
+    "organisation": "UnitingCare Queensland",
+    "sector": "Healthcare / Aged care",
+    "date_hit_text": "Sunday 25 April 2021",
+    "est_hit_date": "2021-04-25",
+    "date_disclosed": "2021-04-26",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (REvil/Sodinokibi)",
+    "impact": "IT systems at hospitals (including The Wesley and St Andrew's War Memorial) and aged care homes taken offline; staff switched to paper; some services rescheduled.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "iTnews (26 Apr 2021)",
+        "url": "https://www.itnews.com.au/news/unitingcare-queensland-hit-by-cyber-attack-563812"
+      },
+      {
+        "label": "Computer Weekly (27 Apr 2021)",
+        "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
+      }
+    ],
+    "notes": "UnitingCare confirmed REvil on 6 May 2021 (iTnews). Status Contained: key systems were restored over following weeks; data theft was not confirmed in the cited sources.",
+    "country": "AU",
+    "aliases": [
+      "UCQ",
+      "UnitingCare"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "slug": "cs-energy-2021-11",
+    "organisation": "CS Energy",
+    "sector": "Energy",
+    "date_hit_text": "Saturday 27 November 2021",
+    "est_hit_date": "2021-11-27",
+    "date_disclosed": "2021-11-30",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware",
+    "impact": "Corporate IT network infected; Callide and Kogan Creek power stations kept generating and customers' supply was not affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "CS Energy: responds to cyber security incident (30 Nov 2021)",
+        "url": "https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident"
+      },
+      {
+        "label": "iTnews (30 Nov 2021)",
+        "url": "https://www.itnews.com.au/news/queenslands-cs-energy-has-its-corporate-systems-infected-by-ransomware-573352"
+      }
+    ],
+    "notes": "Queensland government-owned generator. Contained by segregating the corporate network. Conti was reported to have claimed the attack (not confirmed by CS Energy).",
+    "country": "AU",
+    "aliases": [
+      "CS Energy Queensland"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "slug": "frontier-software-2021-12",
+    "organisation": "Frontier Software (SA Government payroll)",
+    "sector": "Government / Payroll software",
+    "date_hit_text": "Nov 2021",
+    "est_hit_date": "2021-11-01",
+    "date_disclosed": "2021-12-10",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware / data theft at payroll provider",
+    "impact": "Payroll data of at least 38,000 and up to 80,000 SA Government employees stolen: names, DOB, tax file numbers, addresses, bank details and pay information.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "iTnews (10 Dec 2021)",
+        "url": "https://www.itnews.com.au/news/sa-gov-employee-data-stolen-in-frontier-software-ransomware-attack-573880"
+      },
+      {
+        "label": "InDaily (10 Dec 2021)",
+        "url": "https://www.indailysa.com.au/news/archive/2021/12/10/cyber-attack-steals-personal-data-of-up-to-80000-sa-public-servants"
+      }
+    ],
+    "notes": "Hit date approximate (attack reported as 'last month'). Disclosed by the SA Government on 10 Dec 2021; no official page found, so two outlets are used. Count was still being refined at disclosure, so records_impacted is null.",
+    "country": "AU",
+    "aliases": [
+      "Frontier Software",
+      "SA Government payroll"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "crown-resorts-2023-03",
+    "organisation": "Crown Resorts",
+    "sector": "Entertainment",
+    "date_hit_text": "Not disclosed; linked to the GoAnywhere MFT zero-day exploited from late Jan 2023",
+    "est_hit_date": null,
+    "date_disclosed": "2023-03-28",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party file transfer exploitation (GoAnywhere MFT, Clop)",
+    "impact": "Ransomware group claimed to hold a limited number of Crown files; Crown said no customer data was compromised and operations were unaffected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Cyber Daily (28 Mar 2023)",
+        "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
+      },
+      {
+        "label": "Cybersecurity Dive (30 Mar 2023)",
+        "url": "https://www.cybersecuritydive.com/news/crown-resorts-clop-ransomware/646419/"
+      }
+    ],
+    "notes": "Crown confirmed the incident to media; no official web statement found. Hit date not disclosed.",
+    "country": "AU",
+    "aliases": [
+      "Crown",
+      "Crown Casino"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.82,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "university-of-notre-dame-australia-2025-01",
+    "organisation": "University of Notre Dame Australia",
+    "sector": "Education",
+    "date_hit_text": "Week before 28 Jan 2025 (MFA service incident)",
+    "est_hit_date": "2025-01-20",
+    "date_disclosed": "2025-01-28",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Cyber attack (Fog ransomware group claimed)",
+    "impact": "Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Notre Dame: Cyber incident update (27 Mar 2025)",
+        "url": "https://www.notredame.edu.au/news-items/statement-from-the-university-of-notre-dame-australia-cyber-incident-update"
+      },
+      {
+        "label": "Cyber Daily (4 Feb 2025)",
+        "url": "https://www.cyberdaily.au/security/11665-the-university-of-notre-dame-australia-confirms-cyber-incident"
+      }
+    ],
+    "notes": "Hit date approximate. First reported 28 Jan 2025. Fog ransomware group later claimed the attack (claim only).",
+    "country": "AU",
+    "aliases": [
+      "Notre Dame",
+      "UNDA"
+    ],
+    "location": {
+      "city": "Fremantle",
+      "lat": -32.06,
+      "lon": 115.75
+    }
+  },
+  {
+    "slug": "the-iconic-2024-01",
+    "organisation": "THE ICONIC",
+    "sector": "Retail / e-commerce",
+    "date_hit_text": "From Nov 2023 (fraudulent orders reported as far back as November)",
+    "est_hit_date": "2023-11-01",
+    "date_disclosed": "2024-01-10",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Credential stuffing",
+    "impact": "Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Cyber Daily (10 Jan 2024)",
+        "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
+      },
+      {
+        "label": "SBS News (10 Jan 2024)",
+        "url": "https://www.sbs.com.au/news/article/the-iconic-has-been-hit-by-credential-stuffing-what-is-it-and-how-can-you-stay-safe/ssmjcwvwd"
+      }
+    ],
+    "notes": "Hit date approximate. No official web statement found; both outlets quote The Iconic. Number of affected accounts not published.",
+    "country": "AU",
+    "aliases": [
+      "The Iconic",
+      "Iconic"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.89,
+      "lon": 151.21
+    }
+  },
+  {
+    "slug": "nsw-reconstruction-authority-2025-10",
+    "organisation": "NSW Reconstruction Authority",
+    "sector": "Government",
+    "date_hit_text": "12–15 March 2025",
+    "est_hit_date": "2025-03-12",
+    "date_disclosed": "2025-10-06",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised disclosure (contractor uploaded data to ChatGPT)",
+    "impact": "A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.",
+    "records_impacted": 3000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "NSW Government media release (6 Oct 2025)",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach"
+      },
+      {
+        "label": "Cyber Daily (8 Oct 2025)",
+        "url": "https://www.cyberdaily.au/security/12735-former-nsw-government-contractor-posted-flood-victim-data-to-chatgpt"
+      }
+    ],
+    "notes": "Hit date approximate (range). records_impacted is the official 'up to 3,000' estimate. No evidence the data was made public.",
+    "country": "AU",
+    "aliases": [
+      "NSW RA",
+      "Resilient Homes Program"
+    ],
+    "location": {
+      "city": "Parramatta",
+      "lat": -33.81,
+      "lon": 151.0
     }
   }
 ]
