@@ -68,7 +68,7 @@ Once a week (Monday 00:00 AEDT) a GitHub Action, `.github/workflows/incident-sea
 
 Safeguards: rows need 2 sources from different sites with no dead links, dates inside the search window, and no duplicate of a tracked incident. The PR is merged automatically only when every new row passes, none is UNVERIFIED (leak-site claims), at least one source link per row could be confirmed live, and there are 5 or fewer. Otherwise it stays open with the `needs-review` label. Auto-added rows carry `[auto-added by weekly incident search]` in their notes.
 
-Setup (once): connect GitHub Actions under Workload identity in the Claude Console (no API key is stored), add the IDs it gives you as repository variables `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` (and `ANTHROPIC_WORKSPACE_ID` if the rule spans several workspaces), and under Settings > Actions > General enable "Allow GitHub Actions to create and approve pull requests".
+Setup (once): connect GitHub Actions under Workload identity in the Claude Console (no API key is stored). GitHub sends an ID-qualified subject (`repo:meemimos@11740338/cyberXposed@1490709577:ref:refs/heads/main`), so match on that exact string or on claims (`repository`, `repository_owner_id`, `ref = refs/heads/main`) rather than `repo:owner/name:...`. Then add the IDs it gives you as repository variables `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` (and `ANTHROPIC_WORKSPACE_ID` if the rule spans several workspaces), and under Settings > Actions > General enable "Allow GitHub Actions to create and approve pull requests".
 
 ## Run it locally
 
@@ -130,7 +130,7 @@ Good places to start are the issues labelled [`enhancement`](https://github.com/
 
 House style:
 - **PRs only.** Nothing is pushed straight to `main`.
-- **Titles** follow `CYBX#<number> - Short title`, for issues and PRs alike.
+- **Titles** follow `CYBX<number> - Short title` (no `#`, e.g. `CYBX14 - Fix footer links`), for issues and PRs alike.
 - **The look** is true black, quiet cards, and neon only where it means something (status, the logo, the map). Respect `prefers-reduced-motion`.
 - **Escape everything** that comes from data (`esc()`, `safeUrl()`).
 
