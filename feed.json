@@ -25,6 +25,24 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/",
+      "title": "Queensland Department of Justice cyber incident: hit date not disclosed",
+      "summary": "Queensland Department of Justice (Government / Justice): Phishing (human error). Information may have been obtained by a malicious actor; extent under investigation",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "government",
+        "vulnerability"
+      ],
+      "_cyberxposed": {
+        "organisation": "Queensland Department of Justice",
+        "sector": "Government / Justice",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/mcphersons-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/mcphersons-2026-12/",
       "title": "McPherson's took 1 day to tell the public",
@@ -38,6 +56,55 @@
         "sector": "Consumer goods",
         "country": "AU",
         "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/",
+      "title": "James Cook University took 16 days to tell the public",
+      "summary": "James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [],
+      "_cyberxposed": {
+        "organisation": "James Cook University",
+        "sector": "Education",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
+      "title": "Bunnings (Wesfarmers) cyber incident: hit date not disclosed",
+      "summary": "Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "data-breach"
+      ],
+      "_cyberxposed": {
+        "organisation": "Bunnings (Wesfarmers)",
+        "sector": "Retail",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
+      "title": "Boost Juice (Retail Zoo) cyber incident: hit date not disclosed",
+      "summary": "Boost Juice (Retail Zoo) (Food & beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords",
+      "date_published": "2026-12-10T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Boost Juice (Retail Zoo)",
+        "sector": "Food & beverage retail",
+        "country": "AU",
+        "status": "Unknown"
       }
     },
     {
@@ -791,77 +858,6 @@
       "_cyberxposed": {
         "organisation": "Western Sydney University",
         "sector": "Education",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/medisecure-2024-05/",
-      "url": "https://cyberxposed.vercel.app/incident/medisecure-2024-05/",
-      "title": "MediSecure took 33 days to tell the public",
-      "summary": "MediSecure (Healthcare): Ransomware / data theft. E-script provider's prescription data stolen (names, DOB, Medicare numbers, prescriptions); 6.5TB taken and some posted online",
-      "date_published": "2024-05-16T00:00:00+10:00",
-      "tags": [
-        "data-breach",
-        "health",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "MediSecure",
-        "sector": "Healthcare",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/outabox-2024-05/",
-      "url": "https://cyberxposed.vercel.app/incident/outabox-2024-05/",
-      "title": "Outabox (NSW & ACT clubs) cyber incident: hit date not disclosed",
-      "summary": "Outabox (NSW & ACT clubs) (Hospitality / IT services): Data leak / extortion (third-party IT provider). Sign-in kiosk data of patrons at clubs in NSW and ACT (names, partial addresses, DOB, venue visits) posted to a public site",
-      "date_published": "2024-05-02T00:00:00+10:00",
-      "tags": [
-        "data-breach",
-        "health",
-        "ransomware",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Outabox (NSW & ACT clubs)",
-        "sector": "Hospitality / IT services",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/",
-      "url": "https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/",
-      "title": "XZ Utils backdoor (liblzma) cyber incident: hit date not disclosed",
-      "summary": "XZ Utils backdoor (liblzma) (Software supply chain): Malicious maintainer backdoor in open-source library (CVE-2024-3094). A long-con contributor slipped a backdoor into a core Linux compression tool that could have let attackers into SSH servers; it was found by chance before wide rollout.",
-      "date_published": "2024-03-29T00:00:00+11:00",
-      "tags": [
-        "software",
-        "supply-chain",
-        "vulnerability"
-      ],
-      "_cyberxposed": {
-        "organisation": "XZ Utils backdoor (liblzma)",
-        "sector": "Software supply chain",
-        "country": "GLOBAL",
-        "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/",
-      "url": "https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/",
-      "title": "Tangerine Telecom took 3 days to tell the public",
-      "summary": "Tangerine Telecom (Telecommunications): Unauthorised access (contractor credentials). Legacy customer database accessed with a contractor's login; names, DOB, mobiles, emails, postal addresses and account numbers exposed",
-      "date_published": "2024-02-21T00:00:00+11:00",
-      "tags": [
-        "credentials"
-      ],
-      "_cyberxposed": {
-        "organisation": "Tangerine Telecom",
-        "sector": "Telecommunications",
         "country": "AU",
         "status": "Contained"
       }

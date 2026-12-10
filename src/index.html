@@ -808,7 +808,7 @@ const groups = (list) => list.map(([t, sub]) => `<div class="mgroup"><h3>${esc(D
 function actions(r) {
   const types = typesOf(r);
   if (types === null) {   // older records without data_exposed: guess from the impact text
-    const guess = TYPE_RULES.filter(([re]) => re.test(r.impact)).map(([, t]) => (G.by_data_type || []).find((x) => x.data === t)).filter(Boolean);
+    const guess = TYPE_RULES.filter(([re]) => re.test((r.impact || "").replace(/\bno\b[^;.]*/gi, ""))).map(([, t]) => (G.by_data_type || []).find((x) => x.data === t)).filter(Boolean);
     return `<div class="meta" style="margin-top:10px">WHAT YOU SHOULD DO</div><ul class="todo">${(guess.length ? guess : (G.by_data_type || []).slice(0, 2)).map((t) => `<li><b>${esc(t.data)}:</b> ${esc(t.action)}</li>`).join("")}</ul>`;
   }
   if (!types.length) return `<div class="meta" style="margin-top:10px">WHAT WAS EXPOSED</div><p>The organisation has not said that any personal details were taken. Still, watch for scam messages that mention this incident.</p><ul class="todo">${(DT.email?.steps || []).slice(0, 1).map((st) => `<li>${stepHtml(st)}</li>`).join("")}</ul>`;

@@ -18,12 +18,48 @@
 <category>supply-chain</category>
 </item>
 <item>
+<title>Queensland Department of Justice cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Department of Justice (Government / Justice): Phishing (human error). Information may have been obtained by a malicious actor; extent under investigation</description>
+<category>credentials</category>
+<category>government</category>
+<category>vulnerability</category>
+</item>
+<item>
 <title>McPherson's took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/mcphersons-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mcphersons-2026-12/</guid>
 <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
 <description>McPherson's (Consumer goods): Unauthorised IT system access. Unable to fulfil orders placed from 9 Dec; data impact not disclosed; financial impact not yet determined</description>
 <category>financial</category>
+</item>
+<item>
+<title>James Cook University took 16 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected</description>
+</item>
+<item>
+<title>Bunnings (Wesfarmers) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/bunnings-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bunnings-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
+<title>Boost Juice (Retail Zoo) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/boost-juice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/boost-juice-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Boost Juice (Retail Zoo) (Food &amp; beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
 </item>
 <item>
 <title>NAB told the public the same day</title>
@@ -429,45 +465,6 @@
 <pubDate>Mon, 20 May 2024 14:00:00 +0000</pubDate>
 <description>Western Sydney University (Education): Unauthorised access (Microsoft 365 / SharePoint compromise). Hackers accessed university email accounts and SharePoint files, exposing student and staff personal details; data later published online</description>
 <category>data-breach</category>
-</item>
-<item>
-<title>MediSecure took 33 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/medisecure-2024-05/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/medisecure-2024-05/</guid>
-<pubDate>Wed, 15 May 2024 14:00:00 +0000</pubDate>
-<description>MediSecure (Healthcare): Ransomware / data theft. E-script provider's prescription data stolen (names, DOB, Medicare numbers, prescriptions); 6.5TB taken and some posted online</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Outabox (NSW &amp; ACT clubs) cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/outabox-2024-05/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/outabox-2024-05/</guid>
-<pubDate>Wed, 01 May 2024 14:00:00 +0000</pubDate>
-<description>Outabox (NSW &amp; ACT clubs) (Hospitality / IT services): Data leak / extortion (third-party IT provider). Sign-in kiosk data of patrons at clubs in NSW and ACT (names, partial addresses, DOB, venue visits) posted to a public site</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>XZ Utils backdoor (liblzma) cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/</guid>
-<pubDate>Thu, 28 Mar 2024 13:00:00 +0000</pubDate>
-<description>XZ Utils backdoor (liblzma) (Software supply chain): Malicious maintainer backdoor in open-source library (CVE-2024-3094). A long-con contributor slipped a backdoor into a core Linux compression tool that could have let attackers into SSH servers; it was found by chance before wide rollout.</description>
-<category>software</category>
-<category>supply-chain</category>
-<category>vulnerability</category>
-</item>
-<item>
-<title>Tangerine Telecom took 3 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/</guid>
-<pubDate>Tue, 20 Feb 2024 13:00:00 +0000</pubDate>
-<description>Tangerine Telecom (Telecommunications): Unauthorised access (contractor credentials). Legacy customer database accessed with a contractor's login; names, DOB, mobiles, emails, postal addresses and account numbers exposed</description>
-<category>credentials</category>
 </item>
 </channel>
 </rss>
