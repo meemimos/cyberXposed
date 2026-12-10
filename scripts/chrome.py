@@ -8,10 +8,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BROWSE = ""  # footer year/sector links (relative to the site root), set by build.py
+UPD = ""  # "Latest disclosure: <date> · N incidents", set by build.py
 
 # CSS rules from the home page that the header and footer need (matched by how each line starts).
 CSS_PREFIXES = (".nav{", ".nrow", ".nav-logo", ".logo-img", ".links", ".navr{", ".gh-btn", ".gh-count", ".lg{", ".lg ", ".lg-x",
-                ".lg-cur", "@keyframes lgx", "@keyframes lgcur", "@keyframes fglitch", ".foot-", ".site-foot", ".sr{",
+                ".lg-cur", "@keyframes lgx", "@keyframes lgcur", "@keyframes fglitch", ".foot-", ".site-foot", ".sr{", ".upd{",
                 "@media (max-width:820px){.foot-r", "@media(max-width:700px){.nrow")
 
 
@@ -39,7 +40,7 @@ def nav(up):
 
 
 def footer(up):
-    foot = _block('<footer class="site-foot">', "</footer>").replace('\n    <span class="upd" id="upd"></span>', "")
+    foot = _block('<footer class="site-foot">', "</footer>").replace('<span class="upd" id="upd"></span>', f'<span class="upd">{UPD}</span>')
     browse = re.sub(r'href="(?!https?:|#)', f'href="{up}', BROWSE)
     return _local(foot, up).replace("__BROWSE__", browse)
 

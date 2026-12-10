@@ -109,13 +109,51 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .dchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
 .dchip{font:600 12px var(--mono);color:var(--ink);background:#1a1a1e;border-radius:99px;padding:3px 10px}
 .todo a{white-space:nowrap}
-.multi-btn{margin-top:14px;background:none;border:0;padding:6px 0;color:var(--cyan);font:600 15px Overpass,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
-.multi{margin-top:6px;max-width:680px;background:#0e0e10;border-radius:14px;padding:16px}
-.multi input{width:100%;margin:8px 0}
-.mlist{max-height:240px;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 12px;margin-bottom:10px}
-.mlist label{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 0;cursor:pointer}
-.mlist input{width:18px;height:18px;margin:0;accent-color:var(--red)}
-.mlist small{color:var(--mute)}
+.multi-btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:rgba(255,255,255,.06);border:0;border-radius:99px;padding:8px 16px;color:#e4e4e8;font:600 14px Overpass,sans-serif;cursor:pointer;min-height:40px;transition:background .15s,color .15s}
+.multi-btn:hover,.multi-btn[aria-expanded=true]{background:rgba(255,255,255,.1);color:#fff}
+.multi{margin-top:12px;max-width:720px;background:#0e0e10;border-radius:20px;padding:22px 22px 18px;animation:pop .25s ease-out}
+.m-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.m-head h3{margin:0;font-size:19px;letter-spacing:-.01em}.m-head p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.m-close{flex:none;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.06);color:#c9c9cf;display:grid;place-items:center;cursor:pointer}.m-close:hover{background:rgba(255,255,255,.12);color:#fff}
+.m-field{position:relative;margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#16161a;border-radius:14px;padding:8px 10px;cursor:text;transition:box-shadow .15s}
+.m-field:focus-within{box-shadow:0 0 0 2px color-mix(in srgb,var(--cyan) 55%,transparent)}
+.m-tokens{display:contents;list-style:none;margin:0;padding:0}
+.m-tok{display:inline-flex;align-items:center;gap:6px;background:#24242a;color:#f0f0f2;border-radius:99px;padding:4px 4px 4px 12px;font-size:14px;line-height:1.2;animation:pop .15s ease-out}
+.m-tok i{width:7px;height:7px;border-radius:50%;background:var(--tc);flex:none}
+.m-tok button{width:24px;height:24px;border:0;border-radius:50%;background:transparent;color:#9a9aa0;display:grid;place-items:center;cursor:pointer}.m-tok button:hover{background:rgba(255,255,255,.1);color:#fff}
+#mq{flex:1 1 160px;min-width:140px;background:transparent;border:0;outline:0;color:var(--ink);font:16px Overpass,sans-serif;padding:6px 4px;min-height:32px}
+#mq::placeholder{color:#6f6f78}
+.m-sug{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:15;list-style:none;margin:0;padding:6px;background:#1a1a1f;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.6);max-height:300px;overflow:auto}
+.m-sug li{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;cursor:pointer;font-size:15px}
+.m-sug li small{margin-left:auto;color:var(--mute);font-size:13px;white-space:nowrap}
+.m-sug li i{width:7px;height:7px;border-radius:50%;background:var(--tc);flex:none}
+.m-sug li[aria-selected=true],.m-sug li:hover{background:#26262d}
+.m-sug li.m-free{color:var(--mute)}
+.m-quick{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;font-size:13px;color:var(--mute)}
+.m-quick button{border:0;background:transparent;color:#c9c9cf;font:500 13px Overpass,sans-serif;border-radius:99px;padding:4px 10px;min-height:28px;cursor:pointer;box-shadow:inset 0 0 0 1px #2a2a30}.m-quick button:hover{color:#fff;box-shadow:inset 0 0 0 1px #4a4a52}
+.m-sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:20px;padding-top:18px;border-top:1px solid #1e1e22}
+.m-sum b{font:600 26px/1.1 var(--mono);letter-spacing:-.02em}.m-sum b em{font-style:normal;color:var(--red)}.m-sum span{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.m-acts{display:flex;gap:8px}
+.m-acts button{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:99px;padding:7px 14px;min-height:34px;font:600 13px Overpass,sans-serif;cursor:pointer;background:rgba(255,255,255,.06);color:#e4e4e8}.m-acts button:hover{background:rgba(255,255,255,.12);color:#fff}
+.m-res{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:2px}
+.m-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:#131316}
+.m-row .logo{width:36px;height:36px;border-radius:10px;font-size:13px}
+.m-row h4{margin:0;font-size:15px;line-height:1.3}.m-row h4 a{color:#f5f5f7;text-decoration:none}.m-row h4 a:hover{text-decoration:underline}
+.m-row p{margin:2px 0 0;font-size:13px;color:var(--mute)}
+.m-end{display:flex;align-items:center;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.m-row .stamp-s{width:70px}
+.m-ok{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--green) 12%,transparent);color:var(--green)}
+.m-okt{font:600 12px var(--mono);color:var(--green)}
+.m-list-h{margin:26px 0 6px;font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#8a8a93}
+.m-dt{background:#131316;border-radius:14px;margin-top:6px}
+.m-dt summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;min-height:48px}
+.m-dt summary::-webkit-details-marker{display:none}
+.m-dt summary b{font-size:15px}.m-dt summary span{color:var(--mute);font-size:13px;margin-left:auto;text-align:right}
+.m-dt summary::after{content:"";width:8px;height:8px;border-right:1.6px solid #8a8a93;border-bottom:1.6px solid #8a8a93;transform:rotate(45deg);margin:-4px 2px 0 4px;transition:transform .2s;flex:none}
+.m-dt[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.m-dt .todo{margin:0;padding:0 18px 16px 36px}
+.m-note{margin:14px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.multi{padding:18px 14px 14px;border-radius:18px;margin-left:-4px;margin-right:-4px}.m-row{grid-template-columns:auto minmax(0,1fr)}.m-end{grid-column:2;justify-content:flex-start}.m-sum b{font-size:22px}}
 .mgroup{margin:14px 0 0}.mgroup h3{margin:0 0 4px;font-size:15px}.mgroup .meta{margin:0 0 4px}
 .vcard{border:0;border-left:3px solid var(--sc);background:#0e0e10;border-radius:12px;padding:16px 18px;margin-bottom:10px;animation:pop .3s ease-out}
 @keyframes pop{from{opacity:0;transform:translateY(6px)}}
@@ -306,6 +344,7 @@ td.n.slow{color:var(--red)}
 .hist li.now::before{background:var(--sc,var(--mute))}
 .hist time{color:#8a8a93;font-family:var(--mono)}
 .hist .st{margin-left:8px}
+.bdg{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 6px;vertical-align:middle;max-width:100%}
 .hist p{margin:3px 0 4px;color:var(--ink);font-size:13px;line-height:1.45}
 .hist a{color:#8a8a93;text-decoration:none}.hist a:hover,.hist a:focus-visible{color:var(--ink)}
 .hist a .ic{margin-left:3px;width:.85em;height:.85em}
@@ -377,7 +416,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
 .foot-browse{font-size:12px;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 12px}.foot-browse b{color:#a8a8b0;font-weight:600}
 .site-foot .foot-browse a{color:#8a8a93;transition:color .15s;display:inline-flex;align-items:center;min-height:24px}.site-foot .foot-browse a:hover,.site-foot .foot-browse a:focus-visible{color:#fff}
 .foot-logo img{display:block;height:44px;width:auto}.foot-logo .lg{margin-bottom:14px}
-.upd{flex-basis:100%;font-size:12px;color:#8a8a93}
+.foot-l{display:flex;flex-direction:column;gap:6px}.upd{font-size:12px;color:#8a8a93}
 .foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
 @media (max-width:820px){.foot-r{align-items:flex-start;text-align:left}.foot-browse{justify-content:flex-start}.foot-grid{grid-template-columns:1fr 1fr}.foot-brand,.foot-grid>div:last-child{grid-column:1/-1}}
 
@@ -443,14 +482,21 @@ html.calm .marq-in{transform:none}
     </form>
     <div class="try" id="try"><span>Try:</span></div>
     <div class="verdict" id="verdict" aria-live="polite"></div>
-    <button type="button" class="multi-btn" id="multiBtn" aria-expanded="false" aria-controls="multi">Use lots of companies? Check several at once</button>
-    <div class="multi" id="multi" hidden>
-      <p class="meta">Tick every company you use. You get one checklist for all of them. Nothing you tick leaves your browser.</p>
-      <label class="sr" for="mq">Filter companies</label>
-      <input id="mq" type="search" autocomplete="off" placeholder="Filter, e.g. health, Optus">
-      <div class="mlist" id="mlist" role="group" aria-label="Companies"></div>
+    <button type="button" class="multi-btn" id="multiBtn" aria-expanded="false" aria-controls="multi"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><rect x="2" y="4.5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 2.5h6.5a2 2 0 0 1 2 2V11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Check several companies at once</button>
+    <section class="multi" id="multi" aria-labelledby="mTitle" hidden>
+      <div class="m-head">
+        <div><h3 id="mTitle">Check several companies</h3><p>Add the brands you use. Everything stays in your browser.</p></div>
+        <button type="button" class="m-close" id="mClose" aria-label="Close"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="m-field" id="mField">
+        <ul class="m-tokens" id="mTokens" aria-label="Companies added"></ul>
+        <label class="sr" for="mq">Add a company</label>
+        <input id="mq" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mSug" autocomplete="off" spellcheck="false" placeholder="Add a company, e.g. Woolies">
+        <ul class="m-sug" id="mSug" role="listbox" aria-label="Suggestions" hidden></ul>
+      </div>
+      <div class="m-quick" id="mQuick"></div>
       <div id="mout" aria-live="polite"></div>
-    </div>
+    </section>
   </div>
   <aside class="kpis" aria-label="Key figures">
     <div class="k" style="--kc:var(--red)"><b id="kTotal">–</b><span>incidents tracked</span></div>
@@ -600,12 +646,14 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
     </div>
   </div>
   <div class="foot-base">
-    <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
+    <div class="foot-l">
+      <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
+      <span class="upd" id="upd"></span>
+    </div>
     <div class="foot-r">
       <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners.</span>
       <nav class="foot-browse" aria-label="Browse incidents">__BROWSE__</nav>
     </div>
-    <span class="upd" id="upd"></span>
   </div>
 </div></footer>
 
@@ -658,7 +706,7 @@ const logo = (r) => hasLogo(r)
 // The stamp's word is the "Xposed" cut from the official cyberXposed logo (assets/xposed-480.webp).
 const XP = "__XPOSED__";
 const stamp = (size = "m") => `<span class="stamp stamp-${size}" role="img" aria-label="Xposed"><svg viewBox="0 0 480 160" aria-hidden="true"><g transform="rotate(-6 240 80)"><rect x="12" y="14" width="456" height="132" rx="22" fill="rgba(255,61,94,.06)" stroke="currentColor" stroke-width="11" filter="url(#stampInk)"/><image href="${XP}" x="46" y="18" width="388" height="121" preserveAspectRatio="xMidYMid meet"/></g></svg></span>`;
-const badge = (r) => `<span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Claimed by a leak site or threat actor. Not confirmed by the organisation."><svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Unverified claim</span>` : "");
+const badge = (r) => `<span class="bdg"><span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Claimed by a leak site or threat actor. Not confirmed by the organisation."><svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Unverified claim</span>` : "") + "</span>";
 // per-incident static page (incident/<slug>/, built by scripts/build.py) and share button
 const page = (r) => `incident/${encodeURIComponent(r.slug)}/`;
 const SHARE_IC = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -787,33 +835,105 @@ function effects() {
   b.setAttribute("aria-pressed", root.classList.contains("calm"));
   b.addEventListener("click", () => { set(!root.classList.contains("calm")); if (!root.classList.contains("calm")) location.reload(); });
 }
-/* several companies at once: one combined checklist, built only from the data already on the page */
+/* "Check several companies": add brands as removable tokens (with alias-aware suggestions), see which were Xposed,
+   and get one combined checklist. Built only from the data already on the page; nothing typed leaves the browser
+   unless the reader chooses Share (the link then lists the chosen companies). */
 function multi() {
-  const btn = $("#multiBtn"), box = $("#multi"), list = $("#mlist"), picked = new Set();
-  const rows = [...ALL].sort((a, b) => a.organisation.localeCompare(b.organisation) || byDisc(a, b));
-  const key = (r) => `${r.organisation}|${r.date_disclosed}`;
-  btn.addEventListener("click", () => { const o = box.hidden; box.hidden = !o; btn.setAttribute("aria-expanded", o); if (o) $("#mq").focus(); });
-  const draw = () => {
-    const q = norm($("#mq").value);
-    list.innerHTML = rows.filter((r) => !q || picked.has(key(r)) || names(r).some((n) => norm(n).includes(q)) || norm(r.sector).includes(q)).map((r) =>
-      `<label><input type="checkbox" value="${esc(key(r))}"${picked.has(key(r)) ? " checked" : ""}>${esc(r.organisation)} <small>${esc(D(r.date_disclosed).getUTCFullYear())}</small></label>`).join("") || `<p class="meta">No company matches.</p>`;
+  const btn = $("#multiBtn"), box = $("#multi"), q = $("#mq"), sug = $("#mSug"), toks = $("#mTokens");
+  const BY = Object.fromEntries(ALL.map((r) => [r.slug, r]));
+  let picked = [], opts = [], cur = 0;   // picked: [{slug}|{free}]
+  const keyOf = (t) => t.slug || "q:" + norm(t.free);
+  const open = (on) => { box.hidden = !on; btn.setAttribute("aria-expanded", on); if (on) q.focus(); };
+  btn.addEventListener("click", () => open(box.hidden));
+  $("#mClose").addEventListener("click", () => { open(false); btn.focus(); });
+  $("#mField").addEventListener("click", (e) => { if (e.target === e.currentTarget) q.focus(); });
+  const dot = (r) => (r.unverified ? "var(--mag)" : SC[r.status] || SC.Unknown);
+  const showSug = (list) => {
+    opts = list; cur = 0;
+    sug.innerHTML = list.map((o, i) => `<li role="option" id="ms${i}" aria-selected="${i === 0}" data-i="${i}">${o.r
+      ? `<i style="--tc:${dot(o.r)}"></i>${esc(o.r.organisation)}<small>${esc(o.r.sector)} · ${D(o.r.date_disclosed).getUTCFullYear()}</small>`
+      : `Add “${esc(o.free)}”<small>not in the tracker</small>`}</li>`).join("");
+    sug.hidden = !list.length; q.setAttribute("aria-expanded", list.length > 0);
+    if (list.length) q.setAttribute("aria-activedescendant", "ms0"); else q.removeAttribute("aria-activedescendant");
   };
-  const out = () => {
-    const sel = rows.filter((r) => picked.has(key(r)));
-    if (!sel.length) { $("#mout").innerHTML = ""; return; }
+  const move = (d) => {
+    if (!opts.length) return;
+    sug.querySelector(`[data-i="${cur}"]`)?.setAttribute("aria-selected", "false");
+    cur = (cur + d + opts.length) % opts.length;
+    const li = sug.querySelector(`[data-i="${cur}"]`); li.setAttribute("aria-selected", "true"); li.scrollIntoView({ block: "nearest" });
+    q.setAttribute("aria-activedescendant", li.id);
+  };
+  const suggest = () => {
+    const v = q.value.trim(); if (!v) { showSug([]); return; }
+    const have = new Set(picked.map(keyOf));
+    const hits = ALL.map((r) => [r, score(r, v)]).filter(([r, s]) => s > 0 && !have.has(r.slug))
+      .sort((a, b) => b[1] - a[1] || byDisc(a[0], b[0])).slice(0, 6).map(([r]) => ({ r }));
+    if (v.length >= 2 && !hits.some((h) => norm(h.r.organisation) === norm(v)) && !have.has("q:" + norm(v))) hits.push({ free: v });
+    showSug(hits);
+  };
+  const add = (o) => {
+    if (!o) return;
+    const t = o.r ? { slug: o.r.slug } : { free: o.free.slice(0, 60) };
+    if (!picked.some((p) => keyOf(p) === keyOf(t))) picked.push(t);
+    q.value = ""; showSug([]); draw(); window.cxTrack?.("Checker used");
+  };
+  const remove = (k) => { picked = picked.filter((p) => keyOf(p) !== k); draw(); q.focus(); };
+  q.addEventListener("input", suggest);
+  q.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown") { e.preventDefault(); if (sug.hidden) suggest(); else move(1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+    else if (e.key === "Enter") { e.preventDefault(); add(opts[cur]); }
+    else if (e.key === "Escape") { if (!sug.hidden) showSug([]); else { open(false); btn.focus(); } }
+    else if (e.key === "Backspace" && !q.value && picked.length) remove(keyOf(picked.at(-1)));
+  });
+  q.addEventListener("blur", () => setTimeout(() => showSug([]), 150));
+  sug.addEventListener("mousedown", (e) => { const li = e.target.closest("li"); if (li) { e.preventDefault(); add(opts[+li.dataset.i]); } });
+  toks.addEventListener("click", (e) => { const b = e.target.closest("button[data-k]"); if (b) remove(b.dataset.k); });
+  // a few well-known brands to start with
+  const POP = ["Optus", "Medibank", "Qantas", "Woolworths", "Telstra", "Coles", "Australia Post"]
+    .map((n) => ALL.filter((r) => score(r, n) >= 80).sort(byDisc)[0]).filter(Boolean).slice(0, 5);
+  const quick = () => {
+    const have = new Set(picked.map(keyOf)), left = POP.filter((r) => !have.has(r.slug));
+    $("#mQuick").innerHTML = left.length ? `<span>Popular:</span>${left.map((r) => `<button type="button" data-s="${esc(r.slug)}">${esc(r.organisation.replace(/\s*\(.*?\)/g, ""))}</button>`).join("")}` : "";
+  };
+  $("#mQuick").addEventListener("click", (e) => { const b = e.target.closest("button[data-s]"); if (b) add({ r: BY[b.dataset.s] }); });
+  const row = (t) => {
+    const r = t.slug && BY[t.slug];
+    if (!r) return `<li class="m-row"><span class="m-ok" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <div><h4>${esc(t.free)}</h4><p>No incident with two public sources in our tracker.</p></div><div class="m-end"><span class="m-okt">Not listed</span></div></li>`;
+    return `<li class="m-row">${logo(r)}<div><h4><a href="${page(r)}">${esc(r.organisation)}</a></h4><p>${esc(r.sector)} · disclosed ${esc(fmt(r.date_disclosed))}</p></div>
+      <div class="m-end">${badge(r)}${r.unverified ? "" : stamp("s")}</div></li>`;
+  };
+  const shareUrl = () => `${location.href.split("#")[0]}#check=${picked.map((t) => (t.slug ? t.slug : "q:" + encodeURIComponent(t.free))).join(",")}`;
+  function draw() {
+    toks.innerHTML = picked.map((t) => { const r = t.slug && BY[t.slug], nm = r ? r.organisation : t.free;
+      return `<li class="m-tok" style="--tc:${r ? dot(r) : "var(--green)"}"><i></i>${esc(nm)}<button type="button" data-k="${esc(keyOf(t))}" aria-label="Remove ${esc(nm)}"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></li>`; }).join("");
+    q.placeholder = picked.length ? "Add another" : "Add a company, e.g. Woolies";
+    quick();
+    if (!picked.length) { $("#mout").innerHTML = ""; return; }
+    const sel = picked.map((t) => t.slug && BY[t.slug]).filter(Boolean), hit = sel.filter((r) => !r.unverified).length, claim = sel.length - hit;
     const by = {};
-    sel.forEach((r) => (typesOf(r) || []).forEach((t) => (by[t] = by[t] || []).push(r.organisation + (r.unverified ? " (claimed)" : ""))));
+    sel.forEach((r) => (typesOf(r) || []).forEach((ty) => (by[ty] = by[ty] || []).push(r.organisation + (r.unverified ? " (claimed)" : ""))));
     const types = Object.keys(by).sort((a, b) => DT[a].priority - DT[b].priority);
-    const none = sel.filter((r) => Array.isArray(typesOf(r)) && !typesOf(r).length).map((r) => r.organisation);
     const unknown = sel.filter((r) => typesOf(r) === null).map((r) => r.organisation);
-    $("#mout").innerHTML = `<div class="meta" style="margin-top:6px">YOUR CHECKLIST FOR ${sel.length} ${sel.length === 1 ? "COMPANY" : "COMPANIES"}</div>`
-      + (types.length ? chips(types) : "")
-      + groups(types.map((t) => [t, `Exposed by ${esc([...new Set(by[t])].join(", "))}`]))
-      + (none.length ? `<p class="meta" style="margin-top:12px">No personal details reported as taken: ${esc(none.join(", "))}.</p>` : "")
-      + (unknown.length ? `<p class="meta" style="margin-top:12px">Not yet known what was taken: ${esc(unknown.join(", "))}. Check each company's own notice, and use the <a href="#safe">general steps</a> until then.</p>` : "");
-  };
-  list.addEventListener("change", (e) => { if (e.target.checked) picked.add(e.target.value); else picked.delete(e.target.value); out(); });
-  $("#mq").addEventListener("input", draw);
+    const none = sel.filter((r) => Array.isArray(typesOf(r)) && !typesOf(r).length).map((r) => r.organisation);
+    $("#mout").innerHTML = `<div class="m-sum"><div><b><em>${hit}</em> of ${picked.length} Xposed</b><span>${claim ? `${claim} more ${claim === 1 ? "has" : "have"} an unverified claim. ` : ""}${picked.length - sel.length ? `${picked.length - sel.length} not in the tracker.` : ""}${!claim && picked.length === sel.length ? "Tap a company for the full story." : ""}</span></div>
+      <div class="m-acts"><button type="button" id="mShare">${SHARE_IC}Share</button><button type="button" id="mClear">Clear</button></div></div>
+      <ul class="m-res">${picked.map(row).join("")}</ul>
+      ${types.length ? `<h4 class="m-list-h">What to do, most important first</h4>${types.map((ty, i) => `<details class="m-dt"${i < 2 ? " open" : ""}><summary><b>${esc(DT[ty].label)}</b><span>${esc([...new Set(by[ty])].join(", "))}</span></summary><ol class="todo">${DT[ty].steps.map((st) => `<li>${stepHtml(st)}</li>`).join("")}</ol></details>`).join("")}` : ""}
+      ${none.length ? `<p class="m-note">No personal details reported as taken: ${esc(none.join(", "))}.</p>` : ""}
+      ${unknown.length ? `<p class="m-note">Not yet known what was taken: ${esc(unknown.join(", "))}. Check each company's own notice, and use the <a href="#safe">general steps</a> until then.</p>` : ""}`;
+    $("#mClear").onclick = () => { picked = []; draw(); q.focus(); };
+    $("#mShare").onclick = (e) => { const url = shareUrl(), b = e.currentTarget; window.cxTrack?.("Share clicked");
+      if (navigator.share) { navigator.share({ title: "Which of my companies were Xposed?", url }).catch(() => {}); return; }
+      navigator.clipboard?.writeText(url).then(() => { b.lastChild.textContent = "Link copied"; setTimeout(() => (b.lastChild.textContent = "Share"), 1600); }); };
+  }
+  // restore a shared list: #check=slug,slug,q:Name
+  const m = location.hash.match(/^#check=(.+)$/);
+  if (m) {
+    m[1].split(",").slice(0, 30).forEach((p) => { if (p.startsWith("q:")) { const f = decodeURIComponent(p.slice(2)).trim(); if (f) picked.push({ free: f.slice(0, 60) }); } else if (BY[p]) picked.push({ slug: p }); });
+    if (picked.length) { box.hidden = false; btn.setAttribute("aria-expanded", "true"); setTimeout(() => box.scrollIntoView({ block: "start" }), 300); }
+  }
   draw();
 }
 /* anonymous usage events (no query text, no identifiers); see the analytics snippet above */
@@ -943,6 +1063,9 @@ function timeline() {
 function scorecard() {
   const box = $("#scorecard"); if (!box) return;
   $("#scAll").addEventListener("change", (e) => box.querySelectorAll(".sc-panel").forEach((p) => p.hidden = (p.dataset.set === "all") !== e.target.checked));
+  $("#scShare")?.addEventListener("click", (e) => { const b = e.currentTarget, url = location.href.split("#")[0] + "#scorecard"; window.cxTrack?.("Share clicked");
+    if (navigator.share) { navigator.share({ title: "Who kept Australians in the dark longest?", url }).catch(() => {}); return; }
+    navigator.clipboard?.writeText(url).then(() => { b.lastChild.textContent = "Link copied"; setTimeout(() => (b.lastChild.textContent = "Share the scorecard"), 1600); }); });
   $("#scEmbed").addEventListener("click", (e) => { const o = $("#scEmbedBox").hidden; $("#scEmbedBox").hidden = !o; e.target.setAttribute("aria-expanded", o); if (o) $("#scCode").select(); });
   const save = (blob, name) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
   box.querySelectorAll("[data-dl]").forEach((b) => b.addEventListener("click", () => {

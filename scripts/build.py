@@ -57,6 +57,8 @@ out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="ut
 if len(sys.argv) == 1:
     import chrome  # noqa: E402
     chrome.BROWSE = browse_links(inc)
+    from pages import fmt  # noqa: E402
+    chrome.UPD = f"Latest disclosure: {fmt(max(r['date_disclosed'] for r in inc))} · {len(inc)} incidents"
     chrome.write_css(root)
     print(f"Wrote {build_incident_pages(inc, gd, root)} incident pages to incident/")
     fj, fx = own_feeds(inc, tv, headline, url)

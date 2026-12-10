@@ -117,6 +117,38 @@ def draw_home(logo):
     return im
 
 
+def draw_scorecard(data):
+    """Share image for the disclosure scorecard: headline numbers and the five slowest disclosures."""
+    im = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, 10, H], fill="#ff3d5e")
+    d.text((64, 52), "WHO KEPT AUSTRALIANS IN THE DARK LONGEST?", font=font(26, True), fill="#f5f5f7")
+    d.text((64, 96), f"Typical wait {data['median']} days  ·  {data['over30']} of {data['known']} took 30+ days", font=font(22), fill=MUTE)
+    top = data["top"]
+    hi = max(n for _, n in top) or 1
+    y, bx, bw = 168, 470, 560
+    for org, n in top:
+        org = org.split(" (")[0]
+        f = next((font(z, True) for z in (24, 21, 18) if d.textlength(org, font=font(z, True)) <= 380), font(18, True))
+        name = org
+        while d.textlength(name, font=f) > 380:
+            name = name[:-2] + "…"
+        d.text((64, y + 6 + (24 - f.size) // 2), name, font=f, fill="#ededed")
+        d.rounded_rectangle([bx, y + 10, bx + bw, y + 30], radius=10, fill="#16161a")
+        w = max(12, n / hi * bw)
+        hot = n > 30
+        d.rounded_rectangle([bx, y + 10, bx + w, y + 30], radius=10, fill="#ff3d5e" if hot else "#5a5a62")
+        d.text((bx + bw + 18, y + 2), f"{n}d", font=font(28, True), fill="#ff3d5e" if hot else "#ededed")
+        y += 78
+    x30 = bx + min(1, 30 / hi) * bw
+    for yy in range(160, y - 30, 12):
+        d.line([(x30, yy), (x30, yy + 6)], fill="#6a6a72", width=2)
+    d.text((x30 - 24, y - 26), "30 days", font=font(16), fill="#8a8a93")
+    d.text((64, H - 44), "cyberxposed.vercel.app/#scorecard", font=font(20), fill="#8a8a93")
+    d.text((W - 380, H - 44), "Public disclosure dates", font=font(18), fill="#5f5f66")
+    return im
+
+
 def main():
     rows = assign_slugs(json.loads((ROOT / "data" / "incidents.json").read_text(encoding="utf-8")))
     out = ROOT / "og"
@@ -137,11 +169,16 @@ def main():
     home = out / "home.png"
     if "--all" in sys.argv or not home.exists():
         draw_home(full).quantize(colors=64, method=Image.Quantize.MEDIANCUT).save(home, optimize=True)
-    keep = {r["slug"] for r in rows} | {"home"}
+    import scorecard  # noqa: E402
+    sh = scorecard.share_hash(rows)
+    if "--all" in sys.argv or man.get("_scorecard") != sh or not (out / "scorecard.png").exists():
+        draw_scorecard(scorecard.share_data(rows)).quantize(colors=64, method=Image.Quantize.MEDIANCUT).save(out / "scorecard.png", optimize=True)
+        man["_scorecard"] = sh
+    keep = {r["slug"] for r in rows} | {"home", "scorecard", "_scorecard"}
     for p in out.glob("*.png"):
         if p.stem not in keep:
             p.unlink()
-    man = {k: man[k] for k in sorted(man) if k in keep and k != "home"}
+    man = {k: man[k] for k in sorted(man) if k in keep and k not in ("home", "scorecard")}
     man_path.write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8")
     print(f"Drew {drawn} share image(s); {len(rows)} total in og/")
 

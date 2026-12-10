@@ -270,10 +270,10 @@ UV_TIP = "Claimed by a leak site or threat actor. Not confirmed by the organisat
 UV_ICON = '<svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>'
 
 
-def logo_html(r):
+def logo_html(r, up="../../"):
     """Official logo (assets/logos/, see SOURCES.md) for confirmed incidents; initials otherwise."""
     if r.get("logo") and not r.get("unverified"):
-        return f'<span class="logo" aria-hidden="true"><img src="../../{esc(r["logo"])}" alt="" width="56" height="56"></span>'
+        return f'<span class="logo" aria-hidden="true"><img src="{up}{esc(r["logo"])}" alt="" width="56" height="56"></span>'
     return (f'<span class="logo" style="--lc:hsl({hue(r["organisation"])} 70% 62%)" aria-hidden="true">'
             f'{esc(initials(r["organisation"]))}</span>')
 
@@ -369,4 +369,7 @@ def check_og(rows, root=ROOT):
     man_path = root / "og" / "manifest.json"
     man = json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else {}
     bad = [r["slug"] for r in rows if man.get(r["slug"]) != og_hash(r) or not (root / "og" / f"{r['slug']}.png").exists()]
+    import scorecard
+    if man.get("_scorecard") != scorecard.share_hash(rows) or not (root / "og" / "scorecard.png").exists():
+        bad.append("scorecard")
     return bad

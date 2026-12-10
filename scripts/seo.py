@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from statistics import median
 
-from pages import SITE_URL, STATUS_COLOUR, UV_ICON, UV_TIP, days_to_disclose, esc, fmt, ld_json, shell
+from pages import SITE_URL, STATUS_COLOUR, UV_ICON, UV_TIP, days_to_disclose, esc, fmt, ld_json, logo_html, shell
 
 MIN_SECTOR = 2  # a sector page needs at least this many incidents (thin pages hurt search ranking)
 
@@ -35,30 +35,102 @@ def summary(rows, where):
     return " ".join(parts)
 
 
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def stat_tiles(rows):
+    """Big-number tiles. Unverified claims never count towards the disclosure times."""
+    known = [d for d in (days_to_disclose(r) for r in rows if not r.get("unverified")) if d is not None]
+    au = sum(1 for r in rows if r.get("country", "AU") == "AU")
+    attack = Counter(r["attack_type"] for r in rows).most_common(1)[0][0]
+    tile = lambda k, v, u, sub, cls="": (f'<div class="lp-t{cls}"><span class="lp-k">{k}</span>'
+                                         f'<b class="lp-v">{v}<small>{u}</small></b><span class="lp-s">{sub}</span></div>')
+    out = [tile("Incidents", len(rows), "", f"{au} affecting Australians" if au != len(rows) else "all affecting Australians")]
+    if known:
+        m, mx = median(known), max(known)
+        out.append(tile("Typical wait", f"{m:g}", " days" if m != 1 else " day", "median, attack to first public statement"))
+        out.append(tile("Longest wait", mx, " days" if mx != 1 else " day", "the slowest organisation here", " hot" if mx > 30 else ""))
+    else:
+        out.append(tile("Typical wait", "?", "", "no organisation here said when the attack happened"))
+    out.append(f'<div class="lp-t lp-wide"><span class="lp-k">Most common attack</span><b class="lp-a">{esc(attack)}</b></div>')
+    return '<div class="lp-tiles">' + "".join(out) + "</div>"
+
+
+def wait_chart(rows, up):
+    """Horizontal bars, slowest first, for confirmed incidents with a known hit date."""
+    items = sorted(((days_to_disclose(r), r) for r in rows if not r.get("unverified") and days_to_disclose(r) is not None),
+                   key=lambda t: -t[0])[:8]
+    if len(items) < 2:
+        return ""
+    top = max(items[0][0], 1)
+    bars = []
+    for i, (d, r) in enumerate(items):
+        hot = " hot" if d > 30 else ""
+        bars.append(f'<li class="lp-bar{hot}" style="--w:{max(d / top * 100, 1.5):.1f}%;--i:{i}">'
+                    f'<a href="{up}incident/{esc(r["slug"])}/">{esc(re.sub(r" [(].*?[)]", "", r["organisation"]))}</a>'
+                    f'<span class="lp-trk" aria-hidden="true"><i></i></span><b>{d}<small>d</small></b></li>')
+    mark = f'<span class="lp-mark" style="--m:{min(30 / top * 100, 100):.1f}%">30 days</span>' if top > 30 else ""
+    return (f'<section class="lp-card" aria-labelledby="lp-wait-h"><div class="lp-ch"><h2 id="lp-wait-h">Days from attack to disclosure</h2>{mark}</div>'
+            f'<ol class="lp-bars">{"".join(bars)}</ol></section>')
+
+
+def timeline(rows, by_month):
+    """Column strip: disclosures per month (year page) or per year (sector page)."""
+    if by_month:
+        keys = [f"{m:02d}" for m in range(1, 13)]
+        c = Counter(r["date_disclosed"][5:7] for r in rows)
+        labels = MONTHS
+        title = "Disclosures by month"
+    else:
+        ys = sorted({r["date_disclosed"][:4] for r in rows})
+        if len(ys) < 2:
+            return ""
+        keys = [str(y) for y in range(int(ys[0]), int(ys[-1]) + 1)]
+        c = Counter(r["date_disclosed"][:4] for r in rows)
+        labels = keys
+        title = "Disclosures by year"
+    top = max(c.values())
+    cols = "".join(f'<li style="--h:{c.get(k, 0) / top * 100:.0f}%"><span class="lp-n">{c.get(k, 0) or ""}</span>'
+                   f'<i aria-hidden="true"></i><span class="lp-l">{lab}</span></li>' for k, lab in zip(keys, labels))
+    desc = ", ".join(f"{lab}: {c.get(k, 0)}" for k, lab in zip(keys, labels))
+    return (f'<section class="lp-card" aria-labelledby="lp-tl-h"><div class="lp-ch"><h2 id="lp-tl-h">{title}</h2></div>'
+            f'<ol class="lp-cols" aria-label="{esc(desc)}">{cols}</ol></section>')
+
+
 def listing(rows, up):
     items = []
     for r in sorted(rows, key=lambda r: r["date_disclosed"], reverse=True):
         d = days_to_disclose(r)
         c = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
-        uv = f' <span class="uv" title="{UV_TIP}">{UV_ICON}Unverified claim</span>' if r.get("unverified") else ""
-        dtxt = ("claim not confirmed by the organisation" if r.get("unverified") else
-                "hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose")
-        items.append(f'<li style="--sc:{c}"><a href="{up}incident/{esc(r["slug"])}/"><b>{esc(r["organisation"])}</b></a>'
-                     f'<span class="li-meta"><span class="st">{esc(r["status"])}</span>{uv} {esc(r["sector"])}<span class="sep" aria-hidden="true">·</span>'
-                     f'disclosed {esc(fmt(r["date_disclosed"]))}<span class="sep" aria-hidden="true">·</span>'
-                     f'{dtxt}</span></li>')
-    return '<ul class="list">' + "".join(items) + "</ul>"
+        uv = f'<span class="uv" title="{UV_TIP}">{UV_ICON}Unverified claim</span>' if r.get("unverified") else ""
+        if r.get("unverified"):
+            num = '<span class="lp-d na">claim</span>'
+        elif d is None:
+            num = '<span class="lp-d na">hit date<br>not disclosed</span>'
+        else:
+            num = f'<span class="lp-d{" hot" if d > 30 else ""}"><b>{d}</b>day{"s" if d != 1 else ""} to tell</span>'
+        items.append(f'<li><a class="lp-row" href="{up}incident/{esc(r["slug"])}/">{logo_html(r, up)}'
+                     f'<span class="lp-body"><b class="lp-org">{esc(r["organisation"])}</b>'
+                     f'<span class="lp-meta"><span class="st" style="--sc:{c}">{esc(r["status"])}</span>{uv}'
+                     f'<span>{esc(r["attack_type"])}</span></span>'
+                     f'<span class="lp-sub">{esc(r["sector"])}<span class="sep" aria-hidden="true">·</span>disclosed {esc(fmt(r["date_disclosed"]))}</span></span>'
+                     f'{num}</a></li>')
+    return '<ul class="lp-list">' + "".join(items) + "</ul>"
 
 
-def landing(title, h1, intro, rows, path, nav):
+def landing(title, h1, intro, rows, path, nav, by_month):
     depth = path.strip("/").count("/") + 1
     up = "../" * depth
-    body = f"""<section class="inc wrap">
+    charts = wait_chart(rows, up) + timeline(rows, by_month)
+    body = f"""<section class="inc wrap lp">
   <p class="crumb"><a href="{up}#tracker">Incidents</a> <span aria-hidden="true">/</span> {esc(h1)}</p>
   <h1>{esc(h1)}</h1>
-  <p class="lead">{esc(intro)}</p>
+  {stat_tiles(rows)}
+  {f'<div class="lp-charts">{charts}</div>' if charts else ''}
+  <h2 class="lp-h">All incidents <span>{len(rows)}</span></h2>
   {listing(rows, up)}
-  <nav class="more-nav" aria-label="Browse">{nav(up)}</nav>
+  <p class="lp-about">{esc(intro)}</p>
+  <nav class="lp-nav" aria-label="Browse">{nav(up, path)}</nav>
 </section>"""
     canonical = f"{SITE_URL}/{path}"
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "description": intro, "url": canonical,
@@ -81,10 +153,14 @@ def groups(rows):
 def build_landing_pages(rows, root):
     years, sectors = groups(rows)
 
-    def nav(up):
-        y = " ".join(f'<a href="{up}{k}/">{k}</a>' for k in years)
-        s = " ".join(f'<a href="{up}sector/{sector_slug(k)}/">{esc(k)}</a>' for k in sectors)
-        return f"<p><b>By year:</b> {y}</p><p><b>By sector:</b> {s}</p>"
+    def nav(up, here):
+        def chip(href, label, p):
+            cur = ' aria-current="page"' if p == here else ""
+            return f'<a href="{up}{href}"{cur}>{label}</a>'
+        y = "".join(chip(f"{k}/", k, f"{k}/") for k in years)
+        s = "".join(chip(f"sector/{sector_slug(k)}/", esc(k), f"sector/{sector_slug(k)}/") for k in sectors)
+        return (f'<div class="lp-g"><h2>By year</h2><div class="lp-chips">{y}</div></div>'
+                f'<div class="lp-g"><h2>By sector</h2><div class="lp-chips">{s}</div></div>')
 
     paths = []
     for y in [p for p in root.iterdir() if p.is_dir() and re.fullmatch(r"\d{4}", p.name) and p.name not in years]:
@@ -95,7 +171,7 @@ def build_landing_pages(rows, root):
         p = f"{y}/"
         (root / y).mkdir(exist_ok=True)
         (root / y / "index.html").write_text(landing(f"Australian data breaches and cyber attacks in {y} | cyberXposed",
-                                                     f"Cyber attacks and data breaches in {y}", intro, rs, p, nav), encoding="utf-8")
+                                                     f"Cyber attacks and data breaches in {y}", intro, rs, p, nav, True), encoding="utf-8")
         paths.append(p)
     sdir = root / "sector"
     if sdir.exists():
@@ -109,7 +185,7 @@ def build_landing_pages(rows, root):
         p = f"sector/{slug}/"
         (root / p).mkdir(parents=True, exist_ok=True)
         (root / p / "index.html").write_text(landing(f"{name} data breaches and cyber attacks in Australia | cyberXposed",
-                                                     f"{name}: cyber attacks and data breaches", intro, rs, p, nav), encoding="utf-8")
+                                                     f"{name}: cyber attacks and data breaches", intro, rs, p, nav, False), encoding="utf-8")
         paths.append(p)
     return paths
 
