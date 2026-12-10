@@ -558,6 +558,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const IC = { ext: '<svg class="ic ic-ext" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', next: '<svg class="ic ic-nx" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4.5 2.5L8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', prev: '<svg class="ic ic-pv" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } };
 const safeUrl = (u) => (/^https:\/\//i.test(u || "") ? u : "#");
+const pqxUrl = (u) => (/^https:\/\/pqxposed\.vercel\.app\//.test(u || "") ? u : "#");
 const D = (iso) => (iso ? new Date(iso + "T00:00:00Z") : null);
 const days = (a, b) => (a && b ? Math.round((D(b) - D(a)) / 864e5) : null);
 const fmt = (iso) => (iso ? D(iso).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "—");
@@ -709,9 +710,9 @@ function feed() {
 function xpost(p) {
   return `<article class="card xpost" aria-label="From PQXposed, our sister site">
       <div class="c-top"><span class="c-st"><i></i>From PQXposed</span><span class="c-tr"><span class="c-ago">${esc(ago(p.date))}</span></span></div>
-      <div class="c-nm"><h3 title="${esc(p.title)}"><a class="c-link" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.title)}</a></h3><p>PQIntel<span class="sep">·</span>post-quantum news</p></div>
+      <div class="c-nm"><h3 title="${esc(p.title)}"><a class="c-link" href="${esc(pqxUrl(p.url))}" target="_blank" rel="noopener">${esc(p.title)}</a></h3><p>PQIntel<span class="sep">·</span>post-quantum news</p></div>
       <p class="c-imp">${esc(p.summary)}</p>
-      <div class="c-src"><a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener" aria-label="Read on PQXposed (opens in new tab)">pqxposed.vercel.app${IC.ext}</a></div>
+      <div class="c-src"><a href="${esc(pqxUrl(p.url))}" target="_blank" rel="noopener" aria-label="Read on PQXposed (opens in new tab)">pqxposed.vercel.app${IC.ext}</a></div>
     </article>`;
 }
 

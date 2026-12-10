@@ -8,6 +8,7 @@ The build never touches the network: scripts/build.py reads the committed snapsh
 so builds stay fast and reproducible, and the site still works if PQXposed is down.
 Tags are worked out at build time, so a vocabulary change applies without a re-fetch.
 """
+import html
 import json
 import re
 import sys
@@ -16,11 +17,32 @@ import xml.etree.ElementTree as ET
 from datetime import date, datetime, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import urlsplit
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 FEED_URL = "https://pqxposed.vercel.app/intel/feed.xml"
 SNAPSHOT = ROOT / "data" / "pqxposed.json"
 SITE_URL = "https://cyberxposed.vercel.app"
+PQX_HOST = "pqxposed.vercel.app"  # only links to this host are ever rendered
+MAX_POSTS = 100                     # snapshot cap
+SYD = ZoneInfo("Australia/Sydney")
+
+
+def pqx_url(u):
+    """Return u if it is an https link on the PQXposed host, else None."""
+    try:
+        p = urlsplit((u or "").strip())
+    except ValueError:
+        return None
+    return p.geturl() if p.scheme == "https" and p.hostname == PQX_HOST and not p.username and p.port is None else None
+
+
+def plain(s):
+    """RSS descriptions may hold escaped HTML: unescape, drop tags, collapse spaces."""
+    s = html.unescape(s or "")
+    s = re.sub(r"<[^>]*>", " ", s)
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
 
 
 def vocab(root=ROOT):
@@ -70,7 +92,7 @@ def load_posts(v, root=ROOT):
     if not f.exists():
         return []
     snap = json.loads(f.read_text(encoding="utf-8"))
-    posts = [dict(p, tags=post_tags(p, v)) for p in snap.get("items", [])]
+    posts = [dict(p, tags=post_tags(p, v)) for p in snap.get("items", []) if pqx_url(p.get("url"))]
     return sorted(posts, key=lambda p: p["date"], reverse=True)
 
 
@@ -82,17 +104,17 @@ def parse_rss(xml_bytes):
     for it in ch.findall("item"):
         guid = it.find("guid")
         link = (it.findtext("link") or "").strip()
-        page = guid.text.strip() if guid is not None and guid.get("isPermaLink", "true") == "true" and guid.text else link
-        if not page.startswith("https://"):
+        page = pqx_url(guid.text if guid is not None and guid.get("isPermaLink", "true") == "true" else None) or pqx_url(link)
+        if not page:
             continue
         pub = it.findtext("pubDate")
         items.append({
             "id": page.rstrip("/").rsplit("/", 1)[-1],
-            "title": (it.findtext("title") or "").strip(),
+            "title": plain(it.findtext("title")),
             "url": page,
             "source_url": link,
             "date": parsedate_to_datetime(pub).date().isoformat() if pub else date.today().isoformat(),
-            "summary": re.sub(r"\s+", " ", it.findtext("description") or "").strip(),
+            "summary": plain(it.findtext("description")),
             "categories": [c.text.strip() for c in it.findall("category") if c.text],
         })
     return {"source": FEED_URL, "title": ch.findtext("title"), "items": items}
@@ -111,6 +133,7 @@ def fetch(src=FEED_URL):
     seen = {p["id"] for p in new["items"]}
     new["items"] += [p for p in old if p["id"] not in seen]
     new["items"].sort(key=lambda p: (p["date"], p["id"]), reverse=True)
+    del new["items"][MAX_POSTS:]
     SNAPSHOT.write_text(json.dumps(new, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {len(new['items'])} PQXposed posts to {SNAPSHOT.relative_to(ROOT)}")
 
@@ -118,23 +141,23 @@ def fetch(src=FEED_URL):
 # ---------- cyberXposed's own tagged feeds ----------
 
 def own_feeds(rows, v, headline, page_url, limit=50):
-    """feed.json (JSON Feed 1.1) and feed.xml (RSS 2.0), newest disclosure first, tagged with the shared vocabulary.
+    """feed.json (JSON Feed 1.1) and feed.xml (RSS 2.0), newest disclosure first, verified incidents only, tagged with the shared vocabulary.
     Dates come from the data, never the clock, so CI can check the files are in sync."""
-    rows = sorted(rows, key=lambda r: (r["date_disclosed"], r["slug"]), reverse=True)[:limit]
+    rows = sorted((r for r in rows if not r.get("unverified")), key=lambda r: (r["date_disclosed"], r["slug"]), reverse=True)[:limit]
     items = []
     for r in rows:
         tags = incident_tags(r, v)
         items.append({
             "id": page_url(r["slug"]), "url": page_url(r["slug"]), "title": headline(r),
             "summary": f"{r['organisation']} ({r['sector']}): {r['attack_type']}. {r['impact']}",
-            "date_published": f"{r['date_disclosed']}T00:00:00+11:00", "tags": tags,
+            "date_published": datetime.fromisoformat(r["date_disclosed"]).replace(tzinfo=SYD).isoformat(), "tags": tags,
             "_cyberxposed": {"organisation": r["organisation"], "sector": r["sector"], "country": r.get("country", "AU"),
-                             "status": r["status"], "unverified": bool(r.get("unverified"))},
+                             "status": r["status"]},
         })
     jf = {
         "version": "https://jsonfeed.org/version/1.1", "title": "cyberXposed: latest verified cyber incidents",
         "home_page_url": SITE_URL + "/", "feed_url": SITE_URL + "/feed.json", "language": "en-AU",
-        "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. "
+        "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. "
                        "Tags use the shared vocabulary in data/tags.json.",
         "items": items,
     }

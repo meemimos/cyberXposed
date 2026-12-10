@@ -3,7 +3,7 @@
 <channel>
 <title>cyberXposed: latest verified cyber incidents</title>
 <link>https://cyberxposed.vercel.app/</link>
-<description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Tags use the shared vocabulary in data/tags.json.</description>
+<description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</description>
 <language>en-AU</language>
 <lastBuildDate>Wed, 09 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
@@ -41,51 +41,12 @@
 <description>4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones</description>
 </item>
 <item>
-<title>4Cyte Pathology took 8 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/4cyte-pathology-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/4cyte-pathology-2026-12/</guid>
-<pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
-<description>4Cyte Pathology (Healthcare): Unauthorised access (one device). 4Cyte: limited to one device; some staff records may be affected; no test results confirmed accessed</description>
-<category>data-breach</category>
-<category>health</category>
-</item>
-<item>
-<title>Mind Australia cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</guid>
-<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
-<description>Mind Australia (Healthcare / Community mental health &amp; NDIS services): Data theft / extortion (ransomware leak-site claim). The 2027 Dataleaks group says it stole and published client, billing, NDIS and payroll data. It claims this includes a client workbook with 9,522 contact IDs, about 127,821 Mindlink billing and service entries, 1,685 NDIS IDs, 42,075 claim references and payroll line items linked to 593 staff IDs.</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
 <title>Megaport (Latitude.sh) took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/megaport-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/megaport-2026-12/</guid>
 <pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
 <description>Megaport (Latitude.sh) (Cloud / Tech): Unauthorised server access. 20 physical servers accessed (5 compromised); back-office DB with limited customer info; Megaport Network unaffected</description>
 <category>software</category>
-</item>
-<item>
-<title>ForHealth Group Australia cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</guid>
-<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
-<description>ForHealth Group Australia (Healthcare / Primary care (medical &amp; dental centres)): Data theft / extortion (ransomware leak-site claim). The 2027 Dataleaks group says it stole and published staff records (demographics, expense claims, payroll) and clinical data. ForHealth runs a national network of medical and dental centres, urgent care clinics and specialist services.</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Estia Health took 7 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/estia-health-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/estia-health-2026-12/</guid>
-<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
-<description>Estia Health (Aged care): Data theft / extortion (claimed). 2027 Dataleaks claims ~15k sensitive files</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
 </item>
 <item>
 <title>Australia Post took 4 days to tell the public</title>
@@ -167,16 +128,6 @@
 <category>health</category>
 </item>
 <item>
-<title>Albury Wodonga Health took 2 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/albury-wodonga-health-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/albury-wodonga-health-2026-12/</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-<description>Albury Wodonga Health (Healthcare): Unauthorised access. Internal information accessed; no impact on patient care</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
 <title>Flight Centre Travel Group told the public the same day</title>
 <link>https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</guid>
@@ -218,23 +169,6 @@
 <category>supply-chain</category>
 </item>
 <item>
-<title>VCAA told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/vcaa-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/vcaa-2026-11/</guid>
-<pubDate>Wed, 11 Nov 2026 13:00:00 +0000</pubDate>
-<description>VCAA (Education / Government): Website defacement. Homepage defaced by 'DaggerElite' during VCE exams; no evidence data or exam papers accessed</description>
-<category>government</category>
-</item>
-<item>
-<title>NSW Health (Oral Health Fee For Service Scheme) took 6 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/nsw-health-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-health-2026-11/</guid>
-<pubDate>Tue, 03 Nov 2026 13:00:00 +0000</pubDate>
-<description>NSW Health (Oral Health Fee For Service Scheme) (Government / Healthcare): Unauthorised server access. Mainly dental providers' details; no patient data; police believe ~4GB taken</description>
-<category>government</category>
-<category>health</category>
-</item>
-<item>
 <title>Qantas / Amadeus took 62 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/</guid>
@@ -246,7 +180,7 @@
 <title>ChainDrop npm worm (Keyv, cache-manager &amp; others) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/</guid>
-<pubDate>Tue, 04 Aug 2026 13:00:00 +0000</pubDate>
+<pubDate>Tue, 04 Aug 2026 14:00:00 +0000</pubDate>
 <description>ChainDrop npm worm (Keyv, cache-manager &amp; others) (Software supply chain): Supply chain: self-spreading credential-stealing worm (Shai-Hulud family). 400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself</description>
 <category>credentials</category>
 <category>software</category>
@@ -256,7 +190,7 @@
 <title>Origin Energy took 21 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</guid>
-<pubDate>Tue, 21 Jul 2026 13:00:00 +0000</pubDate>
+<pubDate>Tue, 21 Jul 2026 14:00:00 +0000</pubDate>
 <description>Origin Energy (Energy): Unauthorised access. ~900k current &amp; former customers; partial card/bank details</description>
 <category>financial</category>
 </item>
@@ -264,7 +198,7 @@
 <title>Packagist (PHP / Composer packages) told the public the same day</title>
 <link>https://cyberxposed.vercel.app/incident/packagist-2026-05/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/packagist-2026-05/</guid>
-<pubDate>Thu, 21 May 2026 13:00:00 +0000</pubDate>
+<pubDate>Thu, 21 May 2026 14:00:00 +0000</pubDate>
 <description>Packagist (PHP / Composer packages) (Software supply chain): Supply chain: malicious install hook. 8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure</description>
 <category>software</category>
 <category>supply-chain</category>
@@ -283,7 +217,7 @@
 <title>Shai-Hulud npm worm took 9 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</guid>
-<pubDate>Mon, 22 Sep 2025 13:00:00 +0000</pubDate>
+<pubDate>Mon, 22 Sep 2025 14:00:00 +0000</pubDate>
 <description>Shai-Hulud npm worm (Software supply chain): Self-replicating worm in npm packages stealing developer and cloud credentials. A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.</description>
 <category>credentials</category>
 <category>policy</category>
@@ -294,7 +228,7 @@
 <title>npm 'chalk' / 'debug' package hijack told the public the same day</title>
 <link>https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</guid>
-<pubDate>Sun, 07 Sep 2025 13:00:00 +0000</pubDate>
+<pubDate>Sun, 07 Sep 2025 14:00:00 +0000</pubDate>
 <description>npm 'chalk' / 'debug' package hijack (Software supply chain): Maintainer account phishing leading to malicious package versions (crypto-stealer). A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.</description>
 <category>credentials</category>
 <category>crypto-assets</category>
@@ -306,7 +240,7 @@
 <title>Salesloft Drift / Salesforce (UNC6395) took 19 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</guid>
-<pubDate>Tue, 26 Aug 2025 13:00:00 +0000</pubDate>
+<pubDate>Tue, 26 Aug 2025 14:00:00 +0000</pubDate>
 <description>Salesloft Drift / Salesforce (UNC6395) (Cloud / SaaS supply chain): Stolen OAuth tokens from third-party chatbot integration used for mass data theft from Salesforce instances. Hackers used stolen tokens from the Drift chat app to pull data out of hundreds of companies' Salesforce systems, hunting for passwords and cloud keys.</description>
 <category>credentials</category>
 <category>data-breach</category>
@@ -318,7 +252,7 @@
 <title>iiNet took 3 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/iinet-2025-08/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/iinet-2025-08/</guid>
-<pubDate>Mon, 18 Aug 2025 13:00:00 +0000</pubDate>
+<pubDate>Mon, 18 Aug 2025 14:00:00 +0000</pubDate>
 <description>iiNet (Telecommunications): Unauthorised access (stolen employee credentials). Order management system accessed with an employee's stolen login; ~280,000 email addresses, ~20,000 landline numbers and ~1,700 modem passwords taken</description>
 <category>credentials</category>
 <category>data-breach</category>
@@ -327,7 +261,7 @@
 <title>Qantas took 2 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/qantas-2025-07/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/qantas-2025-07/</guid>
-<pubDate>Tue, 01 Jul 2025 13:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Jul 2025 14:00:00 +0000</pubDate>
 <description>Qantas (Aviation): Social engineering / third-party platform breach. Attackers targeted an airline contact centre and stole customer records (names, emails, phones, DOB, frequent flyer numbers) from a third-party customer service platform</description>
 <category>data-breach</category>
 <category>supply-chain</category>
@@ -365,7 +299,7 @@
 <title>Polyfill.io CDN cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</guid>
-<pubDate>Mon, 24 Jun 2024 13:00:00 +0000</pubDate>
+<pubDate>Mon, 24 Jun 2024 14:00:00 +0000</pubDate>
 <description>Polyfill.io CDN (Software supply chain): Malicious JavaScript injected via a compromised third-party CDN script. A free script embedded on 100,000+ websites began secretly redirecting some mobile visitors to scam and betting sites.</description>
 <category>software</category>
 <category>supply-chain</category>
@@ -374,7 +308,7 @@
 <title>Snowflake customer accounts (UNC5537) took 57 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</guid>
-<pubDate>Sun, 09 Jun 2024 13:00:00 +0000</pubDate>
+<pubDate>Sun, 09 Jun 2024 14:00:00 +0000</pubDate>
 <description>Snowflake customer accounts (UNC5537) (Cloud / SaaS): Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion. Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.</description>
 <category>credentials</category>
 <category>data-breach</category>
@@ -385,7 +319,7 @@
 <title>Ticketek cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/ticketek-2024-05/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/ticketek-2024-05/</guid>
-<pubDate>Thu, 30 May 2024 13:00:00 +0000</pubDate>
+<pubDate>Thu, 30 May 2024 14:00:00 +0000</pubDate>
 <description>Ticketek (Entertainment / Ticketing): Third-party cloud platform breach. Ticketek Australia account holders' names, dates of birth and email addresses exposed via a third-party cloud supplier</description>
 <category>software</category>
 <category>supply-chain</category>
@@ -394,7 +328,7 @@
 <title>Western Sydney University took 370 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/</guid>
-<pubDate>Mon, 20 May 2024 13:00:00 +0000</pubDate>
+<pubDate>Mon, 20 May 2024 14:00:00 +0000</pubDate>
 <description>Western Sydney University (Education): Unauthorised access (Microsoft 365 / SharePoint compromise). Hackers accessed university email accounts and SharePoint files, exposing student and staff personal details; data later published online</description>
 <category>data-breach</category>
 </item>
@@ -402,7 +336,7 @@
 <title>MediSecure took 33 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/medisecure-2024-05/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/medisecure-2024-05/</guid>
-<pubDate>Wed, 15 May 2024 13:00:00 +0000</pubDate>
+<pubDate>Wed, 15 May 2024 14:00:00 +0000</pubDate>
 <description>MediSecure (Healthcare): Ransomware / data theft. E-script provider's prescription data stolen (names, DOB, Medicare numbers, prescriptions); 6.5TB taken and some posted online</description>
 <category>data-breach</category>
 <category>health</category>
@@ -412,7 +346,7 @@
 <title>Outabox (NSW &amp; ACT clubs) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/outabox-2024-05/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/outabox-2024-05/</guid>
-<pubDate>Wed, 01 May 2024 13:00:00 +0000</pubDate>
+<pubDate>Wed, 01 May 2024 14:00:00 +0000</pubDate>
 <description>Outabox (NSW &amp; ACT clubs) (Hospitality / IT services): Data leak / extortion (third-party IT provider). Sign-in kiosk data of patrons at clubs in NSW and ACT (names, partial addresses, DOB, venue visits) posted to a public site</description>
 <category>data-breach</category>
 <category>health</category>
@@ -467,6 +401,80 @@
 <category>financial</category>
 <category>government</category>
 <category>ransomware</category>
+</item>
+<item>
+<title>DP World Australia took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/</guid>
+<pubDate>Fri, 10 Nov 2023 13:00:00 +0000</pubDate>
+<description>DP World Australia (Transport and logistics (ports)): Network intrusion with data exfiltration (no ransomware deployed). Container terminals in Sydney, Melbourne, Brisbane and Fremantle halted for three days, backlogging about 30,000 containers; current and former employee personal data stolen.</description>
+<category>data-breach</category>
+<category>policy</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Dymocks took 99 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/dymocks-2023-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dymocks-2023-09/</guid>
+<pubDate>Thu, 07 Sep 2023 14:00:00 +0000</pubDate>
+<description>Dymocks (Retail): Data breach via external data partner; customer database leaked on hacking forum. Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.</description>
+<category>data-breach</category>
+</item>
+<item>
+<title>Pareto Phone took 143 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</guid>
+<pubDate>Mon, 21 Aug 2023 14:00:00 +0000</pubDate>
+<description>Pareto Phone (Fundraising / telemarketing (charities)): Ransomware gang data theft and leak (LockBit claimed). Personal details of donors to dozens of Australian and NZ charities (e.g. Cancer Council, Canteen, Fred Hollows Foundation) stolen and posted on the dark web.</description>
+<category>data-breach</category>
+<category>government</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>MOVEit Transfer (Progress Software) took 4 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/</guid>
+<pubDate>Tue, 30 May 2023 14:00:00 +0000</pubDate>
+<description>MOVEit Transfer (Progress Software) (Software supply chain): Zero-day SQL injection (CVE-2023-34362) mass-exploited for data theft and extortion by CL0P. The CL0P gang mass-exploited a flaw in a popular file-transfer product to steal data from organisations worldwide, then extorted them.</description>
+<category>data-breach</category>
+<category>ransomware</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>HWL Ebsworth cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/</guid>
+<pubDate>Mon, 01 May 2023 14:00:00 +0000</pubDate>
+<description>HWL Ebsworth (Legal services): Ransomware gang data theft and extortion (ALPHV/BlackCat). About 4TB claimed stolen and ~1.45TB later leaked, exposing files of many government and corporate clients including federal agencies, state governments and banks.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>government</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Tasmanian Government (Department for Education, Children and Young People) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/</guid>
+<pubDate>Thu, 30 Mar 2023 13:00:00 +0000</pubDate>
+<description>Tasmanian Government (Department for Education, Children and Young People) (Government): Third-party file transfer (GoAnywhere MFT, CVE-2023-0669) zero-day exploitation and data theft (Clop). About 16,000 Education department documents (including invoices, bank details and student information) were leaked on the dark web.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>government</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>3CX Desktop App (3CX) took 26 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/</guid>
+<pubDate>Tue, 28 Mar 2023 13:00:00 +0000</pubDate>
+<description>3CX Desktop App (3CX) (Software supply chain): Trojanised signed software update (supply-chain compromise, North Korea-linked UNC4736). A legitimate, signed version of the 3CX business phone app for Windows and Mac was laced with info-stealing malware; 3CX says it has 600,000+ customer companies.</description>
+<category>encryption</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
 </item>
 </channel>
 </rss>
