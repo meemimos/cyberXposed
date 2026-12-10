@@ -18,7 +18,7 @@
         "url": "https://stockwirex.com/asx-stock-news/consumer-discretionary/wes-wesfarmers-bunnings-cyber-security-incident-december-2026/"
       },
       {
-        "label": "ABC News live blog (10 Dec)",
+        "label": "ABC News live blog, 10 Dec (Bunnings post 6:28 PM)",
         "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
       },
       {
@@ -36,7 +36,12 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "data_exposed": [
+      "name",
+      "email",
+      "phone"
+    ]
   },
   {
     "slug": "boost-juice-2026-12",
@@ -141,7 +146,12 @@
       "city": "Townsville",
       "lat": -19.26,
       "lon": 146.82
-    }
+    },
+    "data_exposed": [
+      "name",
+      "address",
+      "passport"
+    ]
   },
   {
     "slug": "mcphersons-2026-12",

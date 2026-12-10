@@ -26,6 +26,8 @@ SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 STATUS_COLOUR = {"Investigating": "#ff3d5e", "Unknown": "#ffb020", "Contained": "#6f9bff", "Resolved": "#3dff8f"}
 
 # Same rules as TYPE_RULES in src/index.html: map impact text to guidance.json data types.
+# Clauses that start with "no" ("no card details or passwords") are dropped first, so they don't match.
+NEGATED = re.compile(r"\bno\b[^;.]*", re.I)
 TYPE_RULES = [
     (r"card|bank|payment", "Card or bank details"), (r"email", "Email address"), (r"phone", "Phone number"),
     (r"password", "Password"), (r"passport|licen[cs]e|\bID\b|ID doc", "Driver licence / passport"),
@@ -129,7 +131,8 @@ def related_section(r, v, posts):
 
 def todo(r, guidance):
     types = guidance.get("by_data_type", [])
-    hits = [t for rule, name in TYPE_RULES if re.search(rule, r.get("impact", ""), re.I)
+    impact = NEGATED.sub("", r.get("impact", ""))
+    hits = [t for rule, name in TYPE_RULES if re.search(rule, impact, re.I)
             for t in types if t["data"] == name]
     return hits or types[:2]
 
@@ -296,7 +299,10 @@ def incident_page(r, guidance, v=None, posts=()):
         big, big_cls, big_txt = "?", "", "Hit date not disclosed, so the delay can't be measured."
     else:
         big, big_cls, big_txt = str(d), "slow" if d > 30 else "", f"day{'s' if d != 1 else ''} from the attack to public disclosure"
-    facts = [("Attack", esc(fmt(r.get("est_hit_date"))), esc(r.get("date_hit_text") or "")),
+    hit_text = r.get("date_hit_text") or ""
+    if hit_text.strip().lower() in {fmt(r.get("est_hit_date")).lower(), (r.get("est_hit_date") or "").lower()}:
+        hit_text = ""   # don't repeat the main value, e.g. "Not disclosed / Not disclosed"
+    facts = [("Attack", esc(fmt(r.get("est_hit_date"))), esc(hit_text)),
              ("Disclosed", esc(fmt(r["date_disclosed"])), esc(r.get("disclosure_time_aedt") or ""))]
     if r.get("records_impacted"):
         facts.append(("Records (AU)", f"{r['records_impacted']:,}", ""))
