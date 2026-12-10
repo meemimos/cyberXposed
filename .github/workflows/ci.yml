@@ -1,0 +1,23 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  data-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate incidents (2 sources, dates, status, location)
+        run: python3 scripts/validate.py
+      - name: CSV export is up to date
+        run: |
+          python3 scripts/export_csv.py
+          git diff --exit-code -- data/incidents.csv || (echo "::error::Run python3 scripts/export_csv.py and commit data/incidents.csv" && exit 1)
+      - name: Built site is up to date
+        run: |
+          python3 scripts/build.py
+          git diff --exit-code --stat -- index.html || (echo "::error::Run python3 scripts/build.py and commit index.html" && exit 1)

@@ -1,1 +1,143 @@
-# cyberXposed
+<p align="center">
+  <img src="assets/logo-720.png" alt="cyberXposed" width="460">
+</p>
+
+<p align="center"><b>Has a company you trust been Xposed?</b><br>
+Search any organisation to see if it's been hit by a cyber attack, what was taken, how long it took them to tell you, and exactly what to do next.</p>
+
+<p align="center">
+<a href="#run-it-locally"><b>Run it</b></a> ·
+<a href="#add-an-incident-no-code">Add an incident</a> ·
+<a href="https://github.com/meemimos/cyberXposed/issues?q=is%3Aopen+label%3Aenhancement">Roadmap</a> ·
+<a href="https://pqxposed.vercel.app">Sister project: PQXposed</a>
+</p>
+
+<p align="center">
+<a href="https://github.com/meemimos/cyberXposed/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/meemimos/cyberXposed/actions/workflows/ci.yml/badge.svg"></a>
+<img alt="Incidents tracked" src="https://img.shields.io/badge/incidents-63-ff3d5e?style=flat-square">
+<img alt="Every incident has two sources" src="https://img.shields.io/badge/sources-2%20per%20incident-2ee6f2?style=flat-square">
+<img alt="No tracking" src="https://img.shields.io/badge/cookies-0-3dff8f?style=flat-square">
+<img alt="MIT" src="https://img.shields.io/badge/code-MIT-lightgrey?style=flat-square">
+</p>
+
+<p align="center"><img src="docs/screenshots/hitmap.gif" alt="The global hit map: a scanner sweeps the world and locks red on every detected attack" width="860"></p>
+
+```text
+$ cyberxposed --check "woolies"
+> matched  Woolworths  (alias: Woolies)
+> status   INVESTIGATING
+> hit      3 Dec 2026  ->  told  4 Dec 2026   (1 day in the dark)
+> exposed  customer database, ~14M records
+> do now   watch for phishing · expect scam calls · check haveibeenpwned.com
+> sources  Woolworths Group (official) · Cyber Daily
+XPOSED_
+```
+
+Every week another Australian brand gets breached, and most people hear about it late or never. **cyberXposed** keeps one honest, sourced timeline of those attacks: when the hit happened, when the public was told, what was taken, and the plain-English steps that protect you. No accounts, no cookies, no tracking.
+
+## What's inside
+
+| | |
+|---|---|
+| **The check** | Type a company. Fuzzy search handles nicknames and typos (`woolies`, `auspost`, `qantass`). An official, confirmed breach gets the **Xposed** stamp; leak-site claims are clearly marked *Claimed, not confirmed*. |
+| **Global hit map** | Every incident is a marker on a sci-fi world map. A scanner sweeps the screen and **locks red** on each hit, pausing longer where there are more. Hover for details, click to check, zoom to Australia. Global attacks arc back to Australia. |
+| **Latest Xposures** | Newest disclosures first, with status (Investigating, Contained, Resolved, Unknown) and the days-to-disclose number front and centre. |
+| **Incident tracker** | Sortable, searchable table with country, year, sector and status filters, plus 10/25/50/100 rows per page. |
+| **"Left in the dark" timeline** | One bar per incident, from the estimated hit date to the first public statement. |
+| **Outages** | Big non-attack outages (CrowdStrike, Optus, AWS, Cloudflare, Microsoft 365) on an hours timeline, kept separate from attack stats. |
+| **Stay safe** | A guide written for non-technical people: what to do, what to avoid, what to do per type of data leaked, and who to call (IDCARE, ReportCyber, Scamwatch, OAIC). |
+
+<p align="center">
+<img src="docs/screenshots/check.png" alt="Checking Woolies returns Woolworths with the Xposed stamp and what to do" width="560">
+<img src="docs/screenshots/mobile.png" alt="cyberXposed on a phone" width="210">
+</p>
+
+## Our rules for the data
+
+The site is only as good as its sources, so every incident follows the same rules:
+
+1. **Two sources, always.** Preferably one official (company notice, ASX announcement, government page) plus one reputable outlet (ABC, Cyber Daily, iTnews, BleepingComputer...). No leak-site links, ever.
+2. **Claims are not facts.** Anything that only a hacker or leak site says is flagged `unverified` and shown in magenta.
+3. **Australian time.** All dates are AEDT/AEST; US-time disclosures are converted.
+4. **Honest fuzzy dates.** "Early December" is the 1st, "mid-December" the 15th, a month alone is the 1st, and the row says *Hit date approximate*.
+5. **Australian numbers only.** `records_impacted` counts Australians from an official source; global totals stay out of the headline figure.
+
+## Run it locally
+
+```sh
+git clone https://github.com/meemimos/cyberXposed
+cd cyberXposed
+python3 scripts/build.py      # data + template -> index.html
+open index.html               # or: python3 -m http.server 8000
+```
+
+No framework, no npm, no bundler. Python 3 is only used for three small scripts.
+
+| Path | What it is |
+|---|---|
+| `src/index.html` | The page template: HTML, CSS and JS in one file. Edit this. |
+| `index.html` | The built, single-file site (data and images inlined). Generated, but committed so it deploys anywhere. |
+| `data/incidents.json` | Every incident. The source of truth for the site. |
+| `data/outages.json` | Major outages that were not attacks. |
+| `data/guidance.json` | The "Stay safe" copy. |
+| `data/incidents.csv` | Spreadsheet-friendly export. Generated. |
+| `scripts/validate.py` | Checks every incident (two https sources, dates, status, location...). |
+| `scripts/export_csv.py`, `scripts/build.py` | Regenerate the CSV and the site. |
+| `assets/` | Logo, Xposed stamp art, map dot grids (from Natural Earth, public domain). |
+
+CI runs all three scripts on every pull request and fails if the data is invalid or `index.html` / the CSV weren't rebuilt.
+
+## Add an incident (no code)
+
+Open an [issue with the "New incident" template](https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.md) and paste two links. That's it, we'll do the rest.
+
+Prefer to do it yourself? Add an object to `data/incidents.json`:
+
+```jsonc
+{
+  "organisation": "Woolworths",
+  "sector": "Retail",
+  "date_hit_text": "3–4 Dec 2026",
+  "est_hit_date": "2026-12-03",
+  "date_disclosed": "2026-12-04",
+  "status": "Investigating",            // Investigating | Contained | Resolved | Unknown
+  "disclosure_time_aedt": "2:06 PM (ASX)",
+  "attack_type": "Unauthorised database access",
+  "impact": "Customer database of ~14M records",
+  "records_impacted": null,              // Australians only, official figure, else null
+  "unverified": false,                   // true if it rests on leak-site claims
+  "sources": [{ "label": "Woolworths Group", "url": "https://..." }, { "label": "Cyber Daily", "url": "https://..." }],
+  "notes": "Hit date approximate",
+  "country": "AU",                       // AU | NZ | UK | US | CA | GLOBAL
+  "aliases": ["Woolies"],                // what people actually type
+  "location": { "city": "Sydney", "lat": -33.87, "lon": 151.21 }  // head office, approximate; null if none
+}
+```
+
+Then `python3 scripts/validate.py && python3 scripts/export_csv.py && python3 scripts/build.py` and open a PR. The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Contribute code
+
+Good places to start are the issues labelled [`enhancement`](https://github.com/meemimos/cyberXposed/issues?q=is%3Aopen+label%3Aenhancement) and [`bug`](https://github.com/meemimos/cyberXposed/issues?q=is%3Aopen+label%3Abug): real company logos, a daily news feed, RSS and email alerts, and NZ/UK/US data.
+
+House style:
+- **PRs only.** Nothing is pushed straight to `main`.
+- **Titles** follow `CYBX#<number> - Short title`, for issues and PRs alike.
+- **The look** is true black, quiet cards, and neon only where it means something (status, the logo, the map). Respect `prefers-reduced-motion`.
+- **Escape everything** that comes from data (`esc()`, `safeUrl()`).
+
+## Privacy
+
+Static page. No database, no accounts, no cookies, no analytics, no third-party scripts. Your search never leaves your browser.
+
+## Family
+
+cyberXposed is the sister project of [**PQXposed**](https://pqxposed.vercel.app), which checks whether your crypto keys are already exposed to quantum computers. Same idea, different threat: *find out if you're Xposed before someone else does.*
+
+## Disclaimer
+
+cyberXposed reports what organisations and reputable media have published. It is not legal or security advice, and an incident listed here does not mean your own data was taken. If you think you're affected, contact the organisation directly and see [IDCARE](https://www.idcare.org) (1300 432 273).
+
+## License
+
+Code: [MIT](LICENSE). Incident data: CC BY 4.0, please credit "cyberXposed" and keep the original sources.

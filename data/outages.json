@@ -1,0 +1,174 @@
+[
+  {
+    "service": "Microsoft 365 (Outlook, Teams, Exchange Online, Copilot)",
+    "provider": "Microsoft",
+    "start_aedt": "2026-11-13T04:54",
+    "end_aedt": "2026-11-14T04:54",
+    "end_approx": true,
+    "end_text": "Partial recovery 13 Nov 3:36 PM AEDT; ~24h largely down; fully restored 14 Nov",
+    "cause": "Not a cyber attack. A defect in networking gateway servers, triggered by a traffic change and reduced capacity during maintenance",
+    "impact": "~430M users; problems reported in 70+ countries. Australian government departments and businesses disrupted; ~US$7B lost productivity estimated globally",
+    "sources": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/13/global-microsoft-outage-what-happened-and-why"
+      },
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-11-13/microsoft-outlook-outage-cost-to-businesses/107381570"
+      },
+      {
+        "label": "24/7 Wall St (duration)",
+        "url": "https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/"
+      }
+    ],
+    "notes": "Started 12 Nov ~17:54 UTC. End time approximate: reported as 'nearly 24 hours' largely down."
+  },
+  {
+    "service": "Microsoft 365 (Outlook, Defender, Purview)",
+    "provider": "Microsoft",
+    "start_aedt": "2026-01-23T06:37",
+    "end_aedt": "2026-01-23T16:33",
+    "end_approx": false,
+    "end_text": "Restored 23 Jan 4:33 PM AEDT",
+    "cause": "Not reported as an attack. Part of Microsoft's North American service infrastructure stopped processing traffic as expected",
+    "impact": "Email stalled, Defender and Purview down; ~15,000 Downdetector reports at peak, mainly North America",
+    "sources": [
+      {
+        "label": "The Register",
+        "url": "https://www.theregister.com/2026/01/23/microsoft_365_outage/"
+      },
+      {
+        "label": "TechRadar live",
+        "url": "https://www.techradar.com/news/live/microsoft-outlook-365-outage-january-22-2026"
+      }
+    ],
+    "notes": "Started 22 Jan ~19:37 UTC; restored 05:33 UTC 23 Jan."
+  },
+  {
+    "service": "Cloudflare network (CDN, security and proxy services for millions of websites)",
+    "provider": "Cloudflare",
+    "start_aedt": "2025-11-18T22:20",
+    "end_aedt": "2025-11-19T04:06",
+    "end_approx": false,
+    "end_text": "Core traffic was largely flowing again by 1:30am AEDT on 19 November; all systems were back to normal at 4:06am AEDT.",
+    "cause": "Not a cyber attack. A database permissions change caused a Bot Management 'feature file' to double in size, exceeding a limit in Cloudflare's proxy software and making it fail.",
+    "impact": "Large parts of the web that rely on Cloudflare returned 5xx error pages worldwide; for Australians this hit late on the evening of 18 November through the early hours of 19 November.",
+    "sources": [
+      {
+        "label": "Cloudflare – Cloudflare outage on November 18, 2025",
+        "url": "https://blog.cloudflare.com/18-november-2025-outage/"
+      },
+      {
+        "label": "SecurityBrief Australia – Cloudflare outage spotlights systemic risks in cloud resilience",
+        "url": "https://securitybrief.com.au/story/cloudflare-outage-spotlights-systemic-risks-in-cloud-resilience"
+      }
+    ],
+    "notes": "Times converted from 11:20–17:06 UTC (customer-facing errors from 11:28 UTC)."
+  },
+  {
+    "service": "Amazon Web Services (US-EAST-1 region) and thousands of dependent apps",
+    "provider": "Amazon Web Services",
+    "start_aedt": "2025-10-20T17:48",
+    "end_aedt": "2025-10-21T08:20",
+    "end_approx": false,
+    "end_text": "DynamoDB recovered by 8:40pm AEDT on 20 October; AWS declared the event over at 8:20am AEDT on 21 October (Redshift lagged until about 10:05pm AEDT on 21 October).",
+    "cause": "Not a cyber attack. A latent race condition in DynamoDB's automated DNS management left the regional DynamoDB endpoint with an empty DNS record, cascading into EC2, load balancer, Lambda and other failures.",
+    "impact": "Apps and sites worldwide failed (Snapchat, Fortnite, Reddit, Netflix and more); in Australia, Xero and the Telstra, Optus and NBN Co websites were affected from dinner time Monday 20 October, with problem reports continuing into Tuesday.",
+    "sources": [
+      {
+        "label": "AWS – Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region",
+        "url": "https://aws.amazon.com/message/101925"
+      },
+      {
+        "label": "ACS Information Age – AWS outage knocks out Netflix, YouTube, Roblox",
+        "url": "https://ia.acs.org.au/article/2025/aws-outage-knocks-out-netflix--youtube--roblox.html"
+      }
+    ],
+    "notes": "Times converted from AWS's PDT timeline (11:48 PM 19 Oct to 2:20 PM 20 Oct PDT)."
+  },
+  {
+    "service": "Triple Zero (000) emergency calls on the Optus network",
+    "provider": "Optus",
+    "start_aedt": "2025-09-18T00:30",
+    "end_aedt": "2025-09-18T13:30",
+    "end_approx": true,
+    "end_text": "Optus was alerted around 1:30pm on Thursday 18 September, stopped the upgrade and restored Triple Zero calling; about 13 hours in total.",
+    "cause": "Not a cyber attack. A misconfiguration during a routine firewall upgrade stopped emergency calls from connecting.",
+    "impact": "Some Optus customers (mainly in SA, WA, NT and NSW) could not reach Triple Zero for about 13 hours; deaths in households that could not get through were linked to the outage. ACMA later took Optus Mobile to court alleging 1,005 contraventions.",
+    "sources": [
+      {
+        "label": "ACMA – ACMA takes Optus Mobile to court over September 2025 Triple Zero outage",
+        "url": "https://www.acma.gov.au/articles/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage"
+      },
+      {
+        "label": "iTnews – Optus firewall upgrade behind 13-hour Triple Zero outage",
+        "url": "https://www.itnews.com.au/news/optus-firewall-upgrade-behind-13-hour-triple-zero-outage-620427?edate=20250926&eid=1"
+      }
+    ],
+    "notes": "Start/end times are as reported by iTnews ('about 12:30am' and 'around 1:30pm'); the source does not state the time zone, so they may be local time in affected states rather than AEST. States list and number of deaths come from wider reporting not opened here (not verified)."
+  },
+  {
+    "service": "Windows computers running CrowdStrike Falcon (global IT outage)",
+    "provider": "CrowdStrike / Microsoft Windows",
+    "start_aedt": "2024-07-19T14:09",
+    "end_aedt": "2024-07-19T15:27",
+    "end_approx": true,
+    "end_text": "The faulty update was pulled at 3:27pm (AEST) the same day, but every crashed PC had to be fixed by hand, so many businesses took days to fully recover.",
+    "cause": "Not a cyber attack. A faulty CrowdStrike Falcon content update (Channel File 291) caused an out-of-bounds memory read that crashed Windows machines into boot loops (blue screens).",
+    "impact": "Windows PCs running CrowdStrike crashed worldwide; in Australia it hit airports (Sydney, Melbourne), Commonwealth Bank transfers, supermarkets and retailers, the ABC and Network Ten, and some Victoria Police systems from mid-afternoon Friday 19 July.",
+    "sources": [
+      {
+        "label": "CrowdStrike – Falcon Content Update Preliminary Post Incident Report",
+        "url": "https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/"
+      },
+      {
+        "label": "Al Jazeera – CrowdStrike IT outage causes chaos, disrupting airlines, banks, media",
+        "url": "https://www.aljazeera.com/economy/2024/7/19/australia-struck-by-major-it-outage-hitting-banks-media-telecoms"
+      }
+    ],
+    "notes": "Times (AEST) converted from 04:09–05:27 UTC. end_aedt is when the bad update was reverted, not when all systems were repaired. Australia's National Cyber Security Coordinator said there was no indication of a cyber security incident."
+  },
+  {
+    "service": "Optus mobile, NBN/home internet and fixed-line network",
+    "provider": "Optus",
+    "start_aedt": "2023-11-08T04:05",
+    "end_aedt": "2023-11-08T16:00",
+    "end_approx": false,
+    "end_text": "Internet began returning at 10:38am; 98% of mobile sites back by 2pm; 99% of customers restored and Optus declared the outage over at 4pm AEDT. Some slow or patchy service continued overnight.",
+    "cause": "Not a cyber attack. Routing changes from an international peering network (Singtel's STiX) after a routine software upgrade exceeded safety limits on about 90 Optus routers, which shut themselves off and had to be manually restarted.",
+    "impact": "About 10.2 million Optus customers plus MVNO users (e.g. Amaysim, Dodo) lost phone and internet for up to 12 hours; around 400,000 small businesses were hit, and about half of payment terminals could not take payments; at least 2,697 Triple Zero calls failed.",
+    "sources": [
+      {
+        "label": "Senate Environment and Communications Committee – Optus network outage report, Chapter 2",
+        "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/OptusNetworkOutage/Report/Chapter_2_-_The_Optus_network_outage"
+      },
+      {
+        "label": "iTnews – Optus attributes outage to bad router data from peer",
+        "url": "https://www.itnews.com.au/news/optus-attributes-outage-to-bad-router-data-from-peer-602305"
+      }
+    ],
+    "notes": "Triple Zero failed-call count was revised from 229 to 2,697 in January 2024."
+  },
+  {
+    "service": "Facebook, Instagram, WhatsApp and Messenger",
+    "provider": "Meta (Facebook)",
+    "start_aedt": "2021-10-05T03:00",
+    "end_aedt": "2021-10-05T09:00",
+    "end_approx": true,
+    "end_text": "Services began returning around 9am AEDT on Tuesday 5 October after roughly six hours; full recovery took longer for some users.",
+    "cause": "Not a cyber attack. A maintenance command meant to assess backbone capacity accidentally disconnected Facebook's global backbone; its DNS servers then withdrew their BGP routes, making all Meta services unreachable.",
+    "impact": "All Meta apps were unreachable worldwide for about six hours; thousands of Australians reported problems overnight and into the morning of 5 October.",
+    "sources": [
+      {
+        "label": "Meta Engineering – More details about the Oct. 4 Facebook outage",
+        "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+      },
+      {
+        "label": "SBS News – Facebook, WhatsApp and Instagram hit by six-hour global outage",
+        "url": "https://www.sbs.com.au/news/facebook-whatsapp-and-instagram-hit-by-six-hour-global-outage/91026330-37c8-49ea-bb9f-30a43390b35d"
+      }
+    ],
+    "notes": "Start is 'about 3am AEDT' per SBS (about midday 4 Oct US Eastern). End is estimated from the six-hour duration."
+  }
+]
