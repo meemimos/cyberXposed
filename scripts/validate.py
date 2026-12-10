@@ -53,6 +53,10 @@ def main():
                 errors.append(f"{tag}: source URL must be https: {s.get('url')}")
             if not s.get("label"):
                 errors.append(f"{tag}: source missing label")
+            if "archive" in s and not str(s["archive"]).startswith("https://web.archive.org/web/"):
+                errors.append(f"{tag}: archive must be a https://web.archive.org/web/ URL: {s['archive']}")
+            if "dead" in s and (not isinstance(s["dead"], bool) or (s["dead"] and not s.get("archive"))):
+                errors.append(f"{tag}: dead must be true/false, and a dead source needs an archive URL")
         al = r.get("aliases", [])
         if not isinstance(al, list) or not all(isinstance(a, str) and a.strip() for a in al):
             errors.append(f"{tag}: aliases must be a list of non-empty strings")

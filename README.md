@@ -70,6 +70,14 @@ Safeguards: rows need 2 sources from different sites with no dead links, dates i
 
 Setup (once): connect GitHub Actions under Workload identity in the Claude Console (no API key is stored). GitHub sends an ID-qualified subject (`repo:meemimos@11740338/cyberXposed@1490709577:ref:refs/heads/main`), so match on that exact string or on claims (`repository`, `repository_owner_id`, `ref = refs/heads/main`) rather than `repo:owner/name:...`. Then add the IDs it gives you as repository variables `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` (and `ANTHROPIC_WORKSPACE_ID` if the rule spans several workspaces), and under Settings > Actions > General enable "Allow GitHub Actions to create and approve pull requests".
 
+### Source archive and link check
+
+The same weekly run also runs `scripts/check_links.py --archive` (standard library only, no secrets, capped at about two minutes). It:
+- requests every source link and lists 4xx/5xx errors, timeouts and redirects to another site in a single issue titled `CYBX<n> - Broken sources`, updated in place each week;
+- adds an `archive` URL (Internet Archive Wayback Machine) to each source that lacks one, using an existing snapshot or asking Save Page Now for up to 8 new captures per run, and opens an "Archive source links" PR with the additions.
+
+To fill archive links without searching for incidents, run the workflow from the Actions tab with **Only check and archive source links** ticked. When a source is gone for good, set `"dead": true` on it and the site links its archived copy instead.
+
 ## Run it locally
 
 ```sh
@@ -114,7 +122,8 @@ Prefer to do it yourself? Add an object to `data/incidents.json`:
   "impact": "Customer database of ~14M records",
   "records_impacted": null,              // Australians only, official figure, else null
   "unverified": false,                   // true if it rests on leak-site claims
-  "sources": [{ "label": "Woolworths Group", "url": "https://..." }, { "label": "Cyber Daily", "url": "https://..." }],
+  "sources": [{ "label": "Woolworths Group", "url": "https://...", "archive": "https://web.archive.org/web/..." },  // archive optional, added weekly
+              { "label": "Cyber Daily", "url": "https://..." }],
   "notes": "Hit date approximate",
   "country": "AU",                       // AU | NZ | UK | US | CA | GLOBAL
   "aliases": ["Woolies"],                // what people actually type
