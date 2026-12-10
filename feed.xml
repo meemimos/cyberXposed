@@ -214,6 +214,16 @@
 <category>vulnerability</category>
 </item>
 <item>
+<title>NSW Reconstruction Authority took 208 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</guid>
+<pubDate>Sun, 05 Oct 2025 13:00:00 +0000</pubDate>
+<description>NSW Reconstruction Authority (Government): Unauthorised disclosure (contractor uploaded data to ChatGPT). A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.</description>
+<category>data-breach</category>
+<category>government</category>
+<category>health</category>
+</item>
+<item>
 <title>Shai-Hulud npm worm took 9 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</guid>
@@ -296,6 +306,14 @@
 <category>ransomware</category>
 </item>
 <item>
+<title>University of Notre Dame Australia took 8 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</guid>
+<pubDate>Mon, 27 Jan 2025 13:00:00 +0000</pubDate>
+<description>University of Notre Dame Australia (Education): Cyber attack (Fog ransomware group claimed). Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.</description>
+<category>ransomware</category>
+</item>
+<item>
 <title>Polyfill.io CDN cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</guid>
@@ -372,6 +390,14 @@
 <category>credentials</category>
 </item>
 <item>
+<title>THE ICONIC took 70 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/the-iconic-2024-01/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/the-iconic-2024-01/</guid>
+<pubDate>Tue, 09 Jan 2024 13:00:00 +0000</pubDate>
+<description>THE ICONIC (Retail / e-commerce): Credential stuffing. Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.</description>
+<category>credentials</category>
+</item>
+<item>
 <title>Court Services Victoria took 12 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/</guid>
@@ -413,6 +439,15 @@
 <category>ransomware</category>
 </item>
 <item>
+<title>Pizza Hut Australia took 19 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</guid>
+<pubDate>Tue, 19 Sep 2023 14:00:00 +0000</pubDate>
+<description>Pizza Hut Australia (Retail / food delivery): Unauthorised access to customer data. Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
 <title>Dymocks took 99 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/dymocks-2023-09/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dymocks-2023-09/</guid>
@@ -429,52 +464,6 @@
 <category>data-breach</category>
 <category>government</category>
 <category>ransomware</category>
-</item>
-<item>
-<title>MOVEit Transfer (Progress Software) took 4 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/</guid>
-<pubDate>Tue, 30 May 2023 14:00:00 +0000</pubDate>
-<description>MOVEit Transfer (Progress Software) (Software supply chain): Zero-day SQL injection (CVE-2023-34362) mass-exploited for data theft and extortion by CL0P. The CL0P gang mass-exploited a flaw in a popular file-transfer product to steal data from organisations worldwide, then extorted them.</description>
-<category>data-breach</category>
-<category>ransomware</category>
-<category>software</category>
-<category>supply-chain</category>
-<category>vulnerability</category>
-</item>
-<item>
-<title>HWL Ebsworth cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/</guid>
-<pubDate>Mon, 01 May 2023 14:00:00 +0000</pubDate>
-<description>HWL Ebsworth (Legal services): Ransomware gang data theft and extortion (ALPHV/BlackCat). About 4TB claimed stolen and ~1.45TB later leaked, exposing files of many government and corporate clients including federal agencies, state governments and banks.</description>
-<category>data-breach</category>
-<category>financial</category>
-<category>government</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Tasmanian Government (Department for Education, Children and Young People) cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/</guid>
-<pubDate>Thu, 30 Mar 2023 13:00:00 +0000</pubDate>
-<description>Tasmanian Government (Department for Education, Children and Young People) (Government): Third-party file transfer (GoAnywhere MFT, CVE-2023-0669) zero-day exploitation and data theft (Clop). About 16,000 Education department documents (including invoices, bank details and student information) were leaked on the dark web.</description>
-<category>data-breach</category>
-<category>financial</category>
-<category>government</category>
-<category>supply-chain</category>
-<category>vulnerability</category>
-</item>
-<item>
-<title>3CX Desktop App (3CX) took 26 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/</guid>
-<pubDate>Tue, 28 Mar 2023 13:00:00 +0000</pubDate>
-<description>3CX Desktop App (3CX) (Software supply chain): Trojanised signed software update (supply-chain compromise, North Korea-linked UNC4736). A legitimate, signed version of the 3CX business phone app for Windows and Mac was laced with info-stealing malware; 3CX says it has 600,000+ customer companies.</description>
-<category>encryption</category>
-<category>software</category>
-<category>supply-chain</category>
-<category>vulnerability</category>
 </item>
 </channel>
 </rss>

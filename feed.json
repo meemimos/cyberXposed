@@ -403,6 +403,24 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/",
+      "url": "https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/",
+      "title": "NSW Reconstruction Authority took 208 days to tell the public",
+      "summary": "NSW Reconstruction Authority (Government): Unauthorised disclosure (contractor uploaded data to ChatGPT). A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.",
+      "date_published": "2025-10-06T00:00:00+11:00",
+      "tags": [
+        "data-breach",
+        "government",
+        "health"
+      ],
+      "_cyberxposed": {
+        "organisation": "NSW Reconstruction Authority",
+        "sector": "Government",
+        "country": "AU",
+        "status": "Unknown"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/",
       "url": "https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/",
       "title": "Shai-Hulud npm worm took 9 days to tell the public",
@@ -549,6 +567,22 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/",
+      "url": "https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/",
+      "title": "University of Notre Dame Australia took 8 days to tell the public",
+      "summary": "University of Notre Dame Australia (Education): Cyber attack (Fog ransomware group claimed). Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.",
+      "date_published": "2025-01-28T00:00:00+11:00",
+      "tags": [
+        "ransomware"
+      ],
+      "_cyberxposed": {
+        "organisation": "University of Notre Dame Australia",
+        "sector": "Education",
+        "country": "AU",
+        "status": "Unknown"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/",
       "url": "https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/",
       "title": "Polyfill.io CDN cyber incident: hit date not disclosed",
@@ -689,6 +723,22 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/the-iconic-2024-01/",
+      "url": "https://cyberxposed.vercel.app/incident/the-iconic-2024-01/",
+      "title": "THE ICONIC took 70 days to tell the public",
+      "summary": "THE ICONIC (Retail / e-commerce): Credential stuffing. Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.",
+      "date_published": "2024-01-10T00:00:00+11:00",
+      "tags": [
+        "credentials"
+      ],
+      "_cyberxposed": {
+        "organisation": "THE ICONIC",
+        "sector": "Retail / e-commerce",
+        "country": "AU",
+        "status": "Unknown"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/",
       "url": "https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/",
       "title": "Court Services Victoria took 12 days to tell the public",
@@ -762,6 +812,23 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
+      "url": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
+      "title": "Pizza Hut Australia took 19 days to tell the public",
+      "summary": "Pizza Hut Australia (Retail / food delivery): Unauthorised access to customer data. Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
+      "date_published": "2023-09-20T00:00:00+10:00",
+      "tags": [
+        "credentials",
+        "data-breach"
+      ],
+      "_cyberxposed": {
+        "organisation": "Pizza Hut Australia",
+        "sector": "Retail / food delivery",
+        "country": "AU",
+        "status": "Unknown"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
       "url": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
       "title": "Dymocks took 99 days to tell the public",
@@ -793,84 +860,6 @@
         "sector": "Fundraising / telemarketing (charities)",
         "country": "AU",
         "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/",
-      "url": "https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/",
-      "title": "MOVEit Transfer (Progress Software) took 4 days to tell the public",
-      "summary": "MOVEit Transfer (Progress Software) (Software supply chain): Zero-day SQL injection (CVE-2023-34362) mass-exploited for data theft and extortion by CL0P. The CL0P gang mass-exploited a flaw in a popular file-transfer product to steal data from organisations worldwide, then extorted them.",
-      "date_published": "2023-05-31T00:00:00+10:00",
-      "tags": [
-        "data-breach",
-        "ransomware",
-        "software",
-        "supply-chain",
-        "vulnerability"
-      ],
-      "_cyberxposed": {
-        "organisation": "MOVEit Transfer (Progress Software)",
-        "sector": "Software supply chain",
-        "country": "GLOBAL",
-        "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/",
-      "url": "https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/",
-      "title": "HWL Ebsworth cyber incident: hit date not disclosed",
-      "summary": "HWL Ebsworth (Legal services): Ransomware gang data theft and extortion (ALPHV/BlackCat). About 4TB claimed stolen and ~1.45TB later leaked, exposing files of many government and corporate clients including federal agencies, state governments and banks.",
-      "date_published": "2023-05-02T00:00:00+10:00",
-      "tags": [
-        "data-breach",
-        "financial",
-        "government",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "HWL Ebsworth",
-        "sector": "Legal services",
-        "country": "AU",
-        "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/",
-      "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/",
-      "title": "Tasmanian Government (Department for Education, Children and Young People) cyber incident: hit date not disclosed",
-      "summary": "Tasmanian Government (Department for Education, Children and Young People) (Government): Third-party file transfer (GoAnywhere MFT, CVE-2023-0669) zero-day exploitation and data theft (Clop). About 16,000 Education department documents (including invoices, bank details and student information) were leaked on the dark web.",
-      "date_published": "2023-03-31T00:00:00+11:00",
-      "tags": [
-        "data-breach",
-        "financial",
-        "government",
-        "supply-chain",
-        "vulnerability"
-      ],
-      "_cyberxposed": {
-        "organisation": "Tasmanian Government (Department for Education, Children and Young People)",
-        "sector": "Government",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/",
-      "url": "https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/",
-      "title": "3CX Desktop App (3CX) took 26 days to tell the public",
-      "summary": "3CX Desktop App (3CX) (Software supply chain): Trojanised signed software update (supply-chain compromise, North Korea-linked UNC4736). A legitimate, signed version of the 3CX business phone app for Windows and Mac was laced with info-stealing malware; 3CX says it has 600,000+ customer companies.",
-      "date_published": "2023-03-29T00:00:00+11:00",
-      "tags": [
-        "encryption",
-        "software",
-        "supply-chain",
-        "vulnerability"
-      ],
-      "_cyberxposed": {
-        "organisation": "3CX Desktop App (3CX)",
-        "sector": "Software supply chain",
-        "country": "GLOBAL",
-        "status": "Resolved"
       }
     }
   ]

@@ -43,3 +43,12 @@ h2{font-size:20px;margin:34px 0 8px}
 .foot{border-top:4px solid var(--red);color:var(--mute);font-size:14px;padding:28px 0 36px}
 .foot a{color:#f5f6fa}
 .sep{margin:0 8px;color:#4a4a50}
+.lead{color:var(--mute);font-size:17px;max-width:68ch}
+.inc h1{font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0 0 10px}
+.list{list-style:none;padding:0;margin:24px 0;display:grid;gap:8px}
+.list li{background:var(--panel);border-radius:12px;padding:12px 16px}
+.list a{text-decoration:none;color:#f5f5f7}.list a:hover{color:var(--red)}
+.li-meta{display:block;font-size:14px;color:var(--mute);margin-top:4px}.li-meta .st,.li-meta .uv{margin-right:8px}
+.more-nav{margin-top:28px;font-size:15px;color:var(--mute)}.more-nav a{margin-right:10px}
+.big b.claim{color:var(--mag)}
+.hist{list-style:none;padding:0 0 0 14px;margin:0;border-left:1px solid #2a2a2a;display:grid;gap:12px}.hist li{position:relative}.hist li::before{content:"";position:absolute;left:-18px;top:6px;width:7px;height:7px;border-radius:50%;background:#555}.hist li:last-child::before{background:var(--sc)}.hist time{font-size:12px;color:#9a9a9a}.hist .st{margin-left:8px}.hist p{margin:4px 0 0}.src .arc{font-size:12px;color:#9a9a9a;margin-left:6px}

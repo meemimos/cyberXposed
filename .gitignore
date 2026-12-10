@@ -1,3 +1,4 @@
 dist/
 __pycache__/
 .DS_Store
+link_report.md

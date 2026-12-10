@@ -8,6 +8,7 @@ Slugs: every incident has a stable `slug` (see CONTRIBUTING.md). The URL is
 /incident/<slug>/ and never changes, even if the organisation is renamed.
 """
 import hashlib
+import shutil
 import html
 import json
 import re
@@ -77,6 +78,8 @@ def url(slug):
 
 
 def headline(r):
+    if r.get("unverified"):   # the organisation has not confirmed anything, so no "took N days" framing
+        return f"{r['organisation']}: unverified leak-site claim"
     d = days_to_disclose(r)
     if d is None:
         return f"{r['organisation']} cyber incident: hit date not disclosed"
@@ -146,17 +149,22 @@ EXT_ICON = ('<svg class="ic" viewBox="0 0 12 12" width="1em" height="1em" aria-h
             'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
-def shell(*, title, description, canonical, image, body, jsonld=None, depth=2):
+def ld_json(data):
+    """JSON for a <script> block: escape <, > and & so data like "</script>" can't end the block."""
+    return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
+def shell(*, title, description, canonical, image, body, jsonld=None, depth=2, noindex=False):
     """Common page frame. `depth` = how many folders below the site root the page lives."""
     up = "../" * depth
-    ld = f'\n<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
+    ld = f'\n<script type="application/ld+json">{ld_json(jsonld)}</script>' if jsonld else ""
     return f"""<!doctype html>
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
-<meta name="description" content="{esc(description)}">
+<meta name="description" content="{esc(description)}">{'<meta name="robots" content="noindex">' if noindex else ''}
 <link rel="canonical" href="{esc(canonical)}">
 <meta name="theme-color" content="#000000">
 <meta property="og:type" content="article">
@@ -197,20 +205,53 @@ def shell(*, title, description, canonical, image, body, jsonld=None, depth=2):
 """
 
 
+def source_item(s):
+    """A dead source links to its Internet Archive copy; a live one offers the copy as a quiet extra link."""
+    archive = s.get("archive") if str(s.get("archive", "")).startswith("https://") else None
+    href = archive if s.get("dead") and archive else s["url"]
+    label = esc(s["label"]) + (" (archived copy)" if s.get("dead") and archive else "")
+    extra = f' <a class="arc" href="{esc(archive)}" rel="noopener noreferrer">archived</a>' if archive and not s.get("dead") else ""
+    return f'<li><a href="{esc(href)}" rel="noopener noreferrer">{label} {EXT_ICON}</a>{extra}</li>'
+
+
+def updates_section(r):
+    """Timeline of the record's `updates`, starting with the first public disclosure."""
+    ups = r.get("updates") or []
+    if not ups:
+        return ""
+    events = [] if ups[0].get("date") == r["date_disclosed"] else [
+        {"date": r["date_disclosed"], "time_aedt": r.get("disclosure_time_aedt"), "summary": "First disclosed publicly."}]
+    items = []
+    for u in events + ups:
+        when = esc(fmt(u.get("date"))) + (f" · {esc(u['time_aedt'])}" if u.get("time_aedt") else "")
+        st = f' <span class="st" style="--sc:{STATUS_COLOUR.get(u["status"], STATUS_COLOUR["Unknown"])}">{esc(u["status"])}</span>' if u.get("status") else ""
+        src = u.get("source") or {}
+        link = (f' <a href="{esc(src["url"])}" rel="noopener noreferrer">{esc(src.get("label", "Source"))} {EXT_ICON}</a>'
+                if str(src.get("url", "")).startswith("https://") else "")
+        items.append(f'<li><time datetime="{esc(u.get("date"))}">{when}</time>{st}<p>{esc(u.get("summary", ""))}{link}</p></li>')
+    return f'\n  <h2>Update history</h2>\n  <ol class="hist">{"".join(items)}</ol>'
+
+
 def incident_page(r, guidance, v=None, posts=()):
     v = v or vocab()
     slug, d = r["slug"], days_to_disclose(r)
     colour = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
     title = headline(r) + " | cyberXposed"
-    desc = (f"{r['organisation']} ({r['sector']}) disclosed a cyber incident on {fmt(r['date_disclosed'])}: "
-            f"{r['attack_type']}. {r['impact']}")[:300]
+    if r.get("unverified"):
+        desc = (f"Unverified claim, first reported {fmt(r['date_disclosed'])}: {r['attack_type']} involving {r['organisation']} "
+                f"({r['sector']}). Not confirmed by the organisation. {r['impact']}")[:300]
+    else:
+        desc = (f"{r['organisation']} ({r['sector']}) disclosed a cyber incident on {fmt(r['date_disclosed'])}: "
+                f"{r['attack_type']}. {r['impact']}")[:300]
     uv = '<span class="uv">Unverified claim: not confirmed by the organisation</span>' if r.get("unverified") else ""
     days_txt = "Hit date not disclosed" if d is None else f"{d} day{'s' if d != 1 else ''} to disclose"
+    if r.get("unverified"):
+        days_txt = "Claimed by a leak site or threat actor. The organisation has not confirmed it."
     rec = f"<div><dt>Records (AU)</dt><dd>{r['records_impacted']:,}</dd></div>" if r.get("records_impacted") else ""
     when = f"<span>{esc(r['disclosure_time_aedt'])}</span>" if r.get("disclosure_time_aedt") else ""
     steps = "".join(f"<li><b>{esc(t['data'])}:</b> {esc(t['action'])}</li>" for t in todo(r, guidance))
-    sources = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener noreferrer">{esc(s["label"])} {EXT_ICON}</a></li>'
-                      for s in r.get("sources", []) if str(s.get("url", "")).startswith("https://"))
+    sources = "".join(source_item(s) for s in r.get("sources", []) if str(s.get("url", "")).startswith("https://"))
+    history = updates_section(r)
     notes = f'<p class="notes">{esc(r["notes"])}</p>' if r.get("notes") else ""
     body = f"""<article class="inc wrap" style="--sc:{colour}">
   <p class="crumb"><a href="../../#tracker">Incidents</a> <span aria-hidden="true">/</span> {esc(r['sector'])}</p>
@@ -219,7 +260,7 @@ def incident_page(r, guidance, v=None, posts=()):
     <div><h1>{esc(r['organisation'])}</h1><p class="sub">{esc(r['sector'])}<span class="sep" aria-hidden="true">·</span>{esc(r['attack_type'])}</p></div>
   </div>
   <p class="badges"><span class="st">{esc(r['status'])}</span> {uv}</p>
-  <div class="big"><b{' class="slow"' if d is not None and d > 30 else ''}>{'?' if d is None else d}</b><span>{esc(days_txt)}</span></div>
+  <div class="big"><b{' class="claim"' if r.get('unverified') else ' class="slow"' if d is not None and d > 30 else ''}>{'Claim' if r.get('unverified') else '?' if d is None else d}</b><span>{esc(days_txt)}</span></div>
   <dl class="facts">
     <div><dt>Hit</dt><dd>{esc(fmt(r.get('est_hit_date')))}<span>{esc(r.get('date_hit_text') or '')}</span></dd></div>
     <div><dt>Disclosed</dt><dd>{esc(fmt(r['date_disclosed']))}{when}</dd></div>
@@ -230,6 +271,7 @@ def incident_page(r, guidance, v=None, posts=()):
   <h2>What you should do</h2>
   <ul class="todo">{steps}</ul>
   <p class="more">Full plain-English guide: <a href="../../#safe">Worried you're affected? Do this.</a></p>
+{history}
   <h2>Sources</h2>
   <ul class="src">{sources}</ul>{related_section(r, v, posts)}
   <p class="actions"><button type="button" class="share" data-share="{esc(url(slug))}" hidden>{SHARE_ICON}<span>Share</span></button>
@@ -243,7 +285,7 @@ def incident_page(r, guidance, v=None, posts=()):
         "publisher": {"@type": "Organization", "name": "cyberXposed", "url": SITE_URL + "/"},
         "isBasedOn": [s["url"] for s in r.get("sources", [])],
     }
-    return shell(title=title, description=desc, canonical=url(slug), image=f"{SITE_URL}/og/{slug}.png",
+    return shell(noindex=bool(r.get("unverified")), title=title, description=desc, canonical=url(slug), image=f"{SITE_URL}/og/{slug}.png",
                  body=body, jsonld=jsonld)
 
 
@@ -256,9 +298,7 @@ def build_incident_pages(rows, guidance, root=ROOT):
     if out.exists():
         for p in out.iterdir():
             if p.is_dir() and p.name not in want:
-                for f in p.iterdir():
-                    f.unlink()
-                p.rmdir()
+                shutil.rmtree(p)
     for r in rows:
         p = out / r["slug"] / "index.html"
         p.parent.mkdir(parents=True, exist_ok=True)
