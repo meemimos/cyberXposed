@@ -46,7 +46,32 @@
 .sc-fig{margin:0;background:#0f0f11;border-radius:14px;padding:16px}
 .sc-fig figcaption{font-weight:600;margin-bottom:10px}.sc-svg{width:100%;max-width:520px;height:auto;display:block}
 .sc-note{font-size:13px;color:var(--mute)}
-.sc-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.sc-hero{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:12px}
+.sc-h{background:#0f0f11;border-radius:20px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.sc-hl{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8a8a93}
+.sc-h b{font:700 clamp(44px,6vw,72px)/1 var(--mono);letter-spacing:-.04em;color:#f5f5f7}.sc-h b small{font-size:.32em;letter-spacing:0;color:var(--mute);font-weight:500}
+.sc-h span:last-child{font-size:14px;color:var(--mute);line-height:1.45}
+.sc-h-worst{background:radial-gradient(120% 140% at 0% 0%,rgba(255,61,94,.22),rgba(255,61,94,0) 60%),#120a0c}
+.sc-h-worst b{color:var(--red);text-shadow:0 0 28px rgba(255,61,94,.55)}
+.sc-race{background:#0b0b0d;border-radius:20px;padding:20px 22px 14px;margin-bottom:10px}
+.sc-race-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.sc-race-h h3{margin:0;font-size:17px}
+.sc-key{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);color:#8a8a93}.sc-key i{width:0;height:12px;border-left:1.5px dashed #6a6a72}
+.sc-race ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.sc-bar{display:grid;grid-template-columns:24px minmax(120px,220px) minmax(0,1fr) 64px;gap:12px;align-items:center;min-height:40px}
+.sc-rk{font:600 13px var(--mono);color:#8a8a93;text-align:right}
+.sc-who{display:flex;flex-direction:column;min-width:0}.sc-who b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sc-who small{font-size:12px;color:#8a8a93}
+.sc-trk{position:relative;height:12px;border-radius:99px;background:#16161a}
+.sc-trk::after{content:"";position:absolute;top:-6px;bottom:-6px;left:var(--mark);border-left:1.5px dashed #4a4a52}
+.sc-trk i{position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:99px;background:#5a5a62;transform-origin:left;animation:scgrow .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 60ms)}
+.sc-bar.hot .sc-trk i{background:linear-gradient(90deg,#7a1424,#ff3d5e);box-shadow:0 0 14px rgba(255,61,94,.55)}
+.sc-dd{font:700 18px var(--mono);text-align:right;color:#e4e4e8}.sc-dd small{font-size:12px;color:#8a8a93;margin-left:1px}.sc-bar.hot .sc-dd{color:var(--red)}
+@keyframes scgrow{from{transform:scaleX(0)}}
+.sc-fast{background:#0f0f11;border-radius:20px;padding:16px 22px;margin-bottom:12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.sc-fast h3{margin:0;font-size:15px;color:#c9c9cf}.sc-fast ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.sc-fast li{display:inline-flex;gap:8px;align-items:center;background:color-mix(in srgb,var(--green,#3dff8f) 9%,transparent);border-radius:99px;padding:5px 12px;font-size:13px}.sc-fast li span{font:600 12px var(--mono);color:var(--green,#3dff8f)}
+@media(max-width:820px){.sc-hero{grid-template-columns:1fr 1fr}.sc-h-worst{grid-column:1/-1}}
+@media(max-width:560px){.sc-bar{grid-template-columns:20px minmax(0,1fr) 52px;grid-template-areas:"rk who dd" ". trk trk";gap:4px 10px;padding:4px 0}.sc-rk{grid-area:rk}.sc-who{grid-area:who}.sc-dd{grid-area:dd}.sc-trk{grid-area:trk;height:8px}.sc-race{padding:16px 14px 10px}.sc-h{padding:18px}}
+.sc-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.sc-tools a.chip{text-decoration:none;display:inline-flex;align-items:center}.sc-share{display:inline-flex;align-items:center;gap:6px}
 .sc-embed{margin:0 0 16px}.sc-embed label{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
 .sc-embed textarea{width:100%;background:#000;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:500 13px var(--mono)}
 .sc-law{background:#0f0f11;border-radius:14px;padding:16px 18px;margin:8px 0 12px}.sc-law ul{margin:0;padding-left:18px}.sc-law li{margin-bottom:8px}
@@ -75,7 +100,7 @@ h3{margin:0 0 6px;font-size:18px}
 .kicker i{color:var(--mute);font-style:normal;margin:0 6px}
 .mono{font-family:var(--mono)}
 
-.nav{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.96);backdrop-filter:blur(6px);border-bottom:2px solid var(--red);padding:0 max(5vw,16px)}
+.nav{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
 .pricebar{color:var(--mute);font-size:13px;margin:0 calc(-1 * max(5vw,16px));padding:0 max(5vw,16px);border-bottom:1px solid var(--line)}
 .pb-row{display:flex;align-items:center;gap:6px 22px;min-height:34px;white-space:nowrap}
 .pb-row>*{flex:none}
@@ -94,7 +119,7 @@ h3{margin:0 0 6px;font-size:18px}
 .navr{display:flex;gap:10px;align-items:center}
 .navr select{min-height:38px;padding:6px 10px;font-size:14px;border-radius:99px}
 .gh-btn{display:inline-flex;align-items:center;gap:8px;font:600 14px Overpass,sans-serif;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:6px 6px 6px 12px;background:rgba(255,255,255,.06)}
-.gh-btn:hover{border-color:var(--red);color:#fff}.gh-count{background:rgba(255,255,255,.12);border-radius:99px;padding:2px 10px;font-size:13px;color:var(--amber)}
+.gh-btn:hover{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff}.gh-count{background:rgba(255,255,255,.12);border-radius:99px;padding:2px 10px;font-size:13px;color:var(--amber)}
 select,input[type=search],input[type=text]{background:#000;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:500 15px var(--mono);min-height:44px}
 /* logo glitch: two copies clipped to the X jump sideways with colour shifts; a black block blinks the "_" cursor */
 .lg{position:relative;display:inline-block;line-height:0}
@@ -132,26 +157,64 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .hl{color:var(--red)}
 .sub{font-size:clamp(17px,1.6vw,20px);color:#b9b9c0;max-width:56ch;margin:0 0 20px}
 .check{display:flex;gap:8px;background:#0b0b0c;border:1px solid #3a3a40;border-radius:14px;padding:6px;max-width:640px}
-.check:focus-within{border-color:var(--red)}
+.check:focus-within{border-color:#6a6a72}
 .check input{flex:1;border:0;background:transparent;font-size:16px}.check input:focus-visible{outline:none}
 .cta{font:700 16px Overpass,sans-serif;min-height:44px;padding:0 20px;border:0;border-radius:10px;background:var(--red);color:#000;cursor:pointer;white-space:nowrap}
 .cta:hover{filter:brightness(1.1)}
 .try{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:14px;color:var(--mute)}
 .chip{font:500 13px var(--mono);background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 12px;min-height:34px;cursor:pointer}
-.chip:hover,.chip[aria-pressed=true]{border-color:var(--red);color:var(--red)}
+.chip:hover{border-color:#3a3a40;color:#fff}.chip[aria-pressed=true]{background:#f5f5f7;border-color:#f5f5f7;color:#000}
 .verdict{margin-top:20px;max-width:680px}
 .dchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
 .dchip{font:600 12px var(--mono);color:var(--ink);background:#1a1a1e;border-radius:99px;padding:3px 10px}
 .todo a{white-space:nowrap}
-.multi-btn{margin-top:14px;background:none;border:0;padding:6px 0;color:var(--cyan);font:600 15px Overpass,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
-.multi{margin-top:6px;max-width:680px;background:#0e0e10;border-radius:14px;padding:16px}
-.multi input{width:100%;margin:8px 0}
-.mlist{max-height:240px;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 12px;margin-bottom:10px}
-.mlist label{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 0;cursor:pointer}
-.mlist input{width:18px;height:18px;margin:0;accent-color:var(--red)}
-.mlist small{color:var(--mute)}
+.multi-btn{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:rgba(255,255,255,.06);border:0;border-radius:99px;padding:8px 16px;color:#e4e4e8;font:600 14px Overpass,sans-serif;cursor:pointer;min-height:40px;transition:background .15s,color .15s}
+.multi-btn:hover,.multi-btn[aria-expanded=true]{background:rgba(255,255,255,.1);color:#fff}
+.multi{margin-top:12px;max-width:720px;background:#0e0e10;border-radius:20px;padding:22px 22px 18px;animation:pop .25s ease-out}
+.m-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.m-head h3{margin:0;font-size:19px;letter-spacing:-.01em}.m-head p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.m-close{flex:none;width:32px;height:32px;border-radius:50%;border:0;background:rgba(255,255,255,.06);color:#c9c9cf;display:grid;place-items:center;cursor:pointer}.m-close:hover{background:rgba(255,255,255,.12);color:#fff}
+.m-field{position:relative;margin-top:16px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#16161a;border-radius:14px;padding:8px 10px;cursor:text;transition:box-shadow .15s}
+.m-field:focus-within{box-shadow:0 0 0 2px rgba(255,255,255,.22)}
+.m-tokens{display:contents;list-style:none;margin:0;padding:0}
+.m-tok{display:inline-flex;align-items:center;gap:6px;background:#24242a;color:#f0f0f2;border-radius:99px;padding:4px 4px 4px 12px;font-size:14px;line-height:1.2;animation:pop .15s ease-out}
+.m-tok i{width:7px;height:7px;border-radius:50%;background:var(--tc);flex:none}
+.m-tok button{width:24px;height:24px;border:0;border-radius:50%;background:transparent;color:#9a9aa0;display:grid;place-items:center;cursor:pointer}.m-tok button:hover{background:rgba(255,255,255,.1);color:#fff}
+#mq{flex:1 1 160px;min-width:140px;background:transparent;border:0;outline:0;color:var(--ink);font:16px Overpass,sans-serif;padding:6px 4px;min-height:32px}
+#mq::placeholder{color:#6f6f78}
+.m-sug{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:15;list-style:none;margin:0;padding:6px;background:#1a1a1f;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.6);max-height:300px;overflow:auto}
+.m-sug li{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:10px;cursor:pointer;font-size:15px}
+.m-sug li small{margin-left:auto;color:var(--mute);font-size:13px;white-space:nowrap}
+.m-sug li i{width:7px;height:7px;border-radius:50%;background:var(--tc);flex:none}
+.m-sug li[aria-selected=true],.m-sug li:hover{background:#26262d}
+.m-sug li.m-free{color:var(--mute)}
+.m-quick{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:12px;font-size:13px;color:var(--mute)}
+.m-quick button{border:0;background:transparent;color:#c9c9cf;font:500 13px Overpass,sans-serif;border-radius:99px;padding:4px 10px;min-height:28px;cursor:pointer;box-shadow:inset 0 0 0 1px #2a2a30}.m-quick button:hover{color:#fff;box-shadow:inset 0 0 0 1px #4a4a52}
+.m-sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-top:20px;padding-top:18px;border-top:1px solid #1e1e22}
+.m-sum b{font:600 26px/1.1 var(--mono);letter-spacing:-.02em}.m-sum b em{font-style:normal;color:var(--red)}.m-sum span{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.m-acts{display:flex;gap:8px}
+.m-acts button{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:99px;padding:7px 14px;min-height:34px;font:600 13px Overpass,sans-serif;cursor:pointer;background:rgba(255,255,255,.06);color:#e4e4e8}.m-acts button:hover{background:rgba(255,255,255,.12);color:#fff}
+.m-res{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:2px}
+.m-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border-radius:14px;background:#131316}
+.m-row .logo{width:36px;height:36px;border-radius:10px;font-size:13px}
+.m-row h4{margin:0;font-size:15px;line-height:1.3}.m-row h4 a{color:#f5f5f7;text-decoration:none}.m-row h4 a:hover{text-decoration:underline}
+.m-row p{margin:2px 0 0;font-size:13px;color:var(--mute)}
+.m-end{display:flex;align-items:center;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.m-row .stamp-s{width:70px}
+.m-ok{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--green) 12%,transparent);color:var(--green)}
+.m-okt{font:600 12px var(--mono);color:var(--green)}
+.m-list-h{margin:26px 0 6px;font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#8a8a93}
+.m-dt{background:#131316;border-radius:14px;margin-top:6px}
+.m-dt summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;min-height:48px}
+.m-dt summary::-webkit-details-marker{display:none}
+.m-dt summary b{font-size:15px}.m-dt summary span{color:var(--mute);font-size:13px;margin-left:auto;text-align:right}
+.m-dt summary::after{content:"";width:8px;height:8px;border-right:1.6px solid #8a8a93;border-bottom:1.6px solid #8a8a93;transform:rotate(45deg);margin:-4px 2px 0 4px;transition:transform .2s;flex:none}
+.m-dt[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.m-dt .todo{margin:0;padding:0 18px 16px 36px}
+.m-note{margin:14px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:600px){.multi{padding:18px 14px 14px;border-radius:18px;margin-left:-4px;margin-right:-4px}.m-row{grid-template-columns:auto minmax(0,1fr)}.m-end{grid-column:2;justify-content:flex-start}.m-sum b{font-size:22px}}
 .mgroup{margin:14px 0 0}.mgroup h3{margin:0 0 4px;font-size:15px}.mgroup .meta{margin:0 0 4px}
-.vcard{border:0;border-left:3px solid var(--sc);background:#0e0e10;border-radius:12px;padding:16px 18px;margin-bottom:10px;animation:pop .3s ease-out}
+.vcard{border:0;background:#0e0e10;border-radius:12px;padding:16px 18px;margin-bottom:10px;animation:pop .3s ease-out}
 @keyframes pop{from{opacity:0;transform:translateY(6px)}}
 .vbig{font-weight:800;font-size:clamp(24px,3vw,34px);line-height:1.1;margin:2px 0 6px}
 .todo{margin:10px 0 0;padding-left:18px}.todo li{margin-bottom:4px}
@@ -189,8 +252,8 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .hmap-wrap{position:relative;z-index:1;margin-top:clamp(24px,4vw,44px);perspective:1400px}
 .hmap{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1);will-change:transform}
 .hmap.tilting{transition:transform .12s ease-out}
-.hmap{position:relative;margin:0;border:1px solid #1f3a3d;border-radius:18px;background:radial-gradient(120% 90% at 50% 40%,#04161a 0%,#000 70%);overflow:hidden;box-shadow:0 0 0 1px rgba(46,230,242,.06) inset,0 0 60px rgba(46,230,242,.06)}
-.hmap::before,.hmap::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--cyan);opacity:.7;pointer-events:none;z-index:2}
+.hmap{position:relative;margin:0;border:1px solid var(--line);border-radius:18px;background:radial-gradient(120% 90% at 50% 40%,#04161a 0%,#000 70%);overflow:hidden}
+.hmap::before,.hmap::after{display:none}
 .hmap::before{top:8px;left:8px;border-right:0;border-bottom:0}.hmap::after{bottom:8px;right:8px;border-left:0;border-top:0}
 #hsvg{display:block;width:100%;height:auto;min-height:240px;transition:none}
 .land{fill:none;stroke:#2ee6f2;stroke-opacity:.32;stroke-width:.95;stroke-linecap:round}
@@ -199,7 +262,7 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .hgrid line{stroke:#2ee6f2;stroke-opacity:.07;stroke-width:.15}
 #sweepL{stroke:#2ee6f2;stroke-opacity:.8;vector-effect:non-scaling-stroke;stroke-width:1.5}
 .sweep.lock #sweepL{stroke:#ff3d5e;stroke-width:2.5}
-.hmap.lock{border-color:rgba(255,61,94,.6)}
+.hmap.lock{border-color:#3a3a40}
 .hm.hit .core{stroke:#fff;stroke-width:.5}.hm.hit .glow{fill:#ff3d5e;opacity:.6}.hm.hit .ring{animation:ping .9s ease-out infinite!important;stroke:#ff3d5e}
 .hud-tl .det{color:#ff3d5e;text-shadow:0 0 10px rgba(255,61,94,.7)}
 .hm{cursor:pointer;outline:none}
@@ -214,19 +277,19 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .arc{fill:none;stroke:var(--mag);stroke-width:.3;stroke-dasharray:2 3;opacity:.38;animation:flow 3s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-25}}
 .hud{position:absolute;z-index:3;font:600 12px var(--mono);color:#9fe9ef;letter-spacing:.06em;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.hbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 16px 6px 44px;border-bottom:1px solid rgba(46,230,242,.12)}
+.hbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:14px 16px 6px 44px;border-bottom:1px solid var(--line)}
 .hbar .hud,.hfoot{position:static}
-.hfoot{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:10px 16px 12px;border-top:1px solid rgba(46,230,242,.12);font:500 12px var(--mono);color:var(--mute);letter-spacing:.04em}
+.hfoot{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:10px 16px 12px;border-top:1px solid var(--line);font:500 12px var(--mono);color:var(--mute);letter-spacing:.04em}
 .lg-st{display:flex;flex-wrap:wrap;gap:4px 12px}
 .hud-tl{top:16px;left:44px}.hud-tl b{color:var(--cyan);text-shadow:0 0 10px rgba(46,230,242,.6)}.hud-tl span{color:var(--mute)}
 .hud-tr{top:12px;right:14px;gap:6px}
-.hv{font:700 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.6);color:#9fe9ef;border:1px solid #1f4c50;border-radius:8px;padding:6px 12px;min-height:34px;cursor:pointer}
-.hv[aria-pressed=true]{border-color:var(--cyan);color:#000;background:var(--cyan)}
+.hv{font:700 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.6);color:#9fe9ef;border:1px solid #2a2a30;border-radius:8px;padding:6px 12px;min-height:34px;cursor:pointer}
+.hv[aria-pressed=true]{border-color:#f5f5f7;color:#000;background:#f5f5f7}
 .hud-bl{bottom:14px;left:16px;right:220px;font-weight:500;color:var(--mute)}
 .hfoot .k2{white-space:nowrap}.hfoot .k2 i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:var(--mc);box-shadow:0 0 8px var(--mc)}
 .ww{font:600 12px var(--mono);background:rgba(255,255,255,.06);border:0;color:#c9c9cf;border-radius:99px;padding:4px 10px;min-height:24px;cursor:help}.ww:hover{color:#fff}
 .hud-br{top:62px;right:16px;color:var(--cyan);opacity:.75}
-.htip{position:absolute;z-index:5;width:min(300px,80%);background:rgba(4,10,12,.94);border:1px solid var(--mc,var(--cyan));border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.4;box-shadow:0 0 24px color-mix(in srgb,var(--mc,#2ee6f2) 35%,transparent);pointer-events:none;backdrop-filter:blur(4px)}
+.htip{position:absolute;z-index:5;width:min(300px,80%);background:rgba(4,10,12,.94);border:1px solid #2a2a30;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.4;box-shadow:0 12px 32px rgba(0,0,0,.6);pointer-events:none;backdrop-filter:blur(4px)}
 .htip h4{margin:2px 0 4px;font-size:16px}.htip p{margin:6px 0 0;color:#c9c9cf}.htip .meta{color:#8fd8de}
 .htip .go{display:block;margin-top:8px;font:600 11px var(--mono);color:var(--cyan)}
 @media(max-width:700px){.hbar{padding-left:16px}.hud-tl{flex-direction:column;align-items:flex-start;gap:2px}.hud-br{display:none}#hsvg{height:min(78vw,320px)}#hsvg{min-height:200px}.hmap::before,.hmap::after{display:none}}
@@ -279,10 +342,6 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .fix{display:inline-flex;align-items:center;margin-top:8px;font-size:12px;color:#8a8a93;text-decoration:none}.fix:hover,.fix:focus-visible{color:var(--ink)}
 /* hover: the logo's glitch runs on the card's border only; text never moves */
 .card::before,.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid transparent}
-.card:hover::before,.card:focus-within::before{border-color:rgba(255,61,94,.35);animation:bglitch .5s steps(1) 1}
-.card:hover::after,.card:focus-within::after{animation:bglitch2 .5s steps(1) 1}
-@keyframes bglitch{0%{transform:translate(2px,0);clip-path:inset(0 0 60% 0);border-color:var(--red)}25%{transform:translate(-2px,1px);clip-path:inset(40% 0 0 0)}50%{transform:translate(1px,-1px);clip-path:inset(10% 0 30% 0)}75%{transform:none;clip-path:none}100%{transform:none;clip-path:none}}
-@keyframes bglitch2{0%{border-color:var(--cyan);transform:translate(-3px,0);clip-path:inset(50% 0 0 0)}25%{border-color:var(--mag);transform:translate(3px,0);clip-path:inset(0 0 55% 0)}50%{border-color:var(--cyan);transform:translate(-1px,1px);clip-path:inset(30% 0 20% 0)}75%,100%{border-color:transparent;transform:none;clip-path:none}}
 .meta{font:500 12px var(--mono);color:var(--mute)}
 .card p{margin:0;font-size:15px}
 .srcs{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:auto}
@@ -303,16 +362,16 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 select{-webkit-appearance:none;appearance:none;background:#0f0f11 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%238a8a93' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center;border:1px solid #1d1d21;border-radius:12px;
  padding:0 40px 0 14px;min-height:44px;font:500 14px/1 Overpass,sans-serif;color:#f5f5f7;cursor:pointer;transition:border-color .15s,background-color .15s}
 select:hover{background-color:#141417;border-color:#2a2a30}
-select:focus-visible{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(46,230,242,.18)}
+select:focus-visible{outline:none;border-color:#8a8a93;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
 select option{background:#141417;color:#f5f5f7}select option:disabled{color:#5f5f66}
 .tools select{min-width:150px}
 .pager select{min-height:36px;border-radius:10px;padding:0 34px 0 12px;background-position:right 11px center;font-size:13px}
 input[type=search]{background:#0f0f11;border:1px solid #1d1d21;border-radius:12px;font:500 14px Overpass,sans-serif;padding:0 14px}
-input[type=search]:hover{border-color:#2a2a30}input[type=search]:focus-visible{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(46,230,242,.18)}
+input[type=search]:hover{border-color:#2a2a30}input[type=search]:focus-visible{outline:none;border-color:#8a8a93;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
 .pager .pb{display:flex;gap:4px;flex-wrap:wrap}
 .pager button{font:600 13px var(--mono);min-width:36px;min-height:36px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-.pager button:hover:not(:disabled){border-color:var(--cyan);color:var(--cyan)}
-.pager button[aria-current=page]{background:var(--cyan);border-color:var(--cyan);color:#000}
+.pager button:hover:not(:disabled){border-color:#3a3a40;color:#fff}
+.pager button[aria-current=page]{background:#f5f5f7;border-color:#f5f5f7;color:#000}
 .pager button:disabled{opacity:.35;cursor:default}.pager .gap{padding:0 4px;align-self:center}
 .scroll{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
 table{width:100%;border-collapse:collapse;font-size:14px}
@@ -340,6 +399,7 @@ td.n.slow{color:var(--red)}
 .hist li.now::before{background:var(--sc,var(--mute))}
 .hist time{color:#8a8a93;font-family:var(--mono)}
 .hist .st{margin-left:8px}
+.bdg{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px 6px;vertical-align:middle;max-width:100%}
 .hist p{margin:3px 0 4px;color:var(--ink);font-size:13px;line-height:1.45}
 .hist a{color:#8a8a93;text-decoration:none}.hist a:hover,.hist a:focus-visible{color:var(--ink)}
 .hist a .ic{margin-left:3px;width:.85em;height:.85em}
@@ -387,7 +447,7 @@ td .srcs{margin:0}
 .ty b{display:block;font:700 13px var(--mono);color:var(--amber);margin-bottom:4px}
 .help{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:18px}
 .help a{display:block;background:#0e0e10;border:0;border-radius:12px;padding:12px;text-decoration:none;color:var(--ink)}
-.help a:hover{border-color:var(--cyan)}.help b{display:block;color:var(--cyan)}
+.help a:hover{border-color:#3a3a40;background:#131316}.help b{display:block;color:var(--cyan)}
 
 /* oss */
 .og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -402,7 +462,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
 .copy{float:right;font:600 13px Overpass,sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer}
 
 /* footer */
-.site-foot{background:#000;color:var(--mute);padding:clamp(36px,5vw,64px) max(5vw,16px) 28px;font-size:14px;border-top:4px solid var(--red)}
+.site-foot{background:#000;color:var(--mute);padding:clamp(36px,5vw,64px) max(5vw,16px) 28px;font-size:14px;border-top:1px solid var(--line)}
 .site-foot a{color:#F5F6FA;text-decoration:none}.site-foot a:hover{color:var(--red)}
 .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:32px}
 .site-foot h2{color:#F5F6FA;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
@@ -411,7 +471,7 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
 .foot-browse{font-size:12px;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:0 12px}.foot-browse b{color:#a8a8b0;font-weight:600}
 .site-foot .foot-browse a{color:#8a8a93;transition:color .15s;display:inline-flex;align-items:center;min-height:24px}.site-foot .foot-browse a:hover,.site-foot .foot-browse a:focus-visible{color:#fff}
 .foot-logo img{display:block;height:44px;width:auto}.foot-logo .lg{margin-bottom:14px}
-.upd{flex-basis:100%;font-size:12px;color:#8a8a93}
+.foot-l{display:flex;flex-direction:column;gap:6px}.upd{font-size:12px;color:#8a8a93}
 .foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
 @media (max-width:820px){.foot-r{align-items:flex-start;text-align:left}.foot-browse{justify-content:flex-start}.foot-grid{grid-template-columns:1fr 1fr}.foot-brand,.foot-grid>div:last-child{grid-column:1/-1}}
 
@@ -421,7 +481,7 @@ html.calm{scroll-behavior:auto}html.calm *,html.calm *::before,html.calm *::afte
 html.calm .sweep,html.calm .lg-x{display:none!important}
 html.calm .marq-in{transform:none}
 .fx{background:none;border:1px solid var(--line);border-radius:99px;color:var(--mute);font:500 12px var(--mono);padding:4px 10px;min-height:28px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
-.fx:hover,.fx:focus-visible{color:var(--ink);border-color:#3a3a40}.fx[aria-pressed=true]{color:var(--green);border-color:var(--green)}
+.fx:hover,.fx:focus-visible{color:var(--ink);border-color:#3a3a40}.fx[aria-pressed=true]{color:#000;background:#f5f5f7;border-color:#f5f5f7}
 @media(max-width:980px){.hg,.sg{grid-template-columns:minmax(0,1fr)}.og{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){.nrow{padding-block:6px}.links{flex-wrap:nowrap;order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:0 18px}.links a{white-space:nowrap;flex:none;font-size:14px}.gh-btn span{display:none}.pb-src{display:none}.tr,.axis{grid-template-columns:110px minmax(0,1fr) 44px}.check{flex-direction:column}}
 @media(max-width:600px){.kpis{grid-template-columns:1fr 1fr}.k b{font-size:28px}
@@ -477,14 +537,21 @@ html.calm .marq-in{transform:none}
     </form>
     <div class="try" id="try"><span>Try:</span></div>
     <div class="verdict" id="verdict" aria-live="polite"></div>
-    <button type="button" class="multi-btn" id="multiBtn" aria-expanded="false" aria-controls="multi">Use lots of companies? Check several at once</button>
-    <div class="multi" id="multi" hidden>
-      <p class="meta">Tick every company you use. You get one checklist for all of them. Nothing you tick leaves your browser.</p>
-      <label class="sr" for="mq">Filter companies</label>
-      <input id="mq" type="search" autocomplete="off" placeholder="Filter, e.g. health, Optus">
-      <div class="mlist" id="mlist" role="group" aria-label="Companies"></div>
+    <button type="button" class="multi-btn" id="multiBtn" aria-expanded="false" aria-controls="multi"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><rect x="2" y="4.5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 2.5h6.5a2 2 0 0 1 2 2V11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Check several companies at once</button>
+    <section class="multi" id="multi" aria-labelledby="mTitle" hidden>
+      <div class="m-head">
+        <div><h3 id="mTitle">Check several companies</h3><p>Add the brands you use. Everything stays in your browser.</p></div>
+        <button type="button" class="m-close" id="mClose" aria-label="Close"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="m-field" id="mField">
+        <ul class="m-tokens" id="mTokens" aria-label="Companies added"></ul>
+        <label class="sr" for="mq">Add a company</label>
+        <input id="mq" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="mSug" autocomplete="off" spellcheck="false" placeholder="Add a company, e.g. Woolies">
+        <ul class="m-sug" id="mSug" role="listbox" aria-label="Suggestions" hidden></ul>
+      </div>
+      <div class="m-quick" id="mQuick"></div>
       <div id="mout" aria-live="polite"></div>
-    </div>
+    </section>
   </div>
   <aside class="kpis" aria-label="Key figures">
     <div class="k" style="--kc:var(--red)"><b id="kTotal">–</b><span>incidents tracked</span></div>
@@ -573,12 +640,17 @@ html.calm .marq-in{transform:none}
   <label class="sc-toggle"><input type="checkbox" id="scAll"> Include unverified claims and global attacks</label>
   <div class="sc-panel" data-set="au">
   <p class="sc-scope">Verified Australian incidents (56)</p>
-  <div class="sc-kpis">
-    <div><b>3.5</b><span>median days from hit to first public statement</span></div>
-    <div><b>11</b><span>took more than 30 days to tell the public</span></div>
-    <div><b>18%</b><span>never said when the attack happened (10 of 56)</span></div>
+  <div class="sc-hero">
+    <div class="sc-h sc-h-worst"><span class="sc-hl">Longest wait</span><b>370<small> days</small></b><span>Western Sydney University took 370 days to tell the public.</span></div>
+    <div class="sc-h"><span class="sc-hl">Typical wait</span><b>3.5<small> days</small></b><span>median from the attack to the first public statement</span></div>
+    <div class="sc-h"><span class="sc-hl">Over 30 days</span><b>11<small> of 46</small></b><span>organisations took more than a month to say anything</span></div>
   </div>
-  <div class="sc-ranks"><div class="sc-rank"><h3>Slowest to disclose</h3><ol><li><span class="sc-org">Western Sydney University</span><span class="sc-d slow">370<small> days</small></span><span class="sc-meta">Education · disclosed May 2024</span></li><li><span class="sc-org">Australian Clinical Labs (Medlab Pathology)</span><span class="sc-d slow">268<small> days</small></span><span class="sc-meta">Healthcare · disclosed Oct 2022</span></li><li><span class="sc-org">NSW Reconstruction Authority</span><span class="sc-d slow">208<small> days</small></span><span class="sc-meta">Government · disclosed Oct 2025</span></li><li><span class="sc-org">Pareto Phone</span><span class="sc-d slow">143<small> days</small></span><span class="sc-meta">Fundraising · disclosed Aug 2023</span></li><li><span class="sc-org">Dymocks</span><span class="sc-d slow">99<small> days</small></span><span class="sc-meta">Retail · disclosed Sep 2023</span></li></ol></div><div class="sc-rank"><h3>Fastest to disclose</h3><ol><li><span class="sc-org">Flight Centre Travel Group</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Travel · disclosed Nov 2026</span></li><li><span class="sc-org">Cabrini Health</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Healthcare · disclosed Dec 2026</span></li><li><span class="sc-org">NAB</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Banking · disclosed Dec 2026</span></li><li><span class="sc-org">Nine Entertainment</span><span class="sc-d">1<small> day</small></span><span class="sc-meta">Media · disclosed Mar 2021</span></li><li><span class="sc-org">UnitingCare Queensland</span><span class="sc-d">1<small> day</small></span><span class="sc-meta">Healthcare · disclosed Apr 2021</span></li></ol></div></div>
+  <div class="sc-race" style="--mark:8.1%">
+    <div class="sc-race-h"><h3>Slowest to tell the public</h3><span class="sc-key"><i></i>30 days</span></div>
+    <ol><li class="sc-bar hot" style="--w:100.0%;--i:0"><span class="sc-rk">1</span><span class="sc-who"><b title="Western Sydney University">Western Sydney University</b><small>Education · May 2024</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">370<small>d</small></span></li><li class="sc-bar hot" style="--w:72.4%;--i:1"><span class="sc-rk">2</span><span class="sc-who"><b title="Australian Clinical Labs (Medlab Pathology)">Australian Clinical Labs</b><small>Healthcare · Oct 2022</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">268<small>d</small></span></li><li class="sc-bar hot" style="--w:56.2%;--i:2"><span class="sc-rk">3</span><span class="sc-who"><b title="NSW Reconstruction Authority">NSW Reconstruction Authority</b><small>Government · Oct 2025</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">208<small>d</small></span></li><li class="sc-bar hot" style="--w:38.6%;--i:3"><span class="sc-rk">4</span><span class="sc-who"><b title="Pareto Phone">Pareto Phone</b><small>Fundraising · Aug 2023</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">143<small>d</small></span></li><li class="sc-bar hot" style="--w:26.8%;--i:4"><span class="sc-rk">5</span><span class="sc-who"><b title="Dymocks">Dymocks</b><small>Retail · Sep 2023</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">99<small>d</small></span></li><li class="sc-bar hot" style="--w:18.9%;--i:5"><span class="sc-rk">6</span><span class="sc-who"><b title="THE ICONIC">THE ICONIC</b><small>Retail · Jan 2024</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">70<small>d</small></span></li><li class="sc-bar hot" style="--w:16.8%;--i:6"><span class="sc-rk">7</span><span class="sc-who"><b title="Qantas / Amadeus">Qantas / Amadeus</b><small>Aviation · Nov 2026</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">62<small>d</small></span></li><li class="sc-bar hot" style="--w:15.1%;--i:7"><span class="sc-rk">8</span><span class="sc-who"><b title="NSW Online Registry (Department of Communities and Justice)">NSW Online Registry</b><small>Government · Mar 2025</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">56<small>d</small></span></li><li class="sc-bar hot" style="--w:11.6%;--i:8"><span class="sc-rk">9</span><span class="sc-who"><b title="DoorDash (Global / AU)">DoorDash</b><small>Food delivery · Dec 2026</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">43<small>d</small></span></li><li class="sc-bar hot" style="--w:10.5%;--i:9"><span class="sc-rk">10</span><span class="sc-who"><b title="Frontier Software (SA Government payroll)">Frontier Software</b><small>Government · Dec 2021</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">39<small>d</small></span></li></ol>
+  </div>
+  <p class="sc-note">10 of 56 never said when the attack happened, so they can't be ranked.</p>
+  <div class="sc-fast"><h3>Fastest to tell the public</h3><ol><li><b>Flight Centre Travel Group</b><span>0 days</span></li><li><b>Cabrini Health</b><span>0 days</span></li><li><b>NAB</b><span>0 days</span></li><li><b>Nine Entertainment</b><span>1 day</span></li><li><b>UnitingCare Queensland</b><span>1 day</span></li></ol></div>
   <div class="sc-charts">
     <figure class="sc-fig"><figcaption>Median days to disclose by sector</figcaption><svg id="sc-sector-au" class="sc-svg" viewBox="0 0 400 216" role="img" aria-label="Median days to disclose by sector. Aviation: median 32 days from 2 incidents; Education: median 189 days from 2 incidents; Energy: median 12 days from 2 incidents; Financial services: median 3.5 days from 2 incidents; Government: median 47.5 days from 4 incidents; Healthcare: median 3 days from 8 incidents; Retail: median 9 days from 7 incidents; Telecommunications: median 3 days from 2 incidents." xmlns="http://www.w3.org/2000/svg"><style>.sc-l,.sc-v{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#ededed}.sc-l{fill:#c7c7cc}.sc-n{fill:#9a9aa0}</style><text x="140" y="19" text-anchor="end" class="sc-l">Aviation</text><rect x="148" y="7" width="25.7" height="16" rx="3" fill="#2ee6f2"/><text x="179.7" y="19" class="sc-v">32d <tspan class="sc-n">n=2</tspan></text><text x="140" y="45" text-anchor="end" class="sc-l">Education</text><rect x="148" y="33" width="152.0" height="16" rx="3" fill="#2ee6f2"/><text x="306.0" y="45" class="sc-v">189d <tspan class="sc-n">n=2</tspan></text><text x="140" y="71" text-anchor="end" class="sc-l">Energy</text><rect x="148" y="59" width="9.7" height="16" rx="3" fill="#2ee6f2"/><text x="163.7" y="71" class="sc-v">12d <tspan class="sc-n">n=2</tspan></text><text x="140" y="97" text-anchor="end" class="sc-l">Financial services</text><rect x="148" y="85" width="2.8" height="16" rx="3" fill="#2ee6f2"/><text x="156.8" y="97" class="sc-v">3.5d <tspan class="sc-n">n=2</tspan></text><text x="140" y="123" text-anchor="end" class="sc-l">Government</text><rect x="148" y="111" width="38.2" height="16" rx="3" fill="#2ee6f2"/><text x="192.2" y="123" class="sc-v">47.5d <tspan class="sc-n">n=4</tspan></text><text x="140" y="149" text-anchor="end" class="sc-l">Healthcare</text><rect x="148" y="137" width="2.4" height="16" rx="3" fill="#2ee6f2"/><text x="156.4" y="149" class="sc-v">3d <tspan class="sc-n">n=8</tspan></text><text x="140" y="175" text-anchor="end" class="sc-l">Retail</text><rect x="148" y="163" width="7.2" height="16" rx="3" fill="#2ee6f2"/><text x="161.2" y="175" class="sc-v">9d <tspan class="sc-n">n=7</tspan></text><text x="140" y="201" text-anchor="end" class="sc-l">Telecommunications</text><rect x="148" y="189" width="2.4" height="16" rx="3" fill="#2ee6f2"/><text x="156.4" y="201" class="sc-v">3d <tspan class="sc-n">n=2</tspan></text></svg><table class="sr"><caption>Median days to disclose by sector</caption><tr><th>Group</th><th>Median days</th><th>Incidents</th></tr><tr><td>Aviation</td><td>32</td><td>2</td></tr><tr><td>Education</td><td>189</td><td>2</td></tr><tr><td>Energy</td><td>12</td><td>2</td></tr><tr><td>Financial services</td><td>3.5</td><td>2</td></tr><tr><td>Government</td><td>47.5</td><td>4</td></tr><tr><td>Healthcare</td><td>3</td><td>8</td></tr><tr><td>Retail</td><td>9</td><td>7</td></tr><tr><td>Telecommunications</td><td>3</td><td>2</td></tr></table></figure>
     <figure class="sc-fig"><figcaption>Median days to disclose by year of disclosure</figcaption><svg id="sc-year-au" class="sc-svg" viewBox="0 0 400 164" role="img" aria-label="Median days to disclose by year of disclosure. 2021: median 2 days from 5 incidents; 2022: median 134.5 days from 2 incidents; 2023: median 4 days from 7 incidents; 2024: median 33 days from 5 incidents; 2025: median 6 days from 7 incidents; 2026: median 3 days from 20 incidents." xmlns="http://www.w3.org/2000/svg"><style>.sc-l,.sc-v{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#ededed}.sc-l{fill:#c7c7cc}.sc-n{fill:#9a9aa0}</style><text x="140" y="19" text-anchor="end" class="sc-l">2021</text><rect x="148" y="7" width="2.3" height="16" rx="3" fill="#ffb020"/><text x="156.3" y="19" class="sc-v">2d <tspan class="sc-n">n=5</tspan></text><text x="140" y="45" text-anchor="end" class="sc-l">2022</text><rect x="148" y="33" width="152.0" height="16" rx="3" fill="#ffb020"/><text x="306.0" y="45" class="sc-v">134.5d <tspan class="sc-n">n=2</tspan></text><text x="140" y="71" text-anchor="end" class="sc-l">2023</text><rect x="148" y="59" width="4.5" height="16" rx="3" fill="#ffb020"/><text x="158.5" y="71" class="sc-v">4d <tspan class="sc-n">n=7</tspan></text><text x="140" y="97" text-anchor="end" class="sc-l">2024</text><rect x="148" y="85" width="37.3" height="16" rx="3" fill="#ffb020"/><text x="191.3" y="97" class="sc-v">33d <tspan class="sc-n">n=5</tspan></text><text x="140" y="123" text-anchor="end" class="sc-l">2025</text><rect x="148" y="111" width="6.8" height="16" rx="3" fill="#ffb020"/><text x="160.8" y="123" class="sc-v">6d <tspan class="sc-n">n=7</tspan></text><text x="140" y="149" text-anchor="end" class="sc-l">2026</text><rect x="148" y="137" width="3.4" height="16" rx="3" fill="#ffb020"/><text x="157.4" y="149" class="sc-v">3d <tspan class="sc-n">n=20</tspan></text></svg><table class="sr"><caption>Median days to disclose by year of disclosure</caption><tr><th>Group</th><th>Median days</th><th>Incidents</th></tr><tr><td>2021</td><td>2</td><td>5</td></tr><tr><td>2022</td><td>134.5</td><td>2</td></tr><tr><td>2023</td><td>4</td><td>7</td></tr><tr><td>2024</td><td>33</td><td>5</td></tr><tr><td>2025</td><td>6</td><td>7</td></tr><tr><td>2026</td><td>3</td><td>20</td></tr></table></figure>
@@ -586,18 +658,25 @@ html.calm .marq-in{transform:none}
 </div>
   <div class="sc-panel" data-set="all" hidden>
   <p class="sc-scope">All incidents, including unverified and global (76)</p>
-  <div class="sc-kpis">
-    <div><b>4</b><span>median days from hit to first public statement</span></div>
-    <div><b>12</b><span>took more than 30 days to tell the public</span></div>
-    <div><b>20%</b><span>never said when the attack happened (15 of 76)</span></div>
+  <div class="sc-hero">
+    <div class="sc-h sc-h-worst"><span class="sc-hl">Longest wait</span><b>370<small> days</small></b><span>Western Sydney University took 370 days to tell the public.</span></div>
+    <div class="sc-h"><span class="sc-hl">Typical wait</span><b>4<small> days</small></b><span>median from the attack to the first public statement</span></div>
+    <div class="sc-h"><span class="sc-hl">Over 30 days</span><b>12<small> of 61</small></b><span>organisations took more than a month to say anything</span></div>
   </div>
-  <div class="sc-ranks"><div class="sc-rank"><h3>Slowest to disclose</h3><ol><li><span class="sc-org">Western Sydney University</span><span class="sc-d slow">370<small> days</small></span><span class="sc-meta">Education · disclosed May 2024</span></li><li><span class="sc-org">Australian Clinical Labs (Medlab Pathology)</span><span class="sc-d slow">268<small> days</small></span><span class="sc-meta">Healthcare · disclosed Oct 2022</span></li><li><span class="sc-org">NSW Reconstruction Authority</span><span class="sc-d slow">208<small> days</small></span><span class="sc-meta">Government · disclosed Oct 2025</span></li><li><span class="sc-org">Pareto Phone</span><span class="sc-d slow">143<small> days</small></span><span class="sc-meta">Fundraising · disclosed Aug 2023</span></li><li><span class="sc-org">Dymocks</span><span class="sc-d slow">99<small> days</small></span><span class="sc-meta">Retail · disclosed Sep 2023</span></li></ol></div><div class="sc-rank"><h3>Fastest to disclose</h3><ol><li><span class="sc-org">Kaseya VSA (REvil ransomware via MSPs)</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Software supply chain · disclosed Jul 2021</span></li><li><span class="sc-org">npm &#x27;chalk&#x27; / &#x27;debug&#x27; package hijack</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Software supply chain · disclosed Sep 2025</span></li><li><span class="sc-org">Axios (npm package)</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Software supply chain · disclosed Mar 2026</span></li><li><span class="sc-org">Packagist (PHP / Composer packages)</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Software supply chain · disclosed May 2026</span></li><li><span class="sc-org">VCAA</span><span class="sc-d">0<small> days</small></span><span class="sc-meta">Education · disclosed Nov 2026</span></li></ol></div></div>
+  <div class="sc-race" style="--mark:8.1%">
+    <div class="sc-race-h"><h3>Slowest to tell the public</h3><span class="sc-key"><i></i>30 days</span></div>
+    <ol><li class="sc-bar hot" style="--w:100.0%;--i:0"><span class="sc-rk">1</span><span class="sc-who"><b title="Western Sydney University">Western Sydney University</b><small>Education · May 2024</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">370<small>d</small></span></li><li class="sc-bar hot" style="--w:72.4%;--i:1"><span class="sc-rk">2</span><span class="sc-who"><b title="Australian Clinical Labs (Medlab Pathology)">Australian Clinical Labs</b><small>Healthcare · Oct 2022</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">268<small>d</small></span></li><li class="sc-bar hot" style="--w:56.2%;--i:2"><span class="sc-rk">3</span><span class="sc-who"><b title="NSW Reconstruction Authority">NSW Reconstruction Authority</b><small>Government · Oct 2025</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">208<small>d</small></span></li><li class="sc-bar hot" style="--w:38.6%;--i:3"><span class="sc-rk">4</span><span class="sc-who"><b title="Pareto Phone">Pareto Phone</b><small>Fundraising · Aug 2023</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">143<small>d</small></span></li><li class="sc-bar hot" style="--w:26.8%;--i:4"><span class="sc-rk">5</span><span class="sc-who"><b title="Dymocks">Dymocks</b><small>Retail · Sep 2023</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">99<small>d</small></span></li><li class="sc-bar hot" style="--w:18.9%;--i:5"><span class="sc-rk">6</span><span class="sc-who"><b title="THE ICONIC">THE ICONIC</b><small>Retail · Jan 2024</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">70<small>d</small></span></li><li class="sc-bar hot" style="--w:16.8%;--i:6"><span class="sc-rk">7</span><span class="sc-who"><b title="Qantas / Amadeus">Qantas / Amadeus</b><small>Aviation · Nov 2026</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">62<small>d</small></span></li><li class="sc-bar hot" style="--w:15.4%;--i:7"><span class="sc-rk">8</span><span class="sc-who"><b title="Snowflake customer accounts (UNC5537)">Snowflake customer accounts</b><small>Cloud · Jun 2024</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">57<small>d</small></span></li><li class="sc-bar hot" style="--w:15.1%;--i:8"><span class="sc-rk">9</span><span class="sc-who"><b title="NSW Online Registry (Department of Communities and Justice)">NSW Online Registry</b><small>Government · Mar 2025</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">56<small>d</small></span></li><li class="sc-bar hot" style="--w:11.6%;--i:9"><span class="sc-rk">10</span><span class="sc-who"><b title="DoorDash (Global / AU)">DoorDash</b><small>Food delivery · Dec 2026</small></span><span class="sc-trk"><i></i></span><span class="sc-dd">43<small>d</small></span></li></ol>
+  </div>
+  <p class="sc-note">15 of 76 never said when the attack happened, so they can't be ranked.</p>
+  <div class="sc-fast"><h3>Fastest to tell the public</h3><ol><li><b>Kaseya VSA (REvil ransomware via MSPs)</b><span>0 days</span></li><li><b>npm &#x27;chalk&#x27; / &#x27;debug&#x27; package hijack</b><span>0 days</span></li><li><b>Axios (npm package)</b><span>0 days</span></li><li><b>Packagist (PHP / Composer packages)</b><span>0 days</span></li><li><b>VCAA</b><span>0 days</span></li></ol></div>
   <div class="sc-charts">
     <figure class="sc-fig"><figcaption>Median days to disclose by sector</figcaption><svg id="sc-sector-all" class="sc-svg" viewBox="0 0 400 294" role="img" aria-label="Median days to disclose by sector. Aged care: median 5 days from 2 incidents; Aviation: median 32 days from 2 incidents; Cloud: median 19 days from 3 incidents; Education: median 8 days from 3 incidents; Energy: median 12 days from 2 incidents; Financial services: median 3.5 days from 2 incidents; Government: median 39 days from 5 incidents; Healthcare: median 3 days from 10 incidents; Retail: median 9 days from 7 incidents; Software supply chain: median 2 days from 8 incidents; Telecommunications: median 3 days from 2 incidents." xmlns="http://www.w3.org/2000/svg"><style>.sc-l,.sc-v{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#ededed}.sc-l{fill:#c7c7cc}.sc-n{fill:#9a9aa0}</style><text x="140" y="19" text-anchor="end" class="sc-l">Aged care</text><rect x="148" y="7" width="19.5" height="16" rx="3" fill="#2ee6f2"/><text x="173.5" y="19" class="sc-v">5d <tspan class="sc-n">n=2</tspan></text><text x="140" y="45" text-anchor="end" class="sc-l">Aviation</text><rect x="148" y="33" width="124.7" height="16" rx="3" fill="#2ee6f2"/><text x="278.7" y="45" class="sc-v">32d <tspan class="sc-n">n=2</tspan></text><text x="140" y="71" text-anchor="end" class="sc-l">Cloud</text><rect x="148" y="59" width="74.1" height="16" rx="3" fill="#2ee6f2"/><text x="228.1" y="71" class="sc-v">19d <tspan class="sc-n">n=3</tspan></text><text x="140" y="97" text-anchor="end" class="sc-l">Education</text><rect x="148" y="85" width="31.2" height="16" rx="3" fill="#2ee6f2"/><text x="185.2" y="97" class="sc-v">8d <tspan class="sc-n">n=3</tspan></text><text x="140" y="123" text-anchor="end" class="sc-l">Energy</text><rect x="148" y="111" width="46.8" height="16" rx="3" fill="#2ee6f2"/><text x="200.8" y="123" class="sc-v">12d <tspan class="sc-n">n=2</tspan></text><text x="140" y="149" text-anchor="end" class="sc-l">Financial services</text><rect x="148" y="137" width="13.6" height="16" rx="3" fill="#2ee6f2"/><text x="167.6" y="149" class="sc-v">3.5d <tspan class="sc-n">n=2</tspan></text><text x="140" y="175" text-anchor="end" class="sc-l">Government</text><rect x="148" y="163" width="152.0" height="16" rx="3" fill="#2ee6f2"/><text x="306.0" y="175" class="sc-v">39d <tspan class="sc-n">n=5</tspan></text><text x="140" y="201" text-anchor="end" class="sc-l">Healthcare</text><rect x="148" y="189" width="11.7" height="16" rx="3" fill="#2ee6f2"/><text x="165.7" y="201" class="sc-v">3d <tspan class="sc-n">n=10</tspan></text><text x="140" y="227" text-anchor="end" class="sc-l">Retail</text><rect x="148" y="215" width="35.1" height="16" rx="3" fill="#2ee6f2"/><text x="189.1" y="227" class="sc-v">9d <tspan class="sc-n">n=7</tspan></text><text x="140" y="253" text-anchor="end" class="sc-l">Software supply chain</text><rect x="148" y="241" width="7.8" height="16" rx="3" fill="#2ee6f2"/><text x="161.8" y="253" class="sc-v">2d <tspan class="sc-n">n=8</tspan></text><text x="140" y="279" text-anchor="end" class="sc-l">Telecommunications</text><rect x="148" y="267" width="11.7" height="16" rx="3" fill="#2ee6f2"/><text x="165.7" y="279" class="sc-v">3d <tspan class="sc-n">n=2</tspan></text></svg><table class="sr"><caption>Median days to disclose by sector</caption><tr><th>Group</th><th>Median days</th><th>Incidents</th></tr><tr><td>Aged care</td><td>5</td><td>2</td></tr><tr><td>Aviation</td><td>32</td><td>2</td></tr><tr><td>Cloud</td><td>19</td><td>3</td></tr><tr><td>Education</td><td>8</td><td>3</td></tr><tr><td>Energy</td><td>12</td><td>2</td></tr><tr><td>Financial services</td><td>3.5</td><td>2</td></tr><tr><td>Government</td><td>39</td><td>5</td></tr><tr><td>Healthcare</td><td>3</td><td>10</td></tr><tr><td>Retail</td><td>9</td><td>7</td></tr><tr><td>Software supply chain</td><td>2</td><td>8</td></tr><tr><td>Telecommunications</td><td>3</td><td>2</td></tr></table></figure>
     <figure class="sc-fig"><figcaption>Median days to disclose by year of disclosure</figcaption><svg id="sc-year-all" class="sc-svg" viewBox="0 0 400 164" role="img" aria-label="Median days to disclose by year of disclosure. 2021: median 2 days from 7 incidents; 2022: median 134.5 days from 2 incidents; 2023: median 4 days from 9 incidents; 2024: median 45 days from 6 incidents; 2025: median 7 days from 10 incidents; 2026: median 3 days from 27 incidents." xmlns="http://www.w3.org/2000/svg"><style>.sc-l,.sc-v{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#ededed}.sc-l{fill:#c7c7cc}.sc-n{fill:#9a9aa0}</style><text x="140" y="19" text-anchor="end" class="sc-l">2021</text><rect x="148" y="7" width="2.3" height="16" rx="3" fill="#ffb020"/><text x="156.3" y="19" class="sc-v">2d <tspan class="sc-n">n=7</tspan></text><text x="140" y="45" text-anchor="end" class="sc-l">2022</text><rect x="148" y="33" width="152.0" height="16" rx="3" fill="#ffb020"/><text x="306.0" y="45" class="sc-v">134.5d <tspan class="sc-n">n=2</tspan></text><text x="140" y="71" text-anchor="end" class="sc-l">2023</text><rect x="148" y="59" width="4.5" height="16" rx="3" fill="#ffb020"/><text x="158.5" y="71" class="sc-v">4d <tspan class="sc-n">n=9</tspan></text><text x="140" y="97" text-anchor="end" class="sc-l">2024</text><rect x="148" y="85" width="50.9" height="16" rx="3" fill="#ffb020"/><text x="204.9" y="97" class="sc-v">45d <tspan class="sc-n">n=6</tspan></text><text x="140" y="123" text-anchor="end" class="sc-l">2025</text><rect x="148" y="111" width="7.9" height="16" rx="3" fill="#ffb020"/><text x="161.9" y="123" class="sc-v">7d <tspan class="sc-n">n=10</tspan></text><text x="140" y="149" text-anchor="end" class="sc-l">2026</text><rect x="148" y="137" width="3.4" height="16" rx="3" fill="#ffb020"/><text x="157.4" y="149" class="sc-v">3d <tspan class="sc-n">n=27</tspan></text></svg><table class="sr"><caption>Median days to disclose by year of disclosure</caption><tr><th>Group</th><th>Median days</th><th>Incidents</th></tr><tr><td>2021</td><td>2</td><td>7</td></tr><tr><td>2022</td><td>134.5</td><td>2</td></tr><tr><td>2023</td><td>4</td><td>9</td></tr><tr><td>2024</td><td>45</td><td>6</td></tr><tr><td>2025</td><td>7</td><td>10</td></tr><tr><td>2026</td><td>3</td><td>27</td></tr></table></figure>
   </div>
 </div>
   <div class="sc-tools">
+    <button type="button" class="chip sc-share" id="scShare"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Share the scorecard</button>
+    <a class="chip" href="og/scorecard.png" download="cyberxposed-scorecard.png">Download share image</a>
     <button type="button" class="chip" data-dl="svg">Download charts (SVG)</button>
     <button type="button" class="chip" data-dl="png">Download charts (PNG)</button>
     <button type="button" class="chip" id="scEmbed" aria-expanded="false" aria-controls="scEmbedBox">Embed</button>
@@ -688,12 +767,14 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
     </div>
   </div>
   <div class="foot-base">
-    <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
+    <div class="foot-l">
+      <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
+      <span class="upd" id="upd"></span>
+    </div>
     <div class="foot-r">
       <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners.</span>
       <nav class="foot-browse" aria-label="Browse incidents"><b>By year</b><a href="2026/">2026</a><a href="2025/">2025</a><a href="2024/">2024</a><a href="2023/">2023</a><a href="2022/">2022</a><a href="2021/">2021</a><b>By sector</b><a href="sector/aged-care/">Aged care</a><a href="sector/aviation/">Aviation</a><a href="sector/cloud/">Cloud</a><a href="sector/education/">Education</a><a href="sector/energy/">Energy</a><a href="sector/entertainment/">Entertainment</a><a href="sector/financial-services/">Financial services</a><a href="sector/government/">Government</a><a href="sector/healthcare/">Healthcare</a><a href="sector/hospitality/">Hospitality</a><a href="sector/retail/">Retail</a><a href="sector/software-supply-chain/">Software supply chain</a><a href="sector/telecommunications/">Telecommunications</a></nav>
     </div>
-    <span class="upd" id="upd"></span>
   </div>
 </div></footer>
 
@@ -749,7 +830,7 @@ const logo = (r) => hasLogo(r)
 // The stamp's word is the "Xposed" cut from the official cyberXposed logo (assets/xposed-480.webp).
 const XP = "data:image/webp;base64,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ZWRqcGFyYW1ldGVyc6FraW5ncmVkaWVudHOBomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD+z7O88K7Pct3xEz9+F6iSRIgwW3nuFm/9t3QfHnEYyKRmYWN0aW9ueB1jb20uYW50aHJvcGljLmNsYXVkZS5wcm92aWRlZGpwYXJhbWV0ZXJzoXgfY29tLmFudGhyb3BpYy5vcmlnaW4tY29uZmlkZW5jZWd1bmtub3dua2Rlc2NyaXB0aW9ueGZDbGF1ZGUgcHJvdmlkZWQgdGhpcyBmaWxlIGF0IHRoZSByZXF1ZXN0IG9mIGEgdXNlciBhbmQgbWF5IGhhdmUgY3JlYXRlZCBvciBtb2RpZmllZCB0aGUgZmlsZSBjb250ZW50cy5tc29mdHdhcmVBZ2VudKFkbmFtZWZDbGF1ZGVyYWxsQWN0aW9uc0luY2x1ZGVk9QAAAMhqdW1iAAAAQGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaGFzaC5kYXRhAAAAABhjMnNojbOO4azlWxAXynEb0yhVuQAAAIBjYm9ypWNhbGdmc2hhMjU2Y3BhZEwAAAAAAAAAAAAAAABkaGFzaFgguWSX0zGbMbCvVUVOyQG+AOMibw/qB3XbQVCRwj0a7NxkbmFtZW5qdW1iZiBtYW5pZmVzdGpleGNsdXNpb25zgaJlc3RhcnQZNmxmbGVuZ3RoGRaHAAACPmp1bWIAAAAnanVtZGMyY2wAEQAQgAAAqgA4m3EDYzJwYS5jbGFpbS52MgAAAAIPY2JvcqVjYWxnZnNoYTI1NmlzaWduYXR1cmV4TXNlbGYjanVtYmY9L2MycGEvdXJuOmMycGE6MDUzMjdhZjAtMmQyYy00ZDhiLTgzMzQtNDEwZjc1OTc0MWU5L2MycGEuc2lnbmF0dXJlamluc3RhbmNlSUR4LHhtcDppaWQ6OGI5OWI4MzktOWEyMi00NGUwLTlmMzktNDE1OTFkMWE4MmRhcmNyZWF0ZWRfYXNzZXJ0aW9uc4OiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYIP7Ps7zwrs9y3fETP34XqJJEiDBbee4Wb/23dB8ecRjIomN1cmx4KnNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuYWN0aW9ucy52MmRoYXNoWCD7+B1RFtuq4rX6sBaIVLwMolZZXeJzz/IaF8txWocOOKJjdXJseClzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmhhc2guZGF0YWRoYXNoWCBlDsRhJz1HZN5R8hSBBWvmSJVCzilJyyWp37vrQYO8K3RjbGFpbV9nZW5lcmF0b3JfaW5mb6NkbmFtZW9BbnRocm9waWMgRmlsZXNndmVyc2lvbmUxLjAuMGtzcGVjVmVyc2lvbmUyLjQuMAAAEDhqdW1iAAAAKGp1bWRjMmNzABEAEIAAAKoAOJtxA2MycGEuc2lnbmF0dXJlAAAAEAhjYm9y0oRZAhKiASYYIVkCCjCCAgYwggGNoAMCAQICFEDloAruwjnQvriD+gZCBT1nVRMAMAoGCCqGSM49BAMDMEkxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMS4wLAYDVQQDEyVBbnRocm9waWMgQ29udGVudCBDcmVkZW50aWFscyBSb290IENBMB4XDTI2MDgwNzE4NDM1NloXDTI4MDgwNjE5NDM1NlowRDEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxKTAnBgNVBAMTIEFudGhyb3BpYyBDbGF1ZGUgQ29udGVudCBTaWduaW5nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmHoKa8tQGAUU1TS9QqU5W0Tp2N3XsvlK7BfQt6YWKwEzd2R3/dzKPEUDdCjlLjp9fT+KFjRVnuZ9v0oXvTe3k6NYMFYwDgYDVR0PAQH/BAQDAgeAMBUGA1UdJQQOMAwGCisGAQQBg+heAgEwDAYDVR0TAQH/BAIwADAfBgNVHSMEGDAWgBTOUeIEgU5kWyP448TPmj6cwddcwjAKBggqhkjOPQQDAwNnADBkAjAxcx0UngF60stVjs5G4T2eiptsBk5mf9oCtfJPAUBl8qs/PEXa8+gk1/X5QJ2DVcYCMHBfXN31YapiSqYvlIWrDVDJKOvXMl+kkz37Wt0PBI8sw486Mq6JeOhT+lRR4b1HCaFjcGFkWQ2eAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9lhAFelbw7pS11oHjKCfULJemW8pzcCpVRt+AGjSmJ8iPn07eRZRvERiikKPC8ZM6rdA7igcf4Lv5jITJA4AtpXuYwA=";
 const stamp = (size = "m") => `<span class="stamp stamp-${size}" role="img" aria-label="Xposed"><svg viewBox="0 0 480 160" aria-hidden="true"><g transform="rotate(-6 240 80)"><rect x="12" y="14" width="456" height="132" rx="22" fill="rgba(255,61,94,.06)" stroke="currentColor" stroke-width="11" filter="url(#stampInk)"/><image href="${XP}" x="46" y="18" width="388" height="121" preserveAspectRatio="xMidYMid meet"/></g></svg></span>`;
-const badge = (r) => `<span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Claimed by a leak site or threat actor. Not confirmed by the organisation."><svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Unverified claim</span>` : "");
+const badge = (r) => `<span class="bdg"><span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Claimed by a leak site or threat actor. Not confirmed by the organisation."><svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Unverified claim</span>` : "") + "</span>";
 // per-incident static page (incident/<slug>/, built by scripts/build.py) and share button
 const page = (r) => `incident/${encodeURIComponent(r.slug)}/`;
 const SHARE_IC = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -878,33 +959,105 @@ function effects() {
   b.setAttribute("aria-pressed", root.classList.contains("calm"));
   b.addEventListener("click", () => { set(!root.classList.contains("calm")); if (!root.classList.contains("calm")) location.reload(); });
 }
-/* several companies at once: one combined checklist, built only from the data already on the page */
+/* "Check several companies": add brands as removable tokens (with alias-aware suggestions), see which were Xposed,
+   and get one combined checklist. Built only from the data already on the page; nothing typed leaves the browser
+   unless the reader chooses Share (the link then lists the chosen companies). */
 function multi() {
-  const btn = $("#multiBtn"), box = $("#multi"), list = $("#mlist"), picked = new Set();
-  const rows = [...ALL].sort((a, b) => a.organisation.localeCompare(b.organisation) || byDisc(a, b));
-  const key = (r) => `${r.organisation}|${r.date_disclosed}`;
-  btn.addEventListener("click", () => { const o = box.hidden; box.hidden = !o; btn.setAttribute("aria-expanded", o); if (o) $("#mq").focus(); });
-  const draw = () => {
-    const q = norm($("#mq").value);
-    list.innerHTML = rows.filter((r) => !q || picked.has(key(r)) || names(r).some((n) => norm(n).includes(q)) || norm(r.sector).includes(q)).map((r) =>
-      `<label><input type="checkbox" value="${esc(key(r))}"${picked.has(key(r)) ? " checked" : ""}>${esc(r.organisation)} <small>${esc(D(r.date_disclosed).getUTCFullYear())}</small></label>`).join("") || `<p class="meta">No company matches.</p>`;
+  const btn = $("#multiBtn"), box = $("#multi"), q = $("#mq"), sug = $("#mSug"), toks = $("#mTokens");
+  const BY = Object.fromEntries(ALL.map((r) => [r.slug, r]));
+  let picked = [], opts = [], cur = 0;   // picked: [{slug}|{free}]
+  const keyOf = (t) => t.slug || "q:" + norm(t.free);
+  const open = (on) => { box.hidden = !on; btn.setAttribute("aria-expanded", on); if (on) q.focus(); };
+  btn.addEventListener("click", () => open(box.hidden));
+  $("#mClose").addEventListener("click", () => { open(false); btn.focus(); });
+  $("#mField").addEventListener("click", (e) => { if (e.target === e.currentTarget) q.focus(); });
+  const dot = (r) => (r.unverified ? "var(--mag)" : SC[r.status] || SC.Unknown);
+  const showSug = (list) => {
+    opts = list; cur = 0;
+    sug.innerHTML = list.map((o, i) => `<li role="option" id="ms${i}" aria-selected="${i === 0}" data-i="${i}">${o.r
+      ? `<i style="--tc:${dot(o.r)}"></i>${esc(o.r.organisation)}<small>${esc(o.r.sector)} · ${D(o.r.date_disclosed).getUTCFullYear()}</small>`
+      : `Add “${esc(o.free)}”<small>not in the tracker</small>`}</li>`).join("");
+    sug.hidden = !list.length; q.setAttribute("aria-expanded", list.length > 0);
+    if (list.length) q.setAttribute("aria-activedescendant", "ms0"); else q.removeAttribute("aria-activedescendant");
   };
-  const out = () => {
-    const sel = rows.filter((r) => picked.has(key(r)));
-    if (!sel.length) { $("#mout").innerHTML = ""; return; }
+  const move = (d) => {
+    if (!opts.length) return;
+    sug.querySelector(`[data-i="${cur}"]`)?.setAttribute("aria-selected", "false");
+    cur = (cur + d + opts.length) % opts.length;
+    const li = sug.querySelector(`[data-i="${cur}"]`); li.setAttribute("aria-selected", "true"); li.scrollIntoView({ block: "nearest" });
+    q.setAttribute("aria-activedescendant", li.id);
+  };
+  const suggest = () => {
+    const v = q.value.trim(); if (!v) { showSug([]); return; }
+    const have = new Set(picked.map(keyOf));
+    const hits = ALL.map((r) => [r, score(r, v)]).filter(([r, s]) => s > 0 && !have.has(r.slug))
+      .sort((a, b) => b[1] - a[1] || byDisc(a[0], b[0])).slice(0, 6).map(([r]) => ({ r }));
+    if (v.length >= 2 && !hits.some((h) => norm(h.r.organisation) === norm(v)) && !have.has("q:" + norm(v))) hits.push({ free: v });
+    showSug(hits);
+  };
+  const add = (o) => {
+    if (!o) return;
+    const t = o.r ? { slug: o.r.slug } : { free: o.free.slice(0, 60) };
+    if (!picked.some((p) => keyOf(p) === keyOf(t))) picked.push(t);
+    q.value = ""; showSug([]); draw(); window.cxTrack?.("Checker used");
+  };
+  const remove = (k) => { picked = picked.filter((p) => keyOf(p) !== k); draw(); q.focus(); };
+  q.addEventListener("input", suggest);
+  q.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown") { e.preventDefault(); if (sug.hidden) suggest(); else move(1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+    else if (e.key === "Enter") { e.preventDefault(); add(opts[cur]); }
+    else if (e.key === "Escape") { if (!sug.hidden) showSug([]); else { open(false); btn.focus(); } }
+    else if (e.key === "Backspace" && !q.value && picked.length) remove(keyOf(picked.at(-1)));
+  });
+  q.addEventListener("blur", () => setTimeout(() => showSug([]), 150));
+  sug.addEventListener("mousedown", (e) => { const li = e.target.closest("li"); if (li) { e.preventDefault(); add(opts[+li.dataset.i]); } });
+  toks.addEventListener("click", (e) => { const b = e.target.closest("button[data-k]"); if (b) remove(b.dataset.k); });
+  // a few well-known brands to start with
+  const POP = ["Optus", "Medibank", "Qantas", "Woolworths", "Telstra", "Coles", "Australia Post"]
+    .map((n) => ALL.filter((r) => score(r, n) >= 80).sort(byDisc)[0]).filter(Boolean).slice(0, 5);
+  const quick = () => {
+    const have = new Set(picked.map(keyOf)), left = POP.filter((r) => !have.has(r.slug));
+    $("#mQuick").innerHTML = left.length ? `<span>Popular:</span>${left.map((r) => `<button type="button" data-s="${esc(r.slug)}">${esc(r.organisation.replace(/\s*\(.*?\)/g, ""))}</button>`).join("")}` : "";
+  };
+  $("#mQuick").addEventListener("click", (e) => { const b = e.target.closest("button[data-s]"); if (b) add({ r: BY[b.dataset.s] }); });
+  const row = (t) => {
+    const r = t.slug && BY[t.slug];
+    if (!r) return `<li class="m-row"><span class="m-ok" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <div><h4>${esc(t.free)}</h4><p>No incident with two public sources in our tracker.</p></div><div class="m-end"><span class="m-okt">Not listed</span></div></li>`;
+    return `<li class="m-row">${logo(r)}<div><h4><a href="${page(r)}">${esc(r.organisation)}</a></h4><p>${esc(r.sector)} · disclosed ${esc(fmt(r.date_disclosed))}</p></div>
+      <div class="m-end">${badge(r)}${r.unverified ? "" : stamp("s")}</div></li>`;
+  };
+  const shareUrl = () => `${location.href.split("#")[0]}#check=${picked.map((t) => (t.slug ? t.slug : "q:" + encodeURIComponent(t.free))).join(",")}`;
+  function draw() {
+    toks.innerHTML = picked.map((t) => { const r = t.slug && BY[t.slug], nm = r ? r.organisation : t.free;
+      return `<li class="m-tok" style="--tc:${r ? dot(r) : "var(--green)"}"><i></i>${esc(nm)}<button type="button" data-k="${esc(keyOf(t))}" aria-label="Remove ${esc(nm)}"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></li>`; }).join("");
+    q.placeholder = picked.length ? "Add another" : "Add a company, e.g. Woolies";
+    quick();
+    if (!picked.length) { $("#mout").innerHTML = ""; return; }
+    const sel = picked.map((t) => t.slug && BY[t.slug]).filter(Boolean), hit = sel.filter((r) => !r.unverified).length, claim = sel.length - hit;
     const by = {};
-    sel.forEach((r) => (typesOf(r) || []).forEach((t) => (by[t] = by[t] || []).push(r.organisation + (r.unverified ? " (claimed)" : ""))));
+    sel.forEach((r) => (typesOf(r) || []).forEach((ty) => (by[ty] = by[ty] || []).push(r.organisation + (r.unverified ? " (claimed)" : ""))));
     const types = Object.keys(by).sort((a, b) => DT[a].priority - DT[b].priority);
-    const none = sel.filter((r) => Array.isArray(typesOf(r)) && !typesOf(r).length).map((r) => r.organisation);
     const unknown = sel.filter((r) => typesOf(r) === null).map((r) => r.organisation);
-    $("#mout").innerHTML = `<div class="meta" style="margin-top:6px">YOUR CHECKLIST FOR ${sel.length} ${sel.length === 1 ? "COMPANY" : "COMPANIES"}</div>`
-      + (types.length ? chips(types) : "")
-      + groups(types.map((t) => [t, `Exposed by ${esc([...new Set(by[t])].join(", "))}`]))
-      + (none.length ? `<p class="meta" style="margin-top:12px">No personal details reported as taken: ${esc(none.join(", "))}.</p>` : "")
-      + (unknown.length ? `<p class="meta" style="margin-top:12px">Not yet known what was taken: ${esc(unknown.join(", "))}. Check each company's own notice, and use the <a href="#safe">general steps</a> until then.</p>` : "");
-  };
-  list.addEventListener("change", (e) => { if (e.target.checked) picked.add(e.target.value); else picked.delete(e.target.value); out(); });
-  $("#mq").addEventListener("input", draw);
+    const none = sel.filter((r) => Array.isArray(typesOf(r)) && !typesOf(r).length).map((r) => r.organisation);
+    $("#mout").innerHTML = `<div class="m-sum"><div><b><em>${hit}</em> of ${picked.length} Xposed</b><span>${claim ? `${claim} more ${claim === 1 ? "has" : "have"} an unverified claim. ` : ""}${picked.length - sel.length ? `${picked.length - sel.length} not in the tracker.` : ""}${!claim && picked.length === sel.length ? "Tap a company for the full story." : ""}</span></div>
+      <div class="m-acts"><button type="button" id="mShare">${SHARE_IC}Share</button><button type="button" id="mClear">Clear</button></div></div>
+      <ul class="m-res">${picked.map(row).join("")}</ul>
+      ${types.length ? `<h4 class="m-list-h">What to do, most important first</h4>${types.map((ty, i) => `<details class="m-dt"${i < 2 ? " open" : ""}><summary><b>${esc(DT[ty].label)}</b><span>${esc([...new Set(by[ty])].join(", "))}</span></summary><ol class="todo">${DT[ty].steps.map((st) => `<li>${stepHtml(st)}</li>`).join("")}</ol></details>`).join("")}` : ""}
+      ${none.length ? `<p class="m-note">No personal details reported as taken: ${esc(none.join(", "))}.</p>` : ""}
+      ${unknown.length ? `<p class="m-note">Not yet known what was taken: ${esc(unknown.join(", "))}. Check each company's own notice, and use the <a href="#safe">general steps</a> until then.</p>` : ""}`;
+    $("#mClear").onclick = () => { picked = []; draw(); q.focus(); };
+    $("#mShare").onclick = (e) => { const url = shareUrl(), b = e.currentTarget; window.cxTrack?.("Share clicked");
+      if (navigator.share) { navigator.share({ title: "Which of my companies were Xposed?", url }).catch(() => {}); return; }
+      navigator.clipboard?.writeText(url).then(() => { b.lastChild.textContent = "Link copied"; setTimeout(() => (b.lastChild.textContent = "Share"), 1600); }); };
+  }
+  // restore a shared list: #check=slug,slug,q:Name
+  const m = location.hash.match(/^#check=(.+)$/);
+  if (m) {
+    m[1].split(",").slice(0, 30).forEach((p) => { if (p.startsWith("q:")) { const f = decodeURIComponent(p.slice(2)).trim(); if (f) picked.push({ free: f.slice(0, 60) }); } else if (BY[p]) picked.push({ slug: p }); });
+    if (picked.length) { box.hidden = false; btn.setAttribute("aria-expanded", "true"); setTimeout(() => box.scrollIntoView({ block: "start" }), 300); }
+  }
   draw();
 }
 /* anonymous usage events (no query text, no identifiers); see the analytics snippet above */
@@ -1034,6 +1187,9 @@ function timeline() {
 function scorecard() {
   const box = $("#scorecard"); if (!box) return;
   $("#scAll").addEventListener("change", (e) => box.querySelectorAll(".sc-panel").forEach((p) => p.hidden = (p.dataset.set === "all") !== e.target.checked));
+  $("#scShare")?.addEventListener("click", (e) => { const b = e.currentTarget, url = location.href.split("#")[0] + "#scorecard"; window.cxTrack?.("Share clicked");
+    if (navigator.share) { navigator.share({ title: "Who kept Australians in the dark longest?", url }).catch(() => {}); return; }
+    navigator.clipboard?.writeText(url).then(() => { b.lastChild.textContent = "Link copied"; setTimeout(() => (b.lastChild.textContent = "Share the scorecard"), 1600); }); });
   $("#scEmbed").addEventListener("click", (e) => { const o = $("#scEmbedBox").hidden; $("#scEmbedBox").hidden = !o; e.target.setAttribute("aria-expanded", o); if (o) $("#scCode").select(); });
   const save = (blob, name) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
   box.querySelectorAll("[data-dl]").forEach((b) => b.addEventListener("click", () => {

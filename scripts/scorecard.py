@@ -41,6 +41,7 @@ def stats(rows):
         "n": len(rows), "known": len(known), "unknown": len(rows) - len(known),
         "median": med(ds) if ds else None, "over30": sum(1 for d in ds if d > 30),
         "fastest": order[:5], "slowest": sorted(known, key=lambda x: (-x[1], x[0]["date_disclosed"]))[:5],
+        "slowest_all": sorted(known, key=lambda x: (-x[1], x[0]["date_disclosed"])),
         "sector": {k: (med(v), len(v)) for k, v in by(lambda r: sector(r["sector"])).items()},
         "year": {k: (med(v), len(v)) for k, v in by(lambda r: r["date_disclosed"][:4]).items()},
     }
@@ -77,17 +78,49 @@ def ranking(title, items, slow=False):
     return f'<div class="sc-rank"><h3>{esc(title)}</h3><ol>{li}</ol></div>'
 
 
+def hero(s):
+    """Three headline numbers, big enough to read in a screenshot."""
+    worst = s["slowest"][0] if s["slowest"] else None
+    w = (f'<div class="sc-h sc-h-worst"><span class="sc-hl">Longest wait</span><b>{worst[1]}<small> days</small></b>'
+         f'<span>{esc(worst[0]["organisation"])} took {worst[1]} days to tell the public.</span></div>') if worst else ""
+    return f"""<div class="sc-hero">
+    {w}
+    <div class="sc-h"><span class="sc-hl">Typical wait</span><b>{s['median'] if s['median'] is not None else '—'}<small> days</small></b><span>median from the attack to the first public statement</span></div>
+    <div class="sc-h"><span class="sc-hl">Over 30 days</span><b>{s['over30']}<small> of {s['known']}</small></b><span>organisations took more than a month to say anything</span></div>
+  </div>"""
+
+
+def race(items, top=10):
+    """Ranked bars for the slowest disclosures. Over 30 days glows red; the dashed line marks 30 days."""
+    items = items[:top]
+    if not items:
+        return ""
+    hi = max(d for _, d in items) or 1
+    mark = min(100, 30 / hi * 100)
+    rows = "".join(
+        f'<li class="sc-bar{" hot" if d > 30 else ""}" style="--w:{max(1.5, d / hi * 100):.1f}%;--i:{i}">'
+        f'<span class="sc-rk">{i + 1}</span><span class="sc-who"><b title="{esc(r["organisation"])}">{esc(re.sub(r" [(].*?[)]", "", r["organisation"]))}</b><small>{esc(sector(r["sector"]))} · {date.fromisoformat(r["date_disclosed"]).strftime("%b %Y")}</small></span>'
+        f'<span class="sc-trk"><i></i></span><span class="sc-dd">{d}<small>d</small></span></li>'
+        for i, (r, d) in enumerate(items))
+    return f"""<div class="sc-race" style="--mark:{mark:.1f}%">
+    <div class="sc-race-h"><h3>Slowest to tell the public</h3><span class="sc-key"><i></i>30 days</span></div>
+    <ol>{rows}</ol>
+  </div>"""
+
+
+def fastest(items):
+    li = "".join(f'<li><b>{esc(r["organisation"])}</b><span>{d} day{"s" if d != 1 else ""}</span></li>' for r, d in items)
+    return f'<div class="sc-fast"><h3>Fastest to tell the public</h3><ol>{li}</ol></div>'
+
+
 def panel(rows, key, label, hidden=False):
     s = stats(rows)
-    pct = round(100 * s["unknown"] / s["n"]) if s["n"] else 0
     return f"""<div class="sc-panel" data-set="{key}"{' hidden' if hidden else ''}>
   <p class="sc-scope">{esc(label)}</p>
-  <div class="sc-kpis">
-    <div><b>{s['median'] if s['median'] is not None else '—'}</b><span>median days from hit to first public statement</span></div>
-    <div><b>{s['over30']}</b><span>took more than 30 days to tell the public</span></div>
-    <div><b>{pct}%</b><span>never said when the attack happened ({s['unknown']} of {s['n']})</span></div>
-  </div>
-  <div class="sc-ranks">{ranking("Slowest to disclose", s["slowest"], True)}{ranking("Fastest to disclose", s["fastest"])}</div>
+  {hero(s)}
+  {race(s["slowest_all"])}
+  <p class="sc-note">{s['unknown']} of {s['n']} never said when the attack happened, so they can't be ranked.</p>
+  {fastest(s["fastest"])}
   <div class="sc-charts">
     {bar_chart(f"sc-sector-{key}", "Median days to disclose by sector", s["sector"], "#2ee6f2")}
     {bar_chart(f"sc-year-{key}", "Median days to disclose by year of disclosure", s["year"], "#ffb020")}
@@ -122,6 +155,8 @@ def section(rows):
   {panel(au, "au", f"Verified Australian incidents ({len(au)})")}
   {panel(rows, "all", f"All incidents, including unverified and global ({len(rows)})", hidden=True)}
   <div class="sc-tools">
+    <button type="button" class="chip sc-share" id="scShare"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Share the scorecard</button>
+    <a class="chip" href="og/scorecard.png" download="cyberxposed-scorecard.png">Download share image</a>
     <button type="button" class="chip" data-dl="svg">Download charts (SVG)</button>
     <button type="button" class="chip" data-dl="png">Download charts (PNG)</button>
     <button type="button" class="chip" id="scEmbed" aria-expanded="false" aria-controls="scEmbedBox">Embed</button>
@@ -166,10 +201,48 @@ CSS = """.sc-toggle{display:inline-flex;gap:8px;align-items:center;font:500 14px
 .sc-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px}
 .sc-fig{margin:0;background:#0f0f11;border-radius:14px;padding:16px}
 .sc-fig figcaption{font-weight:600;margin-bottom:10px}.sc-svg{width:100%;max-width:520px;height:auto;display:block}
-.sc-note{font-size:13px;color:var(--mute)}"""
+.sc-note{font-size:13px;color:var(--mute)}
+.sc-hero{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:12px}
+.sc-h{background:#0f0f11;border-radius:20px;padding:22px 22px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.sc-hl{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8a8a93}
+.sc-h b{font:700 clamp(44px,6vw,72px)/1 var(--mono);letter-spacing:-.04em;color:#f5f5f7}.sc-h b small{font-size:.32em;letter-spacing:0;color:var(--mute);font-weight:500}
+.sc-h span:last-child{font-size:14px;color:var(--mute);line-height:1.45}
+.sc-h-worst{background:radial-gradient(120% 140% at 0% 0%,rgba(255,61,94,.22),rgba(255,61,94,0) 60%),#120a0c}
+.sc-h-worst b{color:var(--red);text-shadow:0 0 28px rgba(255,61,94,.55)}
+.sc-race{background:#0b0b0d;border-radius:20px;padding:20px 22px 14px;margin-bottom:10px}
+.sc-race-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.sc-race-h h3{margin:0;font-size:17px}
+.sc-key{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--mono);color:#8a8a93}.sc-key i{width:0;height:12px;border-left:1.5px dashed #6a6a72}
+.sc-race ol{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.sc-bar{display:grid;grid-template-columns:24px minmax(120px,220px) minmax(0,1fr) 64px;gap:12px;align-items:center;min-height:40px}
+.sc-rk{font:600 13px var(--mono);color:#8a8a93;text-align:right}
+.sc-who{display:flex;flex-direction:column;min-width:0}.sc-who b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sc-who small{font-size:12px;color:#8a8a93}
+.sc-trk{position:relative;height:12px;border-radius:99px;background:#16161a}
+.sc-trk::after{content:"";position:absolute;top:-6px;bottom:-6px;left:var(--mark);border-left:1.5px dashed #4a4a52}
+.sc-trk i{position:absolute;inset:0 auto 0 0;width:var(--w);border-radius:99px;background:#5a5a62;transform-origin:left;animation:scgrow .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i) * 60ms)}
+.sc-bar.hot .sc-trk i{background:linear-gradient(90deg,#7a1424,#ff3d5e);box-shadow:0 0 14px rgba(255,61,94,.55)}
+.sc-dd{font:700 18px var(--mono);text-align:right;color:#e4e4e8}.sc-dd small{font-size:12px;color:#8a8a93;margin-left:1px}.sc-bar.hot .sc-dd{color:var(--red)}
+@keyframes scgrow{from{transform:scaleX(0)}}
+.sc-fast{background:#0f0f11;border-radius:20px;padding:16px 22px;margin-bottom:12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.sc-fast h3{margin:0;font-size:15px;color:#c9c9cf}.sc-fast ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.sc-fast li{display:inline-flex;gap:8px;align-items:center;background:color-mix(in srgb,var(--green,#3dff8f) 9%,transparent);border-radius:99px;padding:5px 12px;font-size:13px}.sc-fast li span{font:600 12px var(--mono);color:var(--green,#3dff8f)}
+@media(max-width:820px){.sc-hero{grid-template-columns:1fr 1fr}.sc-h-worst{grid-column:1/-1}}
+@media(max-width:560px){.sc-bar{grid-template-columns:20px minmax(0,1fr) 52px;grid-template-areas:"rk who dd" ". trk trk";gap:4px 10px;padding:4px 0}.sc-rk{grid-area:rk}.sc-who{grid-area:who}.sc-dd{grid-area:dd}.sc-trk{grid-area:trk;height:8px}.sc-race{padding:16px 14px 10px}.sc-h{padding:18px}}"""
 
-PAGE_CSS = """.sc-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+PAGE_CSS = """.sc-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.sc-tools a.chip{text-decoration:none;display:inline-flex;align-items:center}.sc-share{display:inline-flex;align-items:center;gap:6px}
 .sc-embed{margin:0 0 16px}.sc-embed label{display:block;font-size:14px;color:var(--mute);margin-bottom:6px}
 .sc-embed textarea{width:100%;background:#000;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:500 13px var(--mono)}
 .sc-law{background:#0f0f11;border-radius:14px;padding:16px 18px;margin:8px 0 12px}.sc-law ul{margin:0;padding-left:18px}.sc-law li{margin-bottom:8px}
 .sc-method{font-size:15px;color:#c7c7cc}.sc-method summary{cursor:pointer;font-weight:600;color:var(--ink)}.sc-method p{max-width:80ch}"""
+
+
+def share_data(rows):
+    """What the scorecard share image shows (verified Australian incidents); its hash decides when to redraw."""
+    au = [r for r in rows if r.get("country", "AU") == "AU" and not r.get("unverified")]
+    s = stats(au)
+    return {"median": s["median"], "over30": s["over30"], "known": s["known"],
+            "top": [[r["organisation"], d] for r, d in s["slowest_all"][:5]]}
+
+
+def share_hash(rows):
+    import hashlib, json
+    return hashlib.sha256(json.dumps(share_data(rows), sort_keys=True).encode()).hexdigest()[:16]
