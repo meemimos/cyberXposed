@@ -372,11 +372,13 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
 .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.3fr;gap:32px}
 .site-foot h4{color:#F5F6FA;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 12px}
 .site-foot ul{list-style:none;margin:0;padding:0}.site-foot li{margin-bottom:8px}.site-foot p{margin:0;line-height:1.55}
-.foot-browse{margin-top:18px;font-size:13px;display:flex;flex-wrap:wrap;gap:4px 14px}.foot-browse b{color:#F5F6FA;font-weight:600}
+.foot-r{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:10px;max-width:860px}
+.foot-browse{font-size:12px;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 12px}.foot-browse b{color:#a8a8b0;font-weight:600}
+.site-foot .foot-browse a{color:#8a8a93;transition:color .15s}.site-foot .foot-browse a:hover,.site-foot .foot-browse a:focus-visible{color:#fff}
 .foot-logo img{display:block;height:44px;width:auto}.foot-logo .lg{margin-bottom:14px}
 .upd{flex-basis:100%;font-size:12px;color:#8a8a93}
 .foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
-@media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand,.foot-grid>div:last-child{grid-column:1/-1}}
+@media (max-width:820px){.foot-r{align-items:flex-start;text-align:left}.foot-browse{justify-content:flex-start}.foot-grid{grid-template-columns:1fr 1fr}.foot-brand,.foot-grid>div:last-child{grid-column:1/-1}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
 /* "Reduce effects" toggle: same as reduced motion, plus no scanner sweep, glitch copies or ticker scroll, whatever the OS setting */
@@ -598,10 +600,12 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
   </div>
   <div class="foot-base">
     <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-    <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners.</span>
+    <div class="foot-r">
+      <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners.</span>
+      <nav class="foot-browse" aria-label="Browse incidents">__BROWSE__</nav>
+    </div>
     <span class="upd" id="upd"></span>
   </div>
-  <nav class="foot-browse" aria-label="Browse incidents">__BROWSE__</nav>
 </div></footer>
 
 <script>
