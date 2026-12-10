@@ -29,6 +29,20 @@ Claims that only come from a leak site or threat actor must set `"unverified": t
 ### Status
 One of `Investigating`, `Contained`, `Resolved`, `Unknown`. Use the latest official update.
 
+### Update history
+When an incident changes after it was first disclosed (new figures, containment, a regulator or court action, a class action), add an entry to the optional `updates` list instead of rewriting the record:
+
+```json
+"updates": [
+  { "date": "2022-10-03", "summary": "Confirmed about 2.1 million ID numbers were exposed.",
+    "source": { "label": "Outlet (3 Oct 2022)", "url": "https://..." } }
+]
+```
+
+- Oldest first, each dated on or after `date_disclosed` (AEDT), with one `https://` source.
+- `time_aedt` (e.g. `"9:45 AM (ASX)"`) and `status` are optional. If you set `status` on an update, also update the top-level `status` to match the latest one; `validate.py` checks this.
+- Keep `summary` to one plain sentence. Also refresh `impact` or `records_impacted` if the new figure replaces the old one.
+
 ### Records impacted
 Only count **Australian** records stated by an official source or a reputable outlet. Leave `null` if unknown, or if only a global figure exists (mention the global figure in `impact`).
 
