@@ -214,6 +214,17 @@
 <category>vulnerability</category>
 </item>
 <item>
+<title>Manage My Health cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</guid>
+<pubDate>Tue, 30 Dec 2025 13:00:00 +0000</pubDate>
+<description>Manage My Health (Healthcare (patient portal)): Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'. Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
 <title>NSW Reconstruction Authority took 208 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</guid>
@@ -247,6 +258,15 @@
 <category>supply-chain</category>
 </item>
 <item>
+<title>Jaguar Land Rover took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</guid>
+<pubDate>Mon, 01 Sep 2025 14:00:00 +0000</pubDate>
+<description>Jaguar Land Rover (Automotive / manufacturing): Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'. JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.</description>
+<category>data-breach</category>
+<category>government</category>
+</item>
+<item>
 <title>Salesloft Drift / Salesforce (UNC6395) took 19 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</guid>
@@ -274,6 +294,45 @@
 <pubDate>Tue, 01 Jul 2025 14:00:00 +0000</pubDate>
 <description>Qantas (Aviation): Social engineering / third-party platform breach. Attackers targeted an airline contact centre and stole customer records (names, emails, phones, DOB, frequent flyer numbers) from a third-party customer service platform</description>
 <category>data-breach</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>WestJet told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/westjet-2025-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/westjet-2025-06/</guid>
+<pubDate>Thu, 12 Jun 2025 14:00:00 +0000</pubDate>
+<description>WestJet (Aviation): Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider. About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
+<title>Co-op (Co-operative Group) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/co-op-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/co-op-2025-04/</guid>
+<pubDate>Tue, 29 Apr 2025 14:00:00 +0000</pubDate>
+<description>Co-op (Co-operative Group) (Retail): Network intrusion and data theft; attributed by experts to Scattered Spider. Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.</description>
+<category>data-breach</category>
+<category>financial</category>
+</item>
+<item>
+<title>Nova Scotia Power took 40 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</guid>
+<pubDate>Sun, 27 Apr 2025 14:00:00 +0000</pubDate>
+<description>Nova Scotia Power (Energy): Ransomware and data theft. About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Marks &amp; Spencer took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</guid>
+<pubDate>Mon, 21 Apr 2025 14:00:00 +0000</pubDate>
+<description>Marks &amp; Spencer (Retail): Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider. Contactless payments and Click &amp; Collect failed, then online orders were paused for about seven weeks. M&amp;S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.</description>
+<category>credentials</category>
+<category>financial</category>
+<category>ransomware</category>
 <category>supply-chain</category>
 </item>
 <item>
@@ -314,6 +373,17 @@
 <category>ransomware</category>
 </item>
 <item>
+<title>PowerSchool took 16 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/powerschool-2025-01/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/powerschool-2025-01/</guid>
+<pubDate>Mon, 06 Jan 2025 13:00:00 +0000</pubDate>
+<description>PowerSchool (Education technology): Data theft using a compromised credential on the PowerSource support portal; extortion. Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
 <title>Polyfill.io CDN cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</guid>
@@ -332,6 +402,16 @@
 <category>data-breach</category>
 <category>ransomware</category>
 <category>software</category>
+</item>
+<item>
+<title>Synnovis (NHS pathology, London) took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/synnovis-2024-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/synnovis-2024-06/</guid>
+<pubDate>Mon, 03 Jun 2024 14:00:00 +0000</pubDate>
+<description>Synnovis (NHS pathology, London) (Healthcare / pathology): Ransomware (Qilin). Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
 </item>
 <item>
 <title>Ticketek cyber incident: hit date not disclosed</title>
@@ -388,82 +468,6 @@
 <pubDate>Tue, 20 Feb 2024 13:00:00 +0000</pubDate>
 <description>Tangerine Telecom (Telecommunications): Unauthorised access (contractor credentials). Legacy customer database accessed with a contractor's login; names, DOB, mobiles, emails, postal addresses and account numbers exposed</description>
 <category>credentials</category>
-</item>
-<item>
-<title>THE ICONIC took 70 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/the-iconic-2024-01/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/the-iconic-2024-01/</guid>
-<pubDate>Tue, 09 Jan 2024 13:00:00 +0000</pubDate>
-<description>THE ICONIC (Retail / e-commerce): Credential stuffing. Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.</description>
-<category>credentials</category>
-</item>
-<item>
-<title>Court Services Victoria took 12 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/</guid>
-<pubDate>Mon, 01 Jan 2024 13:00:00 +0000</pubDate>
-<description>Court Services Victoria (Government / Justice): Ransomware (network intrusion). In-court audio-visual recording network breached; recordings of Supreme, County, Magistrates' and Coroners Court hearings potentially stolen</description>
-<category>government</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>St Vincent's Health Australia took 3 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/st-vincents-health-australia-2023-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/st-vincents-health-australia-2023-12/</guid>
-<pubDate>Thu, 21 Dec 2023 13:00:00 +0000</pubDate>
-<description>St Vincent's Health Australia (Healthcare): Network intrusion with data exfiltration. About 4.3GB of system, configuration and network credential data stolen; forensic review found no evidence patient medical, ID or banking data was taken.</description>
-<category>credentials</category>
-<category>data-breach</category>
-<category>financial</category>
-<category>health</category>
-</item>
-<item>
-<title>Nissan Oceania took 4 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/</guid>
-<pubDate>Mon, 04 Dec 2023 13:00:00 +0000</pubDate>
-<description>Nissan Oceania (Automotive / financial services): Ransomware gang intrusion and data theft (Akira claimed; Nissan did not confirm ransomware). Personal data of about 100,000 Nissan and Nissan Financial Services customers, staff and dealers in Australia and NZ stolen, including some Medicare, licence, passport and tax file numbers.</description>
-<category>data-breach</category>
-<category>financial</category>
-<category>government</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>DP World Australia took 1 day to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/</guid>
-<pubDate>Fri, 10 Nov 2023 13:00:00 +0000</pubDate>
-<description>DP World Australia (Transport and logistics (ports)): Network intrusion with data exfiltration (no ransomware deployed). Container terminals in Sydney, Melbourne, Brisbane and Fremantle halted for three days, backlogging about 30,000 containers; current and former employee personal data stolen.</description>
-<category>data-breach</category>
-<category>policy</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Pizza Hut Australia took 19 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</guid>
-<pubDate>Tue, 19 Sep 2023 14:00:00 +0000</pubDate>
-<description>Pizza Hut Australia (Retail / food delivery): Unauthorised access to customer data. Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.</description>
-<category>credentials</category>
-<category>data-breach</category>
-</item>
-<item>
-<title>Dymocks took 99 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/dymocks-2023-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dymocks-2023-09/</guid>
-<pubDate>Thu, 07 Sep 2023 14:00:00 +0000</pubDate>
-<description>Dymocks (Retail): Data breach via external data partner; customer database leaked on hacking forum. Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.</description>
-<category>data-breach</category>
-</item>
-<item>
-<title>Pareto Phone took 143 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</guid>
-<pubDate>Mon, 21 Aug 2023 14:00:00 +0000</pubDate>
-<description>Pareto Phone (Fundraising / telemarketing (charities)): Ransomware gang data theft and leak (LockBit claimed). Personal details of donors to dozens of Australian and NZ charities (e.g. Cancer Council, Canteen, Fred Hollows Foundation) stolen and posted on the dark web.</description>
-<category>data-breach</category>
-<category>government</category>
-<category>ransomware</category>
 </item>
 </channel>
 </rss>

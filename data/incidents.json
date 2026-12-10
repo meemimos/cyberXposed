@@ -3038,5 +3038,462 @@
       "lat": -33.81,
       "lon": 151.0
     }
+  },
+  {
+    "slug": "marks-and-spencer-2025-04",
+    "organisation": "Marks & Spencer",
+    "sector": "Retail",
+    "date_hit_text": "Disruption surfaced around 21 April 2025 (attackers may have been inside since February)",
+    "est_hit_date": "2025-04-21",
+    "date_disclosed": "2025-04-22",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider",
+    "impact": "Contactless payments and Click & Collect failed, then online orders were paused for about seven weeks. M&S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "London Stock Exchange – M&S RNS: Cyber Incident Update",
+        "url": "https://www.londonstockexchange.com/news-article/MKS/cyber-incident-update/16999905"
+      },
+      {
+        "label": "The Register – M&S confirms customer data stolen",
+        "url": "https://theregister.com/2025/05/13/ms_confirms_customer_data_stolen/"
+      }
+    ],
+    "notes": "First disclosed to the London Stock Exchange on 22 April 2025 (UK time). Hit date approximate. Attribution to Scattered Spider is from experts and media, not M&S.",
+    "country": "UK",
+    "aliases": [
+      "M&S",
+      "Marks and Spencer",
+      "Scattered Spider",
+      "DragonForce"
+    ],
+    "location": {
+      "city": "London",
+      "lat": 51.52,
+      "lon": -0.18
+    },
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address",
+      "dob"
+    ]
+  },
+  {
+    "slug": "co-op-2025-04",
+    "organisation": "Co-op (Co-operative Group)",
+    "sector": "Retail",
+    "date_hit_text": "Late April 2025 (systems pulled offline before 30 April)",
+    "est_hit_date": null,
+    "date_disclosed": "2025-04-30",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Network intrusion and data theft; attributed by experts to Scattered Spider",
+    "impact": "Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "TechCrunch – Co-op confirms hackers stole all 6.5 million customer records",
+        "url": "https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records"
+      },
+      {
+        "label": "Computer Weekly – Co-op chief 'incredibly sorry' for theft of 6.5m members' data",
+        "url": "https://www.computerweekly.com/news/366627833/Co-op-chief-incredibly-sorry-for-theft-of-65m-members-data"
+      }
+    ],
+    "notes": "Co-op first said on 30 April 2025 that it had taken systems offline after attempted access. Start of access not disclosed.",
+    "country": "UK",
+    "aliases": [
+      "Co-op",
+      "Cooperative Group",
+      "Co-operative"
+    ],
+    "location": {
+      "city": "Manchester",
+      "lat": 53.49,
+      "lon": -2.24
+    },
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address"
+    ]
+  },
+  {
+    "slug": "jaguar-land-rover-2025-09",
+    "organisation": "Jaguar Land Rover",
+    "sector": "Automotive / manufacturing",
+    "date_hit_text": "Weekend of 30–31 August 2025",
+    "est_hit_date": "2025-08-31",
+    "date_disclosed": "2025-09-02",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'",
+    "impact": "JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "JLR – Statement on Cyber Incident",
+        "url": "https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident"
+      },
+      {
+        "label": "Infosecurity Magazine – Jaguar Land Rover cyber incident disrupts production",
+        "url": "https://www.infosecurity-magazine.com/news/jaguar-cyber-incident-disrupts/"
+      }
+    ],
+    "notes": "Statement issued 2 September 2025 (UK time). Production restarted in phases from early October 2025. Hit date approximate.",
+    "country": "UK",
+    "aliases": [
+      "JLR",
+      "Jaguar",
+      "Land Rover",
+      "Tata Motors"
+    ],
+    "location": {
+      "city": "Coventry",
+      "lat": 52.41,
+      "lon": -1.51
+    }
+  },
+  {
+    "slug": "synnovis-2024-06",
+    "organisation": "Synnovis (NHS pathology, London)",
+    "sector": "Healthcare / pathology",
+    "date_hit_text": "Monday 3 June 2024",
+    "est_hit_date": "2024-06-03",
+    "date_disclosed": "2024-06-04",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (Qilin)",
+    "impact": "Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "NHS England (London) – Statement on Synnovis ransomware cyber attack",
+        "url": "https://www.england.nhs.uk/london/2024/06/04/nhs-london-statement-on-synnovis-ransomware-cyber-attack/"
+      },
+      {
+        "label": "BleepingComputer – Synnovis notifies of data breach after 2024 ransomware attack",
+        "url": "https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/"
+      }
+    ],
+    "notes": "Around 900,000 patients' records were reportedly in the leaked data.",
+    "country": "UK",
+    "aliases": [
+      "Synnovis",
+      "Qilin",
+      "NHS London",
+      "Guy's and St Thomas'",
+      "King's College Hospital"
+    ],
+    "location": {
+      "city": "London",
+      "lat": 51.5,
+      "lon": -0.09
+    },
+    "data_exposed": [
+      "name",
+      "dob",
+      "health"
+    ]
+  },
+  {
+    "slug": "change-healthcare-2024-02",
+    "organisation": "Change Healthcare (UnitedHealth Group)",
+    "sector": "Healthcare / payments",
+    "date_hit_text": "Intruders in from about 12 February 2024; detected 21 February",
+    "est_hit_date": "2024-02-12",
+    "date_disclosed": "2024-02-21",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (ALPHV/BlackCat) via stolen credentials on a remote-access portal without MFA",
+    "impact": "The largest US health data breach: about 190 million people. Prescription and claims processing across the US stalled for weeks. UnitedHealth paid a reported US$22m ransom.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "TechCrunch – How the ransomware attack at Change Healthcare went down: a timeline",
+        "url": "https://techcrunch.com/2025/01/27/how-the-ransomware-attack-at-Change-Healthcare-went-down-a-timeline/"
+      },
+      {
+        "label": "CTV News – UnitedHealth says hack at tech unit impacted 190 million people",
+        "url": "https://ctvnews.ca/business/article/unitedhealth-says-hack-at-tech-unit-impacted-190-million-people"
+      }
+    ],
+    "notes": "Disclosed 21 February 2024 (US time; 22 February in Australia). 190 million figure confirmed 24 January 2025.",
+    "country": "US",
+    "aliases": [
+      "Change Healthcare",
+      "UnitedHealth",
+      "Optum",
+      "ALPHV",
+      "BlackCat"
+    ],
+    "location": {
+      "city": "Nashville",
+      "lat": 36.16,
+      "lon": -86.78
+    },
+    "data_exposed": [
+      "name",
+      "address",
+      "phone",
+      "email",
+      "dob",
+      "health",
+      "financial"
+    ]
+  },
+  {
+    "slug": "colonial-pipeline-2021-05",
+    "organisation": "Colonial Pipeline",
+    "sector": "Energy",
+    "date_hit_text": "Friday 7 May 2021",
+    "est_hit_date": "2021-05-07",
+    "date_disclosed": "2021-05-08",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (DarkSide) via a leaked VPN password",
+    "impact": "The largest US fuel pipeline shut down for six days, causing fuel shortages and panic buying on the US East Coast. Colonial paid about US$4.4m in ransom; the FBI later recovered part of it.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "US Department of Energy – Colonial Pipeline cyber incident",
+        "url": "https://www.energy.gov/ceser/colonial-pipeline-cyber-incident"
+      },
+      {
+        "label": "BleepingComputer – Largest U.S. pipeline shuts down operations after ransomware attack",
+        "url": "https://www.bleepingcomputer.com/news/security/largest-us-pipeline-shuts-down-operations-after-ransomware-attack/"
+      }
+    ],
+    "notes": "Public statement 8 May 2021 (US time).",
+    "country": "US",
+    "aliases": [
+      "Colonial",
+      "DarkSide"
+    ],
+    "location": {
+      "city": "Alpharetta",
+      "lat": 34.08,
+      "lon": -84.29
+    }
+  },
+  {
+    "slug": "powerschool-2025-01",
+    "organisation": "PowerSchool",
+    "sector": "Education technology",
+    "date_hit_text": "22–28 December 2024 (stolen support-portal credential)",
+    "est_hit_date": "2024-12-22",
+    "date_disclosed": "2025-01-07",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Data theft using a compromised credential on the PowerSource support portal; extortion",
+    "impact": "Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "The Register – Database tables of student, teacher info stolen from PowerSchool",
+        "url": "https://www.theregister.com/2025/01/09/powerschool_school_data/"
+      },
+      {
+        "label": "CBC News – Alberta schools among hundreds across North America hit by cyberattack",
+        "url": "https://www.cbc.ca/lite/story/1.7426747"
+      }
+    ],
+    "notes": "Breach window per the Toronto District School Board's notice. PowerSchool told customers on 7 January 2025 (US time). Also hit Canadian school boards.",
+    "country": "US",
+    "aliases": [
+      "PowerSchool",
+      "PowerSource"
+    ],
+    "location": {
+      "city": "Folsom",
+      "lat": 38.68,
+      "lon": -121.18
+    },
+    "data_exposed": [
+      "name",
+      "address",
+      "phone",
+      "email",
+      "dob",
+      "health"
+    ]
+  },
+  {
+    "slug": "manage-my-health-2025-12",
+    "organisation": "Manage My Health",
+    "sector": "Healthcare (patient portal)",
+    "date_hit_text": "End of December 2025 (attacker's claim posted 30 December)",
+    "est_hit_date": null,
+    "date_disclosed": "2025-12-31",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'",
+    "impact": "Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "NCSC New Zealand – ManageMyHealth cyber security breach involving patient information",
+        "url": "https://www.ncsc.govt.nz/news/managemyhealth-mmh-cyber-security-breach-involving-patient-information/"
+      },
+      {
+        "label": "RNZ – Manage My Health data breach: a timeline of what happened",
+        "url": "https://www.rnz.co.nz/news/top/584053/manage-my-health-data-breach-a-timeline-of-what-happened-and-everything-we-know-so-far"
+      }
+    ],
+    "notes": "Company confirmed the breach on 31 December 2025 (NZ time). Start of access not disclosed.",
+    "country": "NZ",
+    "aliases": [
+      "MMH",
+      "ManageMyHealth",
+      "Kazu"
+    ],
+    "location": {
+      "city": "Auckland",
+      "lat": -36.85,
+      "lon": 174.76
+    },
+    "data_exposed": [
+      "name",
+      "health"
+    ]
+  },
+  {
+    "slug": "waikato-dhb-2021-05",
+    "organisation": "Waikato District Health Board",
+    "sector": "Healthcare / public hospitals",
+    "date_hit_text": "Overnight 17–18 May 2021",
+    "est_hit_date": "2021-05-18",
+    "date_disclosed": "2021-05-18",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware",
+    "impact": "A full IT outage across Waikato's five hospitals: surgeries were cancelled and patients diverted for weeks. Stolen patient and staff data was later leaked.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "RNZ – Waikato hospitals hit by major technical outage",
+        "url": "https://www.rnz.co.nz/news/national/442795/waikato-hospitals-hit-by-major-technical-outage"
+      },
+      {
+        "label": "NZ Herald – Major cyber attack at Waikato District Health Board",
+        "url": "https://www.nzherald.co.nz/waikato-news/news/major-cyber-attack-at-waikato-district-health-board-all-clinical-services-affected/Y4W3S3LOQECJLU5Q6KCACS7DSE"
+      }
+    ],
+    "notes": null,
+    "country": "NZ",
+    "aliases": [
+      "Waikato DHB",
+      "Te Whatu Ora Waikato",
+      "Waikato Hospital"
+    ],
+    "location": {
+      "city": "Hamilton",
+      "lat": -37.79,
+      "lon": 175.28
+    },
+    "data_exposed": [
+      "name",
+      "health"
+    ]
+  },
+  {
+    "slug": "nova-scotia-power-2025-04",
+    "organisation": "Nova Scotia Power",
+    "sector": "Energy",
+    "date_hit_text": "19 March – 25 April 2025",
+    "est_hit_date": "2025-03-19",
+    "date_disclosed": "2025-04-28",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware and data theft",
+    "impact": "About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Nova Scotia Power – Cyber incident updates",
+        "url": "https://www.nspower.ca/home---cyber"
+      },
+      {
+        "label": "The Record – Nearly 300,000 people were impacted by cyberattack on Nova Scotia Power",
+        "url": "https://therecord.media/thousands-impacted-cyber-nova-scotia"
+      }
+    ],
+    "notes": "Detected 25 April; first public statement 28 April 2025 (Canada time). Ransomware confirmed 23 May.",
+    "country": "CA",
+    "aliases": [
+      "NS Power",
+      "Emera"
+    ],
+    "location": {
+      "city": "Halifax",
+      "lat": 44.65,
+      "lon": -63.58
+    },
+    "data_exposed": [
+      "name",
+      "address",
+      "phone",
+      "email",
+      "drivers_licence",
+      "financial"
+    ]
+  },
+  {
+    "slug": "westjet-2025-06",
+    "organisation": "WestJet",
+    "sector": "Aviation",
+    "date_hit_text": "Friday 13 June 2025",
+    "est_hit_date": "2025-06-13",
+    "date_disclosed": "2025-06-13",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider",
+    "impact": "About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "WestJet – Update on June 13, 2025 cybersecurity incident",
+        "url": "https://www.westjet.com/en-ca/news/2025/westjet-provides-update-on-june-13-2025-cybersecurity-incident"
+      },
+      {
+        "label": "BleepingComputer – WestJet confirms recent breach exposed customers' passports",
+        "url": "https://www.bleepingcomputer.com/news/security/westjet-confirms-recent-breach-exposed-customers-passports/"
+      }
+    ],
+    "notes": null,
+    "country": "CA",
+    "aliases": [
+      "WestJet",
+      "Scattered Spider"
+    ],
+    "location": {
+      "city": "Calgary",
+      "lat": 51.05,
+      "lon": -114.07
+    },
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address",
+      "dob",
+      "passport"
+    ]
   }
 ]

@@ -34,6 +34,8 @@ TYPE_RULES = [
 ]
 
 
+COUNTRY_NAMES = {"AU": "Australia", "CA": "Canada", "NZ": "New Zealand", "UK": "United Kingdom", "US": "United States", "GLOBAL": "Global / worldwide"}
+
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
 
@@ -298,6 +300,8 @@ def incident_page(r, guidance, v=None, posts=()):
         big, big_cls, big_txt = str(d), "slow" if d > 30 else "", f"day{'s' if d != 1 else ''} from the attack to public disclosure"
     facts = [("Attack", esc(fmt(r.get("est_hit_date"))), esc(r.get("date_hit_text") or "")),
              ("Disclosed", esc(fmt(r["date_disclosed"])), esc(r.get("disclosure_time_aedt") or ""))]
+    cc = r.get("country", "AU")
+    facts.append(("Country", f'<a href="../../?country={cc}#tracker">{esc(COUNTRY_NAMES.get(cc, cc))}</a>', ""))
     if r.get("records_impacted"):
         facts.append(("Records (AU)", f"{r['records_impacted']:,}", ""))
     ups = r.get("updates") or []
