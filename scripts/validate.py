@@ -14,6 +14,9 @@ COUNTRIES = {"AU", "NZ", "UK", "US", "CA", "GLOBAL"}
 STATUSES = {"Investigating", "Contained", "Resolved", "Unknown"}
 REQUIRED = ["organisation", "sector", "date_hit_text", "date_disclosed",  # est_hit_date may be null if undisclosed
             "status", "attack_type", "impact", "sources"]
+DATA_TYPES = {"name", "email", "phone", "address", "dob", "password", "drivers_licence", "passport",
+              "medicare", "health", "financial", "tfn"}  # documented in CONTRIBUTING.md; advice in data/guidance.json
+OFFICIAL = re.compile(r"^https://([a-z0-9-]+\.)*(gov\.au|idcare\.org)/")
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
@@ -105,6 +108,9 @@ def main():
         rec = r.get("records_impacted")
         if rec is not None and (not isinstance(rec, int) or rec < 0):
             errors.append(f"{tag}: records_impacted must be a non-negative integer or null")
+        de = r.get("data_exposed", [])
+        if not isinstance(de, list) or len(set(de)) != len(de) or not set(de) <= DATA_TYPES:
+            errors.append(f"{tag}: data_exposed must be a list of unique values from {sorted(DATA_TYPES)}")
         loc = r.get("location")
         if loc is not None:
             ok = isinstance(loc, dict) and isinstance(loc.get("city"), str) and all(isinstance(loc.get(k), (int, float)) for k in ("lat", "lon"))
@@ -121,6 +127,16 @@ def main():
         if key in seen:
             errors.append(f"{tag}: duplicate organisation + disclosure date")
         seen.add(key)
+
+    gpath = path.parent / "guidance.json"
+    if gpath.exists():
+        types = json.loads(gpath.read_text(encoding="utf-8")).get("data_types", {})
+        for t in sorted(DATA_TYPES):
+            steps = types.get(t, {}).get("steps", [])
+            if not steps:
+                errors.append(f"guidance.json: data_types.{t} needs at least one step")
+            elif not any(OFFICIAL.match(st.get("url", "")) for st in steps):
+                errors.append(f"guidance.json: data_types.{t} needs at least one official Australian link (gov.au or IDCARE)")
 
     if errors:
         print("\n".join(errors))

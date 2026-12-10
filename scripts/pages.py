@@ -132,6 +132,30 @@ def todo(r, guidance):
     return hits or types[:2]
 
 
+def step_html(st):
+    link = (f' <a href="{esc(st["url"])}" rel="noopener noreferrer">{esc(st.get("link", "More"))} {EXT_ICON}</a>'
+            if str(st.get("url", "")).startswith("https://") else "")
+    return f"<li>{esc(st['text'])}{link}</li>"
+
+
+def what_to_do(r, guidance):
+    """Steps from data_exposed when it is known; otherwise the impact-text fallback."""
+    types, dt = r.get("data_exposed"), guidance.get("data_types", {})
+    if types is None:
+        items = "".join(f"<li><b>{esc(t['data'])}:</b> {esc(t['action'])}</li>" for t in todo(r, guidance))
+        return f'\n  <h2>What you should do</h2>\n  <p>Not yet known exactly what was taken. Until the organisation says, these steps are a safe start.</p>\n  <ul class="todo">{items}</ul>'
+    if not types:
+        first = "".join(step_html(st) for st in dt.get("email", {}).get("steps", [])[:1])
+        return ('\n  <h2>What was exposed</h2>\n  <p>The organisation has not said that any personal details were taken. '
+                f'Still, watch for scam messages that mention this incident.</p>\n  <ul class="todo">{first}</ul>')
+    types = sorted((t for t in types if t in dt), key=lambda t: dt[t]["priority"])
+    claimed = " (claimed)" if r.get("unverified") else ""
+    chips = "".join(f'<li>{esc(dt[t]["label"])}</li>' for t in types)
+    groups = "".join(f'<h3>{esc(dt[t]["label"])}</h3><ol class="todo">{"".join(step_html(st) for st in dt[t]["steps"])}</ol>' for t in types)
+    return (f'\n  <h2>What was exposed{claimed}</h2>\n  <ul class="chips">{chips}</ul>'
+            f'\n  <h2>What you should do, most important first</h2>\n  {groups}')
+
+
 SHARE_JS = """<script>
 document.querySelectorAll("[data-share]").forEach(function (b) {
   b.hidden = false;
@@ -249,7 +273,7 @@ def incident_page(r, guidance, v=None, posts=()):
         days_txt = "Claimed by a leak site or threat actor. The organisation has not confirmed it."
     rec = f"<div><dt>Records (AU)</dt><dd>{r['records_impacted']:,}</dd></div>" if r.get("records_impacted") else ""
     when = f"<span>{esc(r['disclosure_time_aedt'])}</span>" if r.get("disclosure_time_aedt") else ""
-    steps = "".join(f"<li><b>{esc(t['data'])}:</b> {esc(t['action'])}</li>" for t in todo(r, guidance))
+    steps = what_to_do(r, guidance)
     sources = "".join(source_item(s) for s in r.get("sources", []) if str(s.get("url", "")).startswith("https://"))
     history = updates_section(r)
     notes = f'<p class="notes">{esc(r["notes"])}</p>' if r.get("notes") else ""
@@ -268,8 +292,7 @@ def incident_page(r, guidance, v=None, posts=()):
   </dl>
   <h2>What happened</h2>
   <p>{esc(r['impact'])}</p>{notes}
-  <h2>What you should do</h2>
-  <ul class="todo">{steps}</ul>
+{steps}
   <p class="more">Full plain-English guide: <a href="../../#safe">Worried you're affected? Do this.</a></p>
 {history}
   <h2>Sources</h2>

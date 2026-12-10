@@ -45,6 +45,11 @@
     "disclosure_time_aedt": null,
     "attack_type": "Third-party platform access",
     "impact": "Subset of guest reservation details: names, contact details, stay dates and/or booking references; no card, bank or ID data; internal systems unaffected",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -80,6 +85,7 @@
     "disclosure_time_aedt": "~4:45 PM",
     "attack_type": "DDoS",
     "impact": "Internet, app & NAB Connect banking down for hours; no data taken",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -115,6 +121,13 @@
     "disclosure_time_aedt": "Evening",
     "attack_type": "Web store compromise",
     "impact": "Card details, names, addresses, emails, phones",
+    "data_exposed": [
+      "name",
+      "address",
+      "email",
+      "phone",
+      "financial"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -186,6 +199,11 @@
     "disclosure_time_aedt": "08:53",
     "attack_type": "Data theft / extortion (ransomware leak-site claim)",
     "impact": "The 2027 Dataleaks group says it stole and published client, billing, NDIS and payroll data. It claims this includes a client workbook with 9,522 contact IDs, about 127,821 Mindlink billing and service entries, 1,685 NDIS IDs, 42,075 claim references and payroll line items linked to 593 staff IDs.",
+    "data_exposed": [
+      "name",
+      "health",
+      "financial"
+    ],
     "records_impacted": null,
     "unverified": true,
     "sources": [
@@ -226,6 +244,11 @@
     "disclosure_time_aedt": "06:20",
     "attack_type": "Data theft / extortion (ransomware leak-site claim)",
     "impact": "The 2027 Dataleaks group says it stole and published staff records (demographics, expense claims, payroll) and clinical data. ForHealth runs a national network of medical and dental centres, urgent care clinics and specialist services.",
+    "data_exposed": [
+      "name",
+      "health",
+      "financial"
+    ],
     "records_impacted": null,
     "unverified": true,
     "sources": [
@@ -373,6 +396,11 @@
     "disclosure_time_aedt": null,
     "attack_type": "Cloud storage access",
     "impact": "Vet claim documents; mainly names & contact details of a limited number of customers",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -446,6 +474,12 @@
     "disclosure_time_aedt": null,
     "attack_type": "Social engineering + website vulnerability",
     "impact": "Health, treatment, Medicare & bank details copied",
+    "data_exposed": [
+      "name",
+      "medicare",
+      "health",
+      "financial"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -480,6 +514,12 @@
     "disclosure_time_aedt": null,
     "attack_type": "AI-assisted intrusion",
     "impact": "Contact & delivery data; HIBP loaded ~273.9M emails (global)",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -515,6 +555,9 @@
     "disclosure_time_aedt": "4:54 PM (ASX)",
     "attack_type": "Unauthorised access",
     "impact": "Limited employee, resident & visitor data; no clinical, ID, govt ID or financial data found",
+    "data_exposed": [
+      "name"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -550,6 +593,12 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access (My Dan's)",
     "impact": "<0.5% of My Dan's members (Cyber Daily: <20k); names, emails, phones, DOB; no payment details or passwords",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "dob"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -590,6 +639,13 @@
     "disclosure_time_aedt": null,
     "attack_type": "Third-party ticketing (accesso)",
     "impact": "Names, emails, phones; some DOB, addresses, ticket barcodes; no payment data",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "dob",
+      "address"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -630,6 +686,9 @@
     "disclosure_time_aedt": null,
     "attack_type": "Compromised staff account",
     "impact": "Mainly admin data; some limited patient info",
+    "data_exposed": [
+      "health"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -701,6 +760,10 @@
     "disclosure_time_aedt": "9:31 AM (ASX)",
     "attack_type": "Third-party booking system",
     "impact": "~500k customer names reported; some passport details",
+    "data_exposed": [
+      "name",
+      "passport"
+    ],
     "records_impacted": 500000,
     "unverified": false,
     "sources": [
@@ -772,6 +835,9 @@
     "disclosure_time_aedt": null,
     "attack_type": "Third-party CMS compromise",
     "impact": "Some account applicants' and cardholders' personal info; no payment info reported",
+    "data_exposed": [
+      "name"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -807,6 +873,7 @@
     "disclosure_time_aedt": "8:30 AM",
     "attack_type": "Undisclosed",
     "impact": "No evidence customer, team or supplier data taken",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -844,6 +911,13 @@
     "disclosure_time_aedt": null,
     "attack_type": "Third-party support system access",
     "impact": "Support tickets: contact details, some ID documents, small number of card numbers typed into messages",
+    "data_exposed": [
+      "email",
+      "phone",
+      "drivers_licence",
+      "passport",
+      "financial"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -878,6 +952,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Website defacement",
     "impact": "Homepage defaced by 'DaggerElite' during VCE exams; no evidence data or exam papers accessed",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": true,
     "sources": [
@@ -913,6 +988,9 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised server access",
     "impact": "Mainly dental providers' details; no patient data; police believe ~4GB taken",
+    "data_exposed": [
+      "name"
+    ],
     "records_impacted": null,
     "unverified": true,
     "sources": [
@@ -988,6 +1066,7 @@
     "status": "Unknown",
     "attack_type": "Supply chain: self-spreading credential-stealing worm (Shai-Hulud family)",
     "impact": "400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself",
+    "data_exposed": [],
     "sources": [
       {
         "label": "Microsoft Security",
@@ -1025,6 +1104,7 @@
     "disclosure_time_aedt": "~1:30 PM (ASX)",
     "attack_type": "Unauthorised access",
     "impact": "~900k current & former customers; partial card/bank details",
+    "data_exposed": [],
     "records_impacted": 900000,
     "unverified": false,
     "sources": [
@@ -1062,6 +1142,7 @@
     "status": "Contained",
     "attack_type": "Supply chain: malicious install hook",
     "impact": "8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure",
+    "data_exposed": [],
     "sources": [
       {
         "label": "The Cyber Signal",
@@ -1095,6 +1176,7 @@
     "status": "Contained",
     "attack_type": "Supply chain: hijacked maintainer account",
     "impact": "Backdoored axios 1.14.1 and 0.30.4 installed a cross-platform remote access trojan; ~100M weekly downloads, live ~3 hours",
+    "data_exposed": [],
     "sources": [
       {
         "label": "Sophos",
@@ -1130,6 +1212,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Self-replicating worm in npm packages stealing developer and cloud credentials",
     "impact": "A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1165,6 +1248,7 @@
     "disclosure_time_aedt": "About 23:16 (AEST) 8 Sep 2025 – Aikido detection (13:16 UTC)",
     "attack_type": "Maintainer account phishing leading to malicious package versions (crypto-stealer)",
     "impact": "A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1240,6 +1324,11 @@
     "disclosure_time_aedt": "Morning (AEST)",
     "attack_type": "Unauthorised access (stolen employee credentials)",
     "impact": "Order management system accessed with an employee's stolen login; ~280,000 email addresses, ~20,000 landline numbers and ~1,700 modem passwords taken",
+    "data_exposed": [
+      "email",
+      "phone",
+      "password"
+    ],
     "records_impacted": 280000,
     "unverified": false,
     "sources": [
@@ -1275,6 +1364,12 @@
     "disclosure_time_aedt": null,
     "attack_type": "Social engineering / third-party platform breach",
     "impact": "Attackers targeted an airline contact centre and stole customer records (names, emails, phones, DOB, frequent flyer numbers) from a third-party customer service platform",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "dob"
+    ],
     "records_impacted": 5700000,
     "unverified": false,
     "sources": [
@@ -1338,6 +1433,10 @@
     "disclosure_time_aedt": null,
     "attack_type": "Credential stuffing / account takeover",
     "impact": "Coordinated logins with stolen passwords hit member accounts at several super funds; some retirement savings withdrawn (AustralianSuper: 10 members, reimbursed)",
+    "data_exposed": [
+      "password",
+      "financial"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1378,6 +1477,9 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access (compromised registered-user account)",
     "impact": "About 9,000 sensitive court documents, including AVOs and affidavits, downloaded from the NSW Online Registry website",
+    "data_exposed": [
+      "name"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1415,6 +1517,11 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware / data theft",
     "impact": "IVF provider's patient management data (names, Medicare numbers, diagnoses, clinical notes) stolen and published on the dark web",
+    "data_exposed": [
+      "name",
+      "medicare",
+      "health"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1450,6 +1557,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Malicious JavaScript injected via a compromised third-party CDN script",
     "impact": "A free script embedded on 100,000+ websites began secretly redirecting some mobile visitors to scam and betting sites.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1520,6 +1628,11 @@
     "disclosure_time_aedt": "Evening (AEST)",
     "attack_type": "Third-party cloud platform breach",
     "impact": "Ticketek Australia account holders' names, dates of birth and email addresses exposed via a third-party cloud supplier",
+    "data_exposed": [
+      "name",
+      "dob",
+      "email"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1556,6 +1669,9 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access (Microsoft 365 / SharePoint compromise)",
     "impact": "Hackers accessed university email accounts and SharePoint files, exposing student and staff personal details; data later published online",
+    "data_exposed": [
+      "name"
+    ],
     "records_impacted": 7500,
     "unverified": false,
     "sources": [
@@ -1591,6 +1707,12 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware / data theft",
     "impact": "E-script provider's prescription data stolen (names, DOB, Medicare numbers, prescriptions); 6.5TB taken and some posted online",
+    "data_exposed": [
+      "name",
+      "dob",
+      "medicare",
+      "health"
+    ],
     "records_impacted": 12900000,
     "unverified": false,
     "sources": [
@@ -1636,6 +1758,11 @@
     "disclosure_time_aedt": null,
     "attack_type": "Data leak / extortion (third-party IT provider)",
     "impact": "Sign-in kiosk data of patrons at clubs in NSW and ACT (names, partial addresses, DOB, venue visits) posted to a public site",
+    "data_exposed": [
+      "name",
+      "address",
+      "dob"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1672,6 +1799,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Malicious maintainer backdoor in open-source library (CVE-2024-3094)",
     "impact": "A long-con contributor slipped a backdoor into a core Linux compression tool that could have let attackers into SSH servers; it was found by chance before wide rollout.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1706,6 +1834,13 @@
     "disclosure_time_aedt": null,
     "attack_type": "Unauthorised access (contractor credentials)",
     "impact": "Legacy customer database accessed with a contractor's login; names, DOB, mobiles, emails, postal addresses and account numbers exposed",
+    "data_exposed": [
+      "name",
+      "dob",
+      "phone",
+      "email",
+      "address"
+    ],
     "records_impacted": 232000,
     "unverified": false,
     "sources": [
@@ -1778,6 +1913,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Network intrusion with data exfiltration",
     "impact": "About 4.3GB of system, configuration and network credential data stolen; forensic review found no evidence patient medical, ID or banking data was taken.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1815,6 +1951,13 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware gang intrusion and data theft (Akira claimed; Nissan did not confirm ransomware)",
     "impact": "Personal data of about 100,000 Nissan and Nissan Financial Services customers, staff and dealers in Australia and NZ stolen, including some Medicare, licence, passport and tax file numbers.",
+    "data_exposed": [
+      "name",
+      "medicare",
+      "drivers_licence",
+      "passport",
+      "tfn"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1852,6 +1995,9 @@
     "disclosure_time_aedt": null,
     "attack_type": "Network intrusion with data exfiltration (no ransomware deployed)",
     "impact": "Container terminals in Sydney, Melbourne, Brisbane and Fremantle halted for three days, backlogging about 30,000 containers; current and former employee personal data stolen.",
+    "data_exposed": [
+      "name"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1888,6 +2034,13 @@
     "disclosure_time_aedt": null,
     "attack_type": "Data breach via external data partner; customer database leaked on hacking forum",
     "impact": "Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.",
+    "data_exposed": [
+      "name",
+      "email",
+      "dob",
+      "address",
+      "phone"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -1923,6 +2076,9 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware gang data theft and leak (LockBit claimed)",
     "impact": "Personal details of donors to dozens of Australian and NZ charities (e.g. Cancer Council, Canteen, Fred Hollows Foundation) stolen and posted on the dark web.",
+    "data_exposed": [
+      "name"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2031,6 +2187,10 @@
     "disclosure_time_aedt": null,
     "attack_type": "Third-party file transfer (GoAnywhere MFT, CVE-2023-0669) zero-day exploitation and data theft (Clop)",
     "impact": "About 16,000 Education department documents (including invoices, bank details and student information) were leaked on the dark web.",
+    "data_exposed": [
+      "name",
+      "financial"
+    ],
     "records_impacted": 150000,
     "unverified": false,
     "sources": [
@@ -2068,6 +2228,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Trojanised signed software update (supply-chain compromise, North Korea-linked UNC4736)",
     "impact": "A legitimate, signed version of the 3CX business phone app for Windows and Mac was laced with info-stealing malware; 3CX says it has 600,000+ customer companies.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2106,6 +2267,11 @@
     "disclosure_time_aedt": null,
     "attack_type": "Data theft via compromised vendor/employee credentials (cyber attack originating from a major vendor)",
     "impact": "Driver licence, passport and personal details of about 14 million Australian and New Zealand customers and applicants stolen.",
+    "data_exposed": [
+      "name",
+      "drivers_licence",
+      "passport"
+    ],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2164,6 +2330,12 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware / data theft (data later posted on the dark web)",
     "impact": "Personal, Medicare, credit card and some pathology data of patients and staff stolen from Medlab's IT system and later published online.",
+    "data_exposed": [
+      "name",
+      "medicare",
+      "financial",
+      "health"
+    ],
     "records_impacted": 223000,
     "unverified": false,
     "sources": [
@@ -2201,6 +2373,13 @@
     "disclosure_time_aedt": null,
     "attack_type": "Data breach (unauthorised access to a testing platform holding real customer data)",
     "impact": "Names, genders, dates of birth, addresses, emails and phone numbers of customers and members accessed; no passwords or financial data, per Vinomofo.",
+    "data_exposed": [
+      "name",
+      "dob",
+      "address",
+      "email",
+      "phone"
+    ],
     "records_impacted": 928760,
     "unverified": false,
     "sources": [
@@ -2236,6 +2415,13 @@
     "disclosure_time_aedt": null,
     "attack_type": "Data breach via compromised user credential (CRM access)",
     "impact": "Names, emails, phone numbers and delivery addresses of MyDeal customers exposed, plus dates of birth for some; no passwords or payment data.",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address",
+      "dob"
+    ],
     "records_impacted": 2200000,
     "unverified": false,
     "sources": [
@@ -2273,6 +2459,10 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware-precursor intrusion and data theft with extortion",
     "impact": "Personal and health claims data of current and former Medibank, ahm and international student customers stolen; Medibank refused to pay the ransom.",
+    "data_exposed": [
+      "name",
+      "health"
+    ],
     "records_impacted": 9700000,
     "unverified": false,
     "sources": [
@@ -2328,6 +2518,15 @@
     "disclosure_time_aedt": null,
     "attack_type": "Data breach (unauthorised access to customer data)",
     "impact": "Names, dates of birth, phone numbers and emails of current and former customers exposed, plus addresses and licence/passport numbers for a subset.",
+    "data_exposed": [
+      "name",
+      "dob",
+      "phone",
+      "email",
+      "address",
+      "drivers_licence",
+      "passport"
+    ],
     "records_impacted": 9800000,
     "unverified": false,
     "sources": [
@@ -2391,6 +2590,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Critical remote code execution vulnerability (CVE-2021-44228) in a widely used open-source logging library",
     "impact": "A flaw in a logging library built into countless Java apps let attackers take over servers; the ACSC confirmed active exploitation in Australia.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2424,6 +2624,7 @@
     "disclosure_time_aedt": "About 04:00 (AEST) 3 July 2021 – Kaseya update quoted 'as of 2:00 PM EDT' 2 July",
     "attack_type": "Supply-chain ransomware (exploited remote management software, fake 'VSA Agent Hot-fix')",
     "impact": "REvil ransomware was pushed through Kaseya's IT management tool to managed service providers, encrypting more than 1,000 businesses worldwide.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2461,6 +2662,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Cyber attack (suspected ransomware, never formally confirmed)",
     "impact": "Sydney broadcast and corporate networks knocked out, so Weekend Today and other live shows could not air from Sydney; broadcasting moved to Melbourne.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -2498,6 +2700,7 @@
     "disclosure_time_aedt": null,
     "attack_type": "Ransomware",
     "impact": "Melbourne hospital IT systems (Box Hill, Maroondah, Angliss, Healesville and others) taken offline; less urgent elective surgery postponed for about three weeks.",
+    "data_exposed": [],
     "records_impacted": null,
     "unverified": false,
     "sources": [

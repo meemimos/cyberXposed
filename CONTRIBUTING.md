@@ -29,6 +29,13 @@ You don't need to add `archive` URLs yourself; the weekly link check adds Intern
   - Add **"Hit date approximate"** to `notes`.
 - If a source contradicts an existing date, correct it and explain in your PR.
 
+### What was exposed
+`data_exposed` lists the kinds of personal data the organisation (or, for unverified records, the claim) says were taken. It drives the "Am I affected?" checklist. Use only these values:
+
+`name`, `email`, `phone`, `address`, `dob`, `password`, `drivers_licence`, `passport`, `medicare`, `health`, `financial` (card or bank details), `tfn` (tax file number)
+
+Use `[]` when a source says no personal data was taken (e.g. an outage or DDoS). Leave the field out while it is not yet known: the site then says so and falls back to the impact text, instead of claiming nothing was taken. Only list what a source states; don't guess. The advice for each value lives in `data_types` in `data/guidance.json`, and every value needs at least one official Australian link (gov.au or IDCARE). Write steps in short, plain sentences (about a Year 8 reading level).
+
 ### Incident pages and slugs
 Every incident has its own page at `/incident/<slug>/` with a share image at `/og/<slug>.png`.
 - New incidents get a `slug` automatically when you run `scripts/build.py` (organisation + disclosure month, e.g. `woolworths-2026-12`).

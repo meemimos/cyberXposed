@@ -48,6 +48,9 @@ Rules:
   month only = 1st, and add "Hit date approximate" to notes. est_hit_date may be null if unknown.
 - status: Investigating, Contained, Resolved or Unknown. records_impacted = Australian records only, integer or null.
 - location = head office {{city, lat, lon}} (approximate) or null. country: AU, NZ, UK, US, CA or GLOBAL.
+- data_exposed = the kinds of personal data a source says were taken, using only: name, email, phone, address, dob,
+  password, drivers_licence, passport, medicare, health, financial, tfn. [] if a source says no personal data was taken.
+  null if the sources don't say yet. Never guess.
 
 Already tracked (skip these unless it is a genuinely new, separate incident):
 {existing}
@@ -55,7 +58,7 @@ Already tracked (skip these unless it is a genuinely new, separate incident):
 Reply with ONLY a JSON array (no prose), [] if nothing new. Each item:
 {{"organisation": str, "sector": str, "date_hit_text": str, "est_hit_date": "YYYY-MM-DD"|null,
 "date_disclosed": "YYYY-MM-DD", "status": str, "disclosure_time_aedt": str|null, "attack_type": str,
-"impact": str, "records_impacted": int|null, "unverified": bool,
+"impact": str, "records_impacted": int|null, "unverified": bool, "data_exposed": [str]|null,
 "sources": [{{"label": str, "url": "https://..."}}, ...], "notes": str, "country": str,
 "aliases": [str], "location": {{"city": str, "lat": num, "lon": num}}|null}}"""
 
@@ -169,6 +172,8 @@ def main():
         r.setdefault("aliases", [])
         r.setdefault("location", None)
         r.setdefault("records_impacted", None)
+        if r.get("data_exposed") is None:
+            r.pop("data_exposed", None)   # unknown yet: the site falls back to the impact text
         r["notes"] = (r.get("notes") or "").strip() + (" " if r.get("notes") else "") + "[auto-added by weekly incident search]"
         added.append(r)
         warnings += [f"- **{name}**: {w}" for w in warn]
