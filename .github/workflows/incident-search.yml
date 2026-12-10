@@ -59,6 +59,9 @@ jobs:
           python3 scripts/find_incidents.py --days "${{ inputs.days || '8' }}"
 
       # PRs opened with GITHUB_TOKEN don't trigger the CI workflow, so run the same checks here.
+      - name: Refresh PQXposed cross-posts (best effort)
+        run: python3 scripts/crosspost.py fetch || echo "::warning::PQXposed feed unavailable; keeping the last snapshot"
+
       - name: Validate, export CSV, build site
         if: steps.find.outputs.added != '0'
         run: |
