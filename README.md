@@ -97,7 +97,9 @@ CI runs all three scripts on every pull request and fails if the data is invalid
 
 ## Add an incident (no code)
 
-Open an [issue with the "New incident" template](https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.md) and paste two links. That's it, we'll do the rest.
+Open an [issue with the "New incident" form](https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml) and paste two links. That's it, we'll do the rest.
+
+Spotted a mistake? Use **Suggest a correction** on any incident card or tracker row, or open the [Correction form](https://github.com/meemimos/cyberXposed/issues/new?template=correction.yml). Both open a prefilled GitHub issue; no account is needed to read the site, only to file the report.
 
 Prefer to do it yourself? Add an object to `data/incidents.json`:
 
@@ -139,6 +141,12 @@ House style:
 - **Titles** follow `CYBX<number> - Short title` (no `#`, e.g. `CYBX14 - Fix footer links`), for issues and PRs alike.
 - **The look** is true black, quiet cards, and neon only where it means something (status, the logo, the map). Respect `prefers-reduced-motion`.
 - **Escape everything** that comes from data (`esc()`, `safeUrl()`).
+
+## Contributors
+
+Thanks to everyone whose reports and pull requests have made it onto the site. Accepted reporters are credited here (add yourself in your PR, or a maintainer will when your report is merged).
+
+- [@meemimos](https://github.com/meemimos), maintainer
 
 ## Privacy
 
