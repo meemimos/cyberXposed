@@ -52,7 +52,7 @@ def bar_chart(cid, title, data, colour):
         return ""
     rows = list(data.items())
     hi = max(v for v, _ in data.values()) or 1
-    lw, bw, rh = 150, 300, 26
+    lw, bw, rh = 148, 152, 26
     h = rh * len(rows) + 8
     bars = []
     for i, (k, (v, n)) in enumerate(rows):
@@ -64,7 +64,7 @@ def bar_chart(cid, title, data, colour):
     alt = f"{title}. " + "; ".join(f"{k}: median {v:g} days from {n} incidents" for k, (v, n) in rows) + "."
     table = ("<table class=\"sr\"><caption>" + esc(title) + "</caption><tr><th>Group</th><th>Median days</th><th>Incidents</th></tr>"
              + "".join(f"<tr><td>{esc(k)}</td><td>{v:g}</td><td>{n}</td></tr>" for k, (v, n) in rows) + "</table>")
-    svg = (f'<svg id="{cid}" class="sc-svg" viewBox="0 0 {lw + bw + 110} {h}" role="img" aria-label="{esc(alt)}" xmlns="http://www.w3.org/2000/svg">'
+    svg = (f'<svg id="{cid}" class="sc-svg" viewBox="0 0 {lw + bw + 100} {h}" role="img" aria-label="{esc(alt)}" xmlns="http://www.w3.org/2000/svg">'
            f'<style>.sc-l,.sc-v{{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#ededed}}.sc-l{{fill:#c7c7cc}}.sc-n{{fill:#9a9aa0}}</style>'
            + "".join(bars) + "</svg>")
     return f'<figure class="sc-fig"><figcaption>{esc(title)}</figcaption>{svg}{table}</figure>'
@@ -165,7 +165,7 @@ CSS = """.sc-toggle{display:inline-flex;gap:8px;align-items:center;font:500 14px
 .sc-meta{grid-column:1/-1;font-size:13px;color:var(--mute)}
 .sc-charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px}
 .sc-fig{margin:0;background:#0f0f11;border-radius:14px;padding:16px}
-.sc-fig figcaption{font-weight:600;margin-bottom:10px}.sc-svg{width:100%;height:auto;display:block}
+.sc-fig figcaption{font-weight:600;margin-bottom:10px}.sc-svg{width:100%;max-width:520px;height:auto;display:block}
 .sc-note{font-size:13px;color:var(--mute)}"""
 
 PAGE_CSS = """.sc-tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
