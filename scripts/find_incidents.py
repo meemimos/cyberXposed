@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Search the web for new cyber incidents and add them to data/incidents.json.
 
-Used by .github/workflows/incident-search.yml (weekly + manual). Needs ANTHROPIC_API_KEY.
+Used by .github/workflows/incident-search.yml (weekly + manual). Auth: Anthropic Workload
+Identity Federation env vars in CI (or ANTHROPIC_API_KEY / `ant auth login` locally).
 Claude searches news and official sources; this script then applies hard safeguards
 before anything is written. Writes a PR body to $PR_BODY (default pr_body.md) and sets
 `added` and `auto_merge` in $GITHUB_OUTPUT.

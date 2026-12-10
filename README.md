@@ -68,7 +68,7 @@ Once a week (Monday 00:00 AEDT) a GitHub Action, `.github/workflows/incident-sea
 
 Safeguards: rows need 2 sources from different sites with no dead links, dates inside the search window, and no duplicate of a tracked incident. The PR is merged automatically only when every new row passes, none is UNVERIFIED (leak-site claims), at least one source link per row could be confirmed live, and there are 5 or fewer. Otherwise it stays open with the `needs-review` label. Auto-added rows carry `[auto-added by weekly incident search]` in their notes.
 
-Setup (once): add an `ANTHROPIC_API_KEY` repository secret, and under Settings > Actions > General enable "Allow GitHub Actions to create and approve pull requests".
+Setup (once): connect GitHub Actions under Workload identity in the Claude Console (no API key is stored), add the IDs it gives you as repository variables `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` (and `ANTHROPIC_WORKSPACE_ID` if the rule spans several workspaces), and under Settings > Actions > General enable "Allow GitHub Actions to create and approve pull requests".
 
 ## Run it locally
 

@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  id-token: write  # GitHub OIDC token for Anthropic Workload Identity Federation (no API key stored)
 
 concurrency:
   group: incident-search
@@ -30,13 +31,31 @@ jobs:
           python-version: "3.12"
       - run: pip install --quiet anthropic
 
+      # Auth: Anthropic Workload Identity Federation. Set these as repository *variables*
+      # (Settings > Secrets and variables > Actions > Variables): ANTHROPIC_FEDERATION_RULE_ID,
+      # ANTHROPIC_ORGANIZATION_ID, ANTHROPIC_SERVICE_ACCOUNT_ID, and ANTHROPIC_WORKSPACE_ID if the rule needs it.
       - name: Search for new incidents
         id: find
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          WORKSPACE: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-jwt
           PR_BODY: ${{ runner.temp }}/pr_body.md
         run: |
-          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "::error::Add the ANTHROPIC_API_KEY repository secret"; exit 1; fi
+          if [ -z "$ANTHROPIC_FEDERATION_RULE_ID" ] || [ -z "$ANTHROPIC_ORGANIZATION_ID" ]; then
+            echo "::error::Set the ANTHROPIC_FEDERATION_RULE_ID and ANTHROPIC_ORGANIZATION_ID repository variables"; exit 1
+          fi
+          [ -n "$WORKSPACE" ] && export ANTHROPIC_WORKSPACE_ID="$WORKSPACE"
+          fetch_jwt() {
+            curl -sSf -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp"
+            mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+          }
+          fetch_jwt
+          # GitHub OIDC tokens expire after ~5 min; keep the file fresh so the SDK can refresh mid-run.
+          ( while sleep 240; do fetch_jwt || true; done ) &
           python3 scripts/find_incidents.py --days "${{ inputs.days || '8' }}"
 
       # PRs opened with GITHUB_TOKEN don't trigger the CI workflow, so run the same checks here.
