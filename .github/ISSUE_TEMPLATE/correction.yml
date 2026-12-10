@@ -1,0 +1,61 @@
+name: Correction
+description: Suggest a fix to an incident already on the site
+title: "Correction: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Spotted a wrong date, status, figure or link? Tell us what should change and where you read it. A maintainer checks the source before updating the record.
+  - type: input
+    id: organisation
+    attributes:
+      label: Organisation
+      description: As shown on the site.
+    validations:
+      required: true
+  - type: input
+    id: disclosed
+    attributes:
+      label: Date disclosed (as shown on the site)
+      placeholder: YYYY-MM-DD
+  - type: dropdown
+    id: field
+    attributes:
+      label: What needs correcting?
+      options:
+        - Status
+        - Date hit or detected
+        - Date disclosed
+        - Impact or records affected
+        - Attack type
+        - A source link
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Current value on the site
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed value
+      description: What it should say, and any context that helps.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source for the correction
+      description: Must be an https:// link, ideally an official statement or a reputable outlet.
+      placeholder: https://
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I have not linked to stolen data or leak sites
+          required: true

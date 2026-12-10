@@ -70,6 +70,14 @@ Safeguards: rows need 2 sources from different sites with no dead links, dates i
 
 Setup (once): connect GitHub Actions under Workload identity in the Claude Console (no API key is stored). GitHub sends an ID-qualified subject (`repo:meemimos@11740338/cyberXposed@1490709577:ref:refs/heads/main`), so match on that exact string or on claims (`repository`, `repository_owner_id`, `ref = refs/heads/main`) rather than `repo:owner/name:...`. Then add the IDs it gives you as repository variables `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` (and `ANTHROPIC_WORKSPACE_ID` if the rule spans several workspaces), and under Settings > Actions > General enable "Allow GitHub Actions to create and approve pull requests".
 
+### Source archive and link check
+
+The same weekly run also runs `scripts/check_links.py --archive` (standard library only, no secrets, capped at about two minutes). It:
+- requests every source link and lists 4xx/5xx errors, timeouts and redirects to another site in a single issue titled `CYBX<n> - Broken sources`, updated in place each week;
+- adds an `archive` URL (Internet Archive Wayback Machine) to each source that lacks one, using an existing snapshot or asking Save Page Now for up to 8 new captures per run, and opens an "Archive source links" PR with the additions.
+
+To fill archive links without searching for incidents, run the workflow from the Actions tab with **Only check and archive source links** ticked. When a source is gone for good, set `"dead": true` on it and the site links its archived copy instead.
+
 ## Run it locally
 
 ```sh
@@ -97,7 +105,9 @@ CI runs all three scripts on every pull request and fails if the data is invalid
 
 ## Add an incident (no code)
 
-Open an [issue with the "New incident" template](https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.md) and paste two links. That's it, we'll do the rest.
+Open an [issue with the "New incident" form](https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml) and paste two links. That's it, we'll do the rest.
+
+Spotted a mistake? Use **Suggest a correction** on any incident card or tracker row, or open the [Correction form](https://github.com/meemimos/cyberXposed/issues/new?template=correction.yml). Both open a prefilled GitHub issue; no account is needed to read the site, only to file the report.
 
 Prefer to do it yourself? Add an object to `data/incidents.json`:
 
@@ -114,13 +124,20 @@ Prefer to do it yourself? Add an object to `data/incidents.json`:
   "impact": "Customer database of ~14M records",
   "records_impacted": null,              // Australians only, official figure, else null
   "unverified": false,                   // true if it rests on leak-site claims
-  "sources": [{ "label": "Woolworths Group", "url": "https://..." }, { "label": "Cyber Daily", "url": "https://..." }],
+  "sources": [{ "label": "Woolworths Group", "url": "https://...", "archive": "https://web.archive.org/web/..." },  // archive optional, added weekly
+              { "label": "Cyber Daily", "url": "https://..." }],
   "notes": "Hit date approximate",
   "country": "AU",                       // AU | NZ | UK | US | CA | GLOBAL
   "aliases": ["Woolies"],                // what people actually type
-  "location": { "city": "Sydney", "lat": -33.87, "lon": 151.21 }  // head office, approximate; null if none
+  "location": { "city": "Sydney", "lat": -33.87, "lon": 151.21 },  // head office, approximate; null if none
+  "updates": [                           // optional, oldest first: what changed after first disclosure
+    { "date": "2026-12-07", "time_aedt": "6:00 PM", "status": "Investigating",   // time_aedt and status optional
+      "summary": "Confirmed customer data was exposed", "source": { "label": "Woolworths Group", "url": "https://..." } }
+  ]
 }
 ```
+
+`updates` drives the **Update history** timeline on each incident. The site shows the status of the latest update that sets one, so `validate.py` checks the top-level `status` matches it.
 
 Then `python3 scripts/validate.py && python3 scripts/export_csv.py && python3 scripts/build.py` and open a PR. The full guide is in [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -133,6 +150,12 @@ House style:
 - **Titles** follow `CYBX<number> - Short title` (no `#`, e.g. `CYBX14 - Fix footer links`), for issues and PRs alike.
 - **The look** is true black, quiet cards, and neon only where it means something (status, the logo, the map). Respect `prefers-reduced-motion`.
 - **Escape everything** that comes from data (`esc()`, `safeUrl()`).
+
+## Contributors
+
+Thanks to everyone whose reports and pull requests have made it onto the site. Accepted reporters are credited here (add yourself in your PR, or a maintainer will when your report is merged).
+
+- [@meemimos](https://github.com/meemimos), maintainer
 
 ## Privacy
 
