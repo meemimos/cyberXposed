@@ -560,7 +560,8 @@ const ago = (iso) => { const d = days(iso, today()); return d == null ? "" : d <
 const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
 const initials = (s) => s.replace(/\(.*?\)/g, "").split(/[\s/&-]+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
 // logos are inlined by scripts/build.py as data: URIs (see assets/logos/SOURCES.md); anything else is ignored
-const logo = (r) => r.logo && !r.unverified && /^data:image\/(svg\+xml|png|webp);base64,/.test(r.logo)
+const hasLogo = (r) => Boolean(r.logo) && !r.unverified && /^data:image\/(svg\+xml|png|webp);base64,/.test(r.logo);
+const logo = (r) => hasLogo(r)
   ? `<span class="logo"><img src="${esc(r.logo)}" alt="" loading="lazy"></span>`
   : `<span class="logo" style="--lc:hsl(${hue(r.organisation)} 70% 62%)" aria-hidden="true">${esc(initials(r.organisation))}</span>`;
 // "Xposed" is always shown as the stamp (same rule as PQXposed). Sizes: l (verdict), m (inline), s (small).
@@ -712,7 +713,7 @@ function tracker() {
     .sort((a, b) => { const x = a[S.sortK], z = b[S.sortK]; if (x == null) return 1; if (z == null) return -1; return (x > z ? 1 : x < z ? -1 : 0) * S.sortD; });
   const view = paginate("tracker", rows, $("#tpg"), tracker, "#tracker");
   $("#tb").innerHTML = view.map((r) => `<tr>
-    <td data-l="Organisation">${r.logo && !r.unverified ? `<img class="t-logo" src="${esc(r.logo)}" alt="" width="20" height="20" loading="lazy">` : ""}<b>${esc(r.organisation)}</b> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
+    <td data-l="Organisation">${hasLogo(r) ? `<img class="t-logo" src="${esc(r.logo)}" alt="" width="20" height="20" loading="lazy">` : ""}<b>${esc(r.organisation)}</b> <span class="cc">${r.country === "GLOBAL" ? "Global" : esc(r.country)}</span>${r.notes ? `<span class="note">${esc(r.notes)}</span>` : ""}</td>
     <td data-l="Sector">${esc(r.sector)}</td>
     <td data-l="Hit" title="${esc(r.date_hit_text)}">${esc(fmt(r.est_hit_date))}</td>
     <td data-l="Disclosed">${esc(fmt(r.date_disclosed))}${r.disclosure_time_aedt ? `<span class="note">${esc(r.disclosure_time_aedt)}</span>` : ""}</td>
