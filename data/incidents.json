@@ -1,5 +1,73 @@
 [
   {
+    "organisation": "McPherson's",
+    "sector": "Consumer goods",
+    "date_hit_text": "2026-12-09",
+    "est_hit_date": "2026-12-09",
+    "date_disclosed": "2026-12-10",
+    "status": "Contained",
+    "disclosure_time_aedt": "9:45 AM (ASX)",
+    "attack_type": "Unauthorised IT system access",
+    "impact": "Unable to fulfil orders placed from 9 Dec; data impact not disclosed; financial impact not yet determined",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Stockwire (ASX announcement summary)",
+        "url": "https://stockwirex.com/asx-stock-news/consumer-staples/mcp-mcphersons-cyber-security-incident-december-2026/"
+      },
+      {
+        "label": "ABC News markets blog (10 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+      }
+    ],
+    "notes": "ASX announcement 'Cyber Security Incident' 10 Dec 2026; sources quote it (no direct ASX link). External forensic specialists engaged; restoring systems.",
+    "country": "AU",
+    "aliases": [
+      "McPherson's Limited",
+      "MCP"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    }
+  },
+  {
+    "organisation": "TFE Hotels",
+    "sector": "Hospitality",
+    "date_hit_text": "2026-12-07",
+    "est_hit_date": "2026-12-07",
+    "date_disclosed": "2026-12-10",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party platform access",
+    "impact": "Subset of guest reservation details: names, contact details, stay dates and/or booking references; no card, bank or ID data; internal systems unaffected",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ABC News markets blog (10 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+      },
+      {
+        "label": "The New Daily (10 Dec)",
+        "url": "https://thenewdaily.com.au/news/2026/12/10/cyberhacking-emergency-meeting"
+      }
+    ],
+    "notes": "No official notice found yet; two reputable outlets quote the company. Owns Adina apartments. Disclosure date = first reports 10 Dec.",
+    "country": "AU",
+    "aliases": [
+      "Adina Apartment Hotels",
+      "TFE Hotels Australia"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    }
+  },
+  {
     "organisation": "NAB",
     "sector": "Banking",
     "date_hit_text": "2026-12-09",
