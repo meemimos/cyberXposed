@@ -2357,5 +2357,308 @@
       "lat": -37.81,
       "lon": 144.96
     }
+  },
+  {
+    "organisation": "Telstra (third-party rewards supplier)",
+    "sector": "Telecommunications",
+    "date_hit_text": "Not disclosed (dataset dates from 2017; Telstra learned of it the week before disclosure)",
+    "est_hit_date": null,
+    "date_disclosed": "2022-10-04",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party supplier data breach",
+    "impact": "Names and email addresses of about 30,000 current and former Telstra employees, from a 2017 rewards program dataset, posted online; no Telstra systems or customer data affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Telstra Exchange: Employee data breach, what you need to know (4 Oct 2022)",
+        "url": "https://www.telstra.com.au/exchange/employee-data-breach--what-you-need-to-know"
+      },
+      {
+        "label": "Cyber Daily (4 Oct 2022)",
+        "url": "https://www.cyberdaily.au/critical-infrastructure/8319-new-data-breach-targets-telstra-employees"
+      }
+    ],
+    "notes": "The ~30,000 figure is from Cyber Daily; Telstra's own post gives no count, so records_impacted is null. Supplier not named. Hit date not disclosed.",
+    "country": "AU",
+    "aliases": [
+      "Telstra employee breach"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "organisation": "Pizza Hut Australia",
+    "sector": "Retail / food delivery",
+    "date_hit_text": "Early Sep 2023 (when Pizza Hut became aware)",
+    "est_hit_date": "2023-09-01",
+    "date_disclosed": "2023-09-20",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to customer data",
+    "impact": "Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
+    "records_impacted": 193000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Yahoo Finance AU (20 Sep 2023)",
+        "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
+      },
+      {
+        "label": "Cyber Daily (20 Sep 2023)",
+        "url": "https://www.cyberdaily.au/security/9587-pizza-hut-warns-customers-of-possible-data-breach"
+      }
+    ],
+    "notes": "Hit date approximate. Disclosed by email to customers on 20 Sep 2023; no official web statement found, so two outlets quoting the email are used. ShinyHunters claimed 30M+ order records and 1M+ customers (unverified claim; not counted).",
+    "country": "AU",
+    "aliases": [
+      "Pizza Hut"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    }
+  },
+  {
+    "organisation": "UnitingCare Queensland",
+    "sector": "Healthcare / Aged care",
+    "date_hit_text": "Sunday 25 April 2021",
+    "est_hit_date": "2021-04-25",
+    "date_disclosed": "2021-04-26",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (REvil/Sodinokibi)",
+    "impact": "IT systems at hospitals (including The Wesley and St Andrew's War Memorial) and aged care homes taken offline; staff switched to paper; some services rescheduled.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "iTnews (26 Apr 2021)",
+        "url": "https://www.itnews.com.au/news/unitingcare-queensland-hit-by-cyber-attack-563812"
+      },
+      {
+        "label": "Computer Weekly (27 Apr 2021)",
+        "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
+      }
+    ],
+    "notes": "UnitingCare confirmed REvil on 6 May 2021 (iTnews). Status Contained: key systems were restored over following weeks; data theft was not confirmed in the cited sources.",
+    "country": "AU",
+    "aliases": [
+      "UCQ",
+      "UnitingCare"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "organisation": "CS Energy",
+    "sector": "Energy",
+    "date_hit_text": "Saturday 27 November 2021",
+    "est_hit_date": "2021-11-27",
+    "date_disclosed": "2021-11-30",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware",
+    "impact": "Corporate IT network infected; Callide and Kogan Creek power stations kept generating and customers' supply was not affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "CS Energy: responds to cyber security incident (30 Nov 2021)",
+        "url": "https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident"
+      },
+      {
+        "label": "iTnews (30 Nov 2021)",
+        "url": "https://www.itnews.com.au/news/queenslands-cs-energy-has-its-corporate-systems-infected-by-ransomware-573352"
+      }
+    ],
+    "notes": "Queensland government-owned generator. Contained by segregating the corporate network. Conti was reported to have claimed the attack (not confirmed by CS Energy).",
+    "country": "AU",
+    "aliases": [
+      "CS Energy Queensland"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "organisation": "Frontier Software (SA Government payroll)",
+    "sector": "Government / Payroll software",
+    "date_hit_text": "Nov 2021",
+    "est_hit_date": "2021-11-01",
+    "date_disclosed": "2021-12-10",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware / data theft at payroll provider",
+    "impact": "Payroll data of at least 38,000 and up to 80,000 SA Government employees stolen: names, DOB, tax file numbers, addresses, bank details and pay information.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "iTnews (10 Dec 2021)",
+        "url": "https://www.itnews.com.au/news/sa-gov-employee-data-stolen-in-frontier-software-ransomware-attack-573880"
+      },
+      {
+        "label": "InDaily (10 Dec 2021)",
+        "url": "https://www.indailysa.com.au/news/archive/2021/12/10/cyber-attack-steals-personal-data-of-up-to-80000-sa-public-servants"
+      }
+    ],
+    "notes": "Hit date approximate (attack reported as 'last month'). Disclosed by the SA Government on 10 Dec 2021; no official page found, so two outlets are used. Count was still being refined at disclosure, so records_impacted is null.",
+    "country": "AU",
+    "aliases": [
+      "Frontier Software",
+      "SA Government payroll"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "organisation": "Crown Resorts",
+    "sector": "Entertainment",
+    "date_hit_text": "Not disclosed; linked to the GoAnywhere MFT zero-day exploited from late Jan 2023",
+    "est_hit_date": null,
+    "date_disclosed": "2023-03-28",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party file transfer exploitation (GoAnywhere MFT, Clop)",
+    "impact": "Ransomware group claimed to hold a limited number of Crown files; Crown said no customer data was compromised and operations were unaffected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Cyber Daily (28 Mar 2023)",
+        "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
+      },
+      {
+        "label": "Cybersecurity Dive (30 Mar 2023)",
+        "url": "https://www.cybersecuritydive.com/news/crown-resorts-clop-ransomware/646419/"
+      }
+    ],
+    "notes": "Crown confirmed the incident to media; no official web statement found. Hit date not disclosed.",
+    "country": "AU",
+    "aliases": [
+      "Crown",
+      "Crown Casino"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.82,
+      "lon": 144.96
+    }
+  },
+  {
+    "organisation": "University of Notre Dame Australia",
+    "sector": "Education",
+    "date_hit_text": "Week before 28 Jan 2025 (MFA service incident)",
+    "est_hit_date": "2025-01-20",
+    "date_disclosed": "2025-01-28",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Cyber attack (Fog ransomware group claimed)",
+    "impact": "Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Notre Dame: Cyber incident update (27 Mar 2025)",
+        "url": "https://www.notredame.edu.au/news-items/statement-from-the-university-of-notre-dame-australia-cyber-incident-update"
+      },
+      {
+        "label": "Cyber Daily (4 Feb 2025)",
+        "url": "https://www.cyberdaily.au/security/11665-the-university-of-notre-dame-australia-confirms-cyber-incident"
+      }
+    ],
+    "notes": "Hit date approximate. First reported 28 Jan 2025. Fog ransomware group later claimed the attack (claim only).",
+    "country": "AU",
+    "aliases": [
+      "Notre Dame",
+      "UNDA"
+    ],
+    "location": {
+      "city": "Fremantle",
+      "lat": -32.06,
+      "lon": 115.75
+    }
+  },
+  {
+    "organisation": "THE ICONIC",
+    "sector": "Retail / e-commerce",
+    "date_hit_text": "From Nov 2023 (fraudulent orders reported as far back as November)",
+    "est_hit_date": "2023-11-01",
+    "date_disclosed": "2024-01-10",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Credential stuffing",
+    "impact": "Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Cyber Daily (10 Jan 2024)",
+        "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
+      },
+      {
+        "label": "SBS News (10 Jan 2024)",
+        "url": "https://www.sbs.com.au/news/article/the-iconic-has-been-hit-by-credential-stuffing-what-is-it-and-how-can-you-stay-safe/ssmjcwvwd"
+      }
+    ],
+    "notes": "Hit date approximate. No official web statement found; both outlets quote The Iconic. Number of affected accounts not published.",
+    "country": "AU",
+    "aliases": [
+      "The Iconic",
+      "Iconic"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.89,
+      "lon": 151.21
+    }
+  },
+  {
+    "organisation": "NSW Reconstruction Authority",
+    "sector": "Government",
+    "date_hit_text": "12–15 March 2025",
+    "est_hit_date": "2025-03-12",
+    "date_disclosed": "2025-10-06",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised disclosure (contractor uploaded data to ChatGPT)",
+    "impact": "A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.",
+    "records_impacted": 3000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "NSW Government media release (6 Oct 2025)",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach"
+      },
+      {
+        "label": "Cyber Daily (8 Oct 2025)",
+        "url": "https://www.cyberdaily.au/security/12735-former-nsw-government-contractor-posted-flood-victim-data-to-chatgpt"
+      }
+    ],
+    "notes": "Hit date approximate (range). records_impacted is the official 'up to 3,000' estimate. No evidence the data was made public.",
+    "country": "AU",
+    "aliases": [
+      "NSW RA",
+      "Resilient Homes Program"
+    ],
+    "location": {
+      "city": "Parramatta",
+      "lat": -33.81,
+      "lon": 151.0
+    }
   }
 ]
