@@ -1,0 +1,72 @@
+name: New incident
+description: Report a cyber incident that affects Australians
+title: "Incident: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the tip. A maintainer checks every report against two sources before it goes on the site. Please never link to stolen data or leak sites.
+  - type: input
+    id: organisation
+    attributes:
+      label: Organisation
+      placeholder: e.g. Woolworths
+    validations:
+      required: true
+  - type: input
+    id: sector
+    attributes:
+      label: Sector
+      placeholder: e.g. Retail, Health, Government
+  - type: input
+    id: hit
+    attributes:
+      label: Date hit or detected (as reported)
+      placeholder: e.g. 3 Dec 2026, Early Dec 2026
+  - type: input
+    id: disclosed
+    attributes:
+      label: Date first disclosed (AEDT)
+      placeholder: YYYY-MM-DD
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options:
+        - Investigating
+        - Contained
+        - Resolved
+        - Unknown
+  - type: input
+    id: attack
+    attributes:
+      label: Attack type
+      placeholder: e.g. Ransomware, credential stuffing, data theft
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: What was affected and how many Australians, if stated.
+  - type: input
+    id: source
+    attributes:
+      label: Source 1 (official statement or ASX announcement preferred)
+      description: Must be an https:// link to reporting about the incident.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: source2
+    attributes:
+      label: Source 2 (reputable outlet, e.g. ABC, Cyber Daily, iTnews, BleepingComputer)
+      placeholder: https://
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The organisation is Australian, or the incident affects Australians
+          required: true
+        - label: I have not linked to stolen data or leak sites
+          required: true
+        - label: This rests only on a leak-site or threat-actor claim (it will be marked UNVERIFIED)

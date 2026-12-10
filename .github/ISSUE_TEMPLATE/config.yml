@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a cybercrime to the ACSC
+    url: https://www.cyber.gov.au/report-and-recover
+    about: If you are a victim of cybercrime, report it to the Australian Cyber Security Centre.
