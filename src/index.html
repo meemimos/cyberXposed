@@ -101,6 +101,17 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .chip{font:500 13px var(--mono);background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 12px;min-height:34px;cursor:pointer}
 .chip:hover,.chip[aria-pressed=true]{border-color:var(--red);color:var(--red)}
 .verdict{margin-top:20px;max-width:680px}
+.dchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.dchip{font:600 12px var(--mono);color:var(--ink);background:#1a1a1e;border-radius:99px;padding:3px 10px}
+.todo a{white-space:nowrap}
+.multi-btn{margin-top:14px;background:none;border:0;padding:6px 0;color:var(--cyan);font:600 15px Overpass,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
+.multi{margin-top:6px;max-width:680px;background:#0e0e10;border-radius:14px;padding:16px}
+.multi input{width:100%;margin:8px 0}
+.mlist{max-height:240px;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 12px;margin-bottom:10px}
+.mlist label{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 0;cursor:pointer}
+.mlist input{width:18px;height:18px;margin:0;accent-color:var(--red)}
+.mlist small{color:var(--mute)}
+.mgroup{margin:14px 0 0}.mgroup h4{margin:0 0 4px;font-size:15px}.mgroup .meta{margin:0 0 4px}
 .vcard{border:0;border-left:3px solid var(--sc);background:#0e0e10;border-radius:12px;padding:16px 18px;margin-bottom:10px;animation:pop .3s ease-out}
 @keyframes pop{from{opacity:0;transform:translateY(6px)}}
 .vbig{font-weight:800;font-size:clamp(24px,3vw,34px);line-height:1.1;margin:2px 0 6px}
@@ -386,6 +397,14 @@ pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:1
     </form>
     <div class="try" id="try"><span>Try:</span></div>
     <div class="verdict" id="verdict" aria-live="polite"></div>
+    <button type="button" class="multi-btn" id="multiBtn" aria-expanded="false" aria-controls="multi">Use lots of companies? Check several at once</button>
+    <div class="multi" id="multi" hidden>
+      <p class="meta">Tick every company you use. You get one checklist for all of them. Nothing you tick leaves your browser.</p>
+      <label class="sr" for="mq">Filter companies</label>
+      <input id="mq" type="search" autocomplete="off" placeholder="Filter, e.g. health, Optus">
+      <div class="mlist" id="mlist" role="group" aria-label="Companies"></div>
+      <div id="mout" aria-live="polite"></div>
+    </div>
   </div>
   <aside class="kpis" aria-label="Key figures">
     <div class="k" style="--kc:var(--red)"><b id="kTotal">–</b><span>incidents tracked</span></div>
@@ -627,6 +646,22 @@ function score(r, q) {
   }
   return best;
 }
+// What was exposed (data_exposed in incidents.json) -> ordered steps from guidance.json data_types
+const DT = G.data_types || {};
+const typesOf = (r) => Array.isArray(r.data_exposed) ? r.data_exposed.filter((t) => DT[t]).sort((a, b) => DT[a].priority - DT[b].priority) : null;
+const stepHtml = (st) => `${esc(st.text)}${st.url ? ` <a href="${esc(safeUrl(st.url))}" target="_blank" rel="noopener noreferrer">${esc(st.link)} ${IC.ext}</a>` : ""}`;
+const chips = (types) => `<div class="dchips">${types.map((t) => `<span class="dchip">${esc(DT[t].label)}</span>`).join("")}</div>`;
+const groups = (list) => list.map(([t, sub]) => `<div class="mgroup"><h4>${esc(DT[t].label)}</h4>${sub ? `<p class="meta">${sub}</p>` : ""}<ol class="todo">${DT[t].steps.map((st) => `<li>${stepHtml(st)}</li>`).join("")}</ol></div>`).join("");
+function actions(r) {
+  const types = typesOf(r);
+  if (types === null) {   // older records without data_exposed: guess from the impact text
+    const guess = TYPE_RULES.filter(([re]) => re.test(r.impact)).map(([, t]) => (G.by_data_type || []).find((x) => x.data === t)).filter(Boolean);
+    return `<div class="meta" style="margin-top:10px">WHAT YOU SHOULD DO</div><ul class="todo">${(guess.length ? guess : (G.by_data_type || []).slice(0, 2)).map((t) => `<li><b>${esc(t.data)}:</b> ${esc(t.action)}</li>`).join("")}</ul>`;
+  }
+  if (!types.length) return `<div class="meta" style="margin-top:10px">WHAT WAS EXPOSED</div><p>The organisation has not said that any personal details were taken. Still, watch for scam messages that mention this incident.</p><ul class="todo">${(DT.email?.steps || []).slice(0, 1).map((st) => `<li>${stepHtml(st)}</li>`).join("")}</ul>`;
+  return `<div class="meta" style="margin-top:10px">WHAT WAS EXPOSED${r.unverified ? " (CLAIMED)" : ""}</div>${chips(types)}
+    <div class="meta" style="margin-top:10px">WHAT YOU SHOULD DO, MOST IMPORTANT FIRST</div>${groups(types.map((t) => [t, ""]))}`;
+}
 function verdict(q) {
   const out = $("#verdict"); q = q.trim();
   if (!q) { out.innerHTML = ""; return; }
@@ -636,16 +671,41 @@ function verdict(q) {
     return;
   }
   out.innerHTML = hits.slice(0, 3).map((r) => {
-    const types = TYPE_RULES.filter(([re]) => re.test(r.impact)).map(([, t]) => (G.by_data_type || []).find((x) => x.data === t)).filter(Boolean);
-    const todo = (types.length ? types : (G.by_data_type || []).slice(0, 2)).map((t) => `<li><b>${esc(t.data)}:</b> ${esc(t.action)}</li>`).join("");
     return `<div class="vcard" style="--sc:${SC[r.status]}">
       <div class="ch">${logo(r)}<div><div class="meta">${esc(r.sector)} · disclosed ${esc(fmt(r.date_disclosed))}</div><div>${badge(r)}</div></div></div>
       <div class="vbig">${esc(r.organisation)}</div>
       <div>${r.unverified ? `<span class="uv">CLAIMED, NOT CONFIRMED</span>` : stamp("l")}</div>
       <p>${esc(r.impact.replace(/\.\s*$/, ""))}.</p>
-      <div class="meta" style="margin-top:10px">WHAT YOU SHOULD DO</div><ul class="todo">${todo}</ul>
+      ${actions(r)}
       ${srcs(r)}</div>`;
   }).join("");
+}
+/* several companies at once: one combined checklist, built only from the data already on the page */
+function multi() {
+  const btn = $("#multiBtn"), box = $("#multi"), list = $("#mlist"), picked = new Set();
+  const rows = [...ALL].sort((a, b) => a.organisation.localeCompare(b.organisation) || byDisc(a, b));
+  const key = (r) => `${r.organisation}|${r.date_disclosed}`;
+  btn.addEventListener("click", () => { const o = box.hidden; box.hidden = !o; btn.setAttribute("aria-expanded", o); if (o) $("#mq").focus(); });
+  const draw = () => {
+    const q = norm($("#mq").value);
+    list.innerHTML = rows.filter((r) => !q || picked.has(key(r)) || names(r).some((n) => norm(n).includes(q)) || norm(r.sector).includes(q)).map((r) =>
+      `<label><input type="checkbox" value="${esc(key(r))}"${picked.has(key(r)) ? " checked" : ""}>${esc(r.organisation)} <small>${esc(D(r.date_disclosed).getUTCFullYear())}</small></label>`).join("") || `<p class="meta">No company matches.</p>`;
+  };
+  const out = () => {
+    const sel = rows.filter((r) => picked.has(key(r)));
+    if (!sel.length) { $("#mout").innerHTML = ""; return; }
+    const by = {};
+    sel.forEach((r) => (typesOf(r) || []).forEach((t) => (by[t] = by[t] || []).push(r.organisation + (r.unverified ? " (claimed)" : ""))));
+    const types = Object.keys(by).sort((a, b) => DT[a].priority - DT[b].priority);
+    const none = sel.filter((r) => !(typesOf(r) || []).length).map((r) => r.organisation);
+    $("#mout").innerHTML = `<div class="meta" style="margin-top:6px">YOUR CHECKLIST FOR ${sel.length} ${sel.length === 1 ? "COMPANY" : "COMPANIES"}</div>`
+      + (types.length ? chips(types) : "")
+      + groups(types.map((t) => [t, `Exposed by ${esc([...new Set(by[t])].join(", "))}`]))
+      + (none.length ? `<p class="meta" style="margin-top:12px">No personal details reported as taken: ${esc(none.join(", "))}.</p>` : "");
+  };
+  list.addEventListener("change", (e) => { if (e.target.checked) picked.add(e.target.value); else picked.delete(e.target.value); out(); });
+  $("#mq").addEventListener("input", draw);
+  draw();
 }
 function checker() {
   $("#cf").addEventListener("submit", (e) => { e.preventDefault(); verdict($("#q").value); });
@@ -907,7 +967,7 @@ function setView(v, now) {
 function renderAll() { ticker(); kpis(); feed(); tracker(); timeline(); }
 
 tick(); setInterval(tick, 30000);
-countries(); checker(); feedChips(); trackerInit(); safe(); outages(); renderAll(); hitmap();
+countries(); checker(); multi(); feedChips(); trackerInit(); safe(); outages(); renderAll(); hitmap();
 const latest = [...ALL].sort(byDisc).at(0);
 $("#upd").textContent = latest ? `Latest disclosure: ${fmt(latest.date_disclosed)} · ${ALL.length} incidents` : "";
 $("#copyBtn").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("#runcode").textContent); $("#copyBtn").textContent = "Copied"; } catch { $("#copyBtn").textContent = "Select & copy"; } });

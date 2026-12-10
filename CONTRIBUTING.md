@@ -26,6 +26,13 @@ Claims that only come from a leak site or threat actor must set `"unverified": t
   - Add **"Hit date approximate"** to `notes`.
 - If a source contradicts an existing date, correct it and explain in your PR.
 
+### What was exposed
+`data_exposed` lists the kinds of personal data the organisation (or, for unverified records, the claim) says were taken. It drives the "Am I affected?" checklist. Use only these values:
+
+`name`, `email`, `phone`, `address`, `dob`, `password`, `drivers_licence`, `passport`, `medicare`, `health`, `financial` (card or bank details), `tfn` (tax file number)
+
+Use `[]` when no personal data was reported taken (e.g. an outage or DDoS). Only list what a source states; don't guess. The advice for each value lives in `data_types` in `data/guidance.json`, and every value needs at least one official Australian link (gov.au or IDCARE). Write steps in short, plain sentences (about a Year 8 reading level).
+
 ### Status
 One of `Investigating`, `Contained`, `Resolved`, `Unknown`. Use the latest official update.
 

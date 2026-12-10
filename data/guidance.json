@@ -1,12 +1,30 @@
 {
   "intro": "Plain-English steps for anyone worried their details were caught up in one of these incidents. You don't need to be technical.",
   "steps": [
-    { "title": "Don't panic, check first", "text": "Look for an email or letter from the company itself. Go to their website by typing the address yourself, not by clicking a link in a message." },
-    { "title": "Change your password", "text": "Change the password for that account. If you used the same password anywhere else, change those too. Use a different password for every account; a password manager makes this easy." },
-    { "title": "Turn on 2-step login", "text": "Switch on multi-factor authentication (a code sent to your phone or an authenticator app) for email, banking, myGov and shopping accounts." },
-    { "title": "Watch your bank and card", "text": "Check your statements for payments you don't recognise. If card details were exposed, call your bank on the number on the back of your card and ask for a new card." },
-    { "title": "Protect your identity", "text": "If ID documents (licence, passport, Medicare) were exposed, contact IDCARE for free help. You can ask a credit reporting agency for a free ban on your credit file so no one can open loans in your name." },
-    { "title": "Expect scam follow-ups", "text": "Scammers use breach news to send fake 'refund', 'compensation' or 'verify your account' messages. Companies will never ask for your password or one-time code." }
+    {
+      "title": "Don't panic, check first",
+      "text": "Look for an email or letter from the company itself. Go to their website by typing the address yourself, not by clicking a link in a message."
+    },
+    {
+      "title": "Change your password",
+      "text": "Change the password for that account. If you used the same password anywhere else, change those too. Use a different password for every account; a password manager makes this easy."
+    },
+    {
+      "title": "Turn on 2-step login",
+      "text": "Switch on multi-factor authentication (a code sent to your phone or an authenticator app) for email, banking, myGov and shopping accounts."
+    },
+    {
+      "title": "Watch your bank and card",
+      "text": "Check your statements for payments you don't recognise. If card details were exposed, call your bank on the number on the back of your card and ask for a new card."
+    },
+    {
+      "title": "Protect your identity",
+      "text": "If ID documents (licence, passport, Medicare) were exposed, contact IDCARE for free help. You can ask a credit reporting agency for a free ban on your credit file so no one can open loans in your name."
+    },
+    {
+      "title": "Expect scam follow-ups",
+      "text": "Scammers use breach news to send fake 'refund', 'compensation' or 'verify your account' messages. Companies will never ask for your password or one-time code."
+    }
   ],
   "avoid": [
     "Clicking links or opening attachments in unexpected texts or emails, even if they mention the breach",
@@ -18,21 +36,258 @@
     "Installing apps or remote-access software (like AnyDesk or TeamViewer) because a caller asked you to"
   ],
   "by_data_type": [
-    { "data": "Email address", "action": "Watch for phishing emails. Check haveibeenpwned.com to see which breaches include your email." },
-    { "data": "Phone number", "action": "Expect scam calls and texts. Don't trust caller ID; hang up and call the organisation back on its official number." },
-    { "data": "Password", "action": "Change it now, everywhere you used it. Turn on 2-step login." },
-    { "data": "Card or bank details", "action": "Call your bank, ask for a new card, and watch statements closely." },
-    { "data": "Driver licence / passport", "action": "Contact your state road agency or the Passport Office about a replacement, and IDCARE for advice." },
-    { "data": "Medicare / health info", "action": "Contact Services Australia about your Medicare card. Be wary of anyone who mentions your health details to pressure you." },
-    { "data": "Date of birth / address", "action": "Consider a free credit ban, and be suspicious of anyone using these to 'prove' who they are." }
+    {
+      "data": "Email address",
+      "action": "Watch for phishing emails. Check haveibeenpwned.com to see which breaches include your email."
+    },
+    {
+      "data": "Phone number",
+      "action": "Expect scam calls and texts. Don't trust caller ID; hang up and call the organisation back on its official number."
+    },
+    {
+      "data": "Password",
+      "action": "Change it now, everywhere you used it. Turn on 2-step login."
+    },
+    {
+      "data": "Card or bank details",
+      "action": "Call your bank, ask for a new card, and watch statements closely."
+    },
+    {
+      "data": "Driver licence / passport",
+      "action": "Contact your state road agency or the Passport Office about a replacement, and IDCARE for advice."
+    },
+    {
+      "data": "Medicare / health info",
+      "action": "Contact Services Australia about your Medicare card. Be wary of anyone who mentions your health details to pressure you."
+    },
+    {
+      "data": "Date of birth / address",
+      "action": "Consider a free credit ban, and be suspicious of anyone using these to 'prove' who they are."
+    }
   ],
   "help": [
-    { "name": "IDCARE", "detail": "Free identity & cyber support. Phone 1300 432 273", "url": "https://www.idcare.org/" },
-    { "name": "ReportCyber (cyber.gov.au)", "detail": "Report cybercrime and get recovery steps", "url": "https://www.cyber.gov.au/report-and-recover" },
-    { "name": "Scamwatch", "detail": "Report scams and see current scam alerts", "url": "https://www.scamwatch.gov.au/" },
-    { "name": "Services Australia", "detail": "Help if a scam or identity theft affects your myGov, Medicare or Centrelink", "url": "https://www.servicesaustralia.gov.au/help-if-scam-or-identity-theft-has-affected-you" },
-    { "name": "OAIC", "detail": "Your rights after a data breach", "url": "https://www.oaic.gov.au/privacy/data-breaches" },
-    { "name": "Have I Been Pwned", "detail": "Check if your email appears in known breaches", "url": "https://haveibeenpwned.com/" }
+    {
+      "name": "IDCARE",
+      "detail": "Free identity & cyber support. Phone 1300 432 273",
+      "url": "https://www.idcare.org/"
+    },
+    {
+      "name": "ReportCyber (cyber.gov.au)",
+      "detail": "Report cybercrime and get recovery steps",
+      "url": "https://www.cyber.gov.au/report-and-recover"
+    },
+    {
+      "name": "Scamwatch",
+      "detail": "Report scams and see current scam alerts",
+      "url": "https://www.scamwatch.gov.au/"
+    },
+    {
+      "name": "Services Australia",
+      "detail": "Help if a scam or identity theft affects your myGov, Medicare or Centrelink",
+      "url": "https://www.servicesaustralia.gov.au/help-if-scam-or-identity-theft-has-affected-you"
+    },
+    {
+      "name": "OAIC",
+      "detail": "Your rights after a data breach",
+      "url": "https://www.oaic.gov.au/privacy/data-breaches"
+    },
+    {
+      "name": "Have I Been Pwned",
+      "detail": "Check if your email appears in known breaches",
+      "url": "https://haveibeenpwned.com/"
+    }
   ],
-  "disclaimer": "General information only, not personal advice. If you've lost money, contact your bank immediately."
+  "disclaimer": "General information only, not personal advice. If you've lost money, contact your bank immediately.",
+  "data_types": {
+    "password": {
+      "label": "Password",
+      "priority": 1,
+      "steps": [
+        {
+          "text": "Change this password now. Change it anywhere else you used the same one."
+        },
+        {
+          "text": "Use a long passphrase, and a different one for every account.",
+          "link": "How to make a strong passphrase (cyber.gov.au)",
+          "url": "https://www.cyber.gov.au/learn-basics/explore-basics/passphrases"
+        },
+        {
+          "text": "Turn on 2-step login (a code on your phone) for email, bank and myGov."
+        }
+      ]
+    },
+    "financial": {
+      "label": "Bank or card details",
+      "priority": 2,
+      "steps": [
+        {
+          "text": "Call your bank on the number on the back of your card. Ask for a new card if card details were taken."
+        },
+        {
+          "text": "Check your statements every week for payments you don't know."
+        },
+        {
+          "text": "Learn the signs of identity theft.",
+          "link": "Identity theft (Moneysmart)",
+          "url": "https://moneysmart.gov.au/online-safety/identity-theft"
+        }
+      ]
+    },
+    "tfn": {
+      "label": "Tax file number",
+      "priority": 3,
+      "steps": [
+        {
+          "text": "Follow the ATO's steps to protect your tax file number. Turn on myGov 2-step login.",
+          "link": "Data breach guidance (ATO)",
+          "url": "https://www.ato.gov.au/online-services/scams-cyber-safety-and-identity-protection/help-with-data-breaches/data-breach-guidance-for-individuals"
+        }
+      ]
+    },
+    "drivers_licence": {
+      "label": "Driver licence",
+      "priority": 4,
+      "steps": [
+        {
+          "text": "Ask your state road agency if you need a new licence card number. Each state has its own steps.",
+          "link": "Replace identity documents (myGov)",
+          "url": "https://my.gov.au/en/services/living-arrangements/experiencing-crime-and-other-risks-online/what-to-do-if-things-go-wrong-online/recover-from-identity-theft-or-a-data-breach/replace-stolen-identity-documents"
+        },
+        {
+          "text": "NSW: change your licence or customer number.",
+          "link": "Service NSW",
+          "url": "https://www.nsw.gov.au/driving-boating-and-transport/driver-and-rider-licences/proof-of-identity/changing-licence-or-customer-number"
+        },
+        {
+          "text": "Queensland: protect your licence after a breach.",
+          "link": "Queensland Government",
+          "url": "https://www.qld.gov.au/transport/licensing/driver-licensing/protecting-your-identity"
+        },
+        {
+          "text": "South Australia: get a new licence number after identity theft.",
+          "link": "SA.GOV.AU",
+          "url": "https://www.sa.gov.au/topics/driving-and-transport/licences/identity-theft"
+        }
+      ]
+    },
+    "passport": {
+      "label": "Passport",
+      "priority": 5,
+      "steps": [
+        {
+          "text": "Check the Passport Office advice for your breach. You may not need a new passport.",
+          "link": "Data breaches and scams (Australian Passport Office)",
+          "url": "https://passports.gov.au/help/data-breaches-and-scams"
+        }
+      ]
+    },
+    "medicare": {
+      "label": "Medicare number",
+      "priority": 6,
+      "steps": [
+        {
+          "text": "Check Services Australia's steps after a data breach.",
+          "link": "Protect your information after a breach (Services Australia)",
+          "url": "https://www.servicesaustralia.gov.au/databreach"
+        },
+        {
+          "text": "You can ask for a new Medicare card.",
+          "link": "Replace your Medicare card (Services Australia)",
+          "url": "https://www.servicesaustralia.gov.au/individuals/services/medicare/medicare-card/replace-your-medicare-card-or-get-extra-card"
+        }
+      ]
+    },
+    "health": {
+      "label": "Health information",
+      "priority": 7,
+      "steps": [
+        {
+          "text": "Be careful if anyone mentions your health details to rush or scare you. Hang up and call the provider on its official number."
+        },
+        {
+          "text": "Know your rights after a breach.",
+          "link": "Data breaches (OAIC)",
+          "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/data-breaches"
+        }
+      ]
+    },
+    "dob": {
+      "label": "Date of birth",
+      "priority": 8,
+      "steps": [
+        {
+          "text": "Think about a free ban on your credit report, so no one can get a loan in your name.",
+          "link": "Fraud and your credit report (OAIC)",
+          "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/fraud-and-your-credit-report"
+        },
+        {
+          "text": "Don't trust callers just because they know your birthday."
+        }
+      ]
+    },
+    "address": {
+      "label": "Home address",
+      "priority": 9,
+      "steps": [
+        {
+          "text": "Watch for mail you don't expect, like new cards or loan letters."
+        },
+        {
+          "text": "Be wary of letters or visitors asking you to 'confirm' details."
+        },
+        {
+          "text": "A free credit report ban stops loans in your name.",
+          "link": "Fraud and your credit report (OAIC)",
+          "url": "https://www.oaic.gov.au/privacy/your-privacy-rights/credit-reporting/fraud-and-your-credit-report"
+        }
+      ]
+    },
+    "email": {
+      "label": "Email address",
+      "priority": 10,
+      "steps": [
+        {
+          "text": "Expect fake emails about this breach. Don't click links in them."
+        },
+        {
+          "text": "See which breaches include your email.",
+          "link": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com/"
+        },
+        {
+          "text": "Report fake emails and see current scams.",
+          "link": "Scamwatch",
+          "url": "https://www.scamwatch.gov.au/"
+        }
+      ]
+    },
+    "phone": {
+      "label": "Phone number",
+      "priority": 11,
+      "steps": [
+        {
+          "text": "Expect scam calls and texts. Hang up and call the company back on its official number."
+        },
+        {
+          "text": "Report scams and see current alerts.",
+          "link": "Scamwatch",
+          "url": "https://www.scamwatch.gov.au/"
+        }
+      ]
+    },
+    "name": {
+      "label": "Name",
+      "priority": 12,
+      "steps": [
+        {
+          "text": "Scammers may use your name to sound real. Check any message about this breach on the company's own website."
+        },
+        {
+          "text": "Worried about identity theft? Get free help.",
+          "link": "IDCARE (1300 432 273)",
+          "url": "https://www.idcare.org/"
+        }
+      ]
+    }
+  }
 }
