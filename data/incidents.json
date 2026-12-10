@@ -171,6 +171,84 @@
     }
   },
   {
+    "organisation": "Mind Australia",
+    "sector": "Healthcare / Community mental health & NDIS services",
+    "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-08",
+    "status": "Unknown",
+    "disclosure_time_aedt": "08:53",
+    "attack_type": "Data theft / extortion (ransomware leak-site claim)",
+    "impact": "The 2027 Dataleaks group says it stole and published client, billing, NDIS and payroll data. It claims this includes a client workbook with 9,522 contact IDs, about 127,821 Mindlink billing and service entries, 1,685 NDIS IDs, 42,075 claim references and payroll line items linked to 593 staff IDs.",
+    "records_impacted": null,
+    "unverified": true,
+    "sources": [
+      {
+        "label": "Ransomware.live – Victim: Mind Australia",
+        "url": "https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M"
+      },
+      {
+        "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+      },
+      {
+        "label": "HookPhish – Mind Australia 2027 Dataleaks ransomware claim",
+        "url": "https://www.hookphish.com/blog/ransomware-group-2027-dataleaks-hits-mind-australia/"
+      }
+    ],
+    "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site. Mind Australia had not posted a notice in its media centre when BreachNews checked. I found no official statement and no coverage from a major outlet, so the sources are leak-site trackers. The listing was first seen at 2026-12-07 21:53 UTC (08:53 AEDT on 8 Dec). It was part of a batch of eight Australian healthcare listings from the same group, including tracked victims Albury Wodonga Health, Cabrini, Regis and 4Cyte. The 9,522 contact-ID figure is the attacker's claim, so records_impacted is left null. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "Mind",
+      "Mind Australia Limited",
+      "Mindlink"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.75,
+      "lon": 145.05
+    }
+  },
+  {
+    "organisation": "ForHealth Group Australia",
+    "sector": "Healthcare / Primary care (medical & dental centres)",
+    "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-08",
+    "status": "Unknown",
+    "disclosure_time_aedt": "06:20",
+    "attack_type": "Data theft / extortion (ransomware leak-site claim)",
+    "impact": "The 2027 Dataleaks group says it stole and published staff records (demographics, expense claims, payroll) and clinical data. ForHealth runs a national network of medical and dental centres, urgent care clinics and specialist services.",
+    "records_impacted": null,
+    "unverified": true,
+    "sources": [
+      {
+        "label": "Ransomware.live – Victim: ForHealth Group Australia",
+        "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw"
+      },
+      {
+        "label": "ThreatIntel NZ – Multiple Australian healthcare companies listed as victims",
+        "url": "https://www.threatintel.co.nz/multiple-australian-healthcare-companies-listed-as-victims/"
+      },
+      {
+        "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+      }
+    ],
+    "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site, and Ransomware.live calls the group new and says the claim should be treated with caution. ForHealth had made no public statement when BreachNews published. The listing was first seen at 2026-12-07 19:20 UTC (06:20 AEDT on 8 Dec). It was part of the same batch of eight Australian healthcare listings. The head-office location is approximate. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "ForHealth",
+      "For Health",
+      "ForHealth Group"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    }
+  },
+  {
     "organisation": "Estia Health",
     "sector": "Aged care",
     "date_hit_text": "Early Dec 2026 (leak claim 6 Dec)",
