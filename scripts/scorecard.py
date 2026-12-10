@@ -99,7 +99,7 @@ def race(items, top=10):
     mark = min(100, 30 / hi * 100)
     rows = "".join(
         f'<li class="sc-bar{" hot" if d > 30 else ""}" style="--w:{max(1.5, d / hi * 100):.1f}%;--i:{i}">'
-        f'<span class="sc-rk">{i + 1}</span><span class="sc-who"><b>{esc(r["organisation"])}</b><small>{esc(sector(r["sector"]))} · {date.fromisoformat(r["date_disclosed"]).strftime("%b %Y")}</small></span>'
+        f'<span class="sc-rk">{i + 1}</span><span class="sc-who"><b title="{esc(r["organisation"])}">{esc(re.sub(r" [(].*?[)]", "", r["organisation"]))}</b><small>{esc(sector(r["sector"]))} · {date.fromisoformat(r["date_disclosed"]).strftime("%b %Y")}</small></span>'
         f'<span class="sc-trk"><i></i></span><span class="sc-dd">{d}<small>d</small></span></li>'
         for i, (r, d) in enumerate(items))
     return f"""<div class="sc-race" style="--mark:{mark:.1f}%">

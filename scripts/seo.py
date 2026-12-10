@@ -67,11 +67,11 @@ def wait_chart(rows, up):
     for i, (d, r) in enumerate(items):
         hot = " hot" if d > 30 else ""
         bars.append(f'<li class="lp-bar{hot}" style="--w:{max(d / top * 100, 1.5):.1f}%;--i:{i}">'
-                    f'<a href="{up}incident/{esc(r["slug"])}/">{esc(re.sub(r" [(].*?[)]", "", r["organisation"]))}</a>'
+                    f'<a href="{up}incident/{esc(r["slug"])}/" title="{esc(r["organisation"])}">{esc(re.sub(r" [(].*?[)]", "", r["organisation"]))}</a>'
                     f'<span class="lp-trk" aria-hidden="true"><i></i></span><b>{d}<small>d</small></b></li>')
     mark = f'<span class="lp-mark" style="--m:{min(30 / top * 100, 100):.1f}%">30 days</span>' if top > 30 else ""
     return (f'<section class="lp-card" aria-labelledby="lp-wait-h"><div class="lp-ch"><h2 id="lp-wait-h">Days from attack to disclosure</h2>{mark}</div>'
-            f'<ol class="lp-bars">{"".join(bars)}</ol></section>')
+            f'<ol class="lp-bars"{f' style="--m:{min(30 / top * 100, 100):.1f}%"' if top > 30 else ""}>{"".join(bars)}</ol></section>')
 
 
 def timeline(rows, by_month):
