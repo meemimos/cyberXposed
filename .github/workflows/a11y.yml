@@ -4,7 +4,7 @@ name: Accessibility
 # Runs only when the page or its assets change, to keep Actions usage low.
 on:
   pull_request:
-    paths: ["index.html", "src/**", "assets/**", "scripts/a11y.mjs", ".github/workflows/a11y.yml"]
+    paths: ["index.html", "src/**", "assets/**", "scripts/pages.py", "scripts/seo.py", "scripts/scorecard.py", "scripts/a11y.mjs", ".github/workflows/a11y.yml"]
 
 jobs:
   axe:
@@ -19,4 +19,4 @@ jobs:
       - name: No axe violations
         env:
           CHROME_PATH: /usr/bin/google-chrome   # preinstalled on GitHub runners; no browser download
-        run: node scripts/a11y.mjs
+        run: node scripts/a11y.mjs "" incident/optus-2022-09/ incident/estia-health-2026-12/ 2022/ sector/healthcare/ embed/scorecard/
