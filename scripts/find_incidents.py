@@ -176,7 +176,7 @@ def main():
 
     if added and not a.dry_run:
         rows = sorted(added + rows, key=lambda r: r["date_disclosed"], reverse=True)  # stable: newest first
-        DATA.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        DATA.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     body = [f"Automated incident search for {start} to {today} (AEDT), model `{MODEL}`.", ""]
     lines = [f"- **{r['organisation']}** ({r['country']}, disclosed {r['date_disclosed']}): {r['attack_type']}. "
