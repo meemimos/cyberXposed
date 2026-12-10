@@ -5,6 +5,13 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / "index.html"
 inc = json.loads((root / "data" / "incidents.json").read_text(encoding="utf-8"))
+MIME = {".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp"}
+for r in inc:   # inline logos as data URIs so the built page stays one file; unverified records never show one
+    if r.get("logo") and not r.get("unverified"):
+        f = root / r["logo"]
+        r["logo"] = f"data:{MIME[f.suffix]};base64," + __import__("base64").b64encode(f.read_bytes()).decode()
+    else:
+        r.pop("logo", None)
 gd = json.loads((root / "data" / "guidance.json").read_text(encoding="utf-8"))
 og = json.loads((root / "data" / "outages.json").read_text(encoding="utf-8"))
 js = ("window.INCIDENTS = " + json.dumps(inc, ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";").replace("</", "<\\/")

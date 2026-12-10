@@ -26,6 +26,10 @@ Claims that only come from a leak site or threat actor must set `"unverified": t
   - Add **"Hit date approximate"** to `notes`.
 - If a source contradicts an existing date, correct it and explain in your PR.
 
+### Logos
+Confirmed incidents can show the organisation's official logo instead of initials. Run
+`python3 scripts/add_logo.py "<Organisation>" <official-image-url> <source-page-url>`, which saves a small copy in `assets/logos/`, records the source in `assets/logos/SOURCES.md` and sets `logo` on the matching incidents. Use the organisation's own site or media kit only, keep files under 10 KB, and never add a logo to an unverified incident.
+
 ### Status
 One of `Investigating`, `Contained`, `Resolved`, `Unknown`. Use the latest official update.
 
