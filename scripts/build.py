@@ -55,6 +55,9 @@ html = html.replace("__WORLD__", (root / "assets" / "world-dots.txt").read_text(
 out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="utf-8"); print("Wrote", out)
 
 if len(sys.argv) == 1:
+    import chrome  # noqa: E402
+    chrome.BROWSE = browse_links(inc)
+    chrome.write_css(root)
     print(f"Wrote {build_incident_pages(inc, gd, root)} incident pages to incident/")
     fj, fx = own_feeds(inc, tv, headline, url)
     (root / "feed.json").write_text(fj, encoding="utf-8"); (root / "feed.xml").write_text(fx, encoding="utf-8")
