@@ -194,6 +194,33 @@ def shell(*, title, description, canonical, image, body, jsonld=None, depth=2, n
 """
 
 
+def source_item(s):
+    """A dead source links to its Internet Archive copy; a live one offers the copy as a quiet extra link."""
+    archive = s.get("archive") if str(s.get("archive", "")).startswith("https://") else None
+    href = archive if s.get("dead") and archive else s["url"]
+    label = esc(s["label"]) + (" (archived copy)" if s.get("dead") and archive else "")
+    extra = f' <a class="arc" href="{esc(archive)}" rel="noopener noreferrer">archived</a>' if archive and not s.get("dead") else ""
+    return f'<li><a href="{esc(href)}" rel="noopener noreferrer">{label} {EXT_ICON}</a>{extra}</li>'
+
+
+def updates_section(r):
+    """Timeline of the record's `updates`, starting with the first public disclosure."""
+    ups = r.get("updates") or []
+    if not ups:
+        return ""
+    events = [] if ups[0].get("date") == r["date_disclosed"] else [
+        {"date": r["date_disclosed"], "time_aedt": r.get("disclosure_time_aedt"), "summary": "First disclosed publicly."}]
+    items = []
+    for u in events + ups:
+        when = esc(fmt(u.get("date"))) + (f" · {esc(u['time_aedt'])}" if u.get("time_aedt") else "")
+        st = f' <span class="st" style="--sc:{STATUS_COLOUR.get(u["status"], STATUS_COLOUR["Unknown"])}">{esc(u["status"])}</span>' if u.get("status") else ""
+        src = u.get("source") or {}
+        link = (f' <a href="{esc(src["url"])}" rel="noopener noreferrer">{esc(src.get("label", "Source"))} {EXT_ICON}</a>'
+                if str(src.get("url", "")).startswith("https://") else "")
+        items.append(f'<li><time datetime="{esc(u.get("date"))}">{when}</time>{st}<p>{esc(u.get("summary", ""))}{link}</p></li>')
+    return f'\n  <h2>Update history</h2>\n  <ol class="hist">{"".join(items)}</ol>'
+
+
 def incident_page(r, guidance):
     slug, d = r["slug"], days_to_disclose(r)
     colour = STATUS_COLOUR.get(r["status"], STATUS_COLOUR["Unknown"])
@@ -211,8 +238,8 @@ def incident_page(r, guidance):
     rec = f"<div><dt>Records (AU)</dt><dd>{r['records_impacted']:,}</dd></div>" if r.get("records_impacted") else ""
     when = f"<span>{esc(r['disclosure_time_aedt'])}</span>" if r.get("disclosure_time_aedt") else ""
     steps = "".join(f"<li><b>{esc(t['data'])}:</b> {esc(t['action'])}</li>" for t in todo(r, guidance))
-    sources = "".join(f'<li><a href="{esc(s["url"])}" rel="noopener noreferrer">{esc(s["label"])} {EXT_ICON}</a></li>'
-                      for s in r.get("sources", []) if str(s.get("url", "")).startswith("https://"))
+    sources = "".join(source_item(s) for s in r.get("sources", []) if str(s.get("url", "")).startswith("https://"))
+    history = updates_section(r)
     notes = f'<p class="notes">{esc(r["notes"])}</p>' if r.get("notes") else ""
     body = f"""<article class="inc wrap" style="--sc:{colour}">
   <p class="crumb"><a href="../../#tracker">Incidents</a> <span aria-hidden="true">/</span> {esc(r['sector'])}</p>
@@ -232,6 +259,7 @@ def incident_page(r, guidance):
   <h2>What you should do</h2>
   <ul class="todo">{steps}</ul>
   <p class="more">Full plain-English guide: <a href="../../#safe">Worried you're affected? Do this.</a></p>
+{history}
   <h2>Sources</h2>
   <ul class="src">{sources}</ul>
   <section class="related" id="pqx-related" data-tags="{esc(' '.join(related_tags(r)))}" aria-labelledby="pqx-related-h" hidden>
