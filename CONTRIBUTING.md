@@ -15,6 +15,9 @@ Thanks for helping. There are two kinds of contribution: **data** (incidents) an
 If there's no official statement yet, use two reputable outlets and say so in `notes`.
 Claims that only come from a leak site or threat actor must set `"unverified": true`.
 
+### Archived copies
+You don't need to add `archive` URLs yourself; the weekly link check adds Internet Archive copies. If a source has gone for good, keep it and set `"dead": true` (it must have an `archive` URL) so the site links the archived copy, or replace it with a live source.
+
 ### Dates and times
 - All dates and times are **AEDT** (Australia/Sydney). Convert US/UTC disclosure times; e.g. "3 Dec US time" may be 4 Dec AEDT. Note the conversion in `notes`.
 - `date_disclosed` is the **first** public disclosure.

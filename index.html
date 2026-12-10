@@ -229,6 +229,7 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .card p{margin:0;font-size:15px}
 .srcs{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:auto}
 .srcs a{text-decoration:none}.srcs a:hover{text-decoration:underline}
+.srcs .arc{margin-left:8px;font-size:11px;color:#6a6a72}.srcs .arc:hover,.srcs .arc:focus-visible{color:var(--ink)}
 .vcard .srcs a{color:#8a8a93}.vcard .srcs a:hover{color:var(--ink)}
 .ago{color:var(--red)}
 .more{margin-top:16px}
@@ -601,7 +602,10 @@ const hist = (r) => {
   return `<details class="hist" style="--sc:${SC[r.status] || SC.Unknown}"><summary>Update history<span class="sep" aria-hidden="true">·</span>${ups.length} ${ups.length === 1 ? "update" : "updates"}<span class="sep" aria-hidden="true">·</span>last ${esc(fmt(r.last_updated))}</summary>
     <ol>${ev.map((u, i) => `<li${i === ev.length - 1 ? ' class="now"' : ""}><time datetime="${esc(u.date)}">${esc(fmt(u.date))}${u.time_aedt ? ` · ${esc(u.time_aedt)}` : ""}</time>${u.status ? `<span class="st" style="--sc:${SC[u.status] || SC.Unknown}">${esc(u.status)}</span>` : ""}<p>${esc(u.summary)}</p>${u.source ? `<a href="${esc(safeUrl(u.source.url))}" target="_blank" rel="noopener noreferrer" title="${esc(u.source.label)}">${esc(host(u.source.url))}${IC.ext}</a>` : ""}</li>`).join("")}</ol></details>`;
 };
-const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.label)} ${IC.ext}</a>`).join("")}</div>`;
+/* a source marked dead links to its Internet Archive copy; live ones offer the copy as a quiet extra link */
+const live = (s) => (s.dead && s.archive ? s.archive : s.url);
+const arch = (s) => (s.archive && !s.dead ? `<a class="arc" href="${esc(safeUrl(s.archive))}" target="_blank" rel="noopener noreferrer" aria-label="Archived copy of ${esc(s.label)}">archived</a>` : "");
+const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<span><a href="${esc(safeUrl(live(s)))}" target="_blank" rel="noopener noreferrer">${esc(s.label)}${s.dead ? " (archived copy)" : ""} ${IC.ext}</a>${arch(s)}</span>`).join("")}</div>`;
 
 /* update history: current status comes from the latest update that sets one; last_updated is the newest dated event */
 const withHistory = (r) => {
@@ -721,7 +725,7 @@ function feed() {
         <div class="c-num"><b${r.days > 30 ? ' class="slow"' : ""}>${r.days ?? "—"}</b><span>${r.days === 1 ? "day" : "days"} to disclose</span></div>
         <div class="c-dt"><span>Disclosed</span>${esc(fmt(r.date_disclosed))}</div>
       </div>
-      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}" aria-label="${esc(x.label)} (opens in new tab)">${esc(host(x.url))}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}${fixLink(r, "c-fix")}</div>
+      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(live(x)))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}${x.dead ? " (archived copy)" : ""}" aria-label="${esc(x.label)}${x.dead ? ", archived copy" : ""} (opens in new tab)">${esc(host(x.url))}${x.dead ? " (archived)" : ""}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}${fixLink(r, "c-fix")}</div>
     </article>`).join("") || `<p class="lead">No incidents match.</p>`;
   $("#moreBtn").hidden = rows.length <= S.feedN;
 }
