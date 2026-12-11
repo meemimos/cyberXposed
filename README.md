@@ -63,7 +63,7 @@ Every week another Australian brand gets breached, and most people hear about it
 
 The site is only as good as its sources, so every incident follows the same rules:
 
-1. **Two sources, always.** Preferably one official (company notice, ASX announcement, government page) plus one reputable outlet (ABC, Cyber Daily, iTnews, BleepingComputer...). No leak-site links, ever.
+1. **Two or more sources, always.** Preferably one official (company notice, ASX announcement, government page) plus one reputable outlet (ABC, Cyber Daily, iTnews, BleepingComputer...). No leak-site links, ever.
 2. **Claims are not facts.** Anything that only a hacker or leak site says is flagged `unverified` and shown in magenta.
 3. **Australian time.** All dates are AEDT/AEST; US-time disclosures are converted.
 4. **Honest fuzzy dates.** "Early December" is the 1st, "mid-December" the 15th, a month alone is the 1st, and the row says *Hit date approximate*.

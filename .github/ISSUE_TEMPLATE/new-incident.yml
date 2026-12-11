@@ -60,6 +60,11 @@ body:
     attributes:
       label: Source 2 (reputable outlet, e.g. ABC, Cyber Daily, iTnews, BleepingComputer)
       placeholder: https://
+  - type: textarea
+    id: more_sources
+    attributes:
+      label: More sources (optional)
+      description: Any extra https:// links, one per line. They all show in the sources popup on the card.
   - type: checkboxes
     id: checks
     attributes:

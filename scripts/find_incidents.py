@@ -40,7 +40,7 @@ The Record, InnovationAus, SMH/The Age, ASX announcements, company newsrooms, OA
 
 Rules:
 - Only real cyber attacks or breaches (not plain IT outages) on AU organisations, or global ones that affect Australians.
-- Every incident needs 2 sources from different sites: an official one (company/ASX/regulator) preferred,
+- Every incident needs at least 2 sources (add up to 5 when more outlets or official notices exist) from different sites: an official one (company/ASX/regulator) preferred,
   plus a reputable outlet (ABC, Cyber Daily, iTnews, BleepingComputer...). Use real URLs you actually saw in
   search results; never guess a URL. If you cannot find 2 sources, leave the incident out.
 - Claims that only come from a ransomware leak site or a threat actor: include with "unverified": true and say so in notes.

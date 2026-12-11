@@ -8,9 +8,11 @@ Thanks for helping. There are two kinds of contribution: **data** (incidents) an
 - Australian organisations, **or** global organisations whose incident affects Australians.
 - A real, publicly reported cyber incident (breach, ransomware, DDoS, extortion, etc.).
 
-### Sourcing: two sources per incident
+### Sourcing: two or more sources per incident
 1. **An official statement** is preferred: the organisation's own website/notice or an ASX announcement.
 2. **Plus a reputable outlet**: e.g. ABC News, Cyber Daily, iTnews, BleepingComputer.
+
+Add more `sources` entries (up to 8) when other official notices or outlets add detail; cards show a compact pill and list them all in a popup.
 
 If there's no official statement yet, use two reputable outlets and say so in `notes`.
 Claims that only come from a leak site or threat actor must set `"unverified": true`.
