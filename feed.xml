@@ -5,8 +5,35 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</description>
 <language>en-AU</language>
-<lastBuildDate>Wed, 09 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Regional Australia Bank took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Regional Australia Bank (Banking): Unauthorised access. Contact, account and historical transaction details may be involved; affected members not yet confirmed. Core banking, internet banking and app not compromised; no evidence card numbers, PINs or passwords taken.</description>
+<category>credentials</category>
+<category>financial</category>
+</item>
+<item>
+<title>David Jones cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/david-jones-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/david-jones-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>David Jones (Retail): Unauthorised access to customer information system. Names, emails, postal addresses, phones, dates of birth and historical purchase details; Rewards voucher details stored in the system; no credit card details. In-store redemption of emailed vouchers paused; password resets required.</description>
+<category>credentials</category>
+</item>
+<item>
+<title>Attorney-General's Department (Family Dispute Resolution Register) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/attorney-generals-department-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/attorney-generals-department-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Attorney-General's Department (Family Dispute Resolution Register) (Government / Justice): Unauthorised access to public-facing register. Personal and contact details of a small cohort of the ~2,500 registered family dispute resolution practitioners may have been accessed: names (and pseudonyms), gender, emails, phones, home addresses, dates of birth. No evidence ID documents accessed; no client or financial records on the register.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>government</category>
+</item>
 <item>
 <title>TFE Hotels took 3 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/tfe-hotels-2026-12/</link>
@@ -36,11 +63,32 @@
 <category>financial</category>
 </item>
 <item>
+<title>Latrobe Community Health Service cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Latrobe Community Health Service (Healthcare / Community health &amp; NDIS): Data theft / extortion. Unauthorised external access to internal information; LCHS says some client and staff data has been published online. No bank or financial institution details found. 2027 Dataleaks claims client health records, staff pay data and booking records (claim details unverified).</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
 <title>James Cook University took 16 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</guid>
 <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
 <description>James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected</description>
+</item>
+<item>
+<title>ForHealth Group Australia took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>ForHealth Group Australia (Healthcare / Primary care (medical &amp; dental centres)): Data theft / extortion. ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
 </item>
 <item>
 <title>Bunnings (Wesfarmers) cyber incident: hit date not disclosed</title>
@@ -418,53 +466,6 @@
 <category>data-breach</category>
 <category>health</category>
 <category>ransomware</category>
-</item>
-<item>
-<title>Polyfill.io CDN cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</guid>
-<pubDate>Mon, 24 Jun 2024 14:00:00 +0000</pubDate>
-<description>Polyfill.io CDN (Software supply chain): Malicious JavaScript injected via a compromised third-party CDN script. A free script embedded on 100,000+ websites began secretly redirecting some mobile visitors to scam and betting sites.</description>
-<category>software</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Snowflake customer accounts (UNC5537) took 57 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</guid>
-<pubDate>Sun, 09 Jun 2024 14:00:00 +0000</pubDate>
-<description>Snowflake customer accounts (UNC5537) (Cloud / SaaS): Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion. Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.</description>
-<category>credentials</category>
-<category>data-breach</category>
-<category>ransomware</category>
-<category>software</category>
-</item>
-<item>
-<title>Synnovis (NHS pathology, London) took 1 day to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/synnovis-2024-06/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/synnovis-2024-06/</guid>
-<pubDate>Mon, 03 Jun 2024 14:00:00 +0000</pubDate>
-<description>Synnovis (NHS pathology, London) (Healthcare / pathology): Ransomware (Qilin). Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Ticketek cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/ticketek-2024-05/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/ticketek-2024-05/</guid>
-<pubDate>Thu, 30 May 2024 14:00:00 +0000</pubDate>
-<description>Ticketek (Entertainment / Ticketing): Third-party cloud platform breach. Ticketek Australia account holders' names, dates of birth and email addresses exposed via a third-party cloud supplier</description>
-<category>software</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Western Sydney University took 370 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/</guid>
-<pubDate>Mon, 20 May 2024 14:00:00 +0000</pubDate>
-<description>Western Sydney University (Education): Unauthorised access (Microsoft 365 / SharePoint compromise). Hackers accessed university email accounts and SharePoint files, exposing student and staff personal details; data later published online</description>
-<category>data-breach</category>
 </item>
 </channel>
 </rss>

@@ -1,5 +1,164 @@
 [
   {
+    "slug": "david-jones-2026-12",
+    "organisation": "David Jones",
+    "sector": "Retail",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-11",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to customer information system",
+    "impact": "Names, emails, postal addresses, phones, dates of birth and historical purchase details; Rewards voucher details stored in the system; no credit card details. In-store redemption of emailed vouchers paused; password resets required.",
+    "data_exposed": [
+      "name",
+      "email",
+      "address",
+      "phone",
+      "dob"
+    ],
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "David Jones press release (11 Dec)",
+        "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
+      },
+      {
+        "label": "iTWire",
+        "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
+      }
+    ],
+    "notes": "Hit date not disclosed; number of customers not stated. David Jones is in administration.",
+    "country": "AU",
+    "aliases": [
+      "DJs",
+      "David Jones Rewards"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "attorney-generals-department-2026-12",
+    "organisation": "Attorney-General's Department (Family Dispute Resolution Register)",
+    "sector": "Government / Justice",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-11",
+    "status": "Investigating",
+    "disclosure_time_aedt": "~11:30 AM",
+    "attack_type": "Unauthorised access to public-facing register",
+    "impact": "Personal and contact details of a small cohort of the ~2,500 registered family dispute resolution practitioners may have been accessed: names (and pseudonyms), gender, emails, phones, home addresses, dates of birth. No evidence ID documents accessed; no client or financial records on the register.",
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address",
+      "dob"
+    ],
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "SBS News (11 Dec)",
+        "url": "https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0"
+      },
+      {
+        "label": "The Nightly (hacks list)",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "notes": "No standalone official notice found; both outlets quote the department's statement of 11 Dec. The Nightly lists the incident under 10 Dec.",
+    "country": "AU",
+    "aliases": [
+      "AGD",
+      "Attorney-General's Department",
+      "FDR Register"
+    ],
+    "location": {
+      "city": "Canberra",
+      "lat": -35.28,
+      "lon": 149.13
+    }
+  },
+  {
+    "slug": "regional-australia-bank-2026-12",
+    "organisation": "Regional Australia Bank",
+    "sector": "Banking",
+    "date_hit_text": "Morning of Wednesday 9 Dec 2026",
+    "est_hit_date": "2026-12-09",
+    "date_disclosed": "2026-12-11",
+    "status": "Contained",
+    "disclosure_time_aedt": "Afternoon (SMS to customers)",
+    "attack_type": "Unauthorised access",
+    "impact": "Contact, account and historical transaction details may be involved; affected members not yet confirmed. Core banking, internet banking and app not compromised; no evidence card numbers, PINs or passwords taken.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ABC News live blog (11 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+      },
+      {
+        "label": "Northern Rivers / NE Times (11 Dec)",
+        "url": "https://www.netimes.com.au/2026/12/11/regional-australia-bank-the-latest-to-be-targeted-in-wave-of-cyber-security-incidents/"
+      },
+      {
+        "label": "The Nightly (hacks list)",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "notes": "No standalone official notice found; outlets quote CEO David Heine. Customers were texted on Friday afternoon, 11 Dec.",
+    "country": "AU",
+    "aliases": [
+      "RAB",
+      "Regional Australia Bank Ltd"
+    ],
+    "location": {
+      "city": "Armidale",
+      "lat": -30.51,
+      "lon": 151.67
+    }
+  },
+  {
+    "slug": "latrobe-community-health-service-2026-12",
+    "organisation": "Latrobe Community Health Service",
+    "sector": "Healthcare / Community health & NDIS",
+    "date_hit_text": "Not disclosed (leak-site listing ~7 Dec 2026)",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-10",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Data theft / extortion",
+    "impact": "Unauthorised external access to internal information; LCHS says some client and staff data has been published online. No bank or financial institution details found. 2027 Dataleaks claims client health records, staff pay data and booking records (claim details unverified).",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "LCHS cyber security incident updates",
+        "url": "https://www.lchs.com.au/updates/"
+      },
+      {
+        "label": "The Nightly (hacks list)",
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+      }
+    ],
+    "notes": "LCHS confirmed the incident and that data was published; the specific data types are the attacker's claim. No disruption to client care.",
+    "country": "AU",
+    "aliases": [
+      "LCHS",
+      "Latrobe Community Health"
+    ],
+    "location": {
+      "city": "Morwell",
+      "lat": -38.23,
+      "lon": 146.4
+    }
+  },
+  {
     "slug": "bunnings-2026-12",
     "organisation": "Bunnings (Wesfarmers)",
     "sector": "Retail",
@@ -391,21 +550,20 @@
     "slug": "forhealth-group-australia-2026-12",
     "organisation": "ForHealth Group Australia",
     "sector": "Healthcare / Primary care (medical & dental centres)",
-    "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
-    "est_hit_date": null,
-    "date_disclosed": "2026-12-08",
-    "status": "Unknown",
-    "disclosure_time_aedt": "06:20",
-    "attack_type": "Data theft / extortion (ransomware leak-site claim)",
-    "impact": "The 2027 Dataleaks group says it stole and published staff records (demographics, expense claims, payroll) and clinical data. ForHealth runs a national network of medical and dental centres, urgent care clinics and specialist services.",
-    "data_exposed": [
-      "name",
-      "health",
-      "financial"
-    ],
+    "date_hit_text": "Aware 8 Dec 2026 (leak-site listing 06:20 AEDT 8 Dec)",
+    "est_hit_date": "2026-12-08",
+    "date_disclosed": "2026-12-10",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Data theft / extortion",
+    "impact": "ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).",
     "records_impacted": null,
-    "unverified": true,
+    "unverified": false,
     "sources": [
+      {
+        "label": "ForHealth notification of cyber incident (10 Dec)",
+        "url": "https://www.forhealth.com.au/notification-of-cyber-incident/"
+      },
       {
         "label": "Ransomware.live – Victim: ForHealth Group Australia",
         "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw"
@@ -419,7 +577,7 @@
         "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
       }
     ],
-    "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site, and Ransomware.live calls the group new and says the claim should be treated with caution. ForHealth had made no public statement when BreachNews published. The listing was first seen at 2026-12-07 19:20 UTC (06:20 AEDT on 8 Dec). It was part of the same batch of eight Australian healthcare listings. The head-office location is approximate. [auto-added by weekly incident search]",
+    "notes": "Now confirmed by ForHealth's own notice (10 Dec), so no longer unverified; date_disclosed moved from the 8 Dec leak listing to the 10 Dec notice. Data types are not confirmed by ForHealth. Head-office location approximate.",
     "country": "AU",
     "aliases": [
       "ForHealth",
