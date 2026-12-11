@@ -20,7 +20,9 @@
 <meta name="twitter:title" content="Australian data breaches and cyber attacks in 2021 | cyberXposed">
 <meta name="twitter:description" content="cyberXposed tracks 9 cyber incidents disclosed in 2021, 5 of them affecting Australian organisations. The median time from the attack to the first public statement was 1 day, and the longest was 39 days. The most common attack type was “Ransomware”. Every incident is backed by two public sources.">
 <meta name="twitter:image" content="https://cyberxposed.vercel.app/og/home.png">
-<link rel="icon" href="../assets/favicon-32.png" type="image/png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -108,7 +110,7 @@ document.querySelectorAll("[data-share]").forEach(function (b) {
     if (window.cxTrack) window.cxTrack("Share clicked");
     var d = { title: document.title, url: b.dataset.share };
     if (navigator.share) { navigator.share(d).catch(function () {}); return; }
-    navigator.clipboard.writeText(d.url).then(function () { var t = b.querySelector("span"); var o = t.textContent; t.textContent = "Link copied"; setTimeout(function () { t.textContent = o; }, 1800); });
+    navigator.clipboard.writeText(d.url).then(function () { var t = b.querySelector("span"); var o = t.textContent; b.classList.add("ok"); t.textContent = "Link copied"; setTimeout(function () { b.classList.remove("ok"); t.textContent = o; }, 1800); });
   });
 });
 </script>

@@ -38,3 +38,33 @@
 .foot-base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:13px}
 @media (max-width:820px){.foot-r{align-items:flex-start;text-align:left}.foot-browse{justify-content:flex-start}.foot-grid{grid-template-columns:1fr 1fr}.foot-brand,.foot-grid>div:last-child{grid-column:1/-1}}
 @media(max-width:700px){.nrow{padding-block:6px}.links{flex-wrap:nowrap;order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:0 18px}.links a{white-space:nowrap;flex:none;font-size:14px}.gh-btn span{display:none}.pb-src{display:none}.tr,.axis{grid-template-columns:110px minmax(0,1fr) 44px}.check{flex-direction:column}}
+/* icons (scripts/icons.py) */
+.ic{display:inline-block;vertical-align:-.14em;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.ic .a{stroke:var(--cyan)}.ic .cut{fill:var(--ic-bg,#0f0f11)}.ic-reticle .dot{fill:#ff3d5e}
+.ic g,.ic path,.ic circle,.ic rect{transform-box:fill-box;transform-origin:center}
+.ic .arr,.ic .back,.ic .out,.ic .plus,.ic .spark,.ic .ln,.ic .r1,.ic .tick,.ic .tk,.ic .sh,.ic-next{transition:transform .35s cubic-bezier(.3,1.4,.5,1),opacity .25s,stroke-dashoffset .35s ease}
+.ic .tick{stroke-dasharray:14;stroke-dashoffset:14;opacity:0}
+.ok>.ic-share .arr{transform:translateY(-6px);opacity:0}.ok>.ic-share .tick{stroke-dashoffset:0;opacity:1;transition-delay:.12s}
+.ok>.ic-copy .back{transform:translate(3px,3px);opacity:0}.ok>.ic-copy .tick{stroke-dashoffset:0;opacity:1;transition-delay:.15s}
+.ic-fix .pen{transform-origin:20% 80%}
+:hover>.ic-fix .pen,:focus-visible>.ic-fix .pen{animation:ic-scrib .6s ease}
+@keyframes ic-scrib{0%,100%{transform:none;filter:none}20%{transform:translate(-1px,1px) rotate(-8deg);filter:drop-shadow(1px 0 #ff3d5e) drop-shadow(-1px 0 var(--cyan))}
+ 45%{transform:translate(1px,0) rotate(6deg);filter:none}70%{transform:translate(0,1px) rotate(-4deg);filter:drop-shadow(-1px 0 #ff3d5e)}}
+:hover>.ic-ext .out,:focus-visible>.ic-ext .out,a:hover .ic-ext .out{transform:translate(2px,-2px)}
+:hover>.ic-close,:focus-visible>.ic-close{transform:rotate(90deg)}.ic-close{transition:transform .3s ease}
+[aria-expanded=true]>.ic-multi .plus{transform:rotate(135deg)}
+[aria-expanded=true]>.ic-next.chev,[aria-expanded=true]>.chev{transform:rotate(90deg)}
+:hover>.ic-fx .spark{animation:ic-twink .8s ease}[aria-pressed=true]>.ic-fx .spark{opacity:.3;transform:scale(.6)}
+[aria-pressed=true]>.ic-fx .ln{transform:scaleX(1.15)}
+@keyframes ic-twink{50%{transform:scale(1.4) rotate(45deg)}}
+.ic-ok .sh{stroke-dasharray:60;animation:ic-draw .6s ease both}.ic-ok .tk{stroke-dasharray:12;animation:ic-draw .3s ease .5s both}
+@keyframes ic-draw{from{stroke-dashoffset:60}to{stroke-dashoffset:0}}
+.ic-search .ring{opacity:0}.hit>.ic-search .ring{animation:ic-ping .6s ease-out}.miss>.ic-search .mag{animation:ic-shake .4s ease}
+@keyframes ic-ping{0%{transform:scale(1);opacity:1}100%{transform:scale(1.5);opacity:0}}
+@keyframes ic-shake{20%,60%{transform:translateX(-2px)}40%,80%{transform:translateX(2px)}}
+.ic-reticle .r1{transform:rotate(45deg) scale(.86)}.ic-reticle .dot{animation:ic-beat 1s ease infinite}
+@keyframes ic-beat{50%{transform:scale(1.6);opacity:.6}}
+th[aria-sort]::after{content:"";display:inline-block;width:.95em;height:.95em;margin-left:4px;vertical-align:-.12em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 10l4-4 4 4' stroke='%238a8a93' opacity='.5'/%3E%3Cpath d='M8 14l4 4 4-4' stroke='%232ee6f2'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+th[aria-sort=ascending]::after{transform:rotate(180deg)}
+html.calm .ic,html.calm .ic *,html.calm th[aria-sort]::after{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){.ic,.ic *,th[aria-sort]::after{animation:none!important;transition:none!important}}
