@@ -123,6 +123,7 @@
 document.querySelectorAll("[data-share]").forEach(function (b) {
   b.hidden = false;
   b.addEventListener("click", function () {
+    b.classList.remove("go"); void b.offsetWidth; b.classList.add("go"); setTimeout(function () { b.classList.remove("go"); }, 700);
     if (window.cxTrack) window.cxTrack("Share clicked");
     var d = { title: document.title, url: b.dataset.share };
     if (navigator.share) { navigator.share(d).catch(function () {}); return; }

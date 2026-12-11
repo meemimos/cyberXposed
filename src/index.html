@@ -764,6 +764,7 @@ const badge = (r) => `<span class="bdg"><span class="st" style="--sc:${SC[r.stat
 // per-incident static page (incident/<slug>/, built by scripts/build.py) and share button
 const page = (r) => `incident/${encodeURIComponent(r.slug)}/`;
 const SHARE_IC = ICON.share;
+document.addEventListener("click", (e) => { const b = e.target.closest(".c-share, #mShare, #scShare"); if (!b) return; b.classList.remove("go"); void b.offsetWidth; b.classList.add("go"); setTimeout(() => b.classList.remove("go"), 700); });
 const shareBtn = (r) => `<button type="button" class="c-share" data-slug="${esc(r.slug)}" aria-label="Share ${esc(r.organisation)} incident">${SHARE_IC}</button>`;
 document.addEventListener("click", (e) => {
   const b = e.target.closest(".c-share"); if (!b) return;
