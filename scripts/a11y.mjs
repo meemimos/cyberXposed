@@ -10,12 +10,13 @@ const { chromium } = require("playwright-core");
 const axe = await readFile(require.resolve("axe-core/axe.min.js"), "utf8");
 
 const root = resolve(new URL("..", import.meta.url).pathname);
-const types = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".png": "image/png", ".webp": "image/webp", ".json": "application/json", ".svg": "image/svg+xml" };
+const types = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".png": "image/png", ".webp": "image/webp", ".json": "application/json", ".svg": "image/svg+xml", ".webmanifest": "application/manifest+json" };
 const server = createServer(async (req, res) => {
   let p = decodeURIComponent(new URL(req.url, "http://x").pathname);
   if (p.endsWith("/")) p += "index.html";
-  try { res.writeHead(200, { "content-type": types[extname(p)] || "application/octet-stream" }); res.end(await readFile(join(root, p))); }
-  catch { res.writeHead(404); res.end(); }
+  let body;
+  try { body = await readFile(join(root, p)); } catch { res.writeHead(404); return res.end(); }
+  res.writeHead(200, { "content-type": types[extname(p)] || "application/octet-stream" }); res.end(body);
 }).listen(0);
 const base = `http://localhost:${server.address().port}/`;
 const pages = process.argv.slice(2).length ? process.argv.slice(2) : [""];
