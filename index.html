@@ -348,7 +348,7 @@ html.calm .card:hover,html.calm .card:focus-within{transform:none}
 .c-srcbtn .chev{width:.8em;height:.8em;transform:rotate(90deg);opacity:.7}
 .mstack{display:inline-flex}.mstack .mono{width:20px;height:20px;font-size:10px;box-shadow:0 0 0 2px #18181b}.mstack .mono+.mono{margin-left:-6px}
 .c-srcbtn:hover .mono,.c-srcbtn[aria-expanded="true"] .mono{box-shadow:0 0 0 2px #222226}
-.mono{display:inline-grid;place-items:center;flex:none;border-radius:50%;background:#2a2a2f;color:#d4d4d8;font:600 13px/1 var(--mono);text-transform:uppercase}
+.mono::before{content:attr(data-l)}.mono{display:inline-grid;place-items:center;flex:none;border-radius:50%;background:#2a2a2f;color:#d4d4d8;font:600 13px/1 var(--mono);text-transform:uppercase}
 td .c-srcbtn{margin-bottom:6px}
 #srcPop{position:fixed;inset:auto;margin:0;padding:0;border:0;width:min(380px,calc(100vw - 24px));max-height:min(70vh,520px);overflow:auto;background:#141416;color:var(--ink);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.04)}
 #srcPop::backdrop{background:transparent}
@@ -890,8 +890,8 @@ const live = (s) => (s.dead && s.archive ? s.archive : s.url);
    (a bottom sheet on phones). Monograms are drawn locally, so opening it contacts no third party. */
 const SLD = /^(com|net|org|gov|edu|co|id|ac|asn)$/;
 const brand = (u) => { const p = host(u).split("."); if (p.length < 2) return p[0]; const i = p.length > 2 && p[p.length - 1].length === 2 && SLD.test(p[p.length - 2]) ? p.length - 3 : p.length - 2; return p[i]; };
-const mono = (u) => `<span class="mono" aria-hidden="true">${esc((brand(u) || "?")[0])}</span>`;
-const srcPill = (r) => { const n = (r.sources || []).length; if (!n) return ""; return `<button type="button" class="c-srcbtn" data-src="${esc(r.slug)}" aria-haspopup="dialog" aria-expanded="false" aria-label="${n} sources for ${esc(r.organisation)}"><span class="mstack">${r.sources.slice(0, 3).map((x) => mono(x.url)).join("")}</span>${n} source${n === 1 ? "" : "s"}${IC.next.replace('class="ic ic-nx"', 'class="ic chev"')}</button>`; };
+const mono = (u) => `<span class="mono" aria-hidden="true" data-l="${esc((brand(u) || "?")[0])}"></span>`;
+const srcPill = (r) => { const n = (r.sources || []).length; if (!n) return ""; return `<button type="button" class="c-srcbtn" data-src="${esc(r.slug)}" aria-haspopup="dialog" aria-expanded="false"><span class="mstack" aria-hidden="true">${r.sources.slice(0, 3).map((x) => mono(x.url)).join("")}</span>${n} source${n === 1 ? "" : "s"}<span class="sr"> for ${esc(r.organisation)}</span>${IC.next.replace('class="ic ic-nx"', 'class="ic chev"')}</button>`; };
 function srcPop(btn) {
   const r = ALL.find((x) => x.slug === btn.dataset.src); if (!r) return;
   let d = document.getElementById("srcPop");
