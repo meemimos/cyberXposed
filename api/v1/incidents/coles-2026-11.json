@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-11-16",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "coles-2026-11",
+  "organisation": "Coles",
+  "aliases": [
+   "Coles Group",
+   "Coles Supermarkets",
+   "Liquorland",
+   "Flybuys"
+  ],
+  "sector": "Retail",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Undisclosed",
+  "impact": "No evidence customer, team or supplier data taken",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Mid-Nov 2026",
+  "est_hit_date": "2026-11-15",
+  "date_disclosed": "2026-11-16",
+  "disclosure_time_aedt": "8:30 AM",
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/14446-breached-australian-supermarket-giant-coles-investigating-cyber-security-incident"
+   },
+   {
+    "label": "BleepingComputer",
+    "url": "https://bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate; Liquorland click-and-collect issues",
+  "sector_slug": "retail",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/coles-2026-11/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/coles-2026-11.json",
+  "image": "https://cyberxposed.vercel.app/og/coles-2026-11.png",
+  "logo": null
+ }
+}

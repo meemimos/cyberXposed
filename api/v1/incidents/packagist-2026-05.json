@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-05-22",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "packagist-2026-05",
+  "organisation": "Packagist (PHP / Composer packages)",
+  "aliases": [
+   "Packagist",
+   "PHP",
+   "Composer",
+   "Laravel"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Contained",
+  "attack_type": "Supply chain: malicious install hook",
+  "impact": "8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "~22 May 2026",
+  "est_hit_date": "2026-05-22",
+  "date_disclosed": "2026-05-22",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": null,
+  "sources": [
+   {
+    "label": "The Cyber Signal",
+    "url": "https://www.thecybersignal.com/packagist-supply-chain-attack-package-json-payload-2026/"
+   },
+   {
+    "label": "DevOps Daily",
+    "url": "https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Discovered by Socket; packages removed from Packagist. No attribution",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/packagist-2026-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/packagist-2026-05.json",
+  "image": "https://cyberxposed.vercel.app/og/packagist-2026-05.png",
+  "logo": null
+ }
+}

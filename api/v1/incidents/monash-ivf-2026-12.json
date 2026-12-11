@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-04",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "monash-ivf-2026-12",
+  "organisation": "Monash IVF",
+  "aliases": [
+   "Monash IVF Group"
+  ],
+  "sector": "Healthcare",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Social engineering + website vulnerability",
+  "impact": "Health, treatment, Medicare & bank details copied",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "medicare",
+   "health",
+   "financial"
+  ],
+  "date_hit_text": "1–2 Dec 2026",
+  "est_hit_date": "2026-12-01",
+  "date_disclosed": "2026-12-04",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "BleepingComputer",
+    "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+   },
+   {
+    "label": "Insurance Business",
+    "url": "https://www.insurancebusinessmag.com/au/news/cyber/monash-ivf-hacked--highly-sensitive-data-stolen-599871.aspx"
+   }
+  ],
+  "updates": [],
+  "notes": "ASX trading halt 3 Dec",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 3,
+  "url": "https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/monash-ivf-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/monash-ivf-2026-12.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-05-18",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "waikato-dhb-2021-05",
+  "organisation": "Waikato District Health Board",
+  "aliases": [
+   "Waikato DHB",
+   "Te Whatu Ora Waikato",
+   "Waikato Hospital"
+  ],
+  "sector": "Healthcare / public hospitals",
+  "country": "NZ",
+  "status": "Resolved",
+  "attack_type": "Ransomware",
+  "impact": "A full IT outage across Waikato's five hospitals: surgeries were cancelled and patients diverted for weeks. Stolen patient and staff data was later leaked.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "health"
+  ],
+  "date_hit_text": "Overnight 17–18 May 2021",
+  "est_hit_date": "2021-05-18",
+  "date_disclosed": "2021-05-18",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Hamilton",
+   "lat": -37.79,
+   "lon": 175.28
+  },
+  "sources": [
+   {
+    "label": "RNZ – Waikato hospitals hit by major technical outage",
+    "url": "https://www.rnz.co.nz/news/national/442795/waikato-hospitals-hit-by-major-technical-outage"
+   },
+   {
+    "label": "NZ Herald – Major cyber attack at Waikato District Health Board",
+    "url": "https://www.nzherald.co.nz/waikato-news/news/major-cyber-attack-at-waikato-district-health-board-all-clinical-services-affected/Y4W3S3LOQECJLU5Q6KCACS7DSE"
+   }
+  ],
+  "updates": [],
+  "notes": null,
+  "sector_slug": "healthcare",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/waikato-dhb-2021-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/waikato-dhb-2021-05.json",
+  "image": "https://cyberxposed.vercel.app/og/waikato-dhb-2021-05.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-03-18",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "eastern-health-2021-03",
+  "organisation": "Eastern Health",
+  "aliases": [
+   "Box Hill Hospital",
+   "Maroondah Hospital",
+   "Angliss Hospital",
+   "Eastern Health Victoria"
+  ],
+  "sector": "Healthcare / public hospitals",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Ransomware",
+  "impact": "Melbourne hospital IT systems (Box Hill, Maroondah, Angliss, Healesville and others) taken offline; less urgent elective surgery postponed for about three weeks.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Evening of Tuesday 16 March 2021",
+  "est_hit_date": "2021-03-16",
+  "date_disclosed": "2021-03-18",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "iTnews: Melbourne's Eastern Health hit by suspected cyber attack",
+    "url": "https://www.itnews.com.au/news/melbournes-eastern-health-hit-by-suspected-cyber-attack-562325"
+   },
+   {
+    "label": "Pulse+IT: Eastern Health restores systems, confirms ransomware attack",
+    "url": "https://www.pulseit.news/australian-digital-health/eastern-health-restores-systems-confirms-ransomware-attack"
+   }
+  ],
+  "updates": [],
+  "notes": "date_disclosed is the earliest verified media report of Eastern Health's statement (18 Mar 2021); Eastern Health may have made a statement on 17 Mar that could not be confirmed. Its CIO said there was no sign of data exfiltration. No official Eastern Health release located; Pulse+IT article partly paywalled.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/eastern-health-2021-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/eastern-health-2021-03.json",
+  "image": "https://cyberxposed.vercel.app/og/eastern-health-2021-03.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-08",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "megaport-2026-12",
+  "organisation": "Megaport (Latitude.sh)",
+  "aliases": [
+   "Megaport",
+   "Latitude.sh",
+   "Latitude"
+  ],
+  "sector": "Cloud / Tech",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised server access",
+  "impact": "20 physical servers accessed (5 compromised); back-office DB with limited customer info; Megaport Network unaffected",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "7–8 Dec 2026",
+  "est_hit_date": "2026-12-07",
+  "date_disclosed": "2026-12-08",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "ASX announcement (Market Index)",
+    "url": "https://www.marketindex.com.au/asx/mp1/announcements/cyber-security-incident-2A1716111"
+   },
+   {
+    "label": "Stockwire",
+    "url": "https://stockwirex.com/asx-stock-news/tech-ai/mp1-megaport-latitude-sh-cyber-incident-december-2026/"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Trading halt 8 Dec; detail update 9 Dec. ~13k of 16k servers analysed so far",
+  "sector_slug": "cloud",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/megaport-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/megaport-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/megaport-2026-12.png",
+  "logo": null
+ }
+}

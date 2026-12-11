@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-08",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "logistics"
+ },
+ "data": [
+  {
+   "slug": "australia-post-2026-12",
+   "organisation": "Australia Post",
+   "aliases": [
+    "AusPost",
+    "Aus Post",
+    "Auspost",
+    "StarTrack"
+   ],
+   "sector": "Logistics",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access (test & payroll systems)",
+   "impact": "~5M customers + 335k current/former staff",
+   "records_impacted": 5335000,
+   "data_exposed": null,
+   "date_hit_text": "2026-12-04",
+   "est_hit_date": "2026-12-04",
+   "date_disclosed": "2026-12-08",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Australia Post",
+     "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+    },
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+    }
+   ],
+   "updates": [],
+   "notes": "No banking, card or ID document data",
+   "sector_slug": "logistics",
+   "days_to_disclose": 4,
+   "url": "https://cyberxposed.vercel.app/incident/australia-post-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australia-post-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/australia-post-2026-12.png",
+   "logo": null
+  }
+ ]
+}

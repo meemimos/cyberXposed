@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-11-26",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "flight-centre-travel-group-2026-11",
+  "organisation": "Flight Centre Travel Group",
+  "aliases": [
+   "Flight Centre",
+   "FCTG",
+   "Flight Center"
+  ],
+  "sector": "Travel",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Third-party booking system",
+  "impact": "~500k customer names reported; some passport details",
+  "records_impacted": 500000,
+  "data_exposed": [
+   "name",
+   "passport"
+  ],
+  "date_hit_text": "2026-11-26",
+  "est_hit_date": "2026-11-26",
+  "date_disclosed": "2026-11-26",
+  "disclosure_time_aedt": "9:31 AM (ASX)",
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily",
+    "url": "https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted"
+   },
+   {
+    "label": "Security Affairs",
+    "url": "https://securityaffairs.com/?p=204049"
+   }
+  ],
+  "updates": [],
+  "notes": "Mandiant engaged",
+  "sector_slug": "travel",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/flight-centre-travel-group-2026-11.json",
+  "image": "https://cyberxposed.vercel.app/og/flight-centre-travel-group-2026-11.png",
+  "logo": null
+ }
+}

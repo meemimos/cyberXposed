@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-07-03",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "kaseya-vsa-2021-07",
+  "organisation": "Kaseya VSA (REvil ransomware via MSPs)",
+  "aliases": [
+   "Kaseya",
+   "Kaseya VSA",
+   "REvil",
+   "Sodinokibi"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Supply-chain ransomware (exploited remote management software, fake 'VSA Agent Hot-fix')",
+  "impact": "REvil ransomware was pushed through Kaseya's IT management tool to managed service providers, encrypting more than 1,000 businesses worldwide.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "2 July 2021 (US time); early hours of 3 July 2021 (AEST)",
+  "est_hit_date": "2021-07-03",
+  "date_disclosed": "2021-07-03",
+  "disclosure_time_aedt": "About 04:00 (AEST) 3 July 2021 – Kaseya update quoted 'as of 2:00 PM EDT' 2 July",
+  "unverified": false,
+  "location": {
+   "city": "Miami, USA",
+   "lat": 25.76,
+   "lon": -80.19
+  },
+  "sources": [
+   {
+    "label": "CISA – Kaseya VSA Supply-Chain Ransomware Attack",
+    "url": "https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack"
+   },
+   {
+    "label": "BleepingComputer – REvil ransomware hits 1,000+ companies in MSP supply-chain attack",
+    "url": "https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date converted from US Eastern time; attack began on the US 4 July long weekend. Kaseya told customers to shut down on-premises VSA servers. ACSC also issued a High alert (cyber.gov.au) but it does not quantify Australian victims.",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/kaseya-vsa-2021-07/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/kaseya-vsa-2021-07.json",
+  "image": "https://cyberxposed.vercel.app/og/kaseya-vsa-2021-07.png",
+  "logo": null
+ }
+}

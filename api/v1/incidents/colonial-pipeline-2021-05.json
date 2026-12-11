@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-05-08",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "colonial-pipeline-2021-05",
+  "organisation": "Colonial Pipeline",
+  "aliases": [
+   "Colonial",
+   "DarkSide"
+  ],
+  "sector": "Energy",
+  "country": "US",
+  "status": "Resolved",
+  "attack_type": "Ransomware (DarkSide) via a leaked VPN password",
+  "impact": "The largest US fuel pipeline shut down for six days, causing fuel shortages and panic buying on the US East Coast. Colonial paid about US$4.4m in ransom; the FBI later recovered part of it.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Friday 7 May 2021",
+  "est_hit_date": "2021-05-07",
+  "date_disclosed": "2021-05-08",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Alpharetta",
+   "lat": 34.08,
+   "lon": -84.29
+  },
+  "sources": [
+   {
+    "label": "US Department of Energy – Colonial Pipeline cyber incident",
+    "url": "https://www.energy.gov/ceser/colonial-pipeline-cyber-incident"
+   },
+   {
+    "label": "BleepingComputer – Largest U.S. pipeline shuts down operations after ransomware attack",
+    "url": "https://www.bleepingcomputer.com/news/security/largest-us-pipeline-shuts-down-operations-after-ransomware-attack/"
+   }
+  ],
+  "updates": [],
+  "notes": "Public statement 8 May 2021 (US time).",
+  "sector_slug": "energy",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/colonial-pipeline-2021-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/colonial-pipeline-2021-05.json",
+  "image": "https://cyberxposed.vercel.app/og/colonial-pipeline-2021-05.png",
+  "logo": null
+ }
+}

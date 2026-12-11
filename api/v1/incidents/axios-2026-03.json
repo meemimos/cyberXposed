@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-03-31",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "axios-2026-03",
+  "organisation": "Axios (npm package)",
+  "aliases": [
+   "Axios",
+   "npm",
+   "Node",
+   "Node.js",
+   "JavaScript"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Contained",
+  "attack_type": "Supply chain: hijacked maintainer account",
+  "impact": "Backdoored axios 1.14.1 and 0.30.4 installed a cross-platform remote access trojan; ~100M weekly downloads, live ~3 hours",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "31 Mar 2026, ~00:00 UTC",
+  "est_hit_date": "2026-03-31",
+  "date_disclosed": "2026-03-31",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "San Francisco, USA",
+   "lat": 37.77,
+   "lon": -122.42
+  },
+  "sources": [
+   {
+    "label": "Sophos",
+    "url": "https://www.sophos.com/en-us/blog/axios-npm-package-compromised-to-deploy-malware"
+   },
+   {
+    "label": "SecurityWeek",
+    "url": "https://www.securityweek.com/axios-npm-package-breached-in-north-korean-supply-chain-attack/amp/"
+   }
+  ],
+  "updates": [],
+  "notes": "Attributed to North Korean actor UNC1069 (Google) / NICKEL GLADSTONE (Sophos). Versions removed by npm ~3h after publishing",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/axios-2026-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/axios-2026-03.json",
+  "image": "https://cyberxposed.vercel.app/og/axios-2026-03.png",
+  "logo": null
+ }
+}

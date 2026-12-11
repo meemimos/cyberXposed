@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-11-18",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "cabcharge-2026-11",
+  "organisation": "Cabcharge",
+  "aliases": [
+   "Cab Charge",
+   "A2B"
+  ],
+  "sector": "Transport / Payments",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Third-party CMS compromise",
+  "impact": "Some account applicants' and cardholders' personal info; no payment info reported",
+  "records_impacted": null,
+  "data_exposed": [
+   "name"
+  ],
+  "date_hit_text": "Early–mid Nov 2026",
+  "est_hit_date": "2026-11-01",
+  "date_disclosed": "2026-11-18",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Cabcharge notice",
+    "url": "https://www.cabcharge.com.au/cabcharge-data-breach"
+   },
+   {
+    "label": "ABC News (9 Dec blog)",
+    "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate; supplier-managed content management system",
+  "sector_slug": "transport",
+  "days_to_disclose": 17,
+  "url": "https://cyberxposed.vercel.app/incident/cabcharge-2026-11/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/cabcharge-2026-11.json",
+  "image": "https://cyberxposed.vercel.app/og/cabcharge-2026-11.png",
+  "logo": null
+ }
+}

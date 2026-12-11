@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-03",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "cabrini-health-2026-12",
+  "organisation": "Cabrini Health",
+  "aliases": [
+   "Cabrini",
+   "Cabrini Hospital"
+  ],
+  "sector": "Healthcare",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Compromised staff account",
+  "impact": "Mainly admin data; some limited patient info",
+  "records_impacted": null,
+  "data_exposed": [
+   "health"
+  ],
+  "date_hit_text": "2026-12-03",
+  "est_hit_date": "2026-12-03",
+  "date_disclosed": "2026-12-03",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Cabrini (9 Dec update)",
+    "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
+   },
+   {
+    "label": "Cabrini (3 Dec)",
+    "url": "https://www.cabrini.com.au/cyber-incident-detected-and-under-investigation/"
+   }
+  ],
+  "updates": [],
+  "notes": "Listed by 2027 Dataleaks",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/cabrini-health-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/cabrini-health-2026-12.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-01-02",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "court-services-victoria-2024-01",
+  "organisation": "Court Services Victoria",
+  "aliases": [
+   "CSV",
+   "Victorian courts",
+   "Supreme Court of Victoria",
+   "County Court of Victoria"
+  ],
+  "sector": "Government / Justice",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Ransomware (network intrusion)",
+  "impact": "In-court audio-visual recording network breached; recordings of Supreme, County, Magistrates' and Coroners Court hearings potentially stolen",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Detected 21 December 2023; hearing recordings from 1 Nov-21 Dec 2023 accessed",
+  "est_hit_date": "2023-12-21",
+  "date_disclosed": "2024-01-02",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Court Services Victoria statement (2 Jan 2024)",
+    "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
+   },
+   {
+    "label": "RNZ",
+    "url": "https://www.rnz.co.nz/news/world/505926/hackers-hit-australian-state-s-court-recording-database"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate (detection date; start of access not disclosed). Some recordings before 1 Nov 2023 may also be affected. Ransomware attribution (widely reported as Qilin) not confirmed in the sources opened.",
+  "sector_slug": "government",
+  "days_to_disclose": 12,
+  "url": "https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/court-services-victoria-2024-01.json",
+  "image": "https://cyberxposed.vercel.app/og/court-services-victoria-2024-01.png",
+  "logo": null
+ }
+}

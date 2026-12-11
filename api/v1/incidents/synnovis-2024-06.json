@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-06-04",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "synnovis-2024-06",
+  "organisation": "Synnovis (NHS pathology, London)",
+  "aliases": [
+   "Synnovis",
+   "Qilin",
+   "NHS London",
+   "Guy's and St Thomas'",
+   "King's College Hospital"
+  ],
+  "sector": "Healthcare / pathology",
+  "country": "UK",
+  "status": "Resolved",
+  "attack_type": "Ransomware (Qilin)",
+  "impact": "Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "dob",
+   "health"
+  ],
+  "date_hit_text": "Monday 3 June 2024",
+  "est_hit_date": "2024-06-03",
+  "date_disclosed": "2024-06-04",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "London",
+   "lat": 51.5,
+   "lon": -0.09
+  },
+  "sources": [
+   {
+    "label": "NHS England (London) – Statement on Synnovis ransomware cyber attack",
+    "url": "https://www.england.nhs.uk/london/2024/06/04/nhs-london-statement-on-synnovis-ransomware-cyber-attack/"
+   },
+   {
+    "label": "BleepingComputer – Synnovis notifies of data breach after 2024 ransomware attack",
+    "url": "https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/"
+   }
+  ],
+  "updates": [],
+  "notes": "Around 900,000 patients' records were reportedly in the leaked data.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/synnovis-2024-06/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/synnovis-2024-06.json",
+  "image": "https://cyberxposed.vercel.app/og/synnovis-2024-06.png",
+  "logo": null
+ }
+}

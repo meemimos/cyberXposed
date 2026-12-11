@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-04-26",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "unitingcare-queensland-2021-04",
+  "organisation": "UnitingCare Queensland",
+  "aliases": [
+   "UCQ",
+   "UnitingCare"
+  ],
+  "sector": "Healthcare / Aged care",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Ransomware (REvil/Sodinokibi)",
+  "impact": "IT systems at hospitals (including The Wesley and St Andrew's War Memorial) and aged care homes taken offline; staff switched to paper; some services rescheduled.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Sunday 25 April 2021",
+  "est_hit_date": "2021-04-25",
+  "date_disclosed": "2021-04-26",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "iTnews (26 Apr 2021)",
+    "url": "https://www.itnews.com.au/news/unitingcare-queensland-hit-by-cyber-attack-563812"
+   },
+   {
+    "label": "Computer Weekly (27 Apr 2021)",
+    "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
+   }
+  ],
+  "updates": [],
+  "notes": "UnitingCare confirmed REvil on 6 May 2021 (iTnews). Status Contained: key systems were restored over following weeks; data theft was not confirmed in the cited sources.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/unitingcare-queensland-2021-04/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/unitingcare-queensland-2021-04.json",
+  "image": "https://cyberxposed.vercel.app/og/unitingcare-queensland-2021-04.png",
+  "logo": null
+ }
+}

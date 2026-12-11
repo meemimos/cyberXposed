@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-11-11",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "transport-and-logistics"
+ },
+ "data": [
+  {
+   "slug": "dp-world-australia-2023-11",
+   "organisation": "DP World Australia",
+   "aliases": [
+    "DP World",
+    "DPWA",
+    "Dubai Ports World"
+   ],
+   "sector": "Transport and logistics (ports)",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Network intrusion with data exfiltration (no ransomware deployed)",
+   "impact": "Container terminals in Sydney, Melbourne, Brisbane and Fremantle halted for three days, backlogging about 30,000 containers; current and former employee personal data stolen.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name"
+   ],
+   "date_hit_text": "Friday 10 November 2023",
+   "est_hit_date": "2023-11-10",
+   "date_disclosed": "2023-11-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "DP World Australia - Media statement: update on cybersecurity incident (28 Nov 2023)",
+     "url": "https://www.dpworld.com/australia/news/releases/media-statement-update-on-cybersecurity-incident/"
+    },
+    {
+     "label": "BleepingComputer - DP World confirms data stolen in cyberattack, no ransomware used",
+     "url": "https://www.bleepingcomputer.com/news/security/dp-world-confirms-data-stolen-in-cyberattack-no-ransomware-used/"
+    }
+   ],
+   "updates": [],
+   "notes": "Detected Friday 10 Nov 2023; network disconnected from the internet that day. First public disclosure date of 11 Nov 2023 (Saturday) is based on widespread media coverage that day and the National Cyber Security Coordinator's statements; the original first statement was not opened, so exact date/time is not fully verified. Operations resumed 13 Nov; backlog (30,137 containers) cleared 20 Nov. Number of affected employees not published.",
+   "sector_slug": "transport-and-logistics",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dp-world-australia-2023-11.json",
+   "image": "https://cyberxposed.vercel.app/og/dp-world-australia-2023-11.png",
+   "logo": null
+  }
+ ]
+}

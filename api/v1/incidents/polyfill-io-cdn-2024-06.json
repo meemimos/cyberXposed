@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-06-25",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "polyfill-io-cdn-2024-06",
+  "organisation": "Polyfill.io CDN",
+  "aliases": [
+   "Polyfill",
+   "polyfill.io",
+   "cdn.polyfill.io",
+   "Funnull"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Malicious JavaScript injected via a compromised third-party CDN script",
+  "impact": "A free script embedded on 100,000+ websites began secretly redirecting some mobile visitors to scam and betting sites.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "After the domain changed hands in February 2024 (exact start of malicious code unknown)",
+  "est_hit_date": null,
+  "date_disclosed": "2024-06-25",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": null,
+  "sources": [
+   {
+    "label": "Sansec – Polyfill supply chain attack hits 100K+ sites",
+    "url": "https://sansec.io/research/polyfill-supply-chain-attack"
+   },
+   {
+    "label": "BleepingComputer – Polyfill.io JavaScript supply chain attack impacts over 100K sites",
+    "url": "https://www.bleepingcomputer.com/news/security/polyfillio-javascript-supply-chain-attack-impacts-over-100K-sites/"
+   }
+  ],
+  "updates": [],
+  "notes": "Namecheap put the domain on hold and Cloudflare/Fastly served safe mirrors. Sansec is the security firm that discovered it (not the vendor).",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/polyfill-io-cdn-2024-06.json",
+  "image": "https://cyberxposed.vercel.app/og/polyfill-io-cdn-2024-06.png",
+  "logo": null
+ }
+}

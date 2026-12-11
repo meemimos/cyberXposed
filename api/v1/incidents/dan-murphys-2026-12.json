@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-04",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "dan-murphys-2026-12",
+  "organisation": "Dan Murphy's (Endeavour Group)",
+  "aliases": [
+   "Dan Murphys",
+   "Dan Murphy",
+   "Dans",
+   "Dan's",
+   "My Dan's",
+   "Endeavour Group",
+   "BWS"
+  ],
+  "sector": "Retail",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access (My Dan's)",
+  "impact": "<0.5% of My Dan's members (Cyber Daily: <20k); names, emails, phones, DOB; no payment details or passwords",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone",
+   "dob"
+  ],
+  "date_hit_text": "2026-12-02",
+  "est_hit_date": "2026-12-02",
+  "date_disclosed": "2026-12-04",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/14535-teetotalled-dan-murphy-s-confirms-data-breach-impacting-thousands-of-customers"
+   },
+   {
+    "label": "The New Daily",
+    "url": "https://www.thenewdaily.com.au/themoneyedition/companies-that-matter/2026/12/04/dan-murphys-loyalty-members-targeted-in-data-breach"
+   }
+  ],
+  "updates": [],
+  "notes": "OAIC notified; no threat actor claim",
+  "sector_slug": "retail",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dan-murphys-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/dan-murphys-2026-12.png",
+  "logo": null
+ }
+}

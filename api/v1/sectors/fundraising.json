@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-08-22",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "fundraising"
+ },
+ "data": [
+  {
+   "slug": "pareto-phone-2023-08",
+   "organisation": "Pareto Phone",
+   "aliases": [
+    "Pareto Fundraising",
+    "Pareto Phone Pty Ltd"
+   ],
+   "sector": "Fundraising / telemarketing (charities)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Ransomware gang data theft and leak (LockBit claimed)",
+   "impact": "Personal details of donors to dozens of Australian and NZ charities (e.g. Cancer Council, Canteen, Fred Hollows Foundation) stolen and posted on the dark web.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name"
+   ],
+   "date_hit_text": "April 2023",
+   "est_hit_date": "2023-04-01",
+   "date_disclosed": "2023-08-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Cancer Council - Pareto Phone holding statement (22 Aug 2023)",
+     "url": "https://www.cancercouncil.com.au/wp-content/uploads/2023/08/Pareto-Phone-Holding-Statement-220823.pdf"
+    },
+    {
+     "label": "Cyber Daily - Thousands of charity donors have data leaked on dark web after telemarketer hack",
+     "url": "https://www.cyberdaily.au/commercial/9465-thousands-of-charity-donors-have-data-leaked-on-dark-web-after-telemarketer-hack"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (reported only as April 2023). Pareto notified some clients on 14 Aug 2023; first public disclosure found is affected charities' statements/media on 22-23 Aug 2023 (Pareto's own first public statement date not verified). LockBit listed Pareto on its leak site on 31 July 2023 claiming 150GB. No official total of affected donors; early reporting confirmed ~4,300 across three charities, later reports much higher. Pareto later reportedly ceased operating; status set to Contained as no further updates found.",
+   "sector_slug": "fundraising",
+   "days_to_disclose": 143,
+   "url": "https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/pareto-phone-2023-08.json",
+   "image": "https://cyberxposed.vercel.app/og/pareto-phone-2023-08.png",
+   "logo": null
+  }
+ ]
+}

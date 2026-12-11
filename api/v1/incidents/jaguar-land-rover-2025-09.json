@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-09-02",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "jaguar-land-rover-2025-09",
+  "organisation": "Jaguar Land Rover",
+  "aliases": [
+   "JLR",
+   "Jaguar",
+   "Land Rover",
+   "Tata Motors"
+  ],
+  "sector": "Automotive / manufacturing",
+  "country": "UK",
+  "status": "Resolved",
+  "attack_type": "Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'",
+  "impact": "JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Weekend of 30–31 August 2025",
+  "est_hit_date": "2025-08-31",
+  "date_disclosed": "2025-09-02",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Coventry",
+   "lat": 52.41,
+   "lon": -1.51
+  },
+  "sources": [
+   {
+    "label": "JLR – Statement on Cyber Incident",
+    "url": "https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident"
+   },
+   {
+    "label": "Infosecurity Magazine – Jaguar Land Rover cyber incident disrupts production",
+    "url": "https://www.infosecurity-magazine.com/news/jaguar-cyber-incident-disrupts/"
+   }
+  ],
+  "updates": [],
+  "notes": "Statement issued 2 September 2025 (UK time). Production restarted in phases from early October 2025. Hit date approximate.",
+  "sector_slug": "automotive",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/jaguar-land-rover-2025-09.json",
+  "image": "https://cyberxposed.vercel.app/og/jaguar-land-rover-2025-09.png",
+  "logo": null
+ }
+}

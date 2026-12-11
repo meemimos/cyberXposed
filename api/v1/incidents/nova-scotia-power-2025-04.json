@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-04-28",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "nova-scotia-power-2025-04",
+  "organisation": "Nova Scotia Power",
+  "aliases": [
+   "NS Power",
+   "Emera"
+  ],
+  "sector": "Energy",
+  "country": "CA",
+  "status": "Resolved",
+  "attack_type": "Ransomware and data theft",
+  "impact": "About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "address",
+   "phone",
+   "email",
+   "drivers_licence",
+   "financial"
+  ],
+  "date_hit_text": "19 March – 25 April 2025",
+  "est_hit_date": "2025-03-19",
+  "date_disclosed": "2025-04-28",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Halifax",
+   "lat": 44.65,
+   "lon": -63.58
+  },
+  "sources": [
+   {
+    "label": "Nova Scotia Power – Cyber incident updates",
+    "url": "https://www.nspower.ca/home---cyber"
+   },
+   {
+    "label": "The Record – Nearly 300,000 people were impacted by cyberattack on Nova Scotia Power",
+    "url": "https://therecord.media/thousands-impacted-cyber-nova-scotia"
+   }
+  ],
+  "updates": [],
+  "notes": "Detected 25 April; first public statement 28 April 2025 (Canada time). Ransomware confirmed 23 May.",
+  "sector_slug": "energy",
+  "days_to_disclose": 40,
+  "url": "https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nova-scotia-power-2025-04.json",
+  "image": "https://cyberxposed.vercel.app/og/nova-scotia-power-2025-04.png",
+  "logo": null
+ }
+}

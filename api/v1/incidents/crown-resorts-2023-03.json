@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-03-28",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "crown-resorts-2023-03",
+  "organisation": "Crown Resorts",
+  "aliases": [
+   "Crown",
+   "Crown Casino"
+  ],
+  "sector": "Entertainment",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Third-party file transfer exploitation (GoAnywhere MFT, Clop)",
+  "impact": "Ransomware group claimed to hold a limited number of Crown files; Crown said no customer data was compromised and operations were unaffected.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed; linked to the GoAnywhere MFT zero-day exploited from late Jan 2023",
+  "est_hit_date": null,
+  "date_disclosed": "2023-03-28",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.82,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily (28 Mar 2023)",
+    "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
+   },
+   {
+    "label": "Cybersecurity Dive (30 Mar 2023)",
+    "url": "https://www.cybersecuritydive.com/news/crown-resorts-clop-ransomware/646419/"
+   }
+  ],
+  "updates": [],
+  "notes": "Crown confirmed the incident to media; no official web statement found. Hit date not disclosed.",
+  "sector_slug": "entertainment",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2023-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/crown-resorts-2023-03.json",
+  "image": "https://cyberxposed.vercel.app/og/crown-resorts-2023-03.png",
+  "logo": null
+ }
+}

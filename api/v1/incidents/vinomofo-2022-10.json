@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2022-10-17",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "vinomofo-2022-10",
+  "organisation": "Vinomofo",
+  "aliases": [
+   "Vinomofo wine",
+   "Mofo"
+  ],
+  "sector": "Retail / e-commerce (wine)",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Data breach (unauthorised access to a testing platform holding real customer data)",
+  "impact": "Names, genders, dates of birth, addresses, emails and phone numbers of customers and members accessed; no passwords or financial data, per Vinomofo.",
+  "records_impacted": 928760,
+  "data_exposed": [
+   "name",
+   "dob",
+   "address",
+   "email",
+   "phone"
+  ],
+  "date_hit_text": "Not disclosed at the time; OAIC says it occurred during a 2022 data migration project",
+  "est_hit_date": null,
+  "date_disclosed": "2022-10-17",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "OAIC: Vinomofo did not protect personal information from security risks, Privacy Commissioner finds (29 Oct 2025)",
+    "url": "https://www.oaic.gov.au/news/media-centre/vinomofo-did-not-protect-personal-information-from-security-risks,-privacy-commissioner-finds"
+   },
+   {
+    "label": "SmartCompany: Vinomofo data breach",
+    "url": "https://www.smartcompany.com.au/technology/cyber-security/vinomofo-data-breach-wine/"
+   }
+  ],
+  "updates": [],
+  "notes": "Disclosure date inferred: SmartCompany (published Tue 18 Oct 2022) says Vinomofo emailed customers on 'Monday evening', i.e. 17 Oct 2022. Early media reports said up to 500,000 customers; the OAIC's 2025 finding puts it at about 928,760 customers and members (not all necessarily Australian). Hit date not disclosed.",
+  "sector_slug": "retail",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/vinomofo-2022-10/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/vinomofo-2022-10.json",
+  "image": "https://cyberxposed.vercel.app/og/vinomofo-2022-10.png",
+  "logo": null
+ }
+}

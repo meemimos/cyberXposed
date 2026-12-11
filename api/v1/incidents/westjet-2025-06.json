@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-06-13",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "westjet-2025-06",
+  "organisation": "WestJet",
+  "aliases": [
+   "WestJet",
+   "Scattered Spider"
+  ],
+  "sector": "Aviation",
+  "country": "CA",
+  "status": "Resolved",
+  "attack_type": "Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider",
+  "impact": "About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone",
+   "address",
+   "dob",
+   "passport"
+  ],
+  "date_hit_text": "Friday 13 June 2025",
+  "est_hit_date": "2025-06-13",
+  "date_disclosed": "2025-06-13",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Calgary",
+   "lat": 51.05,
+   "lon": -114.07
+  },
+  "sources": [
+   {
+    "label": "WestJet – Update on June 13, 2025 cybersecurity incident",
+    "url": "https://www.westjet.com/en-ca/news/2025/westjet-provides-update-on-june-13-2025-cybersecurity-incident"
+   },
+   {
+    "label": "BleepingComputer – WestJet confirms recent breach exposed customers' passports",
+    "url": "https://www.bleepingcomputer.com/news/security/westjet-confirms-recent-breach-exposed-customers-passports/"
+   }
+  ],
+  "updates": [],
+  "notes": null,
+  "sector_slug": "aviation",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/westjet-2025-06/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/westjet-2025-06.json",
+  "image": "https://cyberxposed.vercel.app/og/westjet-2025-06.png",
+  "logo": null
+ }
+}

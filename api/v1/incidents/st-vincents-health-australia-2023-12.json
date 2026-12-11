@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-12-22",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "st-vincents-health-australia-2023-12",
+  "organisation": "St Vincent's Health Australia",
+  "aliases": [
+   "St Vincent's",
+   "SVHA",
+   "St Vincent's Hospital",
+   "St Vincent's Health"
+  ],
+  "sector": "Healthcare",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Network intrusion with data exfiltration",
+  "impact": "About 4.3GB of system, configuration and network credential data stolen; forensic review found no evidence patient medical, ID or banking data was taken.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Detected Tuesday 19 December 2023",
+  "est_hit_date": "2023-12-19",
+  "date_disclosed": "2023-12-22",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "St Vincent's Health Australia - Update on cyber security incident and forensic investigation (25 Jan 2024)",
+    "url": "https://www.svha.org.au/news/latest/update-on-cyber-security-incident-and-forensic-investigation"
+   },
+   {
+    "label": "iTnews - St Vincent's Health says data stolen in cyber attack",
+    "url": "https://www.itnews.com.au/news/st-vincents-health-says-data-stolen-in-cyber-attack-603661"
+   }
+  ],
+  "updates": [],
+  "notes": "Disclosure date 22 Dec 2023 based on SVHA statement dated 22 December 2023 (seen in search results, not opened) and iTnews report of 23 Dec; some outlets reported the statement on 21-22 Dec, so date may be off by a day. CyberCX forensic investigation completed 24 Jan 2024; no stolen data seen on the dark web.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 3,
+  "url": "https://cyberxposed.vercel.app/incident/st-vincents-health-australia-2023-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/st-vincents-health-australia-2023-12.json",
+  "image": "https://cyberxposed.vercel.app/og/st-vincents-health-australia-2023-12.png",
+  "logo": null
+ }
+}

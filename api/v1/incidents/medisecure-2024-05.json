@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-05-16",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "medisecure-2024-05",
+  "organisation": "MediSecure",
+  "aliases": [
+   "MediSecure Ltd",
+   "e-script data breach"
+  ],
+  "sector": "Healthcare",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Ransomware / data theft",
+  "impact": "E-script provider's prescription data stolen (names, DOB, Medicare numbers, prescriptions); 6.5TB taken and some posted online",
+  "records_impacted": 12900000,
+  "data_exposed": [
+   "name",
+   "dob",
+   "medicare",
+   "health"
+  ],
+  "date_hit_text": "13 April 2024 (suspected ransomware found on a database server)",
+  "est_hit_date": "2024-04-13",
+  "date_disclosed": "2024-05-16",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "National Cyber Security Coordinator (Home Affairs)",
+    "url": "https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/cyber-coordinator/medisecure-cyber-security-incident"
+   },
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/10574-breaking-ncsc-warns-of-large-scale-ransomware-data-breach-incident-at-australian-healthcare-org"
+   }
+  ],
+  "updates": [
+   {
+    "date": "2024-07-18",
+    "summary": "MediSecure said about 12.9 million people may have had personal and health information exposed.",
+    "source": {
+     "label": "iTnews (18 Jul 2024)",
+     "url": "https://www.itnews.com.au/news/medisecure-data-breach-affects-about-129-million-australians-609924"
+    }
+   }
+  ],
+  "notes": "Coordinator announced an unnamed 'large-scale ransomware data breach' on 16 May 2024 (AEST); MediSecure identified itself later that day (exact time not given). 12.9M figure announced 18 Jul 2024. Company entered voluntary administration shortly after. Data covers prescriptions Mar 2019-Nov 2023. Hit date is detection date per SBS.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 33,
+  "url": "https://cyberxposed.vercel.app/incident/medisecure-2024-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/medisecure-2024-05.json",
+  "image": "https://cyberxposed.vercel.app/og/medisecure-2024-05.png",
+  "logo": null
+ }
+}

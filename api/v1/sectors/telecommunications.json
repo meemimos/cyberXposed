@@ -1,0 +1,232 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-08-19",
+  "count": 4,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "telecommunications"
+ },
+ "data": [
+  {
+   "slug": "iinet-2025-08",
+   "organisation": "iiNet",
+   "aliases": [
+    "TPG Telecom",
+    "iiNet Limited"
+   ],
+   "sector": "Telecommunications",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access (stolen employee credentials)",
+   "impact": "Order management system accessed with an employee's stolen login; ~280,000 email addresses, ~20,000 landline numbers and ~1,700 modem passwords taken",
+   "records_impacted": 280000,
+   "data_exposed": [
+    "email",
+    "phone",
+    "password"
+   ],
+   "date_hit_text": "Confirmed Saturday 16 August 2025 (start of access not disclosed)",
+   "est_hit_date": "2025-08-16",
+   "date_disclosed": "2025-08-19",
+   "disclosure_time_aedt": "Morning (AEST)",
+   "unverified": false,
+   "location": {
+    "city": "Perth",
+    "lat": -31.95,
+    "lon": 115.86
+   },
+   "sources": [
+    {
+     "label": "TPG Telecom / iiNet media statement",
+     "url": "https://www.iinet.net.au/sites/iinet/files/2025-08/Media-statement_iiNet-cyber-incident.pdf"
+    },
+    {
+     "label": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/internet-service-provider-iinet-hacked-with-280-000-customers-emails-phone-numbers-exposed/j2i1tvv81"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (confirmation date). Records = active email addresses extracted; ~10,000 customers also had names/addresses/phones accessed.",
+   "sector_slug": "telecommunications",
+   "days_to_disclose": 3,
+   "url": "https://cyberxposed.vercel.app/incident/iinet-2025-08/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/iinet-2025-08.json",
+   "image": "https://cyberxposed.vercel.app/og/iinet-2025-08.png",
+   "logo": null
+  },
+  {
+   "slug": "tangerine-telecom-2024-02",
+   "organisation": "Tangerine Telecom",
+   "aliases": [
+    "Tangerine",
+    "Tangerine NBN"
+   ],
+   "sector": "Telecommunications",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access (contractor credentials)",
+   "impact": "Legacy customer database accessed with a contractor's login; names, DOB, mobiles, emails, postal addresses and account numbers exposed",
+   "records_impacted": 232000,
+   "data_exposed": [
+    "name",
+    "dob",
+    "phone",
+    "email",
+    "address"
+   ],
+   "date_hit_text": "Sunday 18 February 2024",
+   "est_hit_date": "2024-02-18",
+   "date_disclosed": "2024-02-21",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "iTnews",
+     "url": "https://www.itnews.com.au/news/tangerine-telecom-says-customer-data-of-232000-affected-by-cyber-incident-605337"
+    },
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/10215-232-000-customers-affected-in-australian-telco-cyber-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "Detected 20 Feb 2024; disclosed 21 Feb. Data covers current and former customers from Jun 2019 to Jul 2023. No official Tangerine page could be opened; both sources are news outlets quoting Tangerine's statement.",
+   "sector_slug": "telecommunications",
+   "days_to_disclose": 3,
+   "url": "https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tangerine-telecom-2024-02.json",
+   "image": "https://cyberxposed.vercel.app/og/tangerine-telecom-2024-02.png",
+   "logo": null
+  },
+  {
+   "slug": "telstra-2022-10",
+   "organisation": "Telstra (third-party rewards supplier)",
+   "aliases": [
+    "Telstra employee breach"
+   ],
+   "sector": "Telecommunications",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Third-party supplier data breach",
+   "impact": "Names and email addresses of about 30,000 current and former Telstra employees, from a 2017 rewards program dataset, posted online; no Telstra systems or customer data affected.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (dataset dates from 2017; Telstra learned of it the week before disclosure)",
+   "est_hit_date": null,
+   "date_disclosed": "2022-10-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Telstra Exchange: Employee data breach, what you need to know (4 Oct 2022)",
+     "url": "https://www.telstra.com.au/exchange/employee-data-breach--what-you-need-to-know"
+    },
+    {
+     "label": "Cyber Daily (4 Oct 2022)",
+     "url": "https://www.cyberdaily.au/critical-infrastructure/8319-new-data-breach-targets-telstra-employees"
+    }
+   ],
+   "updates": [],
+   "notes": "The ~30,000 figure is from Cyber Daily; Telstra's own post gives no count, so records_impacted is null. Supplier not named. Hit date not disclosed.",
+   "sector_slug": "telecommunications",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/telstra-2022-10/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/telstra-2022-10.json",
+   "image": "https://cyberxposed.vercel.app/og/telstra-2022-10.png",
+   "logo": null
+  },
+  {
+   "slug": "optus-2022-09",
+   "organisation": "Optus",
+   "aliases": [
+    "Singtel Optus",
+    "Singtel",
+    "Optus data breach",
+    "Optus hack"
+   ],
+   "sector": "Telecommunications",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Data breach (unauthorised access to customer data)",
+   "impact": "Names, dates of birth, phone numbers and emails of current and former customers exposed, plus addresses and licence/passport numbers for a subset.",
+   "records_impacted": 9800000,
+   "data_exposed": [
+    "name",
+    "dob",
+    "phone",
+    "email",
+    "address",
+    "drivers_licence",
+    "passport"
+   ],
+   "date_hit_text": "Not disclosed in cited sources; Optus said it shut the attack down immediately upon discovery",
+   "est_hit_date": null,
+   "date_disclosed": "2022-09-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Optus media release: Optus notifies customers of cyberattack (22 Sep 2022)",
+     "url": "https://www.optus.com.au/about/media-centre/media-releases/2022/09/optus-notifies-customers-of-cyberattack"
+    },
+    {
+     "label": "Al Jazeera: Nearly 10 million Australians' data possibly compromised in hack",
+     "url": "https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2022-10-03",
+     "summary": "Confirmed about 2.1 million customers had an ID document number exposed (about 1.2 million current, 900,000 expired).",
+     "source": {
+      "label": "InDaily (3 Oct 2022)",
+      "url": "https://www.indailysa.com.au/news/archive/2022/10/03/optus-confirms-extent-of-personal-data-hack"
+     }
+    },
+    {
+     "date": "2024-05-23",
+     "summary": "The ACMA filed Federal Court proceedings alleging Optus failed to protect customers' personal information.",
+     "source": {
+      "label": "iTnews (23 May 2024)",
+      "url": "https://www.itnews.com.au/news/optus-to-face-acma-filed-court-case-over-data-breach-608235"
+     }
+    },
+    {
+     "date": "2025-08-08",
+     "summary": "The OAIC filed civil penalty proceedings in the Federal Court over the breach.",
+     "source": {
+      "label": "iTnews (8 Aug 2025)",
+      "url": "https://www.itnews.com.au/news/optus-to-answer-privacy-court-case-stemming-from-2022-data-breach-619417"
+     }
+    }
+   ],
+   "notes": "records_impacted is Optus's 'up to 9.8 million' worst-case figure as reported on 23 Sep 2022 (includes current and former customers); later revisions not verified here. Hit date not stated in the cited sources, so est_hit_date is null. Status reflects the incident itself; regulatory and legal proceedings continued for years afterwards.",
+   "sector_slug": "telecommunications",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/optus-2022-09/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/optus-2022-09.json",
+   "image": "https://cyberxposed.vercel.app/og/optus-2022-09.png",
+   "logo": null
+  }
+ ]
+}

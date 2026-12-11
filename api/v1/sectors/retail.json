@@ -1,0 +1,595 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 12,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "retail"
+ },
+ "data": [
+  {
+   "slug": "bunnings-2026-12",
+   "organisation": "Bunnings (Wesfarmers)",
+   "aliases": [
+    "Bunnings Warehouse",
+    "Wesfarmers"
+   ],
+   "sector": "Retail",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised database access",
+   "impact": "~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords",
+   "records_impacted": 70000,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-10",
+   "disclosure_time_aedt": "5:52 PM (ASX)",
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Stockwire (Wesfarmers ASX announcement summary)",
+     "url": "https://stockwirex.com/asx-stock-news/consumer-discretionary/wes-wesfarmers-bunnings-cyber-security-incident-december-2026/"
+    },
+    {
+     "label": "ABC News live blog, 10 Dec (Bunnings post 6:28 PM)",
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    },
+    {
+     "label": "Yahoo Finance AU",
+     "url": "https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html"
+    }
+   ],
+   "updates": [],
+   "notes": "ASX announcement 'Wesfarmers cyber security update' 10 Dec; hit date not disclosed. No service disruption.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bunnings-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/bunnings-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "4wd-supacentre-2026-12",
+   "organisation": "4WD Supacentre",
+   "aliases": [
+    "4WD Supa Centre",
+    "4WD Supercentre",
+    "Four Wheel Drive Supacentre"
+   ],
+   "sector": "Retail",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Web store compromise",
+   "impact": "Card details, names, addresses, emails, phones",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "address",
+    "email",
+    "phone",
+    "financial"
+   ],
+   "date_hit_text": "30 Nov – 9 Dec 2026",
+   "est_hit_date": "2026-11-30",
+   "date_disclosed": "2026-12-09",
+   "disclosure_time_aedt": "Evening",
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Yahoo News AU",
+     "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
+    },
+    {
+     "label": "4X4 Australia",
+     "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
+    }
+   ],
+   "updates": [],
+   "notes": "Website taken offline; in-store trading continues",
+   "sector_slug": "retail",
+   "days_to_disclose": 9,
+   "url": "https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/4wd-supacentre-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/4wd-supacentre-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "woolworths-2026-12",
+   "organisation": "Woolworths",
+   "aliases": [
+    "Woolies",
+    "Woolys",
+    "Woolworths Group",
+    "Woolworths Supermarkets",
+    "Everyday Rewards"
+   ],
+   "sector": "Retail",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised database access",
+   "impact": "Customer database of ~14M records; sample posted on dark web",
+   "records_impacted": 14000000,
+   "data_exposed": null,
+   "date_hit_text": "3–4 Dec 2026 (update 7 Dec)",
+   "est_hit_date": "2026-12-03",
+   "date_disclosed": "2026-12-04",
+   "disclosure_time_aedt": "2:06 PM (ASX)",
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Woolworths Group",
+     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+    },
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted"
+    }
+   ],
+   "updates": [],
+   "notes": "Unusual activity detected Thu night; 7 Dec update confirmed data exposed",
+   "sector_slug": "retail",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/woolworths-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/woolworths-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/woolworths-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "dan-murphys-2026-12",
+   "organisation": "Dan Murphy's (Endeavour Group)",
+   "aliases": [
+    "Dan Murphys",
+    "Dan Murphy",
+    "Dans",
+    "Dan's",
+    "My Dan's",
+    "Endeavour Group",
+    "BWS"
+   ],
+   "sector": "Retail",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access (My Dan's)",
+   "impact": "<0.5% of My Dan's members (Cyber Daily: <20k); names, emails, phones, DOB; no payment details or passwords",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "dob"
+   ],
+   "date_hit_text": "2026-12-02",
+   "est_hit_date": "2026-12-02",
+   "date_disclosed": "2026-12-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14535-teetotalled-dan-murphy-s-confirms-data-breach-impacting-thousands-of-customers"
+    },
+    {
+     "label": "The New Daily",
+     "url": "https://www.thenewdaily.com.au/themoneyedition/companies-that-matter/2026/12/04/dan-murphys-loyalty-members-targeted-in-data-breach"
+    }
+   ],
+   "updates": [],
+   "notes": "OAIC notified; no threat actor claim",
+   "sector_slug": "retail",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dan-murphys-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/dan-murphys-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "coles-2026-11",
+   "organisation": "Coles",
+   "aliases": [
+    "Coles Group",
+    "Coles Supermarkets",
+    "Liquorland",
+    "Flybuys"
+   ],
+   "sector": "Retail",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Undisclosed",
+   "impact": "No evidence customer, team or supplier data taken",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Mid-Nov 2026",
+   "est_hit_date": "2026-11-15",
+   "date_disclosed": "2026-11-16",
+   "disclosure_time_aedt": "8:30 AM",
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14446-breached-australian-supermarket-giant-coles-investigating-cyber-security-incident"
+    },
+    {
+     "label": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate; Liquorland click-and-collect issues",
+   "sector_slug": "retail",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/coles-2026-11/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/coles-2026-11.json",
+   "image": "https://cyberxposed.vercel.app/og/coles-2026-11.png",
+   "logo": null
+  },
+  {
+   "slug": "co-op-2025-04",
+   "organisation": "Co-op (Co-operative Group)",
+   "aliases": [
+    "Co-op",
+    "Cooperative Group",
+    "Co-operative"
+   ],
+   "sector": "Retail",
+   "country": "UK",
+   "status": "Resolved",
+   "attack_type": "Network intrusion and data theft; attributed by experts to Scattered Spider",
+   "impact": "Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address"
+   ],
+   "date_hit_text": "Late April 2025 (systems pulled offline before 30 April)",
+   "est_hit_date": null,
+   "date_disclosed": "2025-04-30",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Manchester",
+    "lat": 53.49,
+    "lon": -2.24
+   },
+   "sources": [
+    {
+     "label": "TechCrunch – Co-op confirms hackers stole all 6.5 million customer records",
+     "url": "https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records"
+    },
+    {
+     "label": "Computer Weekly – Co-op chief 'incredibly sorry' for theft of 6.5m members' data",
+     "url": "https://www.computerweekly.com/news/366627833/Co-op-chief-incredibly-sorry-for-theft-of-65m-members-data"
+    }
+   ],
+   "updates": [],
+   "notes": "Co-op first said on 30 April 2025 that it had taken systems offline after attempted access. Start of access not disclosed.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/co-op-2025-04/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/co-op-2025-04.json",
+   "image": "https://cyberxposed.vercel.app/og/co-op-2025-04.png",
+   "logo": null
+  },
+  {
+   "slug": "marks-and-spencer-2025-04",
+   "organisation": "Marks & Spencer",
+   "aliases": [
+    "M&S",
+    "Marks and Spencer",
+    "Scattered Spider",
+    "DragonForce"
+   ],
+   "sector": "Retail",
+   "country": "UK",
+   "status": "Resolved",
+   "attack_type": "Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider",
+   "impact": "Contactless payments and Click & Collect failed, then online orders were paused for about seven weeks. M&S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "dob"
+   ],
+   "date_hit_text": "Disruption surfaced around 21 April 2025 (attackers may have been inside since February)",
+   "est_hit_date": "2025-04-21",
+   "date_disclosed": "2025-04-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "London",
+    "lat": 51.52,
+    "lon": -0.18
+   },
+   "sources": [
+    {
+     "label": "London Stock Exchange – M&S RNS: Cyber Incident Update",
+     "url": "https://www.londonstockexchange.com/news-article/MKS/cyber-incident-update/16999905"
+    },
+    {
+     "label": "The Register – M&S confirms customer data stolen",
+     "url": "https://theregister.com/2025/05/13/ms_confirms_customer_data_stolen/"
+    }
+   ],
+   "updates": [],
+   "notes": "First disclosed to the London Stock Exchange on 22 April 2025 (UK time). Hit date approximate. Attribution to Scattered Spider is from experts and media, not M&S.",
+   "sector_slug": "retail",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/marks-and-spencer-2025-04.json",
+   "image": "https://cyberxposed.vercel.app/og/marks-and-spencer-2025-04.png",
+   "logo": null
+  },
+  {
+   "slug": "the-iconic-2024-01",
+   "organisation": "THE ICONIC",
+   "aliases": [
+    "The Iconic",
+    "Iconic"
+   ],
+   "sector": "Retail / e-commerce",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Credential stuffing",
+   "impact": "Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "From Nov 2023 (fraudulent orders reported as far back as November)",
+   "est_hit_date": "2023-11-01",
+   "date_disclosed": "2024-01-10",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.89,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily (10 Jan 2024)",
+     "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
+    },
+    {
+     "label": "SBS News (10 Jan 2024)",
+     "url": "https://www.sbs.com.au/news/article/the-iconic-has-been-hit-by-credential-stuffing-what-is-it-and-how-can-you-stay-safe/ssmjcwvwd"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. No official web statement found; both outlets quote The Iconic. Number of affected accounts not published.",
+   "sector_slug": "retail",
+   "days_to_disclose": 70,
+   "url": "https://cyberxposed.vercel.app/incident/the-iconic-2024-01/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/the-iconic-2024-01.json",
+   "image": "https://cyberxposed.vercel.app/og/the-iconic-2024-01.png",
+   "logo": null
+  },
+  {
+   "slug": "pizza-hut-australia-2023-09",
+   "organisation": "Pizza Hut Australia",
+   "aliases": [
+    "Pizza Hut"
+   ],
+   "sector": "Retail / food delivery",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Unauthorised access to customer data",
+   "impact": "Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
+   "records_impacted": 193000,
+   "data_exposed": null,
+   "date_hit_text": "Early Sep 2023 (when Pizza Hut became aware)",
+   "est_hit_date": "2023-09-01",
+   "date_disclosed": "2023-09-20",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Yahoo Finance AU (20 Sep 2023)",
+     "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
+    },
+    {
+     "label": "Cyber Daily (20 Sep 2023)",
+     "url": "https://www.cyberdaily.au/security/9587-pizza-hut-warns-customers-of-possible-data-breach"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Disclosed by email to customers on 20 Sep 2023; no official web statement found, so two outlets quoting the email are used. ShinyHunters claimed 30M+ order records and 1M+ customers (unverified claim; not counted).",
+   "sector_slug": "retail",
+   "days_to_disclose": 19,
+   "url": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/pizza-hut-australia-2023-09.json",
+   "image": "https://cyberxposed.vercel.app/og/pizza-hut-australia-2023-09.png",
+   "logo": null
+  },
+  {
+   "slug": "dymocks-2023-09",
+   "organisation": "Dymocks",
+   "aliases": [
+    "Dymocks Booksellers",
+    "Dymocks Booklover"
+   ],
+   "sector": "Retail",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Data breach via external data partner; customer database leaked on hacking forum",
+   "impact": "Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "dob",
+    "address",
+    "phone"
+   ],
+   "date_hit_text": "Data circulating on Telegram/hacking forums since at least June 2023 (HIBP lists breach date 20 June 2023); Dymocks aware Wednesday 6 September 2023",
+   "est_hit_date": "2023-06-01",
+   "date_disclosed": "2023-09-08",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "SBS News - Dymocks warns customers of possible dark web data breach",
+     "url": "https://www.sbs.com.au/news/article/australian-bookstore-chain-dymocks-warns-customers-of-possible-dark-web-data-breach/8kqilymly"
+    },
+    {
+     "label": "BleepingComputer - Dymocks Booksellers suffers data breach impacting 836k customers",
+     "url": "https://www.bleepingcomputer.com/news/security/dymocks-booksellers-suffers-data-breach-impacting-836k-customers/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Dymocks emailed customers Friday 8 Sep 2023 after being alerted by Troy Hunt (HIBP) on 6 Sep; later blamed an 'external data partner'. Have I Been Pwned counted 1.2 million records / 836,120 unique email addresses; Dymocks did not confirm a figure, so records_impacted left null. Dymocks' own customer notice page could not be opened, so no official source is included.",
+   "sector_slug": "retail",
+   "days_to_disclose": 99,
+   "url": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dymocks-2023-09.json",
+   "image": "https://cyberxposed.vercel.app/og/dymocks-2023-09.png",
+   "logo": null
+  },
+  {
+   "slug": "vinomofo-2022-10",
+   "organisation": "Vinomofo",
+   "aliases": [
+    "Vinomofo wine",
+    "Mofo"
+   ],
+   "sector": "Retail / e-commerce (wine)",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Data breach (unauthorised access to a testing platform holding real customer data)",
+   "impact": "Names, genders, dates of birth, addresses, emails and phone numbers of customers and members accessed; no passwords or financial data, per Vinomofo.",
+   "records_impacted": 928760,
+   "data_exposed": [
+    "name",
+    "dob",
+    "address",
+    "email",
+    "phone"
+   ],
+   "date_hit_text": "Not disclosed at the time; OAIC says it occurred during a 2022 data migration project",
+   "est_hit_date": null,
+   "date_disclosed": "2022-10-17",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "OAIC: Vinomofo did not protect personal information from security risks, Privacy Commissioner finds (29 Oct 2025)",
+     "url": "https://www.oaic.gov.au/news/media-centre/vinomofo-did-not-protect-personal-information-from-security-risks,-privacy-commissioner-finds"
+    },
+    {
+     "label": "SmartCompany: Vinomofo data breach",
+     "url": "https://www.smartcompany.com.au/technology/cyber-security/vinomofo-data-breach-wine/"
+    }
+   ],
+   "updates": [],
+   "notes": "Disclosure date inferred: SmartCompany (published Tue 18 Oct 2022) says Vinomofo emailed customers on 'Monday evening', i.e. 17 Oct 2022. Early media reports said up to 500,000 customers; the OAIC's 2025 finding puts it at about 928,760 customers and members (not all necessarily Australian). Hit date not disclosed.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/vinomofo-2022-10/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/vinomofo-2022-10.json",
+   "image": "https://cyberxposed.vercel.app/og/vinomofo-2022-10.png",
+   "logo": null
+  },
+  {
+   "slug": "mydeal-2022-10",
+   "organisation": "MyDeal (Woolworths Group)",
+   "aliases": [
+    "MyDeal",
+    "Woolworths",
+    "Woolies",
+    "Woolworths Group"
+   ],
+   "sector": "Retail / e-commerce",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Data breach via compromised user credential (CRM access)",
+   "impact": "Names, emails, phone numbers and delivery addresses of MyDeal customers exposed, plus dates of birth for some; no passwords or payment data.",
+   "records_impacted": 2200000,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "dob"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2022-10-14",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Woolworths Group: MyDeal data breach notification (14 Oct 2022)",
+     "url": "https://www.woolworthsgroup.com.au/au/en/media/latest-news/2022/mydeal-data-breach-notification.html"
+    },
+    {
+     "label": "SecurityWeek: Retail giant Woolworths discloses data breach impacting 2.2 million MyDeal customers",
+     "url": "https://www.securityweek.com/retail-giant-woolworths-discloses-data-breach-impacting-22-million-mydeal-customers/"
+    }
+   ],
+   "updates": [],
+   "notes": "About 1.2 million of the 2.2 million had only an email address exposed. Woolworths' own systems were not affected. Hit date not disclosed. An alternative Woolworths URL (woolworthsgroup.com.au/au/en/our-newsroom/...) now shows unrelated content, so the /media/latest-news/ URL is used.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/mydeal-2022-10/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mydeal-2022-10.json",
+   "image": "https://cyberxposed.vercel.app/og/mydeal-2022-10.png",
+   "logo": null
+  }
+ ]
+}

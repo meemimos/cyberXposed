@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2022-10-13",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "health-insurance"
+ },
+ "data": [
+  {
+   "slug": "medibank-2022-10",
+   "organisation": "Medibank",
+   "aliases": [
+    "Medibank Private",
+    "ahm",
+    "ahm health insurance",
+    "Medibank hack"
+   ],
+   "sector": "Health insurance",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Ransomware-precursor intrusion and data theft with extortion",
+   "impact": "Personal and health claims data of current and former Medibank, ahm and international student customers stolen; Medibank refused to pay the ransom.",
+   "records_impacted": 9700000,
+   "data_exposed": [
+    "name",
+    "health"
+   ],
+   "date_hit_text": "Unusual activity detected on its network on 12 October 2022 (the day before the announcement)",
+   "est_hit_date": "2022-10-12",
+   "date_disclosed": "2022-10-13",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Medibank ASX announcement: cyber incident (13 Oct 2022)",
+     "url": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7lqbb1dgs5g.pdf"
+    },
+    {
+     "label": "SecurityWeek: Medibank confirms data breach impacts 9.7 million customers",
+     "url": "https://www.securityweek.com/medibank-confirms-data-breach-impacts-97-million-customers/"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2022-11-07",
+     "summary": "Confirmed data of about 9.7 million current and former customers was accessed, and said it would not pay a ransom.",
+     "source": {
+      "label": "Medibank cybercrime update (7 Nov 2022)",
+      "url": "https://www.medibank.com.au/livebetter/newsroom/post/medibank-cybercrime-update%207%20November"
+     }
+    },
+    {
+     "date": "2024-06-05",
+     "summary": "The OAIC began civil penalty proceedings against Medibank in the Federal Court.",
+     "source": {
+      "label": "OAIC (5 Jun 2024)",
+      "url": "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank"
+     }
+    }
+   ],
+   "notes": "est_hit_date is the detection date; the intrusion itself may have started earlier (not established in cited sources). The 9.7 million figure covers current and former customers and includes about 1.8 million international customers (about 5.1m Medibank + 2.8m ahm), so not all are Australian residents. Status reflects the incident itself; legal and regulatory action continued afterwards.",
+   "sector_slug": "health-insurance",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/medibank-2022-10/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/medibank-2022-10.json",
+   "image": "https://cyberxposed.vercel.app/og/medibank-2022-10.png",
+   "logo": null
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "bunnings-2026-12",
+  "organisation": "Bunnings (Wesfarmers)",
+  "aliases": [
+   "Bunnings Warehouse",
+   "Wesfarmers"
+  ],
+  "sector": "Retail",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised database access",
+  "impact": "~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords",
+  "records_impacted": 70000,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone"
+  ],
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-10",
+  "disclosure_time_aedt": "5:52 PM (ASX)",
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Stockwire (Wesfarmers ASX announcement summary)",
+    "url": "https://stockwirex.com/asx-stock-news/consumer-discretionary/wes-wesfarmers-bunnings-cyber-security-incident-december-2026/"
+   },
+   {
+    "label": "ABC News live blog, 10 Dec (Bunnings post 6:28 PM)",
+    "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+   },
+   {
+    "label": "Yahoo Finance AU",
+    "url": "https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html"
+   }
+  ],
+  "updates": [],
+  "notes": "ASX announcement 'Wesfarmers cyber security update' 10 Dec; hit date not disclosed. No service disruption.",
+  "sector_slug": "retail",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bunnings-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/bunnings-2026-12.png",
+  "logo": null
+ }
+}

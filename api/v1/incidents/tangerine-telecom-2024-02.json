@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-02-21",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "tangerine-telecom-2024-02",
+  "organisation": "Tangerine Telecom",
+  "aliases": [
+   "Tangerine",
+   "Tangerine NBN"
+  ],
+  "sector": "Telecommunications",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access (contractor credentials)",
+  "impact": "Legacy customer database accessed with a contractor's login; names, DOB, mobiles, emails, postal addresses and account numbers exposed",
+  "records_impacted": 232000,
+  "data_exposed": [
+   "name",
+   "dob",
+   "phone",
+   "email",
+   "address"
+  ],
+  "date_hit_text": "Sunday 18 February 2024",
+  "est_hit_date": "2024-02-18",
+  "date_disclosed": "2024-02-21",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "iTnews",
+    "url": "https://www.itnews.com.au/news/tangerine-telecom-says-customer-data-of-232000-affected-by-cyber-incident-605337"
+   },
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/10215-232-000-customers-affected-in-australian-telco-cyber-incident"
+   }
+  ],
+  "updates": [],
+  "notes": "Detected 20 Feb 2024; disclosed 21 Feb. Data covers current and former customers from Jun 2019 to Jul 2023. No official Tangerine page could be opened; both sources are news outlets quoting Tangerine's statement.",
+  "sector_slug": "telecommunications",
+  "days_to_disclose": 3,
+  "url": "https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tangerine-telecom-2024-02.json",
+  "image": "https://cyberxposed.vercel.app/og/tangerine-telecom-2024-02.png",
+  "logo": null
+ }
+}

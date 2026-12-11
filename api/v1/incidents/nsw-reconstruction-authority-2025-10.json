@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-10-06",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "nsw-reconstruction-authority-2025-10",
+  "organisation": "NSW Reconstruction Authority",
+  "aliases": [
+   "NSW RA",
+   "Resilient Homes Program"
+  ],
+  "sector": "Government",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Unauthorised disclosure (contractor uploaded data to ChatGPT)",
+  "impact": "A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.",
+  "records_impacted": 3000,
+  "data_exposed": null,
+  "date_hit_text": "12–15 March 2025",
+  "est_hit_date": "2025-03-12",
+  "date_disclosed": "2025-10-06",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Parramatta",
+   "lat": -33.81,
+   "lon": 151.0
+  },
+  "sources": [
+   {
+    "label": "NSW Government media release (6 Oct 2025)",
+    "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach"
+   },
+   {
+    "label": "Cyber Daily (8 Oct 2025)",
+    "url": "https://www.cyberdaily.au/security/12735-former-nsw-government-contractor-posted-flood-victim-data-to-chatgpt"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate (range). records_impacted is the official 'up to 3,000' estimate. No evidence the data was made public.",
+  "sector_slug": "government",
+  "days_to_disclose": 208,
+  "url": "https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-reconstruction-authority-2025-10.json",
+  "image": "https://cyberxposed.vercel.app/og/nsw-reconstruction-authority-2025-10.png",
+  "logo": null
+ }
+}

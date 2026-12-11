@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-11-20",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "bell-financial-group-2026-11",
+  "organisation": "Bell Financial Group",
+  "aliases": [
+   "Bell Financial",
+   "Bell Potter"
+  ],
+  "sector": "Financial services",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access",
+  "impact": "Some client data likely accessed across limited IT systems; client assets safe",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-11-20",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "iTnews",
+    "url": "https://www.itnews.com.au/news/australias-bell-financial-says-some-client-data-likely-accessed-630479"
+   },
+   {
+    "label": "Grafa",
+    "url": "https://grafa.com/en/news/australia/bell-financial-group-reports-contained-data-security-incident"
+   }
+  ],
+  "updates": [],
+  "notes": "ASX-disclosed; hit date not disclosed. ACSC, AFP & OAIC notified",
+  "sector_slug": "financial-services",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bell-financial-group-2026-11.json",
+  "image": "https://cyberxposed.vercel.app/og/bell-financial-group-2026-11.png",
+  "logo": null
+ }
+}

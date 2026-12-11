@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-03-29",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "3cx-desktop-app-2023-03",
+  "organisation": "3CX Desktop App (3CX)",
+  "aliases": [
+   "3CX",
+   "3CXDesktopApp",
+   "SmoothOperator",
+   "CVE-2023-29059",
+   "UNC4736"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Trojanised signed software update (supply-chain compromise, North Korea-linked UNC4736)",
+  "impact": "A legitimate, signed version of the 3CX business phone app for Windows and Mac was laced with info-stealing malware; 3CX says it has 600,000+ customer companies.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Trojanised installers signed 3 March 2023; security alerts from 22 March 2023",
+  "est_hit_date": "2023-03-03",
+  "date_disclosed": "2023-03-29",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Limassol, Cyprus",
+   "lat": 34.68,
+   "lon": 33.04
+  },
+  "sources": [
+   {
+    "label": "3CX – Initial Results from Mandiant Incident Response",
+    "url": "https://www.3cx.com/blog/news/mandiant-initial-results/"
+   },
+   {
+    "label": "BleepingComputer – Hackers compromise 3CX desktop app in a supply chain attack",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-3cx-desktop-app-in-a-supply-chain-attack/?web_view=true"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate (date the malicious build was signed). Disclosure date is US date of first public reports (29 March); in Australia this was 30 March. Mandiant later traced the breach to an earlier supply-chain compromise (X_Trader). CVE-2023-29059.",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 26,
+  "url": "https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/3cx-desktop-app-2023-03.json",
+  "image": "https://cyberxposed.vercel.app/og/3cx-desktop-app-2023-03.png",
+  "logo": null
+ }
+}

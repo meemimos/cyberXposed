@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-01-07",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "powerschool-2025-01",
+  "organisation": "PowerSchool",
+  "aliases": [
+   "PowerSchool",
+   "PowerSource"
+  ],
+  "sector": "Education technology",
+  "country": "US",
+  "status": "Resolved",
+  "attack_type": "Data theft using a compromised credential on the PowerSource support portal; extortion",
+  "impact": "Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "address",
+   "phone",
+   "email",
+   "dob",
+   "health"
+  ],
+  "date_hit_text": "22–28 December 2024 (stolen support-portal credential)",
+  "est_hit_date": "2024-12-22",
+  "date_disclosed": "2025-01-07",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Folsom",
+   "lat": 38.68,
+   "lon": -121.18
+  },
+  "sources": [
+   {
+    "label": "The Register – Database tables of student, teacher info stolen from PowerSchool",
+    "url": "https://www.theregister.com/2025/01/09/powerschool_school_data/"
+   },
+   {
+    "label": "CBC News – Alberta schools among hundreds across North America hit by cyberattack",
+    "url": "https://www.cbc.ca/lite/story/1.7426747"
+   }
+  ],
+  "updates": [],
+  "notes": "Breach window per the Toronto District School Board's notice. PowerSchool told customers on 7 January 2025 (US time). Also hit Canadian school boards.",
+  "sector_slug": "education-technology",
+  "days_to_disclose": 16,
+  "url": "https://cyberxposed.vercel.app/incident/powerschool-2025-01/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/powerschool-2025-01.json",
+  "image": "https://cyberxposed.vercel.app/og/powerschool-2025-01.png",
+  "logo": null
+ }
+}

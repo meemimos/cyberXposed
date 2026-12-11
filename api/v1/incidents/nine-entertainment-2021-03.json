@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-03-28",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "nine-entertainment-2021-03",
+  "organisation": "Nine Entertainment",
+  "aliases": [
+   "Channel 9",
+   "Channel Nine",
+   "Nine Network",
+   "Nine"
+  ],
+  "sector": "Media / broadcasting",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Cyber attack (suspected ransomware, never formally confirmed)",
+  "impact": "Sydney broadcast and corporate networks knocked out, so Weekend Today and other live shows could not air from Sydney; broadcasting moved to Melbourne.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Weekend of 27-28 March 2021; Sunday morning broadcasts disrupted on 28 March",
+  "est_hit_date": "2021-03-27",
+  "date_disclosed": "2021-03-28",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily: Channel 9 broadcast disrupted by cyber attack",
+    "url": "https://www.cyberdaily.au/security/6851-channel-9-broadcast-disrupted-by-cyber-attack"
+   },
+   {
+    "label": "The Record: Australian TV station Channel 9 misses broadcasts after cyber-attack",
+    "url": "https://therecord.media/australian-tv-station-channel-9-misses-broadcasts-after-cyber-attack/"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate (range start). No official Nine media release located; disclosure was by Nine statements to media on 28 Mar 2021. The ransomware attribution rests on anonymous sources quoted by the SMH and was never formally confirmed.",
+  "sector_slug": "media",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/nine-entertainment-2021-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nine-entertainment-2021-03.json",
+  "image": "https://cyberxposed.vercel.app/og/nine-entertainment-2021-03.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-09",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "4cyte-pathology-2026-12",
+  "organisation": "4Cyte Pathology",
+  "aliases": [
+   "4Cyte",
+   "Foresight Pathology"
+  ],
+  "sector": "Healthcare",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised access (one device)",
+  "impact": "4Cyte: limited to one device; some staff records may be affected; no test results confirmed accessed",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Early Dec 2026 (leak post 7 Dec)",
+  "est_hit_date": "2026-12-01",
+  "date_disclosed": "2026-12-09",
+  "disclosure_time_aedt": null,
+  "unverified": true,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
+   },
+   {
+    "label": "ransomware.live",
+    "url": "https://www.ransomware.live/id/NEN5dGUgUGF0aG9sb2d5QDIwMjcgRGF0YWxlYWtz"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. UNVERIFIED: 2027 Dataleaks claims lab & staff data. No official notice found; 4Cyte statement via Cyber Daily",
+  "sector_slug": "healthcare",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/4cyte-pathology-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/4cyte-pathology-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/4cyte-pathology-2026-12.png",
+  "logo": null
+ }
+}
