@@ -319,6 +319,14 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .card.xpost:hover,.card.xpost:focus-within{background:linear-gradient(180deg,#17141c,#111015)}
 @media (prefers-reduced-motion:reduce){.card{transition:background .25s ease}.card:hover,.card:focus-within{transform:none}}
 html.calm .card:hover,html.calm .card:focus-within{transform:none}
+/* hover: the logo's glitch runs on the card's border only; text never moves. The one place a coloured border is allowed (Luv). */
+.card::before,.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid transparent}
+.card:hover::before,.card:focus-within::before{border-color:rgba(255,61,94,.35);animation:bglitch .5s steps(1) 1}
+.card:hover::after,.card:focus-within::after{animation:bglitch2 .5s steps(1) 1}
+@keyframes bglitch{0%{transform:translate(2px,0);clip-path:inset(0 0 60% 0);border-color:var(--red)}25%{transform:translate(-2px,1px);clip-path:inset(40% 0 0 0)}50%{transform:translate(1px,-1px);clip-path:inset(10% 0 30% 0)}75%{transform:none;clip-path:none}100%{transform:none;clip-path:none}}
+@keyframes bglitch2{0%{border-color:var(--cyan);transform:translate(-3px,0);clip-path:inset(50% 0 0 0)}25%{border-color:var(--mag);transform:translate(3px,0);clip-path:inset(0 0 55% 0)}50%{border-color:var(--cyan);transform:translate(-1px,1px);clip-path:inset(30% 0 20% 0)}75%,100%{border-color:transparent;transform:none;clip-path:none}}
+@media (prefers-reduced-motion:reduce){.card::before,.card::after{display:none}}
+html.calm .card::before,html.calm .card::after{display:none}
 .card.xpost{background:linear-gradient(180deg,#121016,#0d0c10);--sc:#ff2d8a}.card.xpost .c-nm{margin:12px 0 8px}.xp-logo{display:block;height:24px;width:auto;margin:-2px 0 -2px -3px}
 .c-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8a8a93;margin-bottom:18px}
 .c-st{display:inline-flex;align-items:center;gap:8px;color:var(--sc);font-weight:600;letter-spacing:.01em}
