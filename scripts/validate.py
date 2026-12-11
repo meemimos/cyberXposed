@@ -96,6 +96,11 @@ def main():
         srcs = r.get("sources") or []
         if len(srcs) < 2:
             errors.append(f"{tag}: needs at least 2 sources")
+        if len(srcs) > 8:
+            errors.append(f"{tag}: at most 8 sources; keep the strongest ones")
+        urls = [str(s.get("url", "")).rstrip("/") for s in srcs]
+        if len(set(urls)) != len(urls):
+            errors.append(f"{tag}: the same source URL is listed twice")
         for s in srcs:
             if not str(s.get("url", "")).startswith("https://"):
                 errors.append(f"{tag}: source URL must be https: {s.get('url')}")

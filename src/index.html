@@ -281,8 +281,42 @@ html.calm .card:hover,html.calm .card:focus-within{transform:none}
 .c-num span,.c-dt span{display:block;font-size:12px;color:#8a8a93;margin-top:6px}
 .c-dt{text-align:right;font-size:14px;color:#c7c7cc;display:flex;flex-direction:column-reverse}
 .c-dt span{margin:0 0 4px}
-.c-src{display:flex;flex-wrap:wrap;gap:4px 0;margin-top:14px;font-size:12px;color:#5f5f66}
+.c-src{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0;margin-top:14px;font-size:12px;color:#5f5f66}
 .c-src a{color:#8a8a93;text-decoration:none;display:inline-flex;align-items:center;min-height:24px}.c-src a:hover,.c-src a:focus-visible{color:#f5f5f7}
+/* sources pill + popover (desktop) / bottom sheet (mobile). Neutral surfaces only, no borders. */
+.c-srcbtn{display:inline-flex;white-space:nowrap;align-items:center;gap:8px;min-height:28px;padding:3px 11px 3px 4px;border:0;border-radius:999px;background:#18181b;color:#a1a1a8;font:inherit;font-size:12px;cursor:pointer;transition:background .2s ease,color .2s ease}
+.c-srcbtn:hover,.c-srcbtn[aria-expanded="true"]{background:#222226;color:#f5f5f7}.c-srcbtn:focus-visible{outline:2px solid #f5f5f7;outline-offset:2px}
+.c-srcbtn .chev{width:.8em;height:.8em;transform:rotate(90deg);opacity:.7}
+.mstack{display:inline-flex}.mstack .mono{width:20px;height:20px;font-size:10px;box-shadow:0 0 0 2px #18181b}.mstack .mono+.mono{margin-left:-6px}
+.c-srcbtn:hover .mono,.c-srcbtn[aria-expanded="true"] .mono{box-shadow:0 0 0 2px #222226}
+.mono::before{content:attr(data-l)}.mono{display:inline-grid;place-items:center;flex:none;border-radius:50%;background:#2a2a2f;color:#d4d4d8;font:600 13px/1 var(--mono);text-transform:uppercase}
+td .c-srcbtn{margin-bottom:6px}
+#srcPop{position:fixed;inset:auto;margin:0;padding:0;border:0;width:min(380px,calc(100vw - 24px));max-height:min(70vh,520px);overflow:auto;background:#141416;color:var(--ink);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.04)}
+#srcPop::backdrop{background:transparent}
+#srcPop[open]{animation:spIn .18s ease-out}
+@keyframes spIn{from{opacity:0;transform:translateY(4px) scale(.98)}to{opacity:1;transform:none}}
+.sp-in{padding:16px 16px 12px}
+.sp-hd{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 2px 10px}
+.sp-hd h2{margin:0;font-size:15px;font-weight:600;letter-spacing:0}.sp-hd p{margin:2px 0 0;font-size:12px;color:#8a8a93}
+.sp-x{flex:none;display:grid;place-items:center;width:30px;height:30px;border:0;border-radius:50%;background:#222226;color:#a1a1a8;cursor:pointer;font-size:16px;line-height:1}.sp-x:hover{color:#f5f5f7}.sp-x:focus-visible{outline:2px solid #f5f5f7;outline-offset:2px}
+.sp-ls{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.sp-ls a.sp-go{display:flex;align-items:center;gap:12px;padding:10px;border-radius:12px;color:inherit;text-decoration:none;transition:background .15s ease}
+.sp-ls a.sp-go:hover,.sp-ls a.sp-go:focus-visible{background:#1d1d21;outline:none}
+.sp-ls .mono{width:34px;height:34px}
+.sp-t{min-width:0;flex:1}.sp-t b{display:block;font-size:13.5px;font-weight:500;line-height:1.35;overflow-wrap:anywhere}.sp-t span{display:block;margin-top:2px;font-size:12px;color:#8a8a93}
+.sp-ls .ic{color:#6a6a72;width:.9em;height:.9em}
+.sp-arc{display:inline-block;margin:0 0 4px 56px;font-size:12px;color:#6a6a72;text-decoration:none}.sp-arc:hover,.sp-arc:focus-visible{color:var(--ink)}
+.sp-ft{margin:8px 2px 0;font-size:11.5px;color:#6a6a72}
+@media (max-width:640px){
+  #srcPop{left:0!important;right:0;top:auto!important;bottom:0;width:100%;max-width:none;max-height:80vh;border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+  #srcPop::backdrop{background:rgba(0,0,0,.55)}
+  #srcPop[open]{animation:spUp .22s ease-out}
+  .sp-in{padding:10px 16px 18px}.sp-in::before{content:"";display:block;width:36px;height:4px;border-radius:2px;background:#3a3a40;margin:0 auto 12px}
+  .sp-ls a.sp-go{padding:12px 10px}
+}
+@keyframes spUp{from{transform:translateY(100%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){#srcPop[open]{animation:none}}
+html.calm #srcPop[open]{animation:none}
 .c-src .c-fix{margin-left:auto;color:#8a8a93}.c-fix .ic,.fix .ic{margin:0 4px 0 0;width:.9em;height:.9em}
 .fix{display:inline-flex;align-items:center;margin-top:8px;font-size:12px;color:#8a8a93;text-decoration:none}.fix:hover,.fix:focus-visible{color:var(--ink)}
 .meta{font:500 12px var(--mono);color:var(--mute)}
@@ -536,7 +570,7 @@ html.calm .marq-in{transform:none}
 <section class="band" id="feed"><div class="wrap">
   <p class="kicker">latest<i>//</i>newest disclosure first</p>
   <h2>Latest Xposures</h2>
-  <p class="lead">Every incident here is backed by two sources. Claims that only come from hackers or leak sites are marked <span class="uv">UNVERIFIED</span>.</p>
+  <p class="lead">Every incident here is backed by at least two sources; tap the sources pill on a card to see them all. Claims that only come from hackers or leak sites are marked <span class="uv">UNVERIFIED</span>.</p>
   <div class="fbar" id="fchips" role="group" aria-label="Filter by status"></div>
   <div class="feed" id="cards"></div>
   <button class="chip more" id="moreBtn" type="button">Show more</button>
@@ -724,6 +758,38 @@ const hist = (r) => {
 };
 /* a source marked dead links to its Internet Archive copy; live ones offer the copy as a quiet extra link */
 const live = (s) => (s.dead && s.archive ? s.archive : s.url);
+/* Every incident has 2 or more sources. Cards and the tracker show a compact pill; the full list opens in a popover
+   (a bottom sheet on phones). Monograms are drawn locally, so opening it contacts no third party. */
+const SLD = /^(com|net|org|gov|edu|co|id|ac|asn)$/;
+const brand = (u) => { const p = host(u).split("."); if (p.length < 2) return p[0]; const i = p.length > 2 && p[p.length - 1].length === 2 && SLD.test(p[p.length - 2]) ? p.length - 3 : p.length - 2; return p[i]; };
+const mono = (u) => `<span class="mono" aria-hidden="true" data-l="${esc((brand(u) || "?")[0])}"></span>`;
+const srcPill = (r) => { const n = (r.sources || []).length; if (!n) return ""; return `<button type="button" class="c-srcbtn" data-src="${esc(r.slug)}" aria-haspopup="dialog" aria-expanded="false"><span class="mstack" aria-hidden="true">${r.sources.slice(0, 3).map((x) => mono(x.url)).join("")}</span>${n} source${n === 1 ? "" : "s"}<span class="sr"> for ${esc(r.organisation)}</span>${IC.next.replace('class="ic ic-nx"', 'class="ic chev"')}</button>`; };
+function srcPop(btn) {
+  const r = ALL.find((x) => x.slug === btn.dataset.src); if (!r) return;
+  let d = document.getElementById("srcPop");
+  if (!d) {
+    d = document.createElement("dialog"); d.id = "srcPop"; d.setAttribute("aria-labelledby", "spTitle"); document.body.appendChild(d);
+    d.addEventListener("click", (e) => { if (e.target === d || e.target.closest(".sp-x")) d.close(); });
+    d.addEventListener("close", () => { const b = d._from; if (b) { b.setAttribute("aria-expanded", "false"); b.focus({ preventScroll: true }); } });
+    addEventListener("resize", () => d.open && d.close());
+  }
+  const n = r.sources.length;
+  d.innerHTML = `<div class="sp-in"><div class="sp-hd"><div><h2 id="spTitle">${n} sources</h2><p>${esc(r.organisation)}</p></div><button type="button" class="sp-x" aria-label="Close">&times;</button></div>
+    <ul class="sp-ls">${r.sources.map((x) => `<li><a class="sp-go" href="${esc(safeUrl(live(x)))}" target="_blank" rel="noopener noreferrer">${mono(x.url)}<span class="sp-t"><b>${esc(x.label)}</b><span>${esc(host(x.url))}${x.dead ? " · archived copy" : ""}</span></span>${IC.ext}<span class="sr">(opens in new tab)</span></a>${x.archive && !x.dead ? `<a class="sp-arc" href="${esc(safeUrl(x.archive))}" target="_blank" rel="noopener noreferrer" aria-label="Archived copy of ${esc(x.label)}">Archived copy</a>` : ""}</li>`).join("")}</ul>
+    <p class="sp-ft">Every incident is backed by at least two independent sources.</p></div>`;
+  d._from = btn; btn.setAttribute("aria-expanded", "true");
+  d.showModal();
+  if (matchMedia("(min-width:641px)").matches) {
+    const a = btn.getBoundingClientRect(), w = d.offsetWidth, h = d.offsetHeight, g = 8;
+    const left = Math.min(Math.max(12, a.left), innerWidth - w - 12);
+    const top = a.bottom + g + h <= innerHeight - 12 ? a.bottom + g : Math.max(12, a.top - g - h);
+    d.style.left = left + "px"; d.style.top = top + "px";
+  }
+  d.querySelector(".sp-go")?.focus({ preventScroll: true });
+  window.cxTrack?.("Sources opened");
+}
+document.addEventListener("click", (e) => { const b = e.target.closest(".c-srcbtn"); if (b) srcPop(b); });
+
 const arch = (s) => (s.archive && !s.dead ? `<a class="arc" href="${esc(safeUrl(s.archive))}" target="_blank" rel="noopener noreferrer" aria-label="Archived copy of ${esc(s.label)}">archived</a>` : "");
 const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<span><a href="${esc(safeUrl(live(s)))}" target="_blank" rel="noopener noreferrer">${esc(s.label)}${s.dead ? " (archived copy)" : ""} ${IC.ext}</a>${arch(s)}</span>`).join("")}</div>`;
 
@@ -946,7 +1012,7 @@ function multi() {
 /* anonymous usage events (no query text, no identifiers); see the analytics snippet above */
 document.addEventListener("click", (e) => {
   const a = e.target.closest("a[href^='https://']");
-  if (a && a.closest(".srcs, .c-src")) window.cxTrack?.("Source link clicked");
+  if (a && a.closest(".srcs, .c-src, #srcPop")) window.cxTrack?.("Source link clicked");
   if (e.target.closest(".c-share, [data-share]")) window.cxTrack?.("Share clicked");
 });
 function checker() {
@@ -982,7 +1048,7 @@ function feed() {
         <div class="c-num"><b${r.days > 30 ? ' class="slow"' : ""}>${r.days ?? "—"}</b><span>${r.days === 1 ? "day" : "days"} to disclose</span></div>
         <div class="c-dt"><span>Disclosed</span>${esc(fmt(r.date_disclosed))}</div>
       </div>
-      <div class="c-src">${(r.sources || []).map((x) => `<a href="${esc(safeUrl(live(x)))}" target="_blank" rel="noopener noreferrer" title="${esc(x.label)}${x.dead ? " (archived copy)" : ""}" aria-label="${esc(host(x.url))}: ${esc(x.label)}${x.dead ? ", archived copy" : ""} (opens in new tab)">${esc(host(x.url))}${x.dead ? " (archived)" : ""}${IC.ext}</a>`).join('<span class="sep" aria-hidden="true">·</span>')}${fixLink(r, "c-fix")}</div>
+      <div class="c-src">${srcPill(r)}${fixLink(r, "c-fix")}</div>
     </article>`);
   /* Sister-site posts: one after every 6th incident, only in the unfiltered feed. Never counted in stats, map or tracker. */
   const PQ = S.feedStatus ? [] : (window.PQX || []);
@@ -1033,7 +1099,7 @@ function tracker() {
     <td data-l="Status">${badge(r)}</td>
     <td data-l="Attack">${esc(r.attack_type)}</td>
     <td data-l="Impact">${esc(r.impact)}${hist(r)}</td>
-    <td data-l="Sources">${srcs(r)}${fixLink(r)}</td></tr>`).join("") || `<tr><td colspan="9">No incidents match.</td></tr>`;
+    <td data-l="Sources">${srcPill(r)}${fixLink(r)}</td></tr>`).join("") || `<tr><td colspan="9">No incidents match.</td></tr>`;
   $("#tcount").textContent = `${rows.length}/${inCountry().length} shown`;
   document.querySelectorAll("th[data-k]").forEach((th) => th.dataset.k === S.sortK ? th.setAttribute("aria-sort", S.sortD > 0 ? "ascending" : "descending") : th.removeAttribute("aria-sort"));
 }
