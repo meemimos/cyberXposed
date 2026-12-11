@@ -196,7 +196,7 @@ def build_landing_pages(rows, root):
 
 def build_sitemap(rows, landing_paths, root):
     newest = max(r["date_disclosed"] for r in rows)
-    urls = [(f"{SITE_URL}/", newest)]
+    urls = [(f"{SITE_URL}/", newest), (f"{SITE_URL}/api/", newest)]
     urls += [(f"{SITE_URL}/incident/{r['slug']}/", r["date_disclosed"])   # unverified pages are noindex, so not listed
              for r in sorted(rows, key=lambda r: r["slug"]) if not r.get("unverified")]
     for p in landing_paths:
