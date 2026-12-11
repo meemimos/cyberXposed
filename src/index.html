@@ -9,7 +9,9 @@
 <meta name="theme-color" content="#000000">
 <script>try { if (localStorage.getItem("cx-effects") === "off") document.documentElement.classList.add("calm"); } catch (e) {}</script>
 __SEO__
-<link rel="icon" href="__FAV__" type="image/png">
+<link rel="icon" href="__FAVSVG__" type="image/svg+xml">
+<link rel="icon" href="__FAV__" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="cyberXposed incidents (RSS)" href="feed.xml">
 <link rel="alternate" type="application/feed+json" title="cyberXposed incidents (JSON Feed)" href="feed.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -294,7 +296,7 @@ html.calm .card::before,html.calm .card::after{display:none}
 /* sources pill + popover (desktop) / bottom sheet (mobile). Neutral surfaces only, no borders. */
 .c-srcbtn{display:inline-flex;white-space:nowrap;align-items:center;gap:8px;min-height:28px;padding:3px 11px 3px 4px;border:0;border-radius:999px;background:#18181b;color:#a1a1a8;font:inherit;font-size:12px;cursor:pointer;transition:background .2s ease,color .2s ease}
 .c-srcbtn:hover,.c-srcbtn[aria-expanded="true"]{background:#222226;color:#f5f5f7}.c-srcbtn:focus-visible{outline:2px solid #f5f5f7;outline-offset:2px}
-.c-srcbtn .chev{width:.8em;height:.8em;transform:rotate(90deg);opacity:.7}
+.c-srcbtn .chev{width:.8em;height:.8em;transform:rotate(90deg);opacity:.7;transition:transform .3s cubic-bezier(.3,1.4,.5,1)}.c-srcbtn[aria-expanded=true] .chev{transform:rotate(-90deg)}
 .mstack{display:inline-flex}.mstack .mono{width:20px;height:20px;font-size:10px;box-shadow:0 0 0 2px #18181b}.mstack .mono+.mono{margin-left:-6px}
 .c-srcbtn:hover .mono,.c-srcbtn[aria-expanded="true"] .mono{box-shadow:0 0 0 2px #222226}
 .mono::before{content:attr(data-l)}.mono{display:inline-grid;place-items:center;flex:none;border-radius:50%;background:#2a2a2f;color:#d4d4d8;font:600 13px/1 var(--mono);text-transform:uppercase}
@@ -325,7 +327,7 @@ td .c-srcbtn{margin-bottom:6px}
 @keyframes spUp{from{transform:translateY(100%)}to{transform:none}}
 @media (prefers-reduced-motion:reduce){#srcPop[open]{animation:none}}
 html.calm #srcPop[open]{animation:none}
-.c-src .c-fix{margin-left:auto;color:#8a8a93}.c-fix .ic,.fix .ic{margin:0 4px 0 0;width:.9em;height:.9em}
+.c-src .c-fix{margin-left:auto;color:#8a8a93}.c-src .c-fix .ic,.fix .ic{margin:0 6px 0 0;width:17px;height:17px}
 .fix{display:inline-flex;align-items:center;margin-top:8px;font-size:12px;color:#8a8a93;text-decoration:none}.fix:hover,.fix:focus-visible{color:var(--ink)}
 .meta{font:500 12px var(--mono);color:var(--mute)}
 .card p{margin:0;font-size:15px}
@@ -362,7 +364,7 @@ input[type=search]:hover{border-color:#2a2a30}input[type=search]:focus-visible{o
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font:700 12px var(--mono);color:var(--cyan);letter-spacing:.04em;white-space:nowrap;cursor:pointer;background:var(--panel)}
-th[aria-sort=ascending]::after{content:" \25B2"}th[aria-sort=descending]::after{content:" \25BC"}
+
 tbody tr:hover td{background:#0d0d0f}
 td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
 td[data-l=Hit],td[data-l=Disclosed]{white-space:nowrap}
@@ -426,7 +428,7 @@ td .srcs{margin:0}
 .steps b{display:block;margin-bottom:2px}
 .avoid{list-style:none;padding:0;margin:0}
 .avoid li{padding:10px 0 10px 28px;border-bottom:1px solid var(--line);position:relative}
-.avoid li::before{content:"\2715";position:absolute;left:4px;color:var(--red);font-weight:800}
+.avoid li .ic{position:absolute;left:2px;top:13px;color:#8a8a93}
 .types{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:18px}
 .ty{background:#0e0e10;border:0;border-radius:12px;padding:12px}
 .ty b{display:block;font:700 13px var(--mono);color:var(--amber);margin-bottom:4px}
@@ -482,6 +484,17 @@ html.calm .marq-in{transform:none}
  .stack td:is(:nth-child(1),:nth-child(6),:nth-child(9))::before{display:none}.stack td:empty{display:none}
  .stack td.n{text-align:left}.stack td[colspan]{grid-column:1/-1}
  .pager{justify-content:center}}
+.q-ic{display:grid;place-items:center;padding-left:8px;color:#8a8a93;font-size:20px}@media(max-width:700px){.check{position:relative}.q-ic{position:absolute;left:8px;top:18px}.check input{padding-left:36px}}.q-ic .ic{width:1em;height:1em}
+.lg-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:.05em}
+.copy{display:inline-flex;align-items:center;gap:6px}.copy .ic{width:15px;height:15px}
+.sp-x .ic,.m-close .ic{width:16px;height:16px}.m-tok button .ic{width:13px;height:13px}
+.m-ok .ic{width:22px;height:22px}.multi-btn .ic{width:18px;height:18px}.fx .ic{width:14px;height:14px}
+.c-share .ic{width:18px;height:18px}.m-acts .ic,.sc-share .ic{width:16px;height:16px}
+.det .ic{width:1.1em;height:1.1em;vertical-align:-.2em}.avoid li .ic{width:18px;height:18px}
+.srcs .arc .ic{width:1.05em;height:1.05em;margin-right:3px}
+.card{--ic-bg:#0f0f11}.card:hover,.card:focus-within{--ic-bg:#151518}.vcard{--ic-bg:#0e0e10}table{--ic-bg:#000}tbody tr:hover{--ic-bg:#0d0d0f}
+.ic .cut{transition:fill .25s ease}
+/*__ICON_CSS__*/
 </style>
 </head>
 <body>
@@ -500,7 +513,7 @@ html.calm .marq-in{transform:none}
   <span class="pb-live"><span class="dot"></span>Live</span>
   <div class="marq" aria-hidden="true"><div class="marq-in" id="marq"></div></div>
   <span class="pb-src" id="clock">--:-- AEDT</span>
-  <button type="button" class="fx" id="fxBtn" aria-pressed="false"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2 6h8M2 3h8M2 9h5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Reduce effects</button>
+  <button type="button" class="fx" id="fxBtn" aria-pressed="false">__IC_FX__Reduce effects</button>
 </div></div><div class="wrap nrow">
   <a class="nav-logo" href="#top"><span class="lg"><img class="logo-img" src="__LOGO__" alt="cyberXposed" width="720" height="141"><img class="lg-x lg-x1" src="__LOGO__" alt="" aria-hidden="true"><img class="lg-x lg-x2" src="__LOGO__" alt="" aria-hidden="true"><span class="lg-cur" aria-hidden="true"></span></span></a>
   <div class="links"><a href="#check">Check</a><a href="#feed">Latest</a><a href="#tracker">Tracker</a><a href="#timeline">Timeline</a><a href="#scorecard">Scorecard</a><a href="#outages">Outages</a><a href="#safe">Stay safe</a><a href="#oss">Open source</a><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report</a></div>
@@ -517,16 +530,16 @@ html.calm .marq-in{transform:none}
     <p class="sub">Search any organisation to see if it's been hit by a cyber attack, what was taken, and exactly what you should do next.</p>
     <form class="check" id="cf" role="search">
       <label class="sr" for="q">Organisation name</label>
-      <input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Type a company, e.g. Woolworths, Qantas, Coles">
+      <span class="q-ic" id="qIc">__IC_SEARCH__</span><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Type a company, e.g. Woolworths, Qantas, Coles">
       <button class="cta" type="submit">Check now</button>
     </form>
     <div class="try" id="try"><span>Try:</span></div>
     <div class="verdict" id="verdict" aria-live="polite"></div>
-    <button type="button" class="multi-btn" id="multiBtn" aria-expanded="false" aria-controls="multi"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><rect x="2" y="4.5" width="9" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5 2.5h6.5a2 2 0 0 1 2 2V11" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Check several companies at once</button>
+    <button type="button" class="multi-btn" id="multiBtn" aria-expanded="false" aria-controls="multi">__IC_MULTI__Check several companies at once</button>
     <section class="multi" id="multi" aria-labelledby="mTitle" hidden>
       <div class="m-head">
         <div><h3 id="mTitle">Check several companies</h3><p>Add the brands you use. Everything stays in your browser.</p></div>
-        <button type="button" class="m-close" id="mClose" aria-label="Close"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+        <button type="button" class="m-close" id="mClose" aria-label="Close">__IC_CLOSE__</button>
       </div>
       <div class="m-field" id="mField">
         <ul class="m-tokens" id="mTokens" aria-label="Companies added"></ul>
@@ -652,7 +665,7 @@ __SCORECARD__
     <div><h3>Fix or update</h3><p>Status changed? A date is wrong? Send a pull request with the source. Every change is reviewed.</p></div>
     <div><h3>Build a feature</h3><p>Plain HTML, CSS and JS, plus one tiny Python build script. Ideas: more countries, RSS, charts by sector, per-incident pages.</p></div>
   </div>
-  <div class="term"><div class="term-top"><i></i><i></i><i></i><span>run it locally</span><button class="copy" type="button" id="copyBtn">Copy</button></div><pre tabindex="0" aria-label="Commands to run cyberXposed locally"><code id="runcode">git clone https://github.com/meemimos/cyberXposed
+  <div class="term"><div class="term-top"><i></i><i></i><i></i><span>run it locally</span><button class="copy" type="button" id="copyBtn">__IC_COPY__<span>Copy</span></button></div><pre tabindex="0" aria-label="Commands to run cyberXposed locally"><code id="runcode">git clone https://github.com/meemimos/cyberXposed
 cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</code></pre></div>
 </div></section>
 </main>
@@ -720,14 +733,15 @@ const ORDER = ["Investigating", "Unknown", "Contained", "Resolved"];
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const IC = { edit: '<svg class="ic ic-edit" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5l2 2L4 10H2v-2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>', ext: '<svg class="ic ic-ext" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', next: '<svg class="ic ic-nx" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4.5 2.5L8 6l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>', prev: '<svg class="ic ic-pv" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M7.5 2.5L4 6l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>' };
+const ICON = __ICONS__;
+const IC = { edit: ICON.fix, ext: ICON.ext, next: ICON.next.replace('ic ic-next', 'ic ic-next ic-nx'), prev: ICON.prev };
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "source"; } };
 const safeUrl = (u) => (/^https:\/\//i.test(u || "") ? u : "#");
 const pqxUrl = (u) => (/^https:\/\/pqxposed\.vercel\.app\//.test(u || "") ? u : "#");
 /* reader reports: open a prefilled GitHub issue form (no backend, no cookies) */
 const ISSUE = "https://github.com/meemimos/cyberXposed/issues/new";
 const fixUrl = (r) => `${ISSUE}?${new URLSearchParams({ template: "correction.yml", title: `Correction: ${r.organisation}`, organisation: r.organisation, disclosed: r.date_disclosed || "" })}`;
-const fixLink = (r, cls = "fix") => `<a class="${cls}" href="${esc(fixUrl(r))}" target="_blank" rel="noopener noreferrer" aria-label="Suggest a correction to ${esc(r.organisation)} (opens GitHub in a new tab)">${IC.edit}Suggest a correction</a>`;
+const fixLink = (r, cls = "fix") => `<a class="${cls}" href="${esc(fixUrl(r))}" target="_blank" rel="noopener noreferrer" aria-label="Correct the record for ${esc(r.organisation)} (opens GitHub in a new tab)">${IC.edit}Correct the record</a>`;
 const D = (iso) => (iso ? new Date(iso + "T00:00:00Z") : null);
 const days = (a, b) => (a && b ? Math.round((D(b) - D(a)) / 864e5) : null);
 const fmt = (iso) => (iso ? D(iso).toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "—");
@@ -749,7 +763,7 @@ const stamp = (size = "m") => `<span class="stamp stamp-${size}" role="img" aria
 const badge = (r) => `<span class="bdg"><span class="st" style="--sc:${SC[r.status] || SC.Unknown}">${esc(r.status)}</span>` + (r.unverified ? ` <span class="uv" title="Claimed by a leak site or threat actor. Not confirmed by the organisation."><svg class="uv-i" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 5.2v3.3M6 3.4v.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Unverified claim</span>` : "") + "</span>";
 // per-incident static page (incident/<slug>/, built by scripts/build.py) and share button
 const page = (r) => `incident/${encodeURIComponent(r.slug)}/`;
-const SHARE_IC = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const SHARE_IC = ICON.share;
 const shareBtn = (r) => `<button type="button" class="c-share" data-slug="${esc(r.slug)}" aria-label="Share ${esc(r.organisation)} incident">${SHARE_IC}</button>`;
 document.addEventListener("click", (e) => {
   const b = e.target.closest(".c-share"); if (!b) return;
@@ -771,7 +785,7 @@ const live = (s) => (s.dead && s.archive ? s.archive : s.url);
 const SLD = /^(com|net|org|gov|edu|co|id|ac|asn)$/;
 const brand = (u) => { const p = host(u).split("."); if (p.length < 2) return p[0]; const i = p.length > 2 && p[p.length - 1].length === 2 && SLD.test(p[p.length - 2]) ? p.length - 3 : p.length - 2; return p[i]; };
 const mono = (u) => `<span class="mono" aria-hidden="true" data-l="${esc((brand(u) || "?")[0])}"></span>`;
-const srcPill = (r) => { const n = (r.sources || []).length; if (!n) return ""; return `<button type="button" class="c-srcbtn" data-src="${esc(r.slug)}" aria-haspopup="dialog" aria-expanded="false"><span class="mstack" aria-hidden="true">${r.sources.slice(0, 3).map((x) => mono(x.url)).join("")}</span>${n} source${n === 1 ? "" : "s"}<span class="sr"> for ${esc(r.organisation)}</span>${IC.next.replace('class="ic ic-nx"', 'class="ic chev"')}</button>`; };
+const srcPill = (r) => { const n = (r.sources || []).length; if (!n) return ""; return `<button type="button" class="c-srcbtn" data-src="${esc(r.slug)}" aria-haspopup="dialog" aria-expanded="false"><span class="mstack" aria-hidden="true">${r.sources.slice(0, 3).map((x) => mono(x.url)).join("")}</span>${n} source${n === 1 ? "" : "s"}<span class="sr"> for ${esc(r.organisation)}</span>${IC.next.replace('ic ic-next ic-nx', 'ic ic-next chev')}</button>`; };
 function srcPop(btn) {
   const r = ALL.find((x) => x.slug === btn.dataset.src); if (!r) return;
   let d = document.getElementById("srcPop");
@@ -782,7 +796,7 @@ function srcPop(btn) {
     addEventListener("resize", () => d.open && d.close());
   }
   const n = r.sources.length;
-  d.innerHTML = `<div class="sp-in"><div class="sp-hd"><div><h2 id="spTitle">${n} sources</h2><p>${esc(r.organisation)}</p></div><button type="button" class="sp-x" aria-label="Close">&times;</button></div>
+  d.innerHTML = `<div class="sp-in"><div class="sp-hd"><div><h2 id="spTitle">${n} sources</h2><p>${esc(r.organisation)}</p></div><button type="button" class="sp-x" aria-label="Close">${ICON.close}</button></div>
     <ul class="sp-ls">${r.sources.map((x) => `<li><a class="sp-go" href="${esc(safeUrl(live(x)))}" target="_blank" rel="noopener noreferrer">${mono(x.url)}<span class="sp-t"><b>${esc(x.label)}</b><span>${esc(host(x.url))}${x.dead ? " · archived copy" : ""}</span></span>${IC.ext}<span class="sr">(opens in new tab)</span></a>${x.archive && !x.dead ? `<a class="sp-arc" href="${esc(safeUrl(x.archive))}" target="_blank" rel="noopener noreferrer" aria-label="Archived copy of ${esc(x.label)}">Archived copy</a>` : ""}</li>`).join("")}</ul>
     <p class="sp-ft">Every incident is backed by at least two independent sources.</p></div>`;
   d._from = btn; btn.setAttribute("aria-expanded", "true");
@@ -798,7 +812,7 @@ function srcPop(btn) {
 }
 document.addEventListener("click", (e) => { const b = e.target.closest(".c-srcbtn"); if (b) srcPop(b); });
 
-const arch = (s) => (s.archive && !s.dead ? `<a class="arc" href="${esc(safeUrl(s.archive))}" target="_blank" rel="noopener noreferrer" aria-label="Archived copy of ${esc(s.label)}">archived</a>` : "");
+const arch = (s) => (s.archive && !s.dead ? `<a class="arc" href="${esc(safeUrl(s.archive))}" target="_blank" rel="noopener noreferrer" aria-label="Archived copy of ${esc(s.label)}">${ICON.archive}archived</a>` : "");
 const srcs = (r) => `<div class="srcs">${(r.sources || []).map((s) => `<span><a href="${esc(safeUrl(live(s)))}" target="_blank" rel="noopener noreferrer">${esc(s.label)}${s.dead ? " (archived copy)" : ""} ${IC.ext}</a>${arch(s)}</span>`).join("")}</div>`;
 
 /* update history: current status comes from the latest update that sets one; last_updated is the newest dated event */
@@ -849,7 +863,7 @@ function kpis() {
   $("#kAvg").textContent = wd.length ? (wd.reduce((s, r) => s + r.days, 0) / wd.length).toFixed(1) : "—";
   const c = Object.fromEntries(ORDER.map((s) => [s, rows.filter((r) => r.status === s).length]));
   $("#sbar").innerHTML = ORDER.map((s) => c[s] ? `<i style="width:${(c[s] / rows.length) * 100}%;background:${SC[s]}" title="${s}: ${c[s]}"></i>` : "").join("");
-  $("#slegend").innerHTML = ORDER.map((s) => `<span style="white-space:nowrap"><span style="color:${SC[s]}">■</span> ${s} ${c[s]}</span>`).join("");
+  $("#slegend").innerHTML = ORDER.map((s) => `<span style="white-space:nowrap"><span class="lg-dot" style="background:${SC[s]}"></span>${s} ${c[s]}</span>`).join("");
 }
 
 /* checker */
@@ -895,6 +909,7 @@ function verdict(q) {
   const out = $("#verdict"); q = q.trim();
   if (!q) { out.innerHTML = ""; return; }
   const hits = ALL.map((r) => [r, score(r, q)]).filter(([, sc]) => sc > 0).sort((a, b) => b[1] - a[1] || byDisc(a[0], b[0])).map(([r]) => r);
+  const qi = $("#qIc"); qi.classList.remove("hit", "miss"); void qi.offsetWidth; qi.classList.add(hits.length ? "hit" : "miss");
   if (!hits.length) {
     out.innerHTML = `<div class="vcard" style="--sc:var(--green)"><div class="meta">NO MATCH IN TRACKER</div><div class="vbig">No incident tracked for "${esc(q)}"</div><p>That's good news, but not a guarantee. We only list incidents with two public sources. Check <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener">Have I Been Pwned</a> for your email, and keep the <a href="#safe">basics</a> switched on.</p></div>`;
     return;
@@ -980,7 +995,7 @@ function multi() {
   $("#mQuick").addEventListener("click", (e) => { const b = e.target.closest("button[data-s]"); if (b) add({ r: BY[b.dataset.s] }); });
   const row = (t) => {
     const r = t.slug && BY[t.slug];
-    if (!r) return `<li class="m-row"><span class="m-ok" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    if (!r) return `<li class="m-row"><span class="m-ok" aria-hidden="true">${ICON.ok}</span>
       <div><h4>${esc(t.free)}</h4><p>No incident with two public sources in our tracker.</p></div><div class="m-end"><span class="m-okt">Not listed</span></div></li>`;
     return `<li class="m-row">${logo(r)}<div><h4><a href="${page(r)}">${esc(r.organisation)}</a></h4><p>${esc(r.sector)} · disclosed ${esc(fmt(r.date_disclosed))}</p></div>
       <div class="m-end">${badge(r)}${r.unverified ? "" : stamp("s")}</div></li>`;
@@ -988,7 +1003,7 @@ function multi() {
   const shareUrl = () => `${location.href.split("#")[0]}#check=${picked.map((t) => (t.slug ? t.slug : "q:" + encodeURIComponent(t.free))).join(",")}`;
   function draw() {
     toks.innerHTML = picked.map((t) => { const r = t.slug && BY[t.slug], nm = r ? r.organisation : t.free;
-      return `<li class="m-tok" style="--tc:${r ? dot(r) : "var(--green)"}"><i></i>${esc(nm)}<button type="button" data-k="${esc(keyOf(t))}" aria-label="Remove ${esc(nm)}"><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></li>`; }).join("");
+      return `<li class="m-tok" style="--tc:${r ? dot(r) : "var(--green)"}"><i></i>${esc(nm)}<button type="button" data-k="${esc(keyOf(t))}" aria-label="Remove ${esc(nm)}">${ICON.close}</button></li>`; }).join("");
     q.placeholder = picked.length ? "Add another" : "Add a company, e.g. Woolies";
     quick();
     if (!picked.length) { $("#mout").innerHTML = ""; return; }
@@ -1007,7 +1022,7 @@ function multi() {
     $("#mClear").onclick = () => { picked = []; draw(); q.focus(); };
     $("#mShare").onclick = (e) => { const url = shareUrl(), b = e.currentTarget; window.cxTrack?.("Share clicked");
       if (navigator.share) { navigator.share({ title: "Which of my companies were Xposed?", url }).catch(() => {}); return; }
-      navigator.clipboard?.writeText(url).then(() => { b.lastChild.textContent = "Link copied"; setTimeout(() => (b.lastChild.textContent = "Share"), 1600); }); };
+      navigator.clipboard?.writeText(url).then(() => { b.classList.add("ok"); b.lastChild.textContent = "Link copied"; setTimeout(() => { b.classList.remove("ok"); b.lastChild.textContent = "Share"; }, 1600); }); };
   }
   // restore a shared list: #check=slug,slug,q:Name
   const m = location.hash.match(/^#check=(.+)$/);
@@ -1146,7 +1161,7 @@ function scorecard() {
   $("#scAll").addEventListener("change", (e) => box.querySelectorAll(".sc-panel").forEach((p) => p.hidden = (p.dataset.set === "all") !== e.target.checked));
   $("#scShare")?.addEventListener("click", (e) => { const b = e.currentTarget, url = location.href.split("#")[0] + "#scorecard"; window.cxTrack?.("Share clicked");
     if (navigator.share) { navigator.share({ title: "Who kept Australians in the dark longest?", url }).catch(() => {}); return; }
-    navigator.clipboard?.writeText(url).then(() => { b.lastChild.textContent = "Link copied"; setTimeout(() => (b.lastChild.textContent = "Share the scorecard"), 1600); }); });
+    navigator.clipboard?.writeText(url).then(() => { b.classList.add("ok"); b.lastChild.textContent = "Link copied"; setTimeout(() => { b.classList.remove("ok"); b.lastChild.textContent = "Share the scorecard"; }, 1600); }); });
   $("#scEmbed").addEventListener("click", (e) => { const o = $("#scEmbedBox").hidden; $("#scEmbedBox").hidden = !o; e.target.setAttribute("aria-expanded", o); if (o) $("#scCode").select(); });
   const save = (blob, name) => { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); };
   box.querySelectorAll("[data-dl]").forEach((b) => b.addEventListener("click", () => {
@@ -1167,7 +1182,7 @@ function scorecard() {
 function safe() {
   $("#sIntro").textContent = G.intro || "";
   $("#sSteps").innerHTML = (G.steps || []).map((s) => `<li><b>${esc(s.title)}</b>${esc(s.text)}</li>`).join("");
-  $("#sAvoid").innerHTML = (G.avoid || []).map((a) => `<li>${esc(a)}</li>`).join("");
+  $("#sAvoid").innerHTML = (G.avoid || []).map((a) => `<li>${ICON.no}${esc(a)}</li>`).join("");
   $("#sTypes").innerHTML = (G.by_data_type || []).map((t) => `<div class="ty"><b>${esc(t.data)}</b>${esc(t.action)}</div>`).join("");
   $("#sHelp").innerHTML = (G.help || []).map((h) => `<a href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer"><b>${esc(h.name)} ${IC.ext}</b>${esc(h.detail)}</a>`).join("");
   $("#sDisc").textContent = G.disclaimer || "";
@@ -1292,7 +1307,7 @@ function scanner() {
         x = hit[0].x;
         holdUntil = t + Math.min(3200, 500 + zone.length * 180);
         sw.classList.add("lock"); box.classList.add("lock"); R.setAttribute("fill", "url(#hsweepR)");
-        N.innerHTML = `<span class="det">&#9650; ${zone.length} HIT${zone.length > 1 ? "S" : ""} DETECTED</span>`;
+        N.innerHTML = `<span class="det">${ICON.reticle} ${zone.length} HIT${zone.length > 1 ? "S" : ""} DETECTED</span>`;
       }
     }
     const w = vw * 0.1;
@@ -1322,7 +1337,7 @@ tick(); setInterval(tick, 30000);
 effects(); countries(); checker(); multi(); feedChips(); trackerInit(); safe(); outages(); scorecard(); renderAll(); hitmap();
 const latest = [...ALL].sort(byDisc).at(0);
 $("#upd").textContent = latest ? `Latest disclosure: ${fmt(latest.date_disclosed)} · ${ALL.length} incidents` : "";
-$("#copyBtn").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("#runcode").textContent); $("#copyBtn").textContent = "Copied"; } catch { $("#copyBtn").textContent = "Select & copy"; } });
+$("#copyBtn").addEventListener("click", async () => { const b = $("#copyBtn"), t = b.lastChild; try { await navigator.clipboard.writeText($("#runcode").textContent); b.classList.add("ok"); t.textContent = "Copied"; setTimeout(() => { b.classList.remove("ok"); t.textContent = "Copy"; }, 1800); } catch { t.textContent = "Select & copy"; } });
 }
 </script>
 </body>

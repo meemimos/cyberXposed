@@ -18,6 +18,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 import chrome
+import icons
 from crosspost import incident_tags, load_posts, related, vocab
 
 SITE_URL = "https://cyberxposed.vercel.app"
@@ -182,15 +183,13 @@ document.querySelectorAll("[data-share]").forEach(function (b) {
     if (window.cxTrack) window.cxTrack("Share clicked");
     var d = { title: document.title, url: b.dataset.share };
     if (navigator.share) { navigator.share(d).catch(function () {}); return; }
-    navigator.clipboard.writeText(d.url).then(function () { var t = b.querySelector("span"); var o = t.textContent; t.textContent = "Link copied"; setTimeout(function () { t.textContent = o; }, 1800); });
+    navigator.clipboard.writeText(d.url).then(function () { var t = b.querySelector("span"); var o = t.textContent; b.classList.add("ok"); t.textContent = "Link copied"; setTimeout(function () { b.classList.remove("ok"); t.textContent = o; }, 1800); });
   });
 });
 </script>"""
 
-SHARE_ICON = ('<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" '
-              'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
-EXT_ICON = ('<svg class="ic" viewBox="0 0 12 12" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M4 2.5h5.5V8M9.5 2.5L2.5 9.5" '
-            'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+SHARE_ICON = icons.svg("share")
+EXT_ICON = icons.svg("ext")
 
 
 def ld_json(data):
@@ -224,7 +223,9 @@ def shell(*, title, description, canonical, image, body, jsonld=None, depth=2, n
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{esc(image)}">
-<link rel="icon" href="{up}assets/favicon-32.png" type="image/png">
+<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{up}assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -342,7 +343,7 @@ def incident_page(r, guidance, v=None, posts=()):
     <aside class="inc-side">{history}
       <h2>Sources</h2>
       <ul class="src">{sources}</ul>{related_section(r, v, posts)}
-      <p class="side-links"><a href="../../#tracker">All incidents</a><a href="{fix}" target="_blank" rel="noopener">Suggest a correction</a></p>
+      <p class="side-links"><a href="../../#tracker">All incidents</a><a class="fix" href="{fix}" target="_blank" rel="noopener" aria-label="Correct the record (opens GitHub in a new tab)">{icons.svg("fix")}Correct the record</a></p>
     </aside>
   </div>
 </article>"""

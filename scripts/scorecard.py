@@ -8,6 +8,7 @@ import html
 import re
 from datetime import date
 from statistics import median
+import icons  # noqa: E402  (scripts/ is on sys.path)
 
 SITE_URL = "https://cyberxposed.vercel.app"
 
@@ -155,7 +156,7 @@ def section(rows):
   {panel(au, "au", f"Verified Australian incidents ({len(au)})")}
   {panel(rows, "all", f"All incidents, including unverified and global ({len(rows)})", hidden=True)}
   <div class="sc-tools">
-    <button type="button" class="chip sc-share" id="scShare"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" focusable="false"><path d="M8 10V2M5 5l3-3 3 3M3 9v4.5h10V9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Share the scorecard</button>
+    <button type="button" class="chip sc-share" id="scShare">{icons.svg("share")}Share the scorecard</button>
     <a class="chip" href="og/scorecard.png" download="cyberxposed-scorecard.png">Download share image</a>
     <button type="button" class="chip" data-dl="svg">Download charts (SVG)</button>
     <button type="button" class="chip" data-dl="png">Download charts (PNG)</button>

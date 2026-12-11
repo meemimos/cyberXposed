@@ -43,8 +43,12 @@ def page_record(r):
     return r
 js = ("window.INCIDENTS = " + json.dumps([page_record(r) for r in inc], ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";\nwindow.PQX = " + json.dumps(pqx, ensure_ascii=False) + ";").replace("</", "<\\/")
 def uri(f, mime): return f"data:{mime};base64," + base64.b64encode((root / "assets" / f).read_bytes()).decode()
+import icons  # noqa: E402
 html = (root / "src" / "index.html").read_text(encoding="utf-8").replace("__DATA__", js)
-html = html.replace("__LOGO__", uri("logo.webp", "image/webp")).replace("__FAV__", uri("favicon-32.png", "image/png"))
+html = html.replace("/*__ICON_CSS__*/", icons.CSS).replace("__ICONS__", icons.js())
+for name in ("copy", "fx", "multi", "close", "search"):
+    html = html.replace(f"__IC_{name.upper()}__", icons.svg(name))
+html = html.replace("__LOGO__", uri("logo.webp", "image/webp")).replace("__FAV__", uri("favicon-32.png", "image/png")).replace("__FAVSVG__", uri("favicon.svg", "image/svg+xml"))
 import scorecard  # noqa: E402  (scripts/ is on sys.path when run as a script)
 html = html.replace("__SCORECARD__", scorecard.section(inc)).replace("/*__SCORECARD_CSS__*/", scorecard.CSS + "\n" + scorecard.PAGE_CSS)
 (root / "embed" / "scorecard").mkdir(parents=True, exist_ok=True)
