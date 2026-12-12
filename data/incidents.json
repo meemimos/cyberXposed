@@ -3843,5 +3843,119 @@
       "dob",
       "passport"
     ]
+  },
+  {
+    "slug": "crown-resorts-2026-12",
+    "organisation": "Crown Resorts",
+    "sector": "Entertainment",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-03",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party provider access",
+    "impact": "About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
+    "records_impacted": 10000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Crown Resorts: Security Incident Update (3 Dec)",
+        "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+      },
+      {
+        "label": "SmartCompany (11 Dec)",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"
+      }
+    ],
+    "notes": "Provider not named; Crown says customers of several organisations worldwide were affected. Referred to AFP and ACSC; 12 months ID protection and IDCARE support. ~10,000 figure from SmartCompany, not Crown.",
+    "country": "AU",
+    "aliases": [
+      "Crown Rewards",
+      "Crown Melbourne",
+      "Crown Sydney",
+      "Crown Perth"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.82,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "virgin-australia-2026-12",
+    "organisation": "Virgin Australia",
+    "sector": "Aviation",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-11",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party provider access",
+    "impact": "Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Reuters factbox via StreetInsider (11 Dec)",
+        "url": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
+      },
+      {
+        "label": "SBS News (12 Dec)",
+        "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
+      }
+    ],
+    "notes": "No official notice found; both outlets report Virgin's statement. Staff data only, no customer data reported. Provider not named.",
+    "country": "AU",
+    "aliases": [
+      "Virgin"
+    ],
+    "data_exposed": [
+      "name",
+      "email"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.4,
+      "lon": 153.12
+    }
+  },
+  {
+    "slug": "bazaarvoice-2026-12",
+    "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
+    "sector": "Technology / retail services",
+    "date_hit_text": "15–22 Oct 2026",
+    "est_hit_date": "2026-10-15",
+    "date_disclosed": "2026-12-02",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party platform breach",
+    "impact": "Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ChannelNews (10 Dec)",
+        "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
+      },
+      {
+        "label": "Cyber Daily (1 Dec)",
+        "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+      }
+    ],
+    "notes": "Hit date approximate (access window 15–22 Oct). Retailers notified from 28 Nov; public notice 2 Dec (US time). Number of Australian customers not disclosed; JB Hi-Fi and Officeworks have made no public statement.",
+    "country": "GLOBAL",
+    "aliases": [
+      "JB Hi-Fi",
+      "Officeworks"
+    ],
+    "data_exposed": [
+      "name",
+      "email"
+    ],
+    "location": {
+      "city": "Austin",
+      "lat": 30.27,
+      "lon": -97.74
+    }
   }
 ]

@@ -56,10 +56,10 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 96 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 99 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
-  <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (30), e.g. <code>aged-care</code></td></tr>
+  <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (31), e.g. <code>aged-care</code></td></tr>
   <tr><td><code>latest.json</code></td><td>Compact list for widgets and tickers</td></tr>
   <tr><td><code>stats.json</code></td><td>Counts and the median days to disclose (verified incidents only)</td></tr>
   <tr><td><code>schema.json</code></td><td>JSON Schema for one incident</td></tr>
@@ -188,7 +188,7 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 12 Dec 2026 · 96 incidents</span>
+      <span class="upd">Latest disclosure: 12 Dec 2026 · 99 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">

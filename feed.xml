@@ -16,6 +16,14 @@
 <category>data-breach</category>
 </item>
 <item>
+<title>Virgin Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Virgin Australia (Aviation): Third-party provider access. Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected</description>
+<category>supply-chain</category>
+</item>
+<item>
 <title>Regional Australia Bank took 2 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</guid>
@@ -212,12 +220,31 @@
 <category>policy</category>
 </item>
 <item>
+<title>Crown Resorts cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+<description>Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents</description>
+<category>policy</category>
+<category>supply-chain</category>
+</item>
+<item>
 <title>Cabrini Health told the public the same day</title>
 <link>https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</guid>
 <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
 <description>Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info</description>
 <category>health</category>
+</item>
+<item>
+<title>Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</guid>
+<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+<description>Bazaarvoice (JB Hi-Fi, Officeworks review platform) (Technology / retail services): Third-party platform breach. Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
 </item>
 <item>
 <title>Flight Centre Travel Group told the public the same day</title>
@@ -436,33 +463,6 @@
 <category>credentials</category>
 <category>data-breach</category>
 <category>financial</category>
-</item>
-<item>
-<title>NSW Online Registry (Department of Communities and Justice) took 56 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/</guid>
-<pubDate>Tue, 25 Mar 2025 13:00:00 +0000</pubDate>
-<description>NSW Online Registry (Department of Communities and Justice) (Government / Justice): Unauthorised access (compromised registered-user account). About 9,000 sensitive court documents, including AVOs and affidavits, downloaded from the NSW Online Registry website</description>
-<category>data-breach</category>
-<category>government</category>
-</item>
-<item>
-<title>Genea took 5 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/genea-2025-02/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/genea-2025-02/</guid>
-<pubDate>Tue, 18 Feb 2025 13:00:00 +0000</pubDate>
-<description>Genea (Healthcare (fertility)): Ransomware / data theft. IVF provider's patient management data (names, Medicare numbers, diagnoses, clinical notes) stolen and published on the dark web</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>University of Notre Dame Australia took 8 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</guid>
-<pubDate>Mon, 27 Jan 2025 13:00:00 +0000</pubDate>
-<description>University of Notre Dame Australia (Education): Cyber attack (Fog ransomware group claimed). Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.</description>
-<category>ransomware</category>
 </item>
 </channel>
 </rss>
