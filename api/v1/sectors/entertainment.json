@@ -64,7 +64,7 @@
    "url": "https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/village-roadshow-theme-parks-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/village-roadshow-theme-parks-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/village-roadshow-theme-parks.webp"
   },
   {
    "slug": "ticketek-2024-05",
@@ -112,7 +112,7 @@
    "url": "https://cyberxposed.vercel.app/incident/ticketek-2024-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/ticketek-2024-05.json",
    "image": "https://cyberxposed.vercel.app/og/ticketek-2024-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/ticketek.webp"
   },
   {
    "slug": "crown-resorts-2023-03",
@@ -155,7 +155,7 @@
    "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2023-03/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/crown-resorts-2023-03.json",
    "image": "https://cyberxposed.vercel.app/og/crown-resorts-2023-03.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/crown-resorts.webp"
   }
  ]
 }

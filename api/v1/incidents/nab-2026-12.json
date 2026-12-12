@@ -51,6 +51,6 @@
   "url": "https://cyberxposed.vercel.app/incident/nab-2026-12/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nab-2026-12.json",
   "image": "https://cyberxposed.vercel.app/og/nab-2026-12.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/nab.webp"
  }
 }

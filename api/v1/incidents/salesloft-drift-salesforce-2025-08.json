@@ -53,6 +53,6 @@
   "url": "https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/salesloft-drift-salesforce-2025-08.json",
   "image": "https://cyberxposed.vercel.app/og/salesloft-drift-salesforce-2025-08.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/salesloft.webp"
  }
 }

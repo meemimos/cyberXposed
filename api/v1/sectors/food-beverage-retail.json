@@ -53,7 +53,7 @@
    "url": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/boost-juice-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/boost-juice-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/boost-juice.webp"
   }
  ]
 }

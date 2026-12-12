@@ -54,6 +54,6 @@
   "url": "https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dp-world-australia-2023-11.json",
   "image": "https://cyberxposed.vercel.app/og/dp-world-australia-2023-11.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/dp-world-australia.webp"
  }
 }

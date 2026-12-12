@@ -143,7 +143,7 @@
    "url": "https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/university-of-notre-dame-australia-2025-01.json",
    "image": "https://cyberxposed.vercel.app/og/university-of-notre-dame-australia-2025-01.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/university-of-notre-dame-australia.webp"
   },
   {
    "slug": "western-sydney-university-2024-05",
@@ -188,7 +188,7 @@
    "url": "https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/western-sydney-university-2024-05.json",
    "image": "https://cyberxposed.vercel.app/og/western-sydney-university-2024-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/western-sydney-university.webp"
   }
  ]
 }

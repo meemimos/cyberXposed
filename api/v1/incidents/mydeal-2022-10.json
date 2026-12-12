@@ -59,6 +59,6 @@
   "url": "https://cyberxposed.vercel.app/incident/mydeal-2022-10/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mydeal-2022-10.json",
   "image": "https://cyberxposed.vercel.app/og/mydeal-2022-10.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/mydeal.webp"
  }
 }

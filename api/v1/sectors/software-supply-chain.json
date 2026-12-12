@@ -99,7 +99,7 @@
    "url": "https://cyberxposed.vercel.app/incident/packagist-2026-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/packagist-2026-05.json",
    "image": "https://cyberxposed.vercel.app/og/packagist-2026-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/packagist.webp"
   },
   {
    "slug": "axios-2026-03",
@@ -363,7 +363,7 @@
    "url": "https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/moveit-transfer-2023-05.json",
    "image": "https://cyberxposed.vercel.app/og/moveit-transfer-2023-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/moveit-transfer.webp"
   },
   {
    "slug": "3cx-desktop-app-2023-03",
@@ -409,7 +409,7 @@
    "url": "https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/3cx-desktop-app-2023-03.json",
    "image": "https://cyberxposed.vercel.app/og/3cx-desktop-app-2023-03.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/3cx-desktop-app.webp"
   },
   {
    "slug": "log4j-log4shell-2021-12",
@@ -450,7 +450,7 @@
    "url": "https://cyberxposed.vercel.app/incident/log4j-log4shell-2021-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/log4j-log4shell-2021-12.json",
    "image": "https://cyberxposed.vercel.app/og/log4j-log4shell-2021-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/log4j-log4shell.webp"
   },
   {
    "slug": "kaseya-vsa-2021-07",
@@ -495,7 +495,7 @@
    "url": "https://cyberxposed.vercel.app/incident/kaseya-vsa-2021-07/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/kaseya-vsa-2021-07.json",
    "image": "https://cyberxposed.vercel.app/og/kaseya-vsa-2021-07.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/kaseya-vsa.webp"
   }
  ]
 }

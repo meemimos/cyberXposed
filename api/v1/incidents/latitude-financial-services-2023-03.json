@@ -77,6 +77,6 @@
   "url": "https://cyberxposed.vercel.app/incident/latitude-financial-services-2023-03/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/latitude-financial-services-2023-03.json",
   "image": "https://cyberxposed.vercel.app/og/latitude-financial-services-2023-03.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/latitude-financial.webp"
  }
 }

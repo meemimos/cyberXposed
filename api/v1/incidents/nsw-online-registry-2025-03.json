@@ -55,6 +55,6 @@
   "url": "https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-online-registry-2025-03.json",
   "image": "https://cyberxposed.vercel.app/og/nsw-online-registry-2025-03.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/nsw-online-registry.webp"
  }
 }

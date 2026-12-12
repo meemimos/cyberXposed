@@ -39,7 +39,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/david-jones.webp"
   },
   {
     "slug": "attorney-generals-department-2026-12",
@@ -82,7 +83,8 @@
       "city": "Canberra",
       "lat": -35.28,
       "lon": 149.13
-    }
+    },
+    "logo": "assets/logos/attorney-general-s-department.webp"
   },
   {
     "slug": "regional-australia-bank-2026-12",
@@ -121,7 +123,8 @@
       "city": "Armidale",
       "lat": -30.51,
       "lon": 151.67
-    }
+    },
+    "logo": "assets/logos/regional-australia-bank.webp"
   },
   {
     "slug": "latrobe-community-health-service-2026-12",
@@ -200,7 +203,8 @@
       "name",
       "email",
       "phone"
-    ]
+    ],
+    "logo": "assets/logos/bunnings.webp"
   },
   {
     "slug": "boost-juice-2026-12",
@@ -235,7 +239,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/boost-juice.webp"
   },
   {
     "slug": "queensland-department-of-justice-2026-12",
@@ -421,7 +426,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/nab.webp"
   },
   {
     "slug": "4wd-supacentre-2026-12",
@@ -659,7 +665,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/australia-post.webp"
   },
   {
     "slug": "megaport-2026-12",
@@ -773,7 +780,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/woolworths.webp"
   },
   {
     "slug": "monash-ivf-2026-12",
@@ -854,7 +862,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/doordash.webp"
   },
   {
     "slug": "regis-healthcare-2026-12",
@@ -938,7 +947,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/dan-murphy-s.webp"
   },
   {
     "slug": "village-roadshow-theme-parks-2026-12",
@@ -985,7 +995,8 @@
       "city": "Gold Coast",
       "lat": -28.0,
       "lon": 153.43
-    }
+    },
+    "logo": "assets/logos/village-roadshow-theme-parks.webp"
   },
   {
     "slug": "cabrini-health-2026-12",
@@ -1099,7 +1110,8 @@
       "city": "Brisbane",
       "lat": -27.47,
       "lon": 153.03
-    }
+    },
+    "logo": "assets/logos/flight-centre.webp"
   },
   {
     "slug": "bell-financial-group-2026-11",
@@ -1210,7 +1222,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/coles.webp"
   },
   {
     "slug": "airtasker-2026-11",
@@ -1251,7 +1264,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/airtasker.webp"
   },
   {
     "slug": "vcaa-2026-11",
@@ -1362,7 +1376,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/qantas.webp"
   },
   {
     "slug": "chaindrop-npm-worm-2026-08",
@@ -1438,7 +1453,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/origin-energy.webp"
   },
   {
     "slug": "packagist-2026-05",
@@ -1472,7 +1488,8 @@
       "Composer",
       "Laravel"
     ],
-    "location": null
+    "location": null,
+    "logo": "assets/logos/packagist.webp"
   },
   {
     "slug": "axios-2026-03",
@@ -1623,7 +1640,8 @@
       "city": "Atlanta, USA",
       "lat": 33.75,
       "lon": -84.39
-    }
+    },
+    "logo": "assets/logos/salesloft.webp"
   },
   {
     "slug": "iinet-2025-08",
@@ -1663,7 +1681,8 @@
       "city": "Perth",
       "lat": -31.95,
       "lon": 115.86
-    }
+    },
+    "logo": "assets/logos/iinet.webp"
   },
   {
     "slug": "qantas-2025-07",
@@ -1732,7 +1751,8 @@
           "url": "https://www.insurancejournal.com/news/international/2025/10/14/843545.htm"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/qantas.webp"
   },
   {
     "slug": "australian-superannuation-funds-2025-04",
@@ -1816,7 +1836,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/nsw-online-registry.webp"
   },
   {
     "slug": "genea-2025-02",
@@ -1927,7 +1948,8 @@
       "city": "Bozeman, USA",
       "lat": 45.68,
       "lon": -111.04
-    }
+    },
+    "logo": "assets/logos/snowflake.webp"
   },
   {
     "slug": "ticketek-2024-05",
@@ -1968,7 +1990,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/ticketek.webp"
   },
   {
     "slug": "western-sydney-university-2024-05",
@@ -2006,7 +2029,8 @@
       "city": "Parramatta",
       "lat": -33.81,
       "lon": 151.0
-    }
+    },
+    "logo": "assets/logos/western-sydney-university.webp"
   },
   {
     "slug": "medisecure-2024-05",
@@ -2294,7 +2318,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/nissan-oceania.webp"
   },
   {
     "slug": "dp-world-australia-2023-11",
@@ -2333,7 +2358,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/dp-world-australia.webp"
   },
   {
     "slug": "dymocks-2023-09",
@@ -2375,7 +2401,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/dymocks.webp"
   },
   {
     "slug": "pareto-phone-2023-08",
@@ -2451,7 +2478,8 @@
       "city": "Burlington, USA",
       "lat": 42.5,
       "lon": -71.2
-    }
+    },
+    "logo": "assets/logos/moveit-transfer.webp"
   },
   {
     "slug": "hwl-ebsworth-2023-05",
@@ -2486,7 +2514,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/hwl-ebsworth.webp"
   },
   {
     "slug": "tasmanian-government-2023-03",
@@ -2566,7 +2595,8 @@
       "city": "Limassol, Cyprus",
       "lat": 34.68,
       "lon": 33.04
-    }
+    },
+    "logo": "assets/logos/3cx-desktop-app.webp"
   },
   {
     "slug": "latitude-financial-services-2023-03",
@@ -2629,7 +2659,8 @@
           "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-11-04-2023.html"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/latitude-financial.webp"
   },
   {
     "slug": "australian-clinical-labs-2022-10",
@@ -2758,7 +2789,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/mydeal.webp"
   },
   {
     "slug": "medibank-2022-10",
@@ -2817,7 +2849,8 @@
           "url": "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/medibank.webp"
   },
   {
     "slug": "optus-2022-09",
@@ -2889,7 +2922,8 @@
           "url": "https://www.itnews.com.au/news/optus-to-answer-privacy-court-case-stemming-from-2022-data-breach-619417"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/optus.webp"
   },
   {
     "slug": "log4j-log4shell-2021-12",
@@ -2923,7 +2957,8 @@
       "CVE-2021-44228",
       "Apache Log4j2"
     ],
-    "location": null
+    "location": null,
+    "logo": "assets/logos/log4j-log4shell.webp"
   },
   {
     "slug": "kaseya-vsa-2021-07",
@@ -2961,7 +2996,8 @@
       "city": "Miami, USA",
       "lat": 25.76,
       "lon": -80.19
-    }
+    },
+    "logo": "assets/logos/kaseya-vsa.webp"
   },
   {
     "slug": "nine-entertainment-2021-03",
@@ -2999,7 +3035,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/nine-entertainment.webp"
   },
   {
     "slug": "eastern-health-2021-03",
@@ -3071,7 +3108,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/telstra.webp"
   },
   {
     "slug": "pizza-hut-australia-2023-09",
@@ -3105,7 +3143,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/pizza-hut-australia.webp"
   },
   {
     "slug": "unitingcare-queensland-2021-04",
@@ -3174,7 +3213,8 @@
       "city": "Brisbane",
       "lat": -27.47,
       "lon": 153.03
-    }
+    },
+    "logo": "assets/logos/cs-energy.webp"
   },
   {
     "slug": "frontier-software-2021-12",
@@ -3244,7 +3284,8 @@
       "city": "Melbourne",
       "lat": -37.82,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/crown-resorts.webp"
   },
   {
     "slug": "university-of-notre-dame-australia-2025-01",
@@ -3279,7 +3320,8 @@
       "city": "Fremantle",
       "lat": -32.06,
       "lon": 115.75
-    }
+    },
+    "logo": "assets/logos/university-of-notre-dame-australia.webp"
   },
   {
     "slug": "the-iconic-2024-01",
@@ -3314,7 +3356,8 @@
       "city": "Sydney",
       "lat": -33.89,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/the-iconic.webp"
   },
   {
     "slug": "nsw-reconstruction-authority-2025-10",
@@ -3393,7 +3436,8 @@
       "phone",
       "address",
       "dob"
-    ]
+    ],
+    "logo": "assets/logos/marks-spencer.webp"
   },
   {
     "slug": "co-op-2025-04",
@@ -3435,7 +3479,8 @@
       "email",
       "phone",
       "address"
-    ]
+    ],
+    "logo": "assets/logos/co-op.webp"
   },
   {
     "slug": "jaguar-land-rover-2025-09",
@@ -3472,7 +3517,8 @@
       "city": "Coventry",
       "lat": 52.41,
       "lon": -1.51
-    }
+    },
+    "logo": "assets/logos/jaguar-land-rover.webp"
   },
   {
     "slug": "synnovis-2024-06",
@@ -3763,7 +3809,8 @@
       "email",
       "drivers_licence",
       "financial"
-    ]
+    ],
+    "logo": "assets/logos/nova-scotia-power.webp"
   },
   {
     "slug": "westjet-2025-06",
@@ -3806,6 +3853,7 @@
       "address",
       "dob",
       "passport"
-    ]
+    ],
+    "logo": "assets/logos/westjet.webp"
   }
 ]

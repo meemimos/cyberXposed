@@ -99,7 +99,7 @@
    "url": "https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/salesloft-drift-salesforce-2025-08.json",
    "image": "https://cyberxposed.vercel.app/og/salesloft-drift-salesforce-2025-08.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/salesloft.webp"
   },
   {
    "slug": "snowflake-customer-accounts-2024-06",
@@ -144,7 +144,7 @@
    "url": "https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/snowflake-customer-accounts-2024-06.json",
    "image": "https://cyberxposed.vercel.app/og/snowflake-customer-accounts-2024-06.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/snowflake.webp"
   }
  ]
 }

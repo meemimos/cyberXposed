@@ -52,7 +52,7 @@
    "url": "https://cyberxposed.vercel.app/incident/origin-energy-2026-07/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/origin-energy-2026-07.json",
    "image": "https://cyberxposed.vercel.app/og/origin-energy-2026-07.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/origin-energy.webp"
   },
   {
    "slug": "nova-scotia-power-2025-04",
@@ -102,7 +102,7 @@
    "url": "https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nova-scotia-power-2025-04.json",
    "image": "https://cyberxposed.vercel.app/og/nova-scotia-power-2025-04.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/nova-scotia-power.webp"
   },
   {
    "slug": "cs-energy-2021-11",
@@ -144,7 +144,7 @@
    "url": "https://cyberxposed.vercel.app/incident/cs-energy-2021-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/cs-energy-2021-11.json",
    "image": "https://cyberxposed.vercel.app/og/cs-energy-2021-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/cs-energy.webp"
   },
   {
    "slug": "colonial-pipeline-2021-05",

@@ -59,7 +59,7 @@
    "url": "https://cyberxposed.vercel.app/incident/david-jones-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/david-jones-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/david-jones-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/david-jones.webp"
   },
   {
    "slug": "bunnings-2026-12",
@@ -110,7 +110,7 @@
    "url": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bunnings-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/bunnings-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/bunnings.webp"
   },
   {
    "slug": "4wd-supacentre-2026-12",
@@ -206,7 +206,7 @@
    "url": "https://cyberxposed.vercel.app/incident/woolworths-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/woolworths-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/woolworths-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/woolworths.webp"
   },
   {
    "slug": "dan-murphys-2026-12",
@@ -259,7 +259,7 @@
    "url": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dan-murphys-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/dan-murphys-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/dan-murphy-s.webp"
   },
   {
    "slug": "coles-2026-11",
@@ -304,7 +304,7 @@
    "url": "https://cyberxposed.vercel.app/incident/coles-2026-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/coles-2026-11.json",
    "image": "https://cyberxposed.vercel.app/og/coles-2026-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/coles.webp"
   },
   {
    "slug": "co-op-2025-04",
@@ -353,7 +353,7 @@
    "url": "https://cyberxposed.vercel.app/incident/co-op-2025-04/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/co-op-2025-04.json",
    "image": "https://cyberxposed.vercel.app/og/co-op-2025-04.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/co-op.webp"
   },
   {
    "slug": "marks-and-spencer-2025-04",
@@ -404,7 +404,7 @@
    "url": "https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/marks-and-spencer-2025-04.json",
    "image": "https://cyberxposed.vercel.app/og/marks-and-spencer-2025-04.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/marks-spencer.webp"
   },
   {
    "slug": "the-iconic-2024-01",
@@ -447,7 +447,7 @@
    "url": "https://cyberxposed.vercel.app/incident/the-iconic-2024-01/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/the-iconic-2024-01.json",
    "image": "https://cyberxposed.vercel.app/og/the-iconic-2024-01.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/the-iconic.webp"
   },
   {
    "slug": "pizza-hut-australia-2023-09",
@@ -489,7 +489,7 @@
    "url": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/pizza-hut-australia-2023-09.json",
    "image": "https://cyberxposed.vercel.app/og/pizza-hut-australia-2023-09.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/pizza-hut-australia.webp"
   },
   {
    "slug": "dymocks-2023-09",
@@ -538,7 +538,7 @@
    "url": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dymocks-2023-09.json",
    "image": "https://cyberxposed.vercel.app/og/dymocks-2023-09.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/dymocks.webp"
   },
   {
    "slug": "vinomofo-2022-10",
@@ -638,7 +638,7 @@
    "url": "https://cyberxposed.vercel.app/incident/mydeal-2022-10/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mydeal-2022-10.json",
    "image": "https://cyberxposed.vercel.app/og/mydeal-2022-10.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/mydeal.webp"
   }
  ]
 }

@@ -50,6 +50,6 @@
   "url": "https://cyberxposed.vercel.app/incident/cs-energy-2021-11/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/cs-energy-2021-11.json",
   "image": "https://cyberxposed.vercel.app/og/cs-energy-2021-11.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/cs-energy.webp"
  }
 }

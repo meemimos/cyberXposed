@@ -56,6 +56,6 @@
   "url": "https://cyberxposed.vercel.app/incident/airtasker-2026-11/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/airtasker-2026-11.json",
   "image": "https://cyberxposed.vercel.app/og/airtasker-2026-11.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/airtasker.webp"
  }
 }

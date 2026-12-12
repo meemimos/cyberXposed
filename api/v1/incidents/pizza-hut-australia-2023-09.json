@@ -50,6 +50,6 @@
   "url": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/pizza-hut-australia-2023-09.json",
   "image": "https://cyberxposed.vercel.app/og/pizza-hut-australia-2023-09.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/pizza-hut-australia.webp"
  }
 }

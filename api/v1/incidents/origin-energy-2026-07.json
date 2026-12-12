@@ -50,6 +50,6 @@
   "url": "https://cyberxposed.vercel.app/incident/origin-energy-2026-07/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/origin-energy-2026-07.json",
   "image": "https://cyberxposed.vercel.app/og/origin-energy-2026-07.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/origin-energy.webp"
  }
 }

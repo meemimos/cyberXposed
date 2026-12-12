@@ -55,6 +55,6 @@
   "url": "https://cyberxposed.vercel.app/incident/iinet-2025-08/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/iinet-2025-08.json",
   "image": "https://cyberxposed.vercel.app/og/iinet-2025-08.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/iinet.webp"
  }
 }
