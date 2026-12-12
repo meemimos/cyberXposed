@@ -31,34 +31,39 @@
     offline();
     var btns = [].slice.call(document.querySelectorAll(".pwa-inst"));
     var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    var safari = ios && !/crios|fxios|edgios/i.test(navigator.userAgent), deferred = null;
+    /* every iPhone/iPad browser can Add to Home Screen (iOS 16.4+), but none fires an install prompt */
+    var ua = navigator.userAgent, app = /crios/i.test(ua) ? "chrome" : /edgios/i.test(ua) ? "edge" : /fxios/i.test(ua) ? "firefox" : /safari/i.test(ua) && !/gsa\//i.test(ua) ? "safari" : "other", deferred = null;
     function show(on) { btns.forEach(function (b) { b.hidden = !on; }); }
     if (standalone) return show(false);
-    if (safari) show(true);
+    if (ios) show(true);
     addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; show(true); });
     addEventListener("appinstalled", function () { deferred = null; show(false); if (window.cxTrack) window.cxTrack("Install"); });
     btns.forEach(function (b) {
       b.addEventListener("click", function () {
         if (deferred) { deferred.prompt(); deferred.userChoice.then(function (c) { if (c.outcome === "accepted") show(false); deferred = null; }); }
-        else if (safari) sheet(b);
+        else if (ios) sheet(b, app);
       });
     });
   });
 
-  /* Safari has no install prompt: a small sheet with the three steps, opened only from the button */
-  function sheet(from) {
+  /* iPhone and iPad have no install prompt: a small sheet with the three steps, opened only from the button.
+     Step 1 says where Share is in the reader's own browser. */
+  var SHARE = { safari: "Share in Safari's toolbar (or in its \u22ef menu)", chrome: "Share beside the address bar",
+    edge: "Share in Edge's menu", firefox: "Share in Firefox's menu", other: "Share in your browser's toolbar or menu" };
+  function sheet(from, app) {
     var d = document.getElementById("pwaSheet");
     if (!d) {
       d = document.createElement("dialog"); d.id = "pwaSheet"; d.className = "pwa-sheet"; d.setAttribute("aria-labelledby", "pwaT");
       d.innerHTML = '<div class="pwa-hd"><img src="' + root + 'assets/icon-192.png" alt="" width="52" height="52"><div><h2 id="pwaT">Add to Home Screen</h2><p>Opens full screen and works offline</p></div>'
         + '<button type="button" class="pwa-x" aria-label="Close"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button></div>'
-        + '<ol class="pwa-steps"><li><span class="pwa-n">1</span><span>Tap <span class="pwa-share" aria-label="Share"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4M6 11v9h12v-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Share in Safari\'s toolbar</span></li>'
+        + '<ol class="pwa-steps"><li><span class="pwa-n">1</span><span>Tap <span class="pwa-share" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4M6 11v9h12v-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span class="pwa-where"></span></span></li>'
         + '<li><span class="pwa-n">2</span><span>Choose <b>Add to Home Screen</b></span></li><li><span class="pwa-n">3</span><span>Tap <b>Add</b></span></li></ol>';
       document.body.appendChild(d);
       d.querySelector(".pwa-x").addEventListener("click", function () { d.close(); });
       d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
       d.addEventListener("close", function () { if (d._from) d._from.focus(); });
     }
+    d.querySelector(".pwa-where").textContent = SHARE[app] || SHARE.other;
     d._from = from; d.showModal();
   }
 })();
