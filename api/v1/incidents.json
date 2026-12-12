@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 95,
+  "updated": "2026-12-12",
+  "count": 99,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,6 +11,95 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": [
+  {
+   "slug": "deloitte-2026-12",
+   "organisation": "Deloitte (US)",
+   "aliases": [
+    "Deloitte",
+    "Deloitte LLP",
+    "Deloitte & Touche"
+   ],
+   "sector": "Professional services",
+   "country": "US",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to payroll records",
+   "impact": "Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "21 Sep 2026 (US time; identified and blocked the same day)",
+   "est_hit_date": "2026-09-21",
+   "date_disclosed": "2026-12-12",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "New York",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "sources": [
+    {
+     "label": "Bloomberg – Deloitte US payroll data hacked in September cyber incident",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
+    },
+    {
+     "label": "Reuters via The Star – Deloitte says US employee payroll data affected",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "Global (non-AU) record. Disclosed Friday 11 Dec US time = 12 Dec AEDT. Hit date is the US date. Deloitte finished its analysis on 12 Nov; notification letters dated 11 Dec. No official Deloitte notice found; both outlets quote Deloitte's statement.",
+   "sector_slug": "professional-services",
+   "days_to_disclose": 82,
+   "url": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/deloitte-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/deloitte-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "virgin-australia-2026-12",
+   "organisation": "Virgin Australia",
+   "aliases": [
+    "Virgin"
+   ],
+   "sector": "Aviation",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Third-party provider access",
+   "impact": "Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.4,
+    "lon": 153.12
+   },
+   "sources": [
+    {
+     "label": "Reuters factbox via StreetInsider (11 Dec)",
+     "url": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
+    },
+    {
+     "label": "SBS News (12 Dec)",
+     "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
+    }
+   ],
+   "updates": [],
+   "notes": "No official notice found; both outlets report Virgin's statement. Staff data only, no customer data reported. Provider not named.",
+   "sector_slug": "aviation",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/virgin-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/virgin-australia-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "regional-australia-bank-2026-12",
    "organisation": "Regional Australia Bank",
@@ -1186,6 +1275,51 @@
    "logo": null
   },
   {
+   "slug": "crown-resorts-2026-12",
+   "organisation": "Crown Resorts",
+   "aliases": [
+    "Crown Rewards",
+    "Crown Melbourne",
+    "Crown Sydney",
+    "Crown Perth"
+   ],
+   "sector": "Entertainment",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party provider access",
+   "impact": "About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
+   "records_impacted": 10000,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-03",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.82,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Crown Resorts: Security Incident Update (3 Dec)",
+     "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+    },
+    {
+     "label": "SmartCompany (11 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"
+    }
+   ],
+   "updates": [],
+   "notes": "Provider not named; Crown says customers of several organisations worldwide were affected. Referred to AFP and ACSC; 12 months ID protection and IDCARE support. ~10,000 figure from SmartCompany, not Crown.",
+   "sector_slug": "entertainment",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/crown-resorts-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/crown-resorts-2026-12.png",
+   "logo": null
+  },
+  {
    "slug": "cabrini-health-2026-12",
    "organisation": "Cabrini Health",
    "aliases": [
@@ -1272,6 +1406,52 @@
    "url": "https://cyberxposed.vercel.app/incident/albury-wodonga-health-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/albury-wodonga-health-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/albury-wodonga-health-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "bazaarvoice-2026-12",
+   "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
+   "aliases": [
+    "JB Hi-Fi",
+    "Officeworks"
+   ],
+   "sector": "Technology / retail services",
+   "country": "GLOBAL",
+   "status": "Unknown",
+   "attack_type": "Third-party platform breach",
+   "impact": "Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email"
+   ],
+   "date_hit_text": "15–22 Oct 2026",
+   "est_hit_date": "2026-10-15",
+   "date_disclosed": "2026-12-02",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Austin",
+    "lat": 30.27,
+    "lon": -97.74
+   },
+   "sources": [
+    {
+     "label": "ChannelNews (10 Dec)",
+     "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
+    },
+    {
+     "label": "Cyber Daily (1 Dec)",
+     "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (access window 15–22 Oct). Retailers notified from 28 Nov; public notice 2 Dec (US time). Number of Australian customers not disclosed; JB Hi-Fi and Officeworks have made no public statement.",
+   "sector_slug": "technology",
+   "days_to_disclose": 48,
+   "url": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bazaarvoice-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/bazaarvoice-2026-12.png",
    "logo": null
   },
   {

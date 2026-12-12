@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-11-02",
-  "count": 3,
+  "updated": "2026-12-11",
+  "count": 4,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,51 @@
   "sector": "aviation"
  },
  "data": [
+  {
+   "slug": "virgin-australia-2026-12",
+   "organisation": "Virgin Australia",
+   "aliases": [
+    "Virgin"
+   ],
+   "sector": "Aviation",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Third-party provider access",
+   "impact": "Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.4,
+    "lon": 153.12
+   },
+   "sources": [
+    {
+     "label": "Reuters factbox via StreetInsider (11 Dec)",
+     "url": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
+    },
+    {
+     "label": "SBS News (12 Dec)",
+     "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
+    }
+   ],
+   "updates": [],
+   "notes": "No official notice found; both outlets report Virgin's statement. Staff data only, no customer data reported. Provider not named.",
+   "sector_slug": "aviation",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/virgin-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/virgin-australia-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "qantas-amadeus-2026-11",
    "organisation": "Qantas / Amadeus",

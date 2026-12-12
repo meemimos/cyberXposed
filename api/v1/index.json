@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 95,
+  "updated": "2026-12-12",
+  "count": 99,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -51,8 +51,10 @@
   "logistics",
   "media",
   "online-marketplace",
+  "professional-services",
   "retail",
   "software-supply-chain",
+  "technology",
   "telecommunications",
   "transport",
   "transport-and-logistics",
