@@ -49,6 +49,6 @@
   "url": "https://cyberxposed.vercel.app/incident/packagist-2026-05/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/packagist-2026-05.json",
   "image": "https://cyberxposed.vercel.app/og/packagist-2026-05.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/packagist.webp"
  }
 }

@@ -53,6 +53,6 @@
   "url": "https://cyberxposed.vercel.app/incident/australia-post-2026-12/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australia-post-2026-12.json",
   "image": "https://cyberxposed.vercel.app/og/australia-post-2026-12.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/australia-post.webp"
  }
 }

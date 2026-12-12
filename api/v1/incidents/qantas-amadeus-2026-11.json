@@ -52,6 +52,6 @@
   "url": "https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/qantas-amadeus-2026-11.json",
   "image": "https://cyberxposed.vercel.app/og/qantas-amadeus-2026-11.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/qantas.webp"
  }
 }

@@ -55,7 +55,7 @@
    "url": "https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/jaguar-land-rover-2025-09.json",
    "image": "https://cyberxposed.vercel.app/og/jaguar-land-rover-2025-09.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/jaguar-land-rover.webp"
   },
   {
    "slug": "nissan-oceania-2023-12",
@@ -106,7 +106,7 @@
    "url": "https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nissan-oceania-2023-12.json",
    "image": "https://cyberxposed.vercel.app/og/nissan-oceania-2023-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/nissan-oceania.webp"
   }
  ]
 }

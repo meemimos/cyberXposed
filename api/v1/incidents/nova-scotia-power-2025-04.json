@@ -58,6 +58,6 @@
   "url": "https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nova-scotia-power-2025-04.json",
   "image": "https://cyberxposed.vercel.app/og/nova-scotia-power-2025-04.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/nova-scotia-power.webp"
  }
 }

@@ -54,6 +54,6 @@
   "url": "https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/moveit-transfer-2023-05.json",
   "image": "https://cyberxposed.vercel.app/og/moveit-transfer-2023-05.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/moveit-transfer.webp"
  }
 }
