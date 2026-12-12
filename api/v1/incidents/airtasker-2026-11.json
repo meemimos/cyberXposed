@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-11-14",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "airtasker-2026-11",
+  "organisation": "Airtasker",
+  "aliases": [
+   "Air Tasker"
+  ],
+  "sector": "Online marketplace",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Third-party support system access",
+  "impact": "Support tickets: contact details, some ID documents, small number of card numbers typed into messages",
+  "records_impacted": null,
+  "data_exposed": [
+   "email",
+   "phone",
+   "drivers_licence",
+   "passport",
+   "financial"
+  ],
+  "date_hit_text": "2026-11-10",
+  "est_hit_date": "2026-11-10",
+  "date_disclosed": "2026-11-14",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Airtasker notice",
+    "url": "https://support.airtasker.com/hc/en-au/articles/64280722804505-November-2026-Third-Party-Security-Incident"
+   },
+   {
+    "label": "Privacy Affairs",
+    "url": "https://www.privacyaffairs.com/airtasker-data-breach/"
+   }
+  ],
+  "updates": [],
+  "notes": "Disclosure date = latest dated notice (updated 14 Nov); saved card details not involved",
+  "sector_slug": "online-marketplace",
+  "days_to_disclose": 4,
+  "url": "https://cyberxposed.vercel.app/incident/airtasker-2026-11/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/airtasker-2026-11.json",
+  "image": "https://cyberxposed.vercel.app/og/airtasker-2026-11.png",
+  "logo": null
+ }
+}

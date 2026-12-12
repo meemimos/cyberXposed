@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-01-28",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "university-of-notre-dame-australia-2025-01",
+  "organisation": "University of Notre Dame Australia",
+  "aliases": [
+   "Notre Dame",
+   "UNDA"
+  ],
+  "sector": "Education",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Cyber attack (Fog ransomware group claimed)",
+  "impact": "Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Week before 28 Jan 2025 (MFA service incident)",
+  "est_hit_date": "2025-01-20",
+  "date_disclosed": "2025-01-28",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Fremantle",
+   "lat": -32.06,
+   "lon": 115.75
+  },
+  "sources": [
+   {
+    "label": "Notre Dame: Cyber incident update (27 Mar 2025)",
+    "url": "https://www.notredame.edu.au/news-items/statement-from-the-university-of-notre-dame-australia-cyber-incident-update"
+   },
+   {
+    "label": "Cyber Daily (4 Feb 2025)",
+    "url": "https://www.cyberdaily.au/security/11665-the-university-of-notre-dame-australia-confirms-cyber-incident"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. First reported 28 Jan 2025. Fog ransomware group later claimed the attack (claim only).",
+  "sector_slug": "education",
+  "days_to_disclose": 8,
+  "url": "https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/university-of-notre-dame-australia-2025-01.json",
+  "image": "https://cyberxposed.vercel.app/og/university-of-notre-dame-australia-2025-01.png",
+  "logo": null
+ }
+}

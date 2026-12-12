@@ -1,0 +1,381 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-11",
+  "count": 8,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "government"
+ },
+ "data": [
+  {
+   "slug": "attorney-generals-department-2026-12",
+   "organisation": "Attorney-General's Department (Family Dispute Resolution Register)",
+   "aliases": [
+    "AGD",
+    "Attorney-General's Department",
+    "FDR Register"
+   ],
+   "sector": "Government / Justice",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access to public-facing register",
+   "impact": "Personal and contact details of a small cohort of the ~2,500 registered family dispute resolution practitioners may have been accessed: names (and pseudonyms), gender, emails, phones, home addresses, dates of birth. No evidence ID documents accessed; no client or financial records on the register.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "dob"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": "~11:30 AM",
+   "unverified": false,
+   "location": {
+    "city": "Canberra",
+    "lat": -35.28,
+    "lon": 149.13
+   },
+   "sources": [
+    {
+     "label": "SBS News (11 Dec)",
+     "url": "https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0"
+    },
+    {
+     "label": "The Nightly (hacks list)",
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+    }
+   ],
+   "updates": [],
+   "notes": "No standalone official notice found; both outlets quote the department's statement of 11 Dec. The Nightly lists the incident under 10 Dec.",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/attorney-generals-department-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/attorney-generals-department-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/attorney-generals-department-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "queensland-department-of-justice-2026-12",
+   "organisation": "Queensland Department of Justice",
+   "aliases": [
+    "Qld Department of Justice",
+    "Queensland Justice Department"
+   ],
+   "sector": "Government / Justice",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Phishing (human error)",
+   "impact": "Information may have been obtained by a malicious actor; extent under investigation",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-10",
+   "disclosure_time_aedt": "~7:00 PM",
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "ABC News (11 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
+    },
+    {
+     "label": "ABC News live blog (10 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+    }
+   ],
+   "updates": [],
+   "notes": "Both sources are ABC, quoting the Qld Government and Minister Steve Minnikin; no standalone official notice found. Not linked to the .NET vulnerability.",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-department-of-justice-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-department-of-justice-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "nsw-health-2026-11",
+   "organisation": "NSW Health (Oral Health Fee For Service Scheme)",
+   "aliases": [
+    "NSW Health",
+    "New South Wales Health",
+    "OHFFSS"
+   ],
+   "sector": "Government / Healthcare",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised server access",
+   "impact": "Mainly dental providers' details; no patient data; police believe ~4GB taken",
+   "records_impacted": null,
+   "data_exposed": [
+    "name"
+   ],
+   "date_hit_text": "29–30 Oct 2026",
+   "est_hit_date": "2026-10-29",
+   "date_disclosed": "2026-11-04",
+   "disclosure_time_aedt": null,
+   "unverified": true,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
+    },
+    {
+     "label": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/cybercrime-squad-investigating-major-nsw-health-data-breach/jhbcaq0q4"
+    }
+   ],
+   "updates": [],
+   "notes": "Declared major incident; NSW Police Cybercrime Squad investigating. UNVERIFIED: 'bytetobreach' claims larger haul",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/nsw-health-2026-11/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-health-2026-11.json",
+   "image": "https://cyberxposed.vercel.app/og/nsw-health-2026-11.png",
+   "logo": null
+  },
+  {
+   "slug": "nsw-reconstruction-authority-2025-10",
+   "organisation": "NSW Reconstruction Authority",
+   "aliases": [
+    "NSW RA",
+    "Resilient Homes Program"
+   ],
+   "sector": "Government",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Unauthorised disclosure (contractor uploaded data to ChatGPT)",
+   "impact": "A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.",
+   "records_impacted": 3000,
+   "data_exposed": null,
+   "date_hit_text": "12–15 March 2025",
+   "est_hit_date": "2025-03-12",
+   "date_disclosed": "2025-10-06",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Parramatta",
+    "lat": -33.81,
+    "lon": 151.0
+   },
+   "sources": [
+    {
+     "label": "NSW Government media release (6 Oct 2025)",
+     "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach"
+    },
+    {
+     "label": "Cyber Daily (8 Oct 2025)",
+     "url": "https://www.cyberdaily.au/security/12735-former-nsw-government-contractor-posted-flood-victim-data-to-chatgpt"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (range). records_impacted is the official 'up to 3,000' estimate. No evidence the data was made public.",
+   "sector_slug": "government",
+   "days_to_disclose": 208,
+   "url": "https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-reconstruction-authority-2025-10.json",
+   "image": "https://cyberxposed.vercel.app/og/nsw-reconstruction-authority-2025-10.png",
+   "logo": null
+  },
+  {
+   "slug": "nsw-online-registry-2025-03",
+   "organisation": "NSW Online Registry (Department of Communities and Justice)",
+   "aliases": [
+    "NSW Courts",
+    "DCJ",
+    "NSW Online Registry",
+    "NSW court documents breach"
+   ],
+   "sector": "Government / Justice",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access (compromised registered-user account)",
+   "impact": "About 9,000 sensitive court documents, including AVOs and affidavits, downloaded from the NSW Online Registry website",
+   "records_impacted": null,
+   "data_exposed": [
+    "name"
+   ],
+   "date_hit_text": "29 January - 20 March 2025",
+   "est_hit_date": "2025-01-29",
+   "date_disclosed": "2025-03-26",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "NSW DCJ media release",
+     "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
+    },
+    {
+     "label": "iTnews",
+     "url": "https://www.itnews.com.au/news/thousands-of-nsw-court-documents-downloaded-in-major-data-breach-615999"
+    }
+   ],
+   "updates": [],
+   "notes": "First disclosed by NSW Police (likely evening of 26 Mar 2025 AEDT; iTnews story timestamped 12:04 AM 27 Mar); DCJ release dated 27 Mar. Exact disclosure date may be 26 or 27 Mar. 8,769 documents accessed (ACS Information Age); records count left null as it counts documents not people. 38-year-old man charged Apr 2025.",
+   "sector_slug": "government",
+   "days_to_disclose": 56,
+   "url": "https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-online-registry-2025-03.json",
+   "image": "https://cyberxposed.vercel.app/og/nsw-online-registry-2025-03.png",
+   "logo": null
+  },
+  {
+   "slug": "court-services-victoria-2024-01",
+   "organisation": "Court Services Victoria",
+   "aliases": [
+    "CSV",
+    "Victorian courts",
+    "Supreme Court of Victoria",
+    "County Court of Victoria"
+   ],
+   "sector": "Government / Justice",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Ransomware (network intrusion)",
+   "impact": "In-court audio-visual recording network breached; recordings of Supreme, County, Magistrates' and Coroners Court hearings potentially stolen",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Detected 21 December 2023; hearing recordings from 1 Nov-21 Dec 2023 accessed",
+   "est_hit_date": "2023-12-21",
+   "date_disclosed": "2024-01-02",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Court Services Victoria statement (2 Jan 2024)",
+     "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
+    },
+    {
+     "label": "RNZ",
+     "url": "https://www.rnz.co.nz/news/world/505926/hackers-hit-australian-state-s-court-recording-database"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (detection date; start of access not disclosed). Some recordings before 1 Nov 2023 may also be affected. Ransomware attribution (widely reported as Qilin) not confirmed in the sources opened.",
+   "sector_slug": "government",
+   "days_to_disclose": 12,
+   "url": "https://cyberxposed.vercel.app/incident/court-services-victoria-2024-01/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/court-services-victoria-2024-01.json",
+   "image": "https://cyberxposed.vercel.app/og/court-services-victoria-2024-01.png",
+   "logo": null
+  },
+  {
+   "slug": "tasmanian-government-2023-03",
+   "organisation": "Tasmanian Government (Department for Education, Children and Young People)",
+   "aliases": [
+    "Tasmanian Government",
+    "Department for Education, Children and Young People",
+    "DECYP",
+    "Tasmania Department of Education"
+   ],
+   "sector": "Government",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party file transfer (GoAnywhere MFT, CVE-2023-0669) zero-day exploitation and data theft (Clop)",
+   "impact": "About 16,000 Education department documents (including invoices, bank details and student information) were leaked on the dark web.",
+   "records_impacted": 150000,
+   "data_exposed": [
+    "name",
+    "financial"
+   ],
+   "date_hit_text": "Not disclosed; GoAnywhere MFT vulnerability exploited by Clop in the weeks before late March 2023",
+   "est_hit_date": null,
+   "date_disclosed": "2023-03-31",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Hobart",
+    "lat": -42.88,
+    "lon": 147.33
+   },
+   "sources": [
+    {
+     "label": "Tasmanian Government (DPAC) - Head of the State Service message on cyber incident (5 Apr 2023)",
+     "url": "https://www.dpac.tas.gov.au/divisions/ssmo/about_ssmo/message_from_the_head_of_the_state_service/no-image/cyber-incident"
+    },
+    {
+     "label": "The Record - Tasmania data breach: Clop, 150,000 affected",
+     "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected"
+    }
+   ],
+   "updates": [],
+   "notes": "Exact hit date not disclosed. date_disclosed approximate: iTnews (3 Apr 2023) references an ABC report of 31 Mar 2023 on the government's initial statement about a third-party file transfer service; the government named GoAnywhere around 2 Apr. records_impacted = ~150,000 'individuals and businesses' per the government (reported by The Record, 14 Apr 2023); a separate ~14,000 additional individuals were also mentioned and the relationship between figures was unclear.",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmanian-government-2023-03.json",
+   "image": "https://cyberxposed.vercel.app/og/tasmanian-government-2023-03.png",
+   "logo": null
+  },
+  {
+   "slug": "frontier-software-2021-12",
+   "organisation": "Frontier Software (SA Government payroll)",
+   "aliases": [
+    "Frontier Software",
+    "SA Government payroll"
+   ],
+   "sector": "Government / Payroll software",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Ransomware / data theft at payroll provider",
+   "impact": "Payroll data of at least 38,000 and up to 80,000 SA Government employees stolen: names, DOB, tax file numbers, addresses, bank details and pay information.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Nov 2021",
+   "est_hit_date": "2021-11-01",
+   "date_disclosed": "2021-12-10",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "iTnews (10 Dec 2021)",
+     "url": "https://www.itnews.com.au/news/sa-gov-employee-data-stolen-in-frontier-software-ransomware-attack-573880"
+    },
+    {
+     "label": "InDaily (10 Dec 2021)",
+     "url": "https://www.indailysa.com.au/news/archive/2021/12/10/cyber-attack-steals-personal-data-of-up-to-80000-sa-public-servants"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (attack reported as 'last month'). Disclosed by the SA Government on 10 Dec 2021; no official page found, so two outlets are used. Count was still being refined at disclosure, so records_impacted is null.",
+   "sector_slug": "government",
+   "days_to_disclose": 39,
+   "url": "https://cyberxposed.vercel.app/incident/frontier-software-2021-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/frontier-software-2021-12.json",
+   "image": "https://cyberxposed.vercel.app/og/frontier-software-2021-12.png",
+   "logo": null
+  }
+ ]
+}

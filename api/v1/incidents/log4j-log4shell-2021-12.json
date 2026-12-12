@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "log4j-log4shell-2021-12",
+  "organisation": "Log4j / Log4Shell (Apache)",
+  "aliases": [
+   "Log4Shell",
+   "Log4j",
+   "CVE-2021-44228",
+   "Apache Log4j2"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Contained",
+  "attack_type": "Critical remote code execution vulnerability (CVE-2021-44228) in a widely used open-source logging library",
+  "impact": "A flaw in a logging library built into countless Java apps let attackers take over servers; the ACSC confirmed active exploitation in Australia.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Exploitation attempts seen from 1 December 2021; public alert 10 December 2021",
+  "est_hit_date": "2021-12-01",
+  "date_disclosed": "2021-12-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": null,
+  "sources": [
+   {
+    "label": "ACSC – Australians urged to act on cyber alert (15 Dec 2021)",
+    "url": "https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert"
+   },
+   {
+    "label": "The Register – Log4j RCE latest (13 Dec 2021)",
+    "url": "https://www.theregister.com/2021/12/13/log4j_rce_latest/?mid=1"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date is the earliest exploitation attempts reported by Cloudflare (via The Register). ACSC issued its alert on 10 Dec 2021 and on 21 Dec reported large-volume scanning of Australian entities and ~400 vendors possibly using Log4j. Status 'Contained': patches exist, but unpatched systems remain exposed.",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 9,
+  "url": "https://cyberxposed.vercel.app/incident/log4j-log4shell-2021-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/log4j-log4shell-2021-12.json",
+  "image": "https://cyberxposed.vercel.app/og/log4j-log4shell-2021-12.png",
+  "logo": null
+ }
+}

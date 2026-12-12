@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-08",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "mind-australia-2026-12",
+  "organisation": "Mind Australia",
+  "aliases": [
+   "Mind",
+   "Mind Australia Limited",
+   "Mindlink"
+  ],
+  "sector": "Healthcare / Community mental health & NDIS services",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Data theft / extortion (ransomware leak-site claim)",
+  "impact": "The 2027 Dataleaks group says it stole and published client, billing, NDIS and payroll data. It claims this includes a client workbook with 9,522 contact IDs, about 127,821 Mindlink billing and service entries, 1,685 NDIS IDs, 42,075 claim references and payroll line items linked to 593 staff IDs.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "health",
+   "financial"
+  ],
+  "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-08",
+  "disclosure_time_aedt": "08:53",
+  "unverified": true,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.75,
+   "lon": 145.05
+  },
+  "sources": [
+   {
+    "label": "Ransomware.live – Victim: Mind Australia",
+    "url": "https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M"
+   },
+   {
+    "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+    "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+   },
+   {
+    "label": "HookPhish – Mind Australia 2027 Dataleaks ransomware claim",
+    "url": "https://www.hookphish.com/blog/ransomware-group-2027-dataleaks-hits-mind-australia/"
+   }
+  ],
+  "updates": [],
+  "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site. Mind Australia had not posted a notice in its media centre when BreachNews checked. I found no official statement and no coverage from a major outlet, so the sources are leak-site trackers. The listing was first seen at 2026-12-07 21:53 UTC (08:53 AEDT on 8 Dec). It was part of a batch of eight Australian healthcare listings from the same group, including tracked victims Albury Wodonga Health, Cabrini, Regis and 4Cyte. The 9,522 contact-ID figure is the attacker's claim, so records_impacted is left null. [auto-added by weekly incident search]",
+  "sector_slug": "healthcare",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/mind-australia-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mind-australia-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/mind-australia-2026-12.png",
+  "logo": null
+ }
+}

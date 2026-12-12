@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-02-19",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "genea-2025-02",
+  "organisation": "Genea",
+  "aliases": [
+   "Genea Fertility",
+   "Genea IVF"
+  ],
+  "sector": "Healthcare (fertility)",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Ransomware / data theft",
+  "impact": "IVF provider's patient management data (names, Medicare numbers, diagnoses, clinical notes) stolen and published on the dark web",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "medicare",
+   "health"
+  ],
+  "date_hit_text": "Mid-February 2025 (phone lines and app down from about 14 Feb)",
+  "est_hit_date": "2025-02-14",
+  "date_disclosed": "2025-02-19",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "iTnews",
+    "url": "https://www.itnews.com.au/news/australian-ivf-provider-genea-in-cyber-incident-615128"
+   },
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/12418-genea-ivf-notifies-customers-of-data-stolen-during-february-cyber-attack"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Genea flagged outages on 14 Feb but first confirmed a cyber incident on 19 Feb 2025 (AEDT). Claimed by Termite ransomware; Genea later confirmed data published and obtained an injunction; customers notified Jul 2025. Number affected not disclosed. No official Genea page could be opened; both sources are news outlets.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 5,
+  "url": "https://cyberxposed.vercel.app/incident/genea-2025-02/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/genea-2025-02.json",
+  "image": "https://cyberxposed.vercel.app/og/genea-2025-02.png",
+  "logo": null
+ }
+}

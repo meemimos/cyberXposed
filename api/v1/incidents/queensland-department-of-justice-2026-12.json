@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "queensland-department-of-justice-2026-12",
+  "organisation": "Queensland Department of Justice",
+  "aliases": [
+   "Qld Department of Justice",
+   "Queensland Justice Department"
+  ],
+  "sector": "Government / Justice",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Phishing (human error)",
+  "impact": "Information may have been obtained by a malicious actor; extent under investigation",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-10",
+  "disclosure_time_aedt": "~7:00 PM",
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "ABC News (11 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
+   },
+   {
+    "label": "ABC News live blog (10 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+   }
+  ],
+  "updates": [],
+  "notes": "Both sources are ABC, quoting the Qld Government and Minister Steve Minnikin; no standalone official notice found. Not linked to the .NET vulnerability.",
+  "sector_slug": "government",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-department-of-justice-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/queensland-department-of-justice-2026-12.png",
+  "logo": null
+ }
+}

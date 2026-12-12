@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-11-30",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "cs-energy-2021-11",
+  "organisation": "CS Energy",
+  "aliases": [
+   "CS Energy Queensland"
+  ],
+  "sector": "Energy",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Ransomware",
+  "impact": "Corporate IT network infected; Callide and Kogan Creek power stations kept generating and customers' supply was not affected.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Saturday 27 November 2021",
+  "est_hit_date": "2021-11-27",
+  "date_disclosed": "2021-11-30",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "CS Energy: responds to cyber security incident (30 Nov 2021)",
+    "url": "https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident"
+   },
+   {
+    "label": "iTnews (30 Nov 2021)",
+    "url": "https://www.itnews.com.au/news/queenslands-cs-energy-has-its-corporate-systems-infected-by-ransomware-573352"
+   }
+  ],
+  "updates": [],
+  "notes": "Queensland government-owned generator. Contained by segregating the corporate network. Conti was reported to have claimed the attack (not confirmed by CS Energy).",
+  "sector_slug": "energy",
+  "days_to_disclose": 3,
+  "url": "https://cyberxposed.vercel.app/incident/cs-energy-2021-11/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/cs-energy-2021-11.json",
+  "image": "https://cyberxposed.vercel.app/og/cs-energy-2021-11.png",
+  "logo": null
+ }
+}

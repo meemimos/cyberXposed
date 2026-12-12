@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-05-02",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "hwl-ebsworth-2023-05",
+  "organisation": "HWL Ebsworth",
+  "aliases": [
+   "HWLE",
+   "HWL Ebsworth Lawyers"
+  ],
+  "sector": "Legal services",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Ransomware gang data theft and extortion (ALPHV/BlackCat)",
+  "impact": "About 4TB claimed stolen and ~1.45TB later leaked, exposing files of many government and corporate clients including federal agencies, state governments and banks.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed; firm became aware on Friday 28 April 2023 of ALPHV/BlackCat claims",
+  "est_hit_date": null,
+  "date_disclosed": "2023-05-02",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "HWL Ebsworth - Cyber incident statement",
+    "url": "https://hwlebsworth.com.au/cyber-incident/"
+   },
+   {
+    "label": "The Register - HWL Ebsworth cyber incident",
+    "url": "https://www.theregister.com/2023/06/20/hwl_ebsworth_cyber_incident/"
+   }
+  ],
+  "updates": [],
+  "notes": "Intrusion date never disclosed. date_disclosed is the first credible public report found: Lawyers Weekly (2 May 2023) reported the firm acknowledged it was investigating ALPHV's claim (quoting chief strategy officer Russell Mailler); the AFR may have reported a day or so earlier (not verified). Data was partly published on the leak site in June 2023; NSW Supreme Court injunction granted (made final February 2024). Firm says review and notification process is complete; no total count of affected individuals published. ALPHV's 4TB figure is a hacker claim.",
+  "sector_slug": "legal-services",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/hwl-ebsworth-2023-05.json",
+  "image": "https://cyberxposed.vercel.app/og/hwl-ebsworth-2023-05.png",
+  "logo": null
+ }
+}

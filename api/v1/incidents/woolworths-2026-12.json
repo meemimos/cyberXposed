@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-04",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "woolworths-2026-12",
+  "organisation": "Woolworths",
+  "aliases": [
+   "Woolies",
+   "Woolys",
+   "Woolworths Group",
+   "Woolworths Supermarkets",
+   "Everyday Rewards"
+  ],
+  "sector": "Retail",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised database access",
+  "impact": "Customer database of ~14M records; sample posted on dark web",
+  "records_impacted": 14000000,
+  "data_exposed": null,
+  "date_hit_text": "3–4 Dec 2026 (update 7 Dec)",
+  "est_hit_date": "2026-12-03",
+  "date_disclosed": "2026-12-04",
+  "disclosure_time_aedt": "2:06 PM (ASX)",
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Woolworths Group",
+    "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+   },
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted"
+   }
+  ],
+  "updates": [],
+  "notes": "Unusual activity detected Thu night; 7 Dec update confirmed data exposed",
+  "sector_slug": "retail",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/woolworths-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/woolworths-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/woolworths-2026-12.png",
+  "logo": null
+ }
+}

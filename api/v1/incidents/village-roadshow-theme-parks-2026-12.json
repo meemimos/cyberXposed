@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-04",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "village-roadshow-theme-parks-2026-12",
+  "organisation": "Village Roadshow Theme Parks (accesso)",
+  "aliases": [
+   "Village Roadshow",
+   "Movie World",
+   "Warner Bros Movie World",
+   "Sea World",
+   "Wet'n'Wild",
+   "Wet n Wild",
+   "accesso"
+  ],
+  "sector": "Entertainment",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Third-party ticketing (accesso)",
+  "impact": "Names, emails, phones; some DOB, addresses, ticket barcodes; no payment data",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone",
+   "dob",
+   "address"
+  ],
+  "date_hit_text": "2026-11-22",
+  "est_hit_date": "2026-11-22",
+  "date_disclosed": "2026-12-04",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Gold Coast",
+   "lat": -28.0,
+   "lon": 153.43
+  },
+  "sources": [
+   {
+    "label": "Village Roadshow notice",
+    "url": "https://themeparks.com.au/update"
+   },
+   {
+    "label": "Australasian Leisure Mgmt",
+    "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+   }
+  ],
+  "updates": [],
+  "notes": "Disclosure ~4 Dec ('late yesterday' per 5 Dec report)",
+  "sector_slug": "entertainment",
+  "days_to_disclose": 12,
+  "url": "https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/village-roadshow-theme-parks-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/village-roadshow-theme-parks-2026-12.png",
+  "logo": null
+ }
+}

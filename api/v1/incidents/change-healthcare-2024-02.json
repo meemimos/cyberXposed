@@ -1,0 +1,67 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-02-21",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "change-healthcare-2024-02",
+  "organisation": "Change Healthcare (UnitedHealth Group)",
+  "aliases": [
+   "Change Healthcare",
+   "UnitedHealth",
+   "Optum",
+   "ALPHV",
+   "BlackCat"
+  ],
+  "sector": "Healthcare / payments",
+  "country": "US",
+  "status": "Resolved",
+  "attack_type": "Ransomware (ALPHV/BlackCat) via stolen credentials on a remote-access portal without MFA",
+  "impact": "The largest US health data breach: about 190 million people. Prescription and claims processing across the US stalled for weeks. UnitedHealth paid a reported US$22m ransom.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "address",
+   "phone",
+   "email",
+   "dob",
+   "health",
+   "financial"
+  ],
+  "date_hit_text": "Intruders in from about 12 February 2024; detected 21 February",
+  "est_hit_date": "2024-02-12",
+  "date_disclosed": "2024-02-21",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Nashville",
+   "lat": 36.16,
+   "lon": -86.78
+  },
+  "sources": [
+   {
+    "label": "TechCrunch – How the ransomware attack at Change Healthcare went down: a timeline",
+    "url": "https://techcrunch.com/2025/01/27/how-the-ransomware-attack-at-Change-Healthcare-went-down-a-timeline/"
+   },
+   {
+    "label": "CTV News – UnitedHealth says hack at tech unit impacted 190 million people",
+    "url": "https://ctvnews.ca/business/article/unitedhealth-says-hack-at-tech-unit-impacted-190-million-people"
+   }
+  ],
+  "updates": [],
+  "notes": "Disclosed 21 February 2024 (US time; 22 February in Australia). 190 million figure confirmed 24 January 2025.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 9,
+  "url": "https://cyberxposed.vercel.app/incident/change-healthcare-2024-02/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/change-healthcare-2024-02.json",
+  "image": "https://cyberxposed.vercel.app/og/change-healthcare-2024-02.png",
+  "logo": null
+ }
+}

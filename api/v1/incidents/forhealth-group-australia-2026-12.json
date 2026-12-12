@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "forhealth-group-australia-2026-12",
+  "organisation": "ForHealth Group Australia",
+  "aliases": [
+   "ForHealth",
+   "For Health",
+   "ForHealth Group"
+  ],
+  "sector": "Healthcare / Primary care (medical & dental centres)",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Data theft / extortion",
+  "impact": "ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Aware 8 Dec 2026 (leak-site listing 06:20 AEDT 8 Dec)",
+  "est_hit_date": "2026-12-08",
+  "date_disclosed": "2026-12-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "ForHealth notification of cyber incident (10 Dec)",
+    "url": "https://www.forhealth.com.au/notification-of-cyber-incident/"
+   },
+   {
+    "label": "Ransomware.live – Victim: ForHealth Group Australia",
+    "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw"
+   },
+   {
+    "label": "ThreatIntel NZ – Multiple Australian healthcare companies listed as victims",
+    "url": "https://www.threatintel.co.nz/multiple-australian-healthcare-companies-listed-as-victims/"
+   },
+   {
+    "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+    "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+   }
+  ],
+  "updates": [],
+  "notes": "Now confirmed by ForHealth's own notice (10 Dec), so no longer unverified; date_disclosed moved from the 8 Dec leak listing to the 10 Dec notice. Data types are not confirmed by ForHealth. Head-office location approximate.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/forhealth-group-australia-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/forhealth-group-australia-2026-12.png",
+  "logo": null
+ }
+}

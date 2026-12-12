@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2022-10-27",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "australian-clinical-labs-2022-10",
+  "organisation": "Australian Clinical Labs (Medlab Pathology)",
+  "aliases": [
+   "ACL",
+   "Medlab",
+   "Medlab Pathology",
+   "Australian Clinical Labs"
+  ],
+  "sector": "Healthcare / pathology",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Ransomware / data theft (data later posted on the dark web)",
+  "impact": "Personal, Medicare, credit card and some pathology data of patients and staff stolen from Medlab's IT system and later published online.",
+  "records_impacted": 223000,
+  "data_exposed": [
+   "name",
+   "medicare",
+   "financial",
+   "health"
+  ],
+  "date_hit_text": "February 2022",
+  "est_hit_date": "2022-02-01",
+  "date_disclosed": "2022-10-27",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Australian Clinical Labs ASX announcement: Medlab cyber incident (27 Oct 2022)",
+    "url": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf"
+   },
+   {
+    "label": "iTnews: Medlab Pathology discloses February data breach",
+    "url": "https://www.itnews.com.au/news/medlab-pathology-discloses-february-data-breach-587030"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Medlab became aware in February 2022 but did not disclose publicly until 27 Oct 2022 after data appeared online in June. Ransomware group not named in cited sources. The OAIC later secured a $5.8m Federal Court penalty against ACL over the breach. Server decommissioned.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": 268,
+  "url": "https://cyberxposed.vercel.app/incident/australian-clinical-labs-2022-10/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-clinical-labs-2022-10.json",
+  "image": "https://cyberxposed.vercel.app/og/australian-clinical-labs-2022-10.png",
+  "logo": null
+ }
+}

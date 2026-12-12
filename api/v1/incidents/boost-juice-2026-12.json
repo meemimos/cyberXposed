@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "boost-juice-2026-12",
+  "organisation": "Boost Juice (Retail Zoo)",
+  "aliases": [
+   "Retail Zoo",
+   "Vibe Rewards"
+  ],
+  "sector": "Food & beverage retail",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Third-party loyalty provider access",
+  "impact": "~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords",
+  "records_impacted": 15000,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "ABC News live blog (10 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+   },
+   {
+    "label": "The New Daily (10 Dec)",
+    "url": "https://www.thenewdaily.com.au/news/2026/12/10/cyberhacking-emergency-meeting"
+   }
+  ],
+  "updates": [],
+  "notes": "No official notice found; both outlets quote Retail Zoo. Vibe Rewards operating normally.",
+  "sector_slug": "food-beverage-retail",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/boost-juice-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/boost-juice-2026-12.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-11-02",
+  "count": 3,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "aviation"
+ },
+ "data": [
+  {
+   "slug": "qantas-amadeus-2026-11",
+   "organisation": "Qantas / Amadeus",
+   "aliases": [
+    "Qantas",
+    "Amadeus",
+    "Jetstar"
+   ],
+   "sector": "Aviation",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party (Amadeus)",
+   "impact": "Bookings possibly exposed; Qantas systems unaffected",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Aug 2023 – Sep 2026 (contained Sep)",
+   "est_hit_date": "2026-09-01",
+   "date_disclosed": "2026-11-02",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14385-qantas-customer-data-possibly-exposed-in-amadeus-hack"
+    },
+    {
+     "label": "Airways",
+     "url": "https://airwaysmag.com/new-post/qantas-amadeus-potential-booking-data-exposure"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate",
+   "sector_slug": "aviation",
+   "days_to_disclose": 62,
+   "url": "https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/qantas-amadeus-2026-11.json",
+   "image": "https://cyberxposed.vercel.app/og/qantas-amadeus-2026-11.png",
+   "logo": null
+  },
+  {
+   "slug": "qantas-2025-07",
+   "organisation": "Qantas",
+   "aliases": [
+    "Qantas Airways",
+    "Qantas Frequent Flyer",
+    "Qantas Salesforce breach"
+   ],
+   "sector": "Aviation",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Social engineering / third-party platform breach",
+   "impact": "Attackers targeted an airline contact centre and stole customer records (names, emails, phones, DOB, frequent flyer numbers) from a third-party customer service platform",
+   "records_impacted": 5700000,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "dob"
+   ],
+   "date_hit_text": "Monday 30 June 2025 (unusual activity detected)",
+   "est_hit_date": "2025-06-30",
+   "date_disclosed": "2025-07-02",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Qantas ASX announcement (2 Jul 2025)",
+     "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+    },
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/12349-qantas-begins-contacting-customers-with-data-breach-details"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2025-07-02",
+     "status": "Contained",
+     "summary": "Reported a cyber attack on a third-party platform used by a contact centre; said the attack was contained.",
+     "source": {
+      "label": "Qantas ASX announcement (2 Jul 2025)",
+      "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+     }
+    },
+    {
+     "date": "2025-07-09",
+     "summary": "Confirmed 5.7 million unique customer records were in the affected system.",
+     "source": {
+      "label": "SBS News (9 Jul 2025)",
+      "url": "https://www.sbs.com.au/news/article/nearly-six-million-qantas-records-held-in-hacked-system-airline-says/6vgwy3x0b"
+     }
+    },
+    {
+     "date": "2025-10-12",
+     "summary": "Confirmed the stolen data had been released online; a court injunction bars anyone accessing or sharing it.",
+     "source": {
+      "label": "Insurance Journal (14 Oct 2025)",
+      "url": "https://www.insurancejournal.com/news/international/2025/10/14/843545.htm"
+     }
+    }
+   ],
+   "notes": "Disclosed 2 Jul 2025 (AEST). 5.7M is unique customers in stolen dataset (may include some non-Australians). Platform widely reported as Salesforce-linked (Scattered Spider / ShinyHunters ecosystem) and data reportedly leaked Oct 2025; neither detail confirmed in the two sources opened. Distinct from the Nov 2026 Qantas/Amadeus incident already tracked.",
+   "sector_slug": "aviation",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/qantas-2025-07/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/qantas-2025-07.json",
+   "image": "https://cyberxposed.vercel.app/og/qantas-2025-07.png",
+   "logo": null
+  },
+  {
+   "slug": "westjet-2025-06",
+   "organisation": "WestJet",
+   "aliases": [
+    "WestJet",
+    "Scattered Spider"
+   ],
+   "sector": "Aviation",
+   "country": "CA",
+   "status": "Resolved",
+   "attack_type": "Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider",
+   "impact": "About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "dob",
+    "passport"
+   ],
+   "date_hit_text": "Friday 13 June 2025",
+   "est_hit_date": "2025-06-13",
+   "date_disclosed": "2025-06-13",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Calgary",
+    "lat": 51.05,
+    "lon": -114.07
+   },
+   "sources": [
+    {
+     "label": "WestJet – Update on June 13, 2025 cybersecurity incident",
+     "url": "https://www.westjet.com/en-ca/news/2025/westjet-provides-update-on-june-13-2025-cybersecurity-incident"
+    },
+    {
+     "label": "BleepingComputer – WestJet confirms recent breach exposed customers' passports",
+     "url": "https://www.bleepingcomputer.com/news/security/westjet-confirms-recent-breach-exposed-customers-passports/"
+    }
+   ],
+   "updates": [],
+   "notes": null,
+   "sector_slug": "aviation",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/westjet-2025-06/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/westjet-2025-06.json",
+   "image": "https://cyberxposed.vercel.app/og/westjet-2025-06.png",
+   "logo": null
+  }
+ ]
+}

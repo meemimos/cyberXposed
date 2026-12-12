@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-04",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "doordash-2026-12",
+  "organisation": "DoorDash (Global / AU)",
+  "aliases": [
+   "DoorDash",
+   "Door Dash"
+  ],
+  "sector": "Food delivery",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "AI-assisted intrusion",
+  "impact": "Contact & delivery data; HIBP loaded ~273.9M emails (global)",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone",
+   "address"
+  ],
+  "date_hit_text": "22 Oct – 25 Nov 2026",
+  "est_hit_date": "2026-10-22",
+  "date_disclosed": "2026-12-04",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "BleepingComputer",
+    "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+   },
+   {
+    "label": "DoorDash AU notice",
+    "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
+   }
+  ],
+  "updates": [],
+  "notes": "Disclosed 3 Dec US time = 4 Dec AEDT. Global email count excluded from AU records KPI.",
+  "sector_slug": "food-delivery",
+  "days_to_disclose": 43,
+  "url": "https://cyberxposed.vercel.app/incident/doordash-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/doordash-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/doordash-2026-12.png",
+  "logo": null
+ }
+}

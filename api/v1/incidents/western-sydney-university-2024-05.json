@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-05-21",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "western-sydney-university-2024-05",
+  "organisation": "Western Sydney University",
+  "aliases": [
+   "WSU",
+   "Western Sydney Uni"
+  ],
+  "sector": "Education",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access (Microsoft 365 / SharePoint compromise)",
+  "impact": "Hackers accessed university email accounts and SharePoint files, exposing student and staff personal details; data later published online",
+  "records_impacted": 7500,
+  "data_exposed": [
+   "name"
+  ],
+  "date_hit_text": "17 May 2023 - January 2024",
+  "est_hit_date": "2023-05-17",
+  "date_disclosed": "2024-05-21",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Parramatta",
+   "lat": -33.81,
+   "lon": 151.0
+  },
+  "sources": [
+   {
+    "label": "Western Sydney University statement",
+    "url": "https://www.westernsydney.edu.au/news-centre/stories/2024/western-sydney-university-statement-on-cyber-incident"
+   },
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/10600-western-sydney-university-discloses-data-breach-7-500-impacted-individuals-notified"
+   }
+  ],
+  "updates": [],
+  "notes": "Intrusion detected and shut down Jan 2024 but first disclosed 21 May 2024. 7,500 is individuals notified at disclosure; may not be the final total. A later WSU statement says stolen data was published online. WSU has had further incidents in 2025 that are not covered here.",
+  "sector_slug": "education",
+  "days_to_disclose": 370,
+  "url": "https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/western-sydney-university-2024-05.json",
+  "image": "https://cyberxposed.vercel.app/og/western-sydney-university-2024-05.png",
+  "logo": null
+ }
+}

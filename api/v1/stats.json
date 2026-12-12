@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-11",
+  "count": 95,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "incidents": 95,
+  "verified": 89,
+  "unverified": 6,
+  "median_days_to_disclose": 3.0,
+  "with_known_hit_date": 68,
+  "records_impacted_au": 63137260,
+  "by_country": {
+   "AU": 65,
+   "GLOBAL": 13,
+   "UK": 4,
+   "US": 3,
+   "CA": 2,
+   "NZ": 2
+  },
+  "by_sector": {
+   "healthcare": 14,
+   "retail": 13,
+   "software-supply-chain": 11,
+   "government": 7,
+   "energy": 4,
+   "telecommunications": 4,
+   "aviation": 3,
+   "cloud": 3,
+   "education": 3,
+   "entertainment": 3,
+   "financial-services": 3,
+   "automotive": 2,
+   "banking": 2,
+   "hospitality": 2,
+   "aged-care": 1,
+   "consumer-goods": 1,
+   "education-technology": 1,
+   "food-beverage-retail": 1,
+   "food-delivery": 1,
+   "fundraising": 1,
+   "health-insurance": 1,
+   "insurance": 1,
+   "legal-services": 1,
+   "logistics": 1,
+   "media": 1,
+   "online-marketplace": 1,
+   "transport": 1,
+   "transport-and-logistics": 1,
+   "travel": 1
+  },
+  "by_status": {
+   "Resolved": 34,
+   "Contained": 33,
+   "Investigating": 11,
+   "Unknown": 11
+  },
+  "by_year": {
+   "2026": 33,
+   "2025": 17,
+   "2023": 12,
+   "2024": 12,
+   "2021": 9,
+   "2022": 6
+  },
+  "note": "Unverified leak-site claims are excluded. records_impacted_au counts Australian incidents only."
+ }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offline · cyberXposed</title><meta name="robots" content="noindex"><meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#000;color:#ededed;font:16px/1.55 Overpass,system-ui,sans-serif;text-align:center;padding:32px}
+main{max-width:340px;display:flex;flex-direction:column;align-items:center}
+img{width:200px;height:auto;margin-bottom:34px}h1{font:800 24px/1.2 Overpass,system-ui,sans-serif;margin:0 0 8px}
+p{color:#9a9aa0;margin:0 0 24px}
+.cta{background:#ededed;color:#000;border-radius:99px;padding:11px 20px;font-weight:700;text-decoration:none}
+.cta:hover{background:#fff}
+button{margin-top:16px;background:none;border:0;color:#2ee6f2;font:600 14px Overpass,system-ui,sans-serif;cursor:pointer;padding:8px}
+small{font:500 12px "Overpass Mono",ui-monospace,Menlo,monospace;color:#9a9aa0;margin-top:34px}
+:focus-visible{outline:3px solid #2ee6f2;outline-offset:2px}
+</style></head>
+<body><main>
+<img src="assets/logo.webp" alt="cyberXposed" width="720" height="141">
+<h1>You're offline</h1>
+<p>This page hasn't been saved on this device yet. The tracker is still available.</p>
+<a class="cta" href="./">Open the tracker</a>
+<button type="button" onclick="location.reload()">Try again</button>
+<small id="asof"></small>
+</main>
+<script>
+(function () {
+  try { var t = localStorage.getItem("cx-synced"); if (t) document.getElementById("asof").textContent = "Data as of " + new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Sydney", day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZoneName: "short" }).format(new Date(+t)).replace(/ ([ap]m)/, function (m, x) { return " " + x.toUpperCase(); }); } catch (e) {}
+})();
+</script>
+</body></html>

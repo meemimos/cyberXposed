@@ -4,6 +4,7 @@
 1. Inline data/*.json and assets into src/index.html -> index.html (one file, no server needed).
 2. Write a static page per incident: incident/<slug>/index.html (see scripts/pages.py).
 3. Write year and sector landing pages, sitemap.xml and robots.txt (see scripts/seo.py).
+4. Write the public JSON API (api/v1/), its docs page and the latest-incidents widget (see scripts/api.py).
 
 New incidents without a `slug` get one here, written back to data/incidents.json.
 Share images (og/<slug>.png) are drawn by scripts/build_og.py; this script fails if any is missing or stale.
@@ -54,6 +55,8 @@ html = html.replace("__SCORECARD__", scorecard.section(inc)).replace("/*__SCOREC
 (root / "embed" / "scorecard").mkdir(parents=True, exist_ok=True)
 (root / "embed" / "scorecard" / "index.html").write_text(scorecard.embed_page(inc, scorecard.CSS), encoding="utf-8")
 html = html.replace("__SEO__", home_head(inc)).replace("__BROWSE__", browse_links(inc))
+import pwa  # noqa: E402
+html = html.replace("__PWA__", pwa.head(""))
 html = html.replace("__XPOSED__", uri("xposed-480.webp", "image/webp"))
 html = html.replace("__WORLD__", (root / "assets" / "world-dots.txt").read_text().strip()).replace("__AUDOTS__", (root / "assets" / "au-dots.txt").read_text().strip())
 out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="utf-8"); print("Wrote", out)
@@ -68,8 +71,12 @@ if len(sys.argv) == 1:
     fj, fx = own_feeds(inc, tv, headline, url)
     (root / "feed.json").write_text(fj, encoding="utf-8"); (root / "feed.xml").write_text(fx, encoding="utf-8")
     print("Wrote feed.json and feed.xml")
+    import api  # noqa: E402
+    print(f"Wrote {api.build(inc, root)} API files to api/v1/, the API page and embed/latest/")
     landing = build_landing_pages(inc, root)
     print(f"Wrote {len(landing)} year and sector pages; sitemap.xml lists {build_sitemap(inc, landing, root)} URLs")
+    pwa.write(root)
+    print("Wrote manifest.webmanifest, offline.html and sw.js")
     stale = check_og(inc, root)
     if stale:
         print(f"::error::Share images missing or out of date for: {', '.join(stale[:5])}{' and more' if len(stale) > 5 else ''} ({len(stale)}). Run: pip install pillow && python3 scripts/build_og.py")

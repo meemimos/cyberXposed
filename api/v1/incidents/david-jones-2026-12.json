@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-11",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "david-jones-2026-12",
+  "organisation": "David Jones",
+  "aliases": [
+   "DJs",
+   "David Jones Rewards"
+  ],
+  "sector": "Retail",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised access to customer information system",
+  "impact": "Names, emails, postal addresses, phones, dates of birth and historical purchase details; Rewards voucher details stored in the system; no credit card details. In-store redemption of emailed vouchers paused; password resets required.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "address",
+   "phone",
+   "dob"
+  ],
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-11",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "David Jones press release (11 Dec)",
+    "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
+   },
+   {
+    "label": "iTWire",
+    "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date not disclosed; number of customers not stated. David Jones is in administration.",
+  "sector_slug": "retail",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/david-jones-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/david-jones-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/david-jones-2026-12.png",
+  "logo": null
+ }
+}

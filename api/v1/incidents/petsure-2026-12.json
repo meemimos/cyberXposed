@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-05",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "petsure-2026-12",
+  "organisation": "PetSure",
+  "aliases": [
+   "Pet Sure",
+   "PetSure Australia"
+  ],
+  "sector": "Insurance",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Cloud storage access",
+  "impact": "Vet claim documents; mainly names & contact details of a limited number of customers",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone"
+  ],
+  "date_hit_text": "2026-12-02",
+  "est_hit_date": "2026-12-02",
+  "date_disclosed": "2026-12-05",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "PetSure",
+    "url": "https://petsure.com.au/"
+   },
+   {
+    "label": "Alias News",
+    "url": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
+   }
+  ],
+  "updates": [],
+  "notes": "Customer portal briefly offline; ABC also reported",
+  "sector_slug": "insurance",
+  "days_to_disclose": 3,
+  "url": "https://cyberxposed.vercel.app/incident/petsure-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/petsure-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/petsure-2026-12.png",
+  "logo": null
+ }
+}

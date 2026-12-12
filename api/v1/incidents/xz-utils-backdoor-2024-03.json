@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-03-29",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "xz-utils-backdoor-2024-03",
+  "organisation": "XZ Utils backdoor (liblzma)",
+  "aliases": [
+   "XZ Utils",
+   "xz",
+   "liblzma",
+   "CVE-2024-3094",
+   "Jia Tan"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Malicious maintainer backdoor in open-source library (CVE-2024-3094)",
+  "impact": "A long-con contributor slipped a backdoor into a core Linux compression tool that could have let attackers into SSH servers; it was found by chance before wide rollout.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Backdoored releases 5.6.0 and 5.6.1 published in early 2024; caught before reaching most stable Linux releases",
+  "est_hit_date": null,
+  "date_disclosed": "2024-03-29",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": null,
+  "sources": [
+   {
+    "label": "CISA – Reported Supply Chain Compromise Affecting XZ Utils (CVE-2024-3094)",
+    "url": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
+   },
+   {
+    "label": "iTnews – Curious engineer catches backdoor in Linux compression package",
+    "url": "https://www.itnews.com.au/news/curious-engineer-catches-backdoor-in-linux-compression-package-606599?edate=20240403&eid=1"
+   }
+  ],
+  "updates": [],
+  "notes": "Near miss: no confirmed exploitation. Found by Microsoft engineer Andres Freund investigating a ~500ms slowdown. Disclosure date is US date (30 March in Australia). Hit date left null as release dates were not confirmed in opened sources.",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/xz-utils-backdoor-2024-03.json",
+  "image": "https://cyberxposed.vercel.app/og/xz-utils-backdoor-2024-03.png",
+  "logo": null
+ }
+}

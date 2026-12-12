@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open data API and embed | cyberXposed</title>
+<meta name="description" content="Free JSON API for every cyber incident cyberXposed tracks, plus an embeddable latest-incidents widget. CC BY 4.0.">
+<link rel="canonical" href="https://cyberxposed.vercel.app/api/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="cyberXposed">
+<meta property="og:title" content="Open data API and embed | cyberXposed">
+<meta property="og:description" content="Free JSON API for every cyber incident cyberXposed tracks, plus an embeddable latest-incidents widget. CC BY 4.0.">
+<meta property="og:url" content="https://cyberxposed.vercel.app/api/">
+<meta property="og:image" content="https://cyberxposed.vercel.app/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Open data API and embed | cyberXposed">
+<meta name="twitter:description" content="Free JSON API for every cyber incident cyberXposed tracks, plus an embeddable latest-incidents widget. CC BY 4.0.">
+<meta name="twitter:image" content="https://cyberxposed.vercel.app/og/home.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="cyberXposed">
+<script src="../assets/pwa.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&family=Overpass+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/chrome.css">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "cyberXposed cyber incident disclosures", "description": "Cyber incidents affecting Australians: hit date, public disclosure date, status, attack type and sources.", "url": "https://cyberxposed.vercel.app/api/", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Organization", "name": "cyberXposed"}, "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://cyberxposed.vercel.app/api/v1/incidents.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cyberxposed.vercel.app/data/incidents.csv"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main"><div class="cw nrow">
+  <a class="nav-logo" href="../"><span class="lg"><img class="logo-img" src="../assets/logo.webp" alt="cyberXposed" width="720" height="141"><img class="lg-x lg-x1" src="../assets/logo.webp" alt="" aria-hidden="true"><img class="lg-x lg-x2" src="../assets/logo.webp" alt="" aria-hidden="true"><span class="lg-cur" aria-hidden="true"></span></span></a>
+  <div class="links"><a href="../#check">Check</a><a href="../#feed">Latest</a><a href="../#tracker">Tracker</a><a href="../#timeline">Timeline</a><a href="../#scorecard">Scorecard</a><a href="../#outages">Outages</a><a href="../#safe">Stay safe</a><a href="../#oss">Open source</a><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report</a></div>
+  <div class="navr">
+    <button type="button" class="pwa-inst" hidden><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2.5"/><path d="M8.5 20.5h7"/><g class="pwa-arr"><path class="a" d="M12 7.5v6M9.5 11l2.5 2.5 2.5-2.5"/></g></svg><span>Install app</span></button>
+    <a class="gh-btn" href="https://github.com/meemimos/cyberXposed" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>Star</span><b class="gh-count">★</b><span class="sr">cyberXposed on GitHub</span></a>
+  </div>
+</div></nav>
+<main id="main">
+<section class="inc wrap api">
+  <p class="crumb"><a href="../">Home</a> <span aria-hidden="true">/</span> API</p>
+  <h1>Open data API</h1>
+  <p class="lede">Every incident on cyberXposed as static JSON. Free, no key, no rate limit, CORS open. Data is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+
+  <h2>Endpoints</h2>
+  <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
+  <div class="tbl"><table>
+  <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
+  <tr><td><code>incidents.json</code></td><td>All 95 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
+  <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
+  <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (29), e.g. <code>aged-care</code></td></tr>
+  <tr><td><code>latest.json</code></td><td>Compact list for widgets and tickers</td></tr>
+  <tr><td><code>stats.json</code></td><td>Counts and the median days to disclose (verified incidents only)</td></tr>
+  <tr><td><code>schema.json</code></td><td>JSON Schema for one incident</td></tr>
+  <tr><td><code>index.json</code></td><td>This list, machine-readable</td></tr>
+  </tbody></table></div>
+  <p>Every response is <code>{"meta": {...}, "data": ...}</code>. <code>meta.updated</code> is the latest disclosure date in the response.</p>
+
+  <h2>Unverified claims</h2>
+  <p>Leak-site or third-party claims the organisation hasn't confirmed are included with <code>"unverified": true</code> and <code>"days_to_disclose": null</code>. Filter them out if you only want confirmed incidents. <code>stats.json</code> already leaves them out.</p>
+
+  <h2>Examples</h2>
+  <pre><code>curl -s https://cyberxposed.vercel.app/api/v1/countries/au.json | jq '.data[0].organisation'</code></pre>
+  <pre><code>const r = await fetch("https://cyberxposed.vercel.app/api/v1/latest.json");
+const { data } = await r.json();
+console.log(data.filter(i =&gt; !i.unverified).slice(0, 5));</code></pre>
+  <pre><code>import requests
+rows = requests.get("https://cyberxposed.vercel.app/api/v1/incidents.json").json()["data"]
+slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda r: -r["days_to_disclose"])</code></pre>
+
+  <h2>One record</h2>
+  <pre class="tall"><code>{
+  &quot;slug&quot;: &quot;regional-australia-bank-2026-12&quot;,
+  &quot;organisation&quot;: &quot;Regional Australia Bank&quot;,
+  &quot;aliases&quot;: [
+    &quot;RAB&quot;,
+    &quot;Regional Australia Bank Ltd&quot;
+  ],
+  &quot;sector&quot;: &quot;Banking&quot;,
+  &quot;country&quot;: &quot;AU&quot;,
+  &quot;status&quot;: &quot;Contained&quot;,
+  &quot;attack_type&quot;: &quot;Unauthorised access&quot;,
+  &quot;impact&quot;: &quot;Contact, account and historical transaction details may be involved; affected members not yet confirmed. Core banking, internet banking and app not compromised; no evidence card numbers, PINs or passwords taken.&quot;,
+  &quot;records_impacted&quot;: null,
+  &quot;data_exposed&quot;: null,
+  &quot;date_hit_text&quot;: &quot;Morning of Wednesday 9 Dec 2026&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-12-09&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-11&quot;,
+  &quot;disclosure_time_aedt&quot;: &quot;Afternoon (SMS to customers)&quot;,
+  &quot;unverified&quot;: false,
+  &quot;location&quot;: {
+    &quot;city&quot;: &quot;Armidale&quot;,
+    &quot;lat&quot;: -30.51,
+    &quot;lon&quot;: 151.67
+  },
+  &quot;sources&quot;: [
+    {
+      &quot;label&quot;: &quot;ABC News live blog (11 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496&quot;
+    },
+    {
+      &quot;label&quot;: &quot;Northern Rivers / NE Times (11 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.netimes.com.au/2026/12/11/regional-australia-bank-the-latest-to-be-targeted-in-wave-of-cyber-security-incidents/&quot;
+    },
+    {
+      &quot;label&quot;: &quot;The Nightly (hacks list)&quot;,
+      &quot;url&quot;: &quot;https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109&quot;
+    }
+  ],
+  &quot;updates&quot;: [],
+  &quot;notes&quot;: &quot;No standalone official notice found; outlets quote CEO David Heine. Customers were texted on Friday afternoon, 11 Dec.&quot;,
+  &quot;sector_slug&quot;: &quot;banking&quot;,
+  &quot;days_to_disclose&quot;: 2,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/regional-australia-bank-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/regional-australia-bank-2026-12.png&quot;,
+  &quot;logo&quot;: null
+}</code></pre>
+
+  <h2 id="embed">Embed the latest incidents</h2>
+  <p>A small list (under 15&nbsp;KB, no cookies, no tracking, no third-party requests) that links each incident back to its page.</p>
+  <div class="emb">
+    <iframe src="../embed/latest/?n=5&amp;country=au&amp;theme=dark" title="Latest cyber incidents from cyberXposed"></iframe>
+    <div>
+      <p>Options go in the URL: <code>n</code> (1 to 10), <code>country</code> (au, ca, global, nz, uk, us or all), <code>sector</code> (a sector slug), <code>theme</code> (dark, light or auto) and <code>verified=1</code> to hide unverified claims.</p>
+      <pre><code>&lt;iframe src=&quot;https://cyberxposed.vercel.app/embed/latest/?n=5&amp;country=au&quot; title=&quot;Latest cyber incidents from cyberXposed&quot;
+  width=&quot;100%&quot; height=&quot;420&quot; style=&quot;border:0;max-width:520px&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;
+&lt;script&gt;addEventListener(&quot;message&quot;,function(e){if(e.origin===&quot;https://cyberxposed.vercel.app&quot;&amp;&amp;e.data.cxEmbed===&quot;latest&quot;)
+  document.querySelectorAll(&#x27;iframe[src*=&quot;/embed/latest/&quot;]&#x27;).forEach(function(f){f.style.height=e.data.height+&quot;px&quot;})})&lt;/script&gt;</code></pre>
+      <p class="mute">The script is optional. It resizes the frame to fit the list.</p>
+    </div>
+  </div>
+
+  <h2>Versioning</h2>
+  <p><code>v1</code> only ever gains fields. Renaming or removing a field, or changing what it means, ships as <code>v2</code> beside it.</p>
+
+  <h2>Licence and credit</h2>
+  <p>Code is MIT. Data is <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: credit "cyberXposed" with a link, and keep the original sources linked. Suggested citation:</p>
+  <pre><code>cyberXposed. Australian cyber incident disclosure tracker (API v1). https://cyberxposed.vercel.app/api/ . CC BY 4.0. Accessed &lt;date&gt;.</code></pre>
+  <p>Spotted a mistake? Every incident page has a "Correct the record" link.</p>
+</section>
+<style>
+.api{max-width:880px}.api h2{margin:36px 0 10px;font-size:20px}.api .lede{font-size:18px;color:#c7c7cc}
+.api code{font:500 .9em "Overpass Mono",ui-monospace,monospace;background:#16161a;border-radius:6px;padding:1px 6px}
+.api pre{background:#0f0f11;border-radius:14px;padding:14px 16px;overflow:auto}.api pre code{background:none;padding:0;font-size:13px;line-height:1.55}
+.api pre.tall{max-height:360px}.api .tbl{overflow-x:auto}.api table{border-collapse:collapse;width:100%}
+.api td,.api th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid #1c1c20;vertical-align:top}.api th{color:#9a9aa0;font-weight:600}
+.api .emb iframe{display:block;width:100%;max-width:460px;height:430px;border:0;border-radius:18px;margin:8px 0 16px}.api pre code{white-space:pre-wrap;overflow-wrap:anywhere}
+.api .mute{color:#9a9aa0;font-size:14px}@media(max-width:760px){.api thead{display:none}.api tr{display:block;padding:10px 0;border-bottom:1px solid #1c1c20}.api td{display:block;border:0;padding:3px 0}}
+</style>
+</main>
+<footer class="site-foot"><div class="cw">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a href="../" class="foot-logo"><span class="lg"><img src="../assets/logo.webp" alt="cyberXposed" width="720" height="141"><img class="lg-x lg-x1" src="../assets/logo.webp" alt="" aria-hidden="true"><img class="lg-x lg-x2" src="../assets/logo.webp" alt="" aria-hidden="true"><span class="lg-cur" aria-hidden="true"></span></span></a>
+      <p>Free, open-source tracking of cyber attacks that affect Australians, from the day of the hit to the day you were told.</p>
+    </div>
+    <nav aria-label="Tools"><h2>Tools</h2><ul>
+      <li><a href="../#check">Company check</a></li>
+      <li><a href="../#feed">Latest Xposures</a></li>
+      <li><a href="../#tracker">Incident tracker</a></li>
+      <li><a href="../#timeline">Disclosure timeline</a></li>
+      <li><a href="../#scorecard">Disclosure scorecard</a></li>
+      <li><a href="../#safe">Stay-safe playbook</a></li>
+      <li><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report an incident</a></li>
+    </ul></nav>
+    <nav aria-label="Resources"><h2>Resources</h2><ul>
+      <li><a href="../#oss">How we verify (2 sources)</a></li>
+      <li><a href="https://www.cyber.gov.au/report-and-recover" target="_blank" rel="noopener">Report cybercrime (ACSC)</a></li>
+      <li><a href="https://www.idcare.org/" target="_blank" rel="noopener">IDCARE identity support</a></li>
+      <li><a href="https://github.com/meemimos/cyberXposed" target="_blank" rel="noopener">Source code on GitHub</a></li>
+      <li><a href="../#oss">Contribute</a></li>
+      <li><a href="https://pqxposed.vercel.app/" target="_blank" rel="noopener">PQXposed, our sister project</a></li>
+    </ul></nav>
+    <div><h2>Privacy</h2>
+      <p>No accounts, no cookies, no tracking pixels. The company check runs in your browser; nothing you type is sent anywhere.</p>
+      <p style="margin-top:8px">We count anonymous page views, referrers and three actions (a check, a share, a source click) with cookieless Vercel Web Analytics. Turn on Do Not Track or Global Privacy Control and nothing is counted.</p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <div class="foot-l">
+      <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
+      <span class="upd">Latest disclosure: 11 Dec 2026 · 95 incidents</span>
+      <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
+    </div>
+    <div class="foot-r">
+      <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners.</span>
+      <nav class="foot-browse" aria-label="Browse incidents"><b>By year</b><a href="../2026/">2026</a><a href="../2025/">2025</a><a href="../2024/">2024</a><a href="../2023/">2023</a><a href="../2022/">2022</a><a href="../2021/">2021</a><b>By sector</b><a href="../sector/aged-care/">Aged care</a><a href="../sector/automotive/">Automotive</a><a href="../sector/aviation/">Aviation</a><a href="../sector/banking/">Banking</a><a href="../sector/cloud/">Cloud</a><a href="../sector/education/">Education</a><a href="../sector/energy/">Energy</a><a href="../sector/entertainment/">Entertainment</a><a href="../sector/financial-services/">Financial services</a><a href="../sector/government/">Government</a><a href="../sector/healthcare/">Healthcare</a><a href="../sector/hospitality/">Hospitality</a><a href="../sector/retail/">Retail</a><a href="../sector/software-supply-chain/">Software supply chain</a><a href="../sector/telecommunications/">Telecommunications</a></nav>
+    </div>
+  </div>
+</div></footer>
+<script>
+(function () {
+  var off = navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl === true;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.cxTrack = function (name) { if (!off) window.va("event", { name: name }); };
+  if (off || location.hostname !== "cyberxposed.vercel.app") return;
+  var s = document.createElement("script"); s.defer = true; s.src = "/_vercel/insights/script.js"; document.head.appendChild(s);
+})();
+</script>
+<script>
+document.querySelectorAll("[data-share]").forEach(function (b) {
+  b.hidden = false;
+  b.addEventListener("click", function () {
+    b.classList.remove("go"); void b.offsetWidth; b.classList.add("go"); setTimeout(function () { b.classList.remove("go"); }, 700);
+    if (window.cxTrack) window.cxTrack("Share clicked");
+    var d = { title: document.title, url: b.dataset.share };
+    if (navigator.share) { navigator.share(d).catch(function () {}); return; }
+    navigator.clipboard.writeText(d.url).then(function () { var t = b.querySelector("span"); var o = t.textContent; b.classList.add("ok"); t.textContent = "Link copied"; setTimeout(function () { b.classList.remove("ok"); t.textContent = o; }, 1800); });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,591 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-08-05",
+  "count": 13,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "country": "GLOBAL"
+ },
+ "data": [
+  {
+   "slug": "chaindrop-npm-worm-2026-08",
+   "organisation": "ChainDrop npm worm (Keyv, cache-manager & others)",
+   "aliases": [
+    "ChainDrop",
+    "Shai-Hulud",
+    "Keyv",
+    "cache-manager",
+    "npm",
+    "Node",
+    "Node.js"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Unknown",
+   "attack_type": "Supply chain: self-spreading credential-stealing worm (Shai-Hulud family)",
+   "impact": "400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Not disclosed (before 4 Aug 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-08-05",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "San Francisco, USA",
+    "lat": 37.77,
+    "lon": -122.42
+   },
+   "sources": [
+    {
+     "label": "Microsoft Security",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm/"
+    },
+    {
+     "label": "CSA Singapore advisory",
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-009/"
+    }
+   ],
+   "updates": [],
+   "notes": "Microsoft blog 4 Aug US time = 5 Aug in Australia (AEST). Hit date not disclosed. Rotate developer credentials if affected versions were installed",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/chaindrop-npm-worm-2026-08.json",
+   "image": "https://cyberxposed.vercel.app/og/chaindrop-npm-worm-2026-08.png",
+   "logo": null
+  },
+  {
+   "slug": "packagist-2026-05",
+   "organisation": "Packagist (PHP / Composer packages)",
+   "aliases": [
+    "Packagist",
+    "PHP",
+    "Composer",
+    "Laravel"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Contained",
+   "attack_type": "Supply chain: malicious install hook",
+   "impact": "8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "~22 May 2026",
+   "est_hit_date": "2026-05-22",
+   "date_disclosed": "2026-05-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": null,
+   "sources": [
+    {
+     "label": "The Cyber Signal",
+     "url": "https://www.thecybersignal.com/packagist-supply-chain-attack-package-json-payload-2026/"
+    },
+    {
+     "label": "DevOps Daily",
+     "url": "https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Discovered by Socket; packages removed from Packagist. No attribution",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/packagist-2026-05/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/packagist-2026-05.json",
+   "image": "https://cyberxposed.vercel.app/og/packagist-2026-05.png",
+   "logo": null
+  },
+  {
+   "slug": "axios-2026-03",
+   "organisation": "Axios (npm package)",
+   "aliases": [
+    "Axios",
+    "npm",
+    "Node",
+    "Node.js",
+    "JavaScript"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Contained",
+   "attack_type": "Supply chain: hijacked maintainer account",
+   "impact": "Backdoored axios 1.14.1 and 0.30.4 installed a cross-platform remote access trojan; ~100M weekly downloads, live ~3 hours",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "31 Mar 2026, ~00:00 UTC",
+   "est_hit_date": "2026-03-31",
+   "date_disclosed": "2026-03-31",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "San Francisco, USA",
+    "lat": 37.77,
+    "lon": -122.42
+   },
+   "sources": [
+    {
+     "label": "Sophos",
+     "url": "https://www.sophos.com/en-us/blog/axios-npm-package-compromised-to-deploy-malware"
+    },
+    {
+     "label": "SecurityWeek",
+     "url": "https://www.securityweek.com/axios-npm-package-breached-in-north-korean-supply-chain-attack/amp/"
+    }
+   ],
+   "updates": [],
+   "notes": "Attributed to North Korean actor UNC1069 (Google) / NICKEL GLADSTONE (Sophos). Versions removed by npm ~3h after publishing",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/axios-2026-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/axios-2026-03.json",
+   "image": "https://cyberxposed.vercel.app/og/axios-2026-03.png",
+   "logo": null
+  },
+  {
+   "slug": "shai-hulud-npm-worm-2025-09",
+   "organisation": "Shai-Hulud npm worm",
+   "aliases": [
+    "Shai-Hulud",
+    "npm worm"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Self-replicating worm in npm packages stealing developer and cloud credentials",
+   "impact": "A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Mid-September 2025 (GitHub notified 14 September)",
+   "est_hit_date": "2025-09-14",
+   "date_disclosed": "2025-09-23",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "San Francisco, USA",
+    "lat": 37.77,
+    "lon": -122.42
+   },
+   "sources": [
+    {
+     "label": "CISA – Widespread Supply Chain Compromise Impacting npm Ecosystem",
+     "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
+    },
+    {
+     "label": "The Record – CISA urges orgs to review software after 'Shai-Hulud' supply chain compromise",
+     "url": "https://therecord.media/cisa-urges-software-reviews-malicious-packages"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Disclosure date is CISA's alert; researcher reports cited by CISA date from 15–17 Sep 2025. GitHub removed 500+ packages (GitHub blog, 22 Sep 2025: https://github.blog/security/supply-chain-security/our-plan-for-a-more-secure-npm-supply-chain/). A later 'Shai-Hulud 2.0' wave is not covered here.",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 9,
+   "url": "https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/shai-hulud-npm-worm-2025-09.json",
+   "image": "https://cyberxposed.vercel.app/og/shai-hulud-npm-worm-2025-09.png",
+   "logo": null
+  },
+  {
+   "slug": "npm-chalk-debug-package-hijack-2025-09",
+   "organisation": "npm 'chalk' / 'debug' package hijack",
+   "aliases": [
+    "chalk",
+    "debug",
+    "npm",
+    "Qix",
+    "npmjs.help"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Maintainer account phishing leading to malicious package versions (crypto-stealer)",
+   "impact": "A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "8 September 2025",
+   "est_hit_date": "2025-09-08",
+   "date_disclosed": "2025-09-08",
+   "disclosure_time_aedt": "About 23:16 (AEST) 8 Sep 2025 – Aikido detection (13:16 UTC)",
+   "unverified": false,
+   "location": {
+    "city": "San Francisco, USA",
+    "lat": 37.77,
+    "lon": -122.42
+   },
+   "sources": [
+    {
+     "label": "Semgrep – chalk, debug and color on npm compromised in new supply chain attack",
+     "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack"
+    },
+    {
+     "label": "The Register – npm developer phished; popular packages hijacked (8 Sep 2025)",
+     "url": "https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email"
+    }
+   ],
+   "updates": [],
+   "notes": "Phishing came from fake domain npmjs.help. Malicious versions largely removed within ~1–2 hours; reported financial losses were minimal. Semgrep is a security vendor (no single official npm/GitHub advisory opened).",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/npm-chalk-debug-package-hijack-2025-09.json",
+   "image": "https://cyberxposed.vercel.app/og/npm-chalk-debug-package-hijack-2025-09.png",
+   "logo": null
+  },
+  {
+   "slug": "salesloft-drift-salesforce-2025-08",
+   "organisation": "Salesloft Drift / Salesforce (UNC6395)",
+   "aliases": [
+    "Salesloft",
+    "Drift",
+    "Salesforce",
+    "UNC6395"
+   ],
+   "sector": "Cloud / SaaS supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Stolen OAuth tokens from third-party chatbot integration used for mass data theft from Salesforce instances",
+   "impact": "Hackers used stolen tokens from the Drift chat app to pull data out of hundreds of companies' Salesforce systems, hunting for passwords and cloud keys.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "8–18 August 2025",
+   "est_hit_date": "2025-08-08",
+   "date_disclosed": "2025-08-27",
+   "disclosure_time_aedt": "09:29 (AEST) 27 Aug 2025 – Google Threat Intelligence advisory (19:29 EDT 26 Aug)",
+   "unverified": false,
+   "location": {
+    "city": "Atlanta, USA",
+    "lat": 33.75,
+    "lon": -84.39
+   },
+   "sources": [
+    {
+     "label": "Google Cloud / GTIG – Widespread Data Theft Targets Salesforce Instances via Salesloft Drift",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
+    },
+    {
+     "label": "SecurityWeek – Hundreds of Salesforce customers hit by widespread data theft campaign",
+     "url": "https://www.securityweek.com/hundreds-of-salesforce-customers-hit-by-widespread-data-theft-campaign/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (range). Salesloft and Salesforce revoked all Drift tokens on 20 Aug 2025 (US). Not a flaw in core Salesforce. GTIG says hundreds of organisations; Salesforce says a small number of instances.",
+   "sector_slug": "cloud",
+   "days_to_disclose": 19,
+   "url": "https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/salesloft-drift-salesforce-2025-08.json",
+   "image": "https://cyberxposed.vercel.app/og/salesloft-drift-salesforce-2025-08.png",
+   "logo": null
+  },
+  {
+   "slug": "polyfill-io-cdn-2024-06",
+   "organisation": "Polyfill.io CDN",
+   "aliases": [
+    "Polyfill",
+    "polyfill.io",
+    "cdn.polyfill.io",
+    "Funnull"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Malicious JavaScript injected via a compromised third-party CDN script",
+   "impact": "A free script embedded on 100,000+ websites began secretly redirecting some mobile visitors to scam and betting sites.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "After the domain changed hands in February 2024 (exact start of malicious code unknown)",
+   "est_hit_date": null,
+   "date_disclosed": "2024-06-25",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": null,
+   "sources": [
+    {
+     "label": "Sansec – Polyfill supply chain attack hits 100K+ sites",
+     "url": "https://sansec.io/research/polyfill-supply-chain-attack"
+    },
+    {
+     "label": "BleepingComputer – Polyfill.io JavaScript supply chain attack impacts over 100K sites",
+     "url": "https://www.bleepingcomputer.com/news/security/polyfillio-javascript-supply-chain-attack-impacts-over-100K-sites/"
+    }
+   ],
+   "updates": [],
+   "notes": "Namecheap put the domain on hold and Cloudflare/Fastly served safe mirrors. Sansec is the security firm that discovered it (not the vendor).",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/polyfill-io-cdn-2024-06.json",
+   "image": "https://cyberxposed.vercel.app/og/polyfill-io-cdn-2024-06.png",
+   "logo": null
+  },
+  {
+   "slug": "snowflake-customer-accounts-2024-06",
+   "organisation": "Snowflake customer accounts (UNC5537)",
+   "aliases": [
+    "Snowflake",
+    "UNC5537",
+    "Ticketmaster",
+    "Santander"
+   ],
+   "sector": "Cloud / SaaS",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion",
+   "impact": "Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "From at least mid-April 2024 (earliest logged access 14 April 2024)",
+   "est_hit_date": "2024-04-14",
+   "date_disclosed": "2024-06-10",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Bozeman, USA",
+    "lat": 45.68,
+    "lon": -111.04
+   },
+   "sources": [
+    {
+     "label": "Google Cloud / Mandiant – UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+    },
+    {
+     "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",
+     "url": "https://www.computerweekly.com/news/366588696/More-than-160-Snowflake-customers-hit-in-targeted-data-theft-spree"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Disclosure date is Mandiant's report; Snowflake's own earlier notice was not opened. Not a breach of Snowflake's own platform. Victims named in sources include Ticketmaster and Santander; Australian victims not verified in opened sources.",
+   "sector_slug": "cloud",
+   "days_to_disclose": 57,
+   "url": "https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/snowflake-customer-accounts-2024-06.json",
+   "image": "https://cyberxposed.vercel.app/og/snowflake-customer-accounts-2024-06.png",
+   "logo": null
+  },
+  {
+   "slug": "xz-utils-backdoor-2024-03",
+   "organisation": "XZ Utils backdoor (liblzma)",
+   "aliases": [
+    "XZ Utils",
+    "xz",
+    "liblzma",
+    "CVE-2024-3094",
+    "Jia Tan"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Malicious maintainer backdoor in open-source library (CVE-2024-3094)",
+   "impact": "A long-con contributor slipped a backdoor into a core Linux compression tool that could have let attackers into SSH servers; it was found by chance before wide rollout.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Backdoored releases 5.6.0 and 5.6.1 published in early 2024; caught before reaching most stable Linux releases",
+   "est_hit_date": null,
+   "date_disclosed": "2024-03-29",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": null,
+   "sources": [
+    {
+     "label": "CISA – Reported Supply Chain Compromise Affecting XZ Utils (CVE-2024-3094)",
+     "url": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
+    },
+    {
+     "label": "iTnews – Curious engineer catches backdoor in Linux compression package",
+     "url": "https://www.itnews.com.au/news/curious-engineer-catches-backdoor-in-linux-compression-package-606599?edate=20240403&eid=1"
+    }
+   ],
+   "updates": [],
+   "notes": "Near miss: no confirmed exploitation. Found by Microsoft engineer Andres Freund investigating a ~500ms slowdown. Disclosure date is US date (30 March in Australia). Hit date left null as release dates were not confirmed in opened sources.",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/xz-utils-backdoor-2024-03.json",
+   "image": "https://cyberxposed.vercel.app/og/xz-utils-backdoor-2024-03.png",
+   "logo": null
+  },
+  {
+   "slug": "moveit-transfer-2023-05",
+   "organisation": "MOVEit Transfer (Progress Software)",
+   "aliases": [
+    "MOVEit",
+    "CVE-2023-34362",
+    "CL0P",
+    "Clop",
+    "LEMURLOOT"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Zero-day SQL injection (CVE-2023-34362) mass-exploited for data theft and extortion by CL0P",
+   "impact": "The CL0P gang mass-exploited a flaw in a popular file-transfer product to steal data from organisations worldwide, then extorted them.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "From 27 May 2023 (US Memorial Day weekend)",
+   "est_hit_date": "2023-05-27",
+   "date_disclosed": "2023-05-31",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Burlington, USA",
+    "lat": 42.5,
+    "lon": -71.2
+   },
+   "sources": [
+    {
+     "label": "CISA/FBI – #StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability (AA23-158A)",
+     "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+    },
+    {
+     "label": "BleepingComputer – New MOVEit Transfer zero-day mass-exploited in data theft attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/new-moveit-transfer-zero-day-mass-exploited-in-data-theft-attacks/amp/"
+    }
+   ],
+   "updates": [],
+   "notes": "Disclosure date is Progress Software's critical advisory (31 May 2023, US time; 1 June in Australia). MOVEit Cloud was also affected and taken offline.",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 4,
+   "url": "https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/moveit-transfer-2023-05.json",
+   "image": "https://cyberxposed.vercel.app/og/moveit-transfer-2023-05.png",
+   "logo": null
+  },
+  {
+   "slug": "3cx-desktop-app-2023-03",
+   "organisation": "3CX Desktop App (3CX)",
+   "aliases": [
+    "3CX",
+    "3CXDesktopApp",
+    "SmoothOperator",
+    "CVE-2023-29059",
+    "UNC4736"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Trojanised signed software update (supply-chain compromise, North Korea-linked UNC4736)",
+   "impact": "A legitimate, signed version of the 3CX business phone app for Windows and Mac was laced with info-stealing malware; 3CX says it has 600,000+ customer companies.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Trojanised installers signed 3 March 2023; security alerts from 22 March 2023",
+   "est_hit_date": "2023-03-03",
+   "date_disclosed": "2023-03-29",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Limassol, Cyprus",
+    "lat": 34.68,
+    "lon": 33.04
+   },
+   "sources": [
+    {
+     "label": "3CX – Initial Results from Mandiant Incident Response",
+     "url": "https://www.3cx.com/blog/news/mandiant-initial-results/"
+    },
+    {
+     "label": "BleepingComputer – Hackers compromise 3CX desktop app in a supply chain attack",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-3cx-desktop-app-in-a-supply-chain-attack/?web_view=true"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (date the malicious build was signed). Disclosure date is US date of first public reports (29 March); in Australia this was 30 March. Mandiant later traced the breach to an earlier supply-chain compromise (X_Trader). CVE-2023-29059.",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 26,
+   "url": "https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/3cx-desktop-app-2023-03.json",
+   "image": "https://cyberxposed.vercel.app/og/3cx-desktop-app-2023-03.png",
+   "logo": null
+  },
+  {
+   "slug": "log4j-log4shell-2021-12",
+   "organisation": "Log4j / Log4Shell (Apache)",
+   "aliases": [
+    "Log4Shell",
+    "Log4j",
+    "CVE-2021-44228",
+    "Apache Log4j2"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Contained",
+   "attack_type": "Critical remote code execution vulnerability (CVE-2021-44228) in a widely used open-source logging library",
+   "impact": "A flaw in a logging library built into countless Java apps let attackers take over servers; the ACSC confirmed active exploitation in Australia.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Exploitation attempts seen from 1 December 2021; public alert 10 December 2021",
+   "est_hit_date": "2021-12-01",
+   "date_disclosed": "2021-12-10",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": null,
+   "sources": [
+    {
+     "label": "ACSC – Australians urged to act on cyber alert (15 Dec 2021)",
+     "url": "https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert"
+    },
+    {
+     "label": "The Register – Log4j RCE latest (13 Dec 2021)",
+     "url": "https://www.theregister.com/2021/12/13/log4j_rce_latest/?mid=1"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date is the earliest exploitation attempts reported by Cloudflare (via The Register). ACSC issued its alert on 10 Dec 2021 and on 21 Dec reported large-volume scanning of Australian entities and ~400 vendors possibly using Log4j. Status 'Contained': patches exist, but unpatched systems remain exposed.",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 9,
+   "url": "https://cyberxposed.vercel.app/incident/log4j-log4shell-2021-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/log4j-log4shell-2021-12.json",
+   "image": "https://cyberxposed.vercel.app/og/log4j-log4shell-2021-12.png",
+   "logo": null
+  },
+  {
+   "slug": "kaseya-vsa-2021-07",
+   "organisation": "Kaseya VSA (REvil ransomware via MSPs)",
+   "aliases": [
+    "Kaseya",
+    "Kaseya VSA",
+    "REvil",
+    "Sodinokibi"
+   ],
+   "sector": "Software supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Supply-chain ransomware (exploited remote management software, fake 'VSA Agent Hot-fix')",
+   "impact": "REvil ransomware was pushed through Kaseya's IT management tool to managed service providers, encrypting more than 1,000 businesses worldwide.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "2 July 2021 (US time); early hours of 3 July 2021 (AEST)",
+   "est_hit_date": "2021-07-03",
+   "date_disclosed": "2021-07-03",
+   "disclosure_time_aedt": "About 04:00 (AEST) 3 July 2021 – Kaseya update quoted 'as of 2:00 PM EDT' 2 July",
+   "unverified": false,
+   "location": {
+    "city": "Miami, USA",
+    "lat": 25.76,
+    "lon": -80.19
+   },
+   "sources": [
+    {
+     "label": "CISA – Kaseya VSA Supply-Chain Ransomware Attack",
+     "url": "https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack"
+    },
+    {
+     "label": "BleepingComputer – REvil ransomware hits 1,000+ companies in MSP supply-chain attack",
+     "url": "https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date converted from US Eastern time; attack began on the US 4 July long weekend. Kaseya told customers to shut down on-premises VSA servers. ACSC also issued a High alert (cyber.gov.au) but it does not quantify Australian victims.",
+   "sector_slug": "software-supply-chain",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/kaseya-vsa-2021-07/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/kaseya-vsa-2021-07.json",
+   "image": "https://cyberxposed.vercel.app/og/kaseya-vsa-2021-07.png",
+   "logo": null
+  }
+ ]
+}
