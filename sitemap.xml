@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cyberxposed.vercel.app/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/api/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/api/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/</loc><lastmod>2023-03-29</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/airtasker-2026-11/</loc><lastmod>2026-11-14</lastmod></url>
@@ -25,6 +25,7 @@
   <url><loc>https://cyberxposed.vercel.app/incident/cs-energy-2021-11/</loc><lastmod>2021-11-30</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/david-jones-2026-12/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/incident/deloitte-2026-12/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/doordash-2026-12/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/</loc><lastmod>2023-11-11</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/dymocks-2023-09/</loc><lastmod>2023-09-08</lastmod></url>
@@ -91,25 +92,25 @@
   <url><loc>https://cyberxposed.vercel.app/incident/westjet-2025-06/</loc><lastmod>2025-06-13</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/woolworths-2026-12/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/</loc><lastmod>2024-03-29</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/2026/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/2025/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/2024/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/2023/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/2022/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/2021/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/aged-care/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/automotive/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/aviation/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/banking/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/cloud/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/education/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/energy/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/entertainment/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/financial-services/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/government/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/healthcare/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/hospitality/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/retail/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/software-supply-chain/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://cyberxposed.vercel.app/sector/telecommunications/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/2026/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/2025/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/2024/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/2023/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/2022/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/2021/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/aged-care/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/automotive/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/aviation/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/banking/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/cloud/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/education/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/energy/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/entertainment/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/financial-services/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/government/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/healthcare/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/hospitality/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/retail/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/software-supply-chain/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://cyberxposed.vercel.app/sector/telecommunications/</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>

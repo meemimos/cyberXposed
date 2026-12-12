@@ -7,6 +7,22 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
+      "title": "Deloitte (US) took 82 days to tell the public",
+      "summary": "Deloitte (US) (Professional services): Unauthorised access to payroll records. Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.",
+      "date_published": "2026-12-12T00:00:00+11:00",
+      "tags": [
+        "data-breach"
+      ],
+      "_cyberxposed": {
+        "organisation": "Deloitte (US)",
+        "sector": "Professional services",
+        "country": "US",
+        "status": "Contained"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/",
       "title": "Regional Australia Bank took 2 days to tell the public",
@@ -842,25 +858,6 @@
         "sector": "Education",
         "country": "AU",
         "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/powerschool-2025-01/",
-      "url": "https://cyberxposed.vercel.app/incident/powerschool-2025-01/",
-      "title": "PowerSchool took 16 days to tell the public",
-      "summary": "PowerSchool (Education technology): Data theft using a compromised credential on the PowerSource support portal; extortion. Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.",
-      "date_published": "2025-01-07T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "data-breach",
-        "health",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "PowerSchool",
-        "sector": "Education technology",
-        "country": "US",
-        "status": "Resolved"
       }
     }
   ]

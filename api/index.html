@@ -56,10 +56,10 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 95 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 96 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
-  <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (29), e.g. <code>aged-care</code></td></tr>
+  <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (30), e.g. <code>aged-care</code></td></tr>
   <tr><td><code>latest.json</code></td><td>Compact list for widgets and tickers</td></tr>
   <tr><td><code>stats.json</code></td><td>Counts and the median days to disclose (verified incidents only)</td></tr>
   <tr><td><code>schema.json</code></td><td>JSON Schema for one incident</td></tr>
@@ -81,50 +81,47 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
 
   <h2>One record</h2>
   <pre class="tall"><code>{
-  &quot;slug&quot;: &quot;regional-australia-bank-2026-12&quot;,
-  &quot;organisation&quot;: &quot;Regional Australia Bank&quot;,
+  &quot;slug&quot;: &quot;deloitte-2026-12&quot;,
+  &quot;organisation&quot;: &quot;Deloitte (US)&quot;,
   &quot;aliases&quot;: [
-    &quot;RAB&quot;,
-    &quot;Regional Australia Bank Ltd&quot;
+    &quot;Deloitte&quot;,
+    &quot;Deloitte LLP&quot;,
+    &quot;Deloitte &amp; Touche&quot;
   ],
-  &quot;sector&quot;: &quot;Banking&quot;,
-  &quot;country&quot;: &quot;AU&quot;,
+  &quot;sector&quot;: &quot;Professional services&quot;,
+  &quot;country&quot;: &quot;US&quot;,
   &quot;status&quot;: &quot;Contained&quot;,
-  &quot;attack_type&quot;: &quot;Unauthorised access&quot;,
-  &quot;impact&quot;: &quot;Contact, account and historical transaction details may be involved; affected members not yet confirmed. Core banking, internet banking and app not compromised; no evidence card numbers, PINs or passwords taken.&quot;,
+  &quot;attack_type&quot;: &quot;Unauthorised access to payroll records&quot;,
+  &quot;impact&quot;: &quot;Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.&quot;,
   &quot;records_impacted&quot;: null,
   &quot;data_exposed&quot;: null,
-  &quot;date_hit_text&quot;: &quot;Morning of Wednesday 9 Dec 2026&quot;,
-  &quot;est_hit_date&quot;: &quot;2026-12-09&quot;,
-  &quot;date_disclosed&quot;: &quot;2026-12-11&quot;,
-  &quot;disclosure_time_aedt&quot;: &quot;Afternoon (SMS to customers)&quot;,
+  &quot;date_hit_text&quot;: &quot;21 Sep 2026 (US time; identified and blocked the same day)&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-09-21&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-12&quot;,
+  &quot;disclosure_time_aedt&quot;: null,
   &quot;unverified&quot;: false,
   &quot;location&quot;: {
-    &quot;city&quot;: &quot;Armidale&quot;,
-    &quot;lat&quot;: -30.51,
-    &quot;lon&quot;: 151.67
+    &quot;city&quot;: &quot;New York&quot;,
+    &quot;lat&quot;: 40.71,
+    &quot;lon&quot;: -74.01
   },
   &quot;sources&quot;: [
     {
-      &quot;label&quot;: &quot;ABC News live blog (11 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496&quot;
+      &quot;label&quot;: &quot;Bloomberg – Deloitte US payroll data hacked in September cyber incident&quot;,
+      &quot;url&quot;: &quot;https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident&quot;
     },
     {
-      &quot;label&quot;: &quot;Northern Rivers / NE Times (11 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.netimes.com.au/2026/12/11/regional-australia-bank-the-latest-to-be-targeted-in-wave-of-cyber-security-incidents/&quot;
-    },
-    {
-      &quot;label&quot;: &quot;The Nightly (hacks list)&quot;,
-      &quot;url&quot;: &quot;https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109&quot;
+      &quot;label&quot;: &quot;Reuters via The Star – Deloitte says US employee payroll data affected&quot;,
+      &quot;url&quot;: &quot;https://www.thestar.com.my/tech/tech-news/2026/12/12/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident&quot;
     }
   ],
   &quot;updates&quot;: [],
-  &quot;notes&quot;: &quot;No standalone official notice found; outlets quote CEO David Heine. Customers were texted on Friday afternoon, 11 Dec.&quot;,
-  &quot;sector_slug&quot;: &quot;banking&quot;,
-  &quot;days_to_disclose&quot;: 2,
-  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/&quot;,
-  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/regional-australia-bank-2026-12.json&quot;,
-  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/regional-australia-bank-2026-12.png&quot;,
+  &quot;notes&quot;: &quot;Global (non-AU) record. Disclosed Friday 11 Dec US time = 12 Dec AEDT. Hit date is the US date. Deloitte finished its analysis on 12 Nov; notification letters dated 11 Dec. No official Deloitte notice found; both outlets quote Deloitte&#x27;s statement.&quot;,
+  &quot;sector_slug&quot;: &quot;professional-services&quot;,
+  &quot;days_to_disclose&quot;: 82,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/deloitte-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/deloitte-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/deloitte-2026-12.png&quot;,
   &quot;logo&quot;: null
 }</code></pre>
 
@@ -191,7 +188,7 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 11 Dec 2026 · 95 incidents</span>
+      <span class="upd">Latest disclosure: 12 Dec 2026 · 96 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">

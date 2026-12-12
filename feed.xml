@@ -5,8 +5,16 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Deloitte (US) took 82 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/deloitte-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/deloitte-2026-12/</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+<description>Deloitte (US) (Professional services): Unauthorised access to payroll records. Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.</description>
+<category>data-breach</category>
+</item>
 <item>
 <title>Regional Australia Bank took 2 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</link>
@@ -454,17 +462,6 @@
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</guid>
 <pubDate>Mon, 27 Jan 2025 13:00:00 +0000</pubDate>
 <description>University of Notre Dame Australia (Education): Cyber attack (Fog ransomware group claimed). Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.</description>
-<category>ransomware</category>
-</item>
-<item>
-<title>PowerSchool took 16 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/powerschool-2025-01/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/powerschool-2025-01/</guid>
-<pubDate>Mon, 06 Jan 2025 13:00:00 +0000</pubDate>
-<description>PowerSchool (Education technology): Data theft using a compromised credential on the PowerSource support portal; extortion. Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.</description>
-<category>credentials</category>
-<category>data-breach</category>
-<category>health</category>
 <category>ransomware</category>
 </item>
 </channel>

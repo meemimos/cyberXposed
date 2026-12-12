@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-12",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "professional-services"
+ },
+ "data": [
+  {
+   "slug": "deloitte-2026-12",
+   "organisation": "Deloitte (US)",
+   "aliases": [
+    "Deloitte",
+    "Deloitte LLP",
+    "Deloitte & Touche"
+   ],
+   "sector": "Professional services",
+   "country": "US",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to payroll records",
+   "impact": "Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "21 Sep 2026 (US time; identified and blocked the same day)",
+   "est_hit_date": "2026-09-21",
+   "date_disclosed": "2026-12-12",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "New York",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "sources": [
+    {
+     "label": "Bloomberg – Deloitte US payroll data hacked in September cyber incident",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
+    },
+    {
+     "label": "Reuters via The Star – Deloitte says US employee payroll data affected",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "Global (non-AU) record. Disclosed Friday 11 Dec US time = 12 Dec AEDT. Hit date is the US date. Deloitte finished its analysis on 12 Nov; notification letters dated 11 Dec. No official Deloitte notice found; both outlets quote Deloitte's statement.",
+   "sector_slug": "professional-services",
+   "days_to_disclose": 82,
+   "url": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/deloitte-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/deloitte-2026-12.png",
+   "logo": null
+  }
+ ]
+}

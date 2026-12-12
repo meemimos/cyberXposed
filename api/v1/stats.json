@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 95,
+  "updated": "2026-12-12",
+  "count": 96,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,17 +11,17 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": {
-  "incidents": 95,
-  "verified": 89,
+  "incidents": 96,
+  "verified": 90,
   "unverified": 6,
-  "median_days_to_disclose": 3.0,
-  "with_known_hit_date": 68,
+  "median_days_to_disclose": 3,
+  "with_known_hit_date": 69,
   "records_impacted_au": 63137260,
   "by_country": {
    "AU": 65,
    "GLOBAL": 13,
    "UK": 4,
-   "US": 3,
+   "US": 4,
    "CA": 2,
    "NZ": 2
   },
@@ -52,18 +52,19 @@
    "logistics": 1,
    "media": 1,
    "online-marketplace": 1,
+   "professional-services": 1,
    "transport": 1,
    "transport-and-logistics": 1,
    "travel": 1
   },
   "by_status": {
+   "Contained": 34,
    "Resolved": 34,
-   "Contained": 33,
    "Investigating": 11,
    "Unknown": 11
   },
   "by_year": {
-   "2026": 33,
+   "2026": 34,
    "2025": 17,
    "2023": 12,
    "2024": 12,

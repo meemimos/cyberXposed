@@ -1,5 +1,41 @@
 [
   {
+    "slug": "deloitte-2026-12",
+    "organisation": "Deloitte (US)",
+    "sector": "Professional services",
+    "date_hit_text": "21 Sep 2026 (US time; identified and blocked the same day)",
+    "est_hit_date": "2026-09-21",
+    "date_disclosed": "2026-12-12",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to payroll records",
+    "impact": "Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Bloomberg – Deloitte US payroll data hacked in September cyber incident",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
+      },
+      {
+        "label": "Reuters via The Star – Deloitte says US employee payroll data affected",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident"
+      }
+    ],
+    "notes": "Global (non-AU) record. Disclosed Friday 11 Dec US time = 12 Dec AEDT. Hit date is the US date. Deloitte finished its analysis on 12 Nov; notification letters dated 11 Dec. No official Deloitte notice found; both outlets quote Deloitte's statement.",
+    "country": "US",
+    "aliases": [
+      "Deloitte",
+      "Deloitte LLP",
+      "Deloitte & Touche"
+    ],
+    "location": {
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    }
+  },
+  {
     "slug": "david-jones-2026-12",
     "organisation": "David Jones",
     "sector": "Retail",
