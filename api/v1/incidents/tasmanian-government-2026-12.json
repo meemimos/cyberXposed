@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-12",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "tasmanian-government-2026-12",
+  "organisation": "Tasmanian Government",
+  "aliases": [
+   "Tasmania",
+   "Tas Government"
+  ],
+  "sector": "Government",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access to internal ICT system",
+  "impact": "Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Overnight 11–12 Dec 2026",
+  "est_hit_date": "2026-12-11",
+  "date_disclosed": "2026-12-12",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Hobart",
+   "lat": -42.88,
+   "lon": 147.33
+  },
+  "sources": [
+   {
+    "label": "Tasmanian Government release via National Tribune (12 Dec)",
+    "url": "https://www.nationaltribune.com.au/cybersecurity-incident-confirmed-overnight"
+   },
+   {
+    "label": "ABC News (12 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate (identified overnight). Department not named; confirmed by Science Minister Felix Ellis. Investigations continuing with the Australian Government.",
+  "sector_slug": "government",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmanian-government-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/tasmanian-government-2026-12.png",
+  "logo": null
+ }
+}

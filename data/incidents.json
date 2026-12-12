@@ -4006,5 +4006,40 @@
       "lat": 30.27,
       "lon": -97.74
     }
+  },
+  {
+    "slug": "tasmanian-government-2026-12",
+    "organisation": "Tasmanian Government",
+    "sector": "Government",
+    "date_hit_text": "Overnight 11–12 Dec 2026",
+    "est_hit_date": "2026-12-11",
+    "date_disclosed": "2026-12-12",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to internal ICT system",
+    "impact": "Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Tasmanian Government release via National Tribune (12 Dec)",
+        "url": "https://www.nationaltribune.com.au/cybersecurity-incident-confirmed-overnight"
+      },
+      {
+        "label": "ABC News (12 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+      }
+    ],
+    "notes": "Hit date approximate (identified overnight). Department not named; confirmed by Science Minister Felix Ellis. Investigations continuing with the Australian Government.",
+    "country": "AU",
+    "aliases": [
+      "Tasmania",
+      "Tas Government"
+    ],
+    "location": {
+      "city": "Hobart",
+      "lat": -42.88,
+      "lon": 147.33
+    }
   }
 ]

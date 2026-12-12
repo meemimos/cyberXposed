@@ -8,6 +8,14 @@
 <lastBuildDate>Fri, 11 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Tasmanian Government took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+<description>Tasmanian Government (Government): Unauthorised access to internal ICT system. Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services</description>
+<category>government</category>
+</item>
+<item>
 <title>Deloitte (US) took 82 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/deloitte-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/deloitte-2026-12/</guid>
@@ -453,16 +461,6 @@
 <category>financial</category>
 <category>ransomware</category>
 <category>supply-chain</category>
-</item>
-<item>
-<title>Australian superannuation funds (AustralianSuper, Rest and others) took 6 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/</guid>
-<pubDate>Thu, 03 Apr 2025 13:00:00 +0000</pubDate>
-<description>Australian superannuation funds (AustralianSuper, Rest and others) (Financial services / Superannuation): Credential stuffing / account takeover. Coordinated logins with stolen passwords hit member accounts at several super funds; some retirement savings withdrawn (AustralianSuper: 10 members, reimbursed)</description>
-<category>credentials</category>
-<category>data-breach</category>
-<category>financial</category>
 </item>
 </channel>
 </rss>
