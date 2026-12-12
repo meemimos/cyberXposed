@@ -1,0 +1,34 @@
+name: Weekly email digest
+
+# One short run a week: Monday 7:00 AEDT (Sunday 20:00 UTC; 6:00 AEST in winter).
+# Builds the digest from the incidents added to main in the past seven days and sends it with Buttondown.
+# Needs the repository secret BUTTONDOWN_API_KEY. Without it, the run does nothing.
+on:
+  schedule:
+    - cron: "0 20 * * 0"
+  workflow_dispatch:
+    inputs:
+      status:
+        description: "about_to_send sends to subscribers; draft saves it in Buttondown for review"
+        default: draft
+        type: choice
+        options: [draft, about_to_send]
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # git history tells the script what was added this week
+      - name: Build and send the digest
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          DIGEST_STATUS: ${{ inputs.status || 'about_to_send' }}
+        run: |
+          if [ -z "$BUTTONDOWN_API_KEY" ]; then echo "::notice::BUTTONDOWN_API_KEY is not set; skipping"; exit 0; fi
+          python3 scripts/digest.py send

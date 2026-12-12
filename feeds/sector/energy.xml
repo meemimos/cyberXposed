@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the energy sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the energy sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Tue, 21 Jul 2026 14:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/energy.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Origin Energy took 21 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</guid>
+<pubDate>Tue, 21 Jul 2026 14:00:00 +0000</pubDate>
+<description>Origin Energy (Energy): Unauthorised access. ~900k current &amp; former customers; partial card/bank details</description>
+<category>financial</category>
+</item>
+<item>
+<title>Nova Scotia Power took 40 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</guid>
+<pubDate>Sun, 27 Apr 2025 14:00:00 +0000</pubDate>
+<description>Nova Scotia Power (Energy): Ransomware and data theft. About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>CS Energy took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/cs-energy-2021-11/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/cs-energy-2021-11/</guid>
+<pubDate>Mon, 29 Nov 2021 13:00:00 +0000</pubDate>
+<description>CS Energy (Energy): Ransomware. Corporate IT network infected; Callide and Kogan Creek power stations kept generating and customers' supply was not affected.</description>
+<category>government</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Colonial Pipeline took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/colonial-pipeline-2021-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/colonial-pipeline-2021-05/</guid>
+<pubDate>Fri, 07 May 2021 14:00:00 +0000</pubDate>
+<description>Colonial Pipeline (Energy): Ransomware (DarkSide) via a leaked VPN password. The largest US fuel pipeline shut down for six days, causing fuel shortages and panic buying on the US East Coast. Colonial paid about US$4.4m in ransom; the FBI later recovered part of it.</description>
+<category>credentials</category>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the aged care sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the aged care sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Thu, 03 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/aged-care.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Regis Healthcare took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/regis-healthcare-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/regis-healthcare-2026-12/</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+<description>Regis Healthcare (Aged care): Unauthorised access. Limited employee, resident &amp; visitor data; no clinical, ID, govt ID or financial data found</description>
+<category>financial</category>
+<category>health</category>
+</item>
+</channel>
+</rss>

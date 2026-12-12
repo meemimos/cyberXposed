@@ -14,6 +14,7 @@ __SEO__
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 __PWA__
 <link rel="alternate" type="application/rss+xml" title="cyberXposed incidents (RSS)" href="feed.xml">
+<link rel="alternate" type="application/atom+xml" title="cyberXposed incidents (Atom)" href="atom.xml">
 <link rel="alternate" type="application/feed+json" title="cyberXposed incidents (JSON Feed)" href="feed.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -439,6 +440,19 @@ td .srcs{margin:0}
 
 /* oss */
 .og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+/* subscribe */
+.sub-g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.sub-f{max-width:560px}.sub-f input[type=email]{flex:1;border:0;background:transparent;color:var(--ink);font:500 16px var(--mono);min-height:44px;padding:0 10px}.sub-f input:focus-visible{outline:none}
+.sub-f:focus-within{border-color:#8a8a93;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
+.sub-note{color:#8a8a93;font-size:13px;margin:12px 0 0}.sub-note a{color:var(--ink)}
+.feeds{background:#0b0b0c;border-radius:16px;padding:22px 22px 18px}.feeds h3{margin:0 0 6px;font-size:17px}.feeds p{color:var(--mute);font-size:14px;margin:0 0 14px}
+.feed-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.feed-l a{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;background:#121214;border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none;min-height:44px}
+.feed-l a:hover,.feed-l a:focus-visible{background:#18181b}.feed-l .ic{grid-row:span 2;color:#8a8a93;font-size:20px}.feed-l .ic .a{color:var(--cyan)}
+.feed-l span{font:600 14px Overpass,sans-serif}.feed-l small{color:#8a8a93;font:500 12px var(--mono)}
+.feed-more{display:inline-flex;align-items:center;gap:4px;margin-top:14px;color:var(--cyan);font:600 14px Overpass,sans-serif;text-decoration:none}.feed-more .ic{font-size:16px}
+@media(max-width:980px){.sub-g{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.feed-l{grid-template-columns:1fr}.sub-f{flex-wrap:wrap}.sub-f input[type=email]{padding-left:36px;flex-basis:100%}.sub-f .cta{flex:1}}
 .og div{background:#0e0e10;border:0;border-radius:14px;padding:16px}
 pre{background:#050505;border:1px solid var(--line);border-radius:12px;padding:14px;overflow-x:auto;font:500 14px var(--mono);color:var(--green);margin:16px 0 0}
 .term{margin-top:16px;background:#050505;border:1px solid var(--line);border-radius:12px;overflow:hidden}
@@ -674,6 +688,32 @@ __SCORECARD__
   <p class="meta" id="sDisc" style="margin-top:14px"></p>
 </div></section>
 
+<section class="band" id="subscribe"><div class="wrap sub-g">
+  <div>
+    <p class="kicker">subscribe<i>//</i>weekly<i>//</i>no tracking</p>
+    <h2>Get the week's Xposures in your inbox</h2>
+    <p class="lead">One short email every Monday morning: new incidents, how long each company took to tell you, and one stay-safe tip. No tracking pixels. Unsubscribe in one click.</p>
+    <form class="check sub-f" action="https://buttondown.com/api/emails/embed-subscribe/cyberxposed" method="post" target="_blank">
+      <label class="sr" for="subEmail">Email address</label>
+      <span class="q-ic">__IC_MAIL__</span><input id="subEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+      <input type="hidden" name="tag" value="weekly">
+      <button class="cta" type="submit">Subscribe</button>
+    </form>
+    <p class="sub-note">Sent by <a href="https://buttondown.com/legal/privacy" target="_blank" rel="noopener">Buttondown</a>. We only store your email address.</p>
+  </div>
+  <div class="feeds">
+    <h3>Or follow in a feed reader</h3>
+    <p>Works with Feedly, Inoreader, NetNewsWire, Slack and Teams. Updated whenever a new incident is verified.</p>
+    <ul class="feed-l">
+      <li><a href="feed.xml">__IC_RSS__<span>RSS</span><small>All incidents</small></a></li>
+      <li><a href="atom.xml">__IC_RSS__<span>Atom</span><small>All incidents</small></a></li>
+      <li><a href="feed.json">__IC_RSS__<span>JSON Feed</span><small>All incidents</small></a></li>
+      <li><a href="feeds/au.xml">__IC_RSS__<span>Australia only</span><small>RSS</small></a></li>
+    </ul>
+    <a class="feed-more" href="feeds/">Feeds by country and sector __IC_NEXT__</a>
+  </div>
+</div></section>
+
 <section class="band" id="oss"><div class="wrap">
   <p class="kicker">open source<i>//</i>MIT code<i>//</i>CC BY data</p>
   <h2>Built in the open. Help track it.</h2>
@@ -681,7 +721,7 @@ __SCORECARD__
   <div class="og">
     <div><h3>Report an incident</h3><p>Open an issue with two sources: an official statement and a reputable outlet. No coding needed.</p></div>
     <div><h3>Fix or update</h3><p>Status changed? A date is wrong? Send a pull request with the source. Every change is reviewed.</p></div>
-    <div><h3>Build a feature</h3><p>Plain HTML, CSS and JS, plus one tiny Python build script. Ideas: more countries, RSS, charts by sector, per-incident pages.</p></div>
+    <div><h3>Build a feature</h3><p>Plain HTML, CSS and JS, plus one tiny Python build script. Ideas: more countries, charts by sector, alerts for one company.</p></div>
   </div>
   <div class="term"><div class="term-top"><i></i><i></i><i></i><span>run it locally</span><button class="copy" type="button" id="copyBtn">__IC_COPY__<span>Copy</span></button></div><pre tabindex="0" aria-label="Commands to run cyberXposed locally"><code id="runcode">git clone https://github.com/meemimos/cyberXposed
 cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</code></pre></div>
@@ -701,6 +741,7 @@ cd cyberXposed &amp;&amp; python3 scripts/build.py &amp;&amp; open index.html</c
       <li><a href="#timeline">Disclosure timeline</a></li>
       <li><a href="#scorecard">Disclosure scorecard</a></li>
       <li><a href="#safe">Stay-safe playbook</a></li>
+      <li><a href="#subscribe">Weekly email and RSS</a></li>
       <li><a href="https://github.com/meemimos/cyberXposed/issues/new?template=new-incident.yml" target="_blank" rel="noopener">Report an incident</a></li>
     </ul></nav>
     <nav aria-label="Resources"><h2>Resources</h2><ul>

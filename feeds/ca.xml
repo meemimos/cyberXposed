@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in Canada</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in Canada, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Thu, 12 Jun 2025 14:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/ca.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>WestJet told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/westjet-2025-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/westjet-2025-06/</guid>
+<pubDate>Thu, 12 Jun 2025 14:00:00 +0000</pubDate>
+<description>WestJet (Aviation): Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider. About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
+<title>Nova Scotia Power took 40 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</guid>
+<pubDate>Sun, 27 Apr 2025 14:00:00 +0000</pubDate>
+<description>Nova Scotia Power (Energy): Ransomware and data theft. About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>

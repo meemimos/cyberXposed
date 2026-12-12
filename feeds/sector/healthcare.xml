@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the healthcare sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the healthcare sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Wed, 09 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/healthcare.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Latrobe Community Health Service cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Latrobe Community Health Service (Healthcare / Community health &amp; NDIS): Data theft / extortion. Unauthorised external access to internal information; LCHS says some client and staff data has been published online. No bank or financial institution details found. 2027 Dataleaks claims client health records, staff pay data and booking records (claim details unverified).</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>ForHealth Group Australia took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>ForHealth Group Australia (Healthcare / Primary care (medical &amp; dental centres)): Data theft / extortion. ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Monash IVF took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+<description>Monash IVF (Healthcare): Social engineering + website vulnerability. Health, treatment, Medicare &amp; bank details copied</description>
+<category>financial</category>
+<category>health</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>Cabrini Health told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+<description>Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info</description>
+<category>health</category>
+</item>
+<item>
+<title>Manage My Health cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</guid>
+<pubDate>Tue, 30 Dec 2025 13:00:00 +0000</pubDate>
+<description>Manage My Health (Healthcare (patient portal)): Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'. Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Genea took 5 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/genea-2025-02/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/genea-2025-02/</guid>
+<pubDate>Tue, 18 Feb 2025 13:00:00 +0000</pubDate>
+<description>Genea (Healthcare (fertility)): Ransomware / data theft. IVF provider's patient management data (names, Medicare numbers, diagnoses, clinical notes) stolen and published on the dark web</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Synnovis (NHS pathology, London) took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/synnovis-2024-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/synnovis-2024-06/</guid>
+<pubDate>Mon, 03 Jun 2024 14:00:00 +0000</pubDate>
+<description>Synnovis (NHS pathology, London) (Healthcare / pathology): Ransomware (Qilin). Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>MediSecure took 33 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/medisecure-2024-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/medisecure-2024-05/</guid>
+<pubDate>Wed, 15 May 2024 14:00:00 +0000</pubDate>
+<description>MediSecure (Healthcare): Ransomware / data theft. E-script provider's prescription data stolen (names, DOB, Medicare numbers, prescriptions); 6.5TB taken and some posted online</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Change Healthcare (UnitedHealth Group) took 9 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/change-healthcare-2024-02/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/change-healthcare-2024-02/</guid>
+<pubDate>Tue, 20 Feb 2024 13:00:00 +0000</pubDate>
+<description>Change Healthcare (UnitedHealth Group) (Healthcare / payments): Ransomware (ALPHV/BlackCat) via stolen credentials on a remote-access portal without MFA. The largest US health data breach: about 190 million people. Prescription and claims processing across the US stalled for weeks. UnitedHealth paid a reported US$22m ransom.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>financial</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>St Vincent's Health Australia took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/st-vincents-health-australia-2023-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/st-vincents-health-australia-2023-12/</guid>
+<pubDate>Thu, 21 Dec 2023 13:00:00 +0000</pubDate>
+<description>St Vincent's Health Australia (Healthcare): Network intrusion with data exfiltration. About 4.3GB of system, configuration and network credential data stolen; forensic review found no evidence patient medical, ID or banking data was taken.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>financial</category>
+<category>health</category>
+</item>
+<item>
+<title>Australian Clinical Labs (Medlab Pathology) took 268 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/australian-clinical-labs-2022-10/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/australian-clinical-labs-2022-10/</guid>
+<pubDate>Wed, 26 Oct 2022 13:00:00 +0000</pubDate>
+<description>Australian Clinical Labs (Medlab Pathology) (Healthcare / pathology): Ransomware / data theft (data later posted on the dark web). Personal, Medicare, credit card and some pathology data of patients and staff stolen from Medlab's IT system and later published online.</description>
+<category>data-breach</category>
+<category>government</category>
+<category>health</category>
+<category>policy</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Waikato District Health Board told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/waikato-dhb-2021-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/waikato-dhb-2021-05/</guid>
+<pubDate>Mon, 17 May 2021 14:00:00 +0000</pubDate>
+<description>Waikato District Health Board (Healthcare / public hospitals): Ransomware. A full IT outage across Waikato's five hospitals: surgeries were cancelled and patients diverted for weeks. Stolen patient and staff data was later leaked.</description>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>UnitingCare Queensland took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/unitingcare-queensland-2021-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/unitingcare-queensland-2021-04/</guid>
+<pubDate>Sun, 25 Apr 2021 14:00:00 +0000</pubDate>
+<description>UnitingCare Queensland (Healthcare / Aged care): Ransomware (REvil/Sodinokibi). IT systems at hospitals (including The Wesley and St Andrew's War Memorial) and aged care homes taken offline; staff switched to paper; some services rescheduled.</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Eastern Health took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/eastern-health-2021-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/eastern-health-2021-03/</guid>
+<pubDate>Wed, 17 Mar 2021 13:00:00 +0000</pubDate>
+<description>Eastern Health (Healthcare / public hospitals): Ransomware. Melbourne hospital IT systems (Box Hill, Maroondah, Angliss, Healesville and others) taken offline; less urgent elective surgery postponed for about three weeks.</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>

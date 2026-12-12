@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in Global attacks</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in Global attacks, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Tue, 04 Aug 2026 14:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/global.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ChainDrop npm worm (Keyv, cache-manager &amp; others) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/</guid>
+<pubDate>Tue, 04 Aug 2026 14:00:00 +0000</pubDate>
+<description>ChainDrop npm worm (Keyv, cache-manager &amp; others) (Software supply chain): Supply chain: self-spreading credential-stealing worm (Shai-Hulud family). 400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself</description>
+<category>credentials</category>
+<category>software</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Packagist (PHP / Composer packages) told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/packagist-2026-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/packagist-2026-05/</guid>
+<pubDate>Thu, 21 May 2026 14:00:00 +0000</pubDate>
+<description>Packagist (PHP / Composer packages) (Software supply chain): Supply chain: malicious install hook. 8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure</description>
+<category>software</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Axios (npm package) told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/axios-2026-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/axios-2026-03/</guid>
+<pubDate>Mon, 30 Mar 2026 13:00:00 +0000</pubDate>
+<description>Axios (npm package) (Software supply chain): Supply chain: hijacked maintainer account. Backdoored axios 1.14.1 and 0.30.4 installed a cross-platform remote access trojan; ~100M weekly downloads, live ~3 hours</description>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>Shai-Hulud npm worm took 9 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</guid>
+<pubDate>Mon, 22 Sep 2025 14:00:00 +0000</pubDate>
+<description>Shai-Hulud npm worm (Software supply chain): Self-replicating worm in npm packages stealing developer and cloud credentials. A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.</description>
+<category>credentials</category>
+<category>policy</category>
+<category>software</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>npm 'chalk' / 'debug' package hijack told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</guid>
+<pubDate>Sun, 07 Sep 2025 14:00:00 +0000</pubDate>
+<description>npm 'chalk' / 'debug' package hijack (Software supply chain): Maintainer account phishing leading to malicious package versions (crypto-stealer). A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.</description>
+<category>credentials</category>
+<category>crypto-assets</category>
+<category>financial</category>
+<category>software</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Salesloft Drift / Salesforce (UNC6395) took 19 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</guid>
+<pubDate>Tue, 26 Aug 2025 14:00:00 +0000</pubDate>
+<description>Salesloft Drift / Salesforce (UNC6395) (Cloud / SaaS supply chain): Stolen OAuth tokens from third-party chatbot integration used for mass data theft from Salesforce instances. Hackers used stolen tokens from the Drift chat app to pull data out of hundreds of companies' Salesforce systems, hunting for passwords and cloud keys.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>Polyfill.io CDN cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/polyfill-io-cdn-2024-06/</guid>
+<pubDate>Mon, 24 Jun 2024 14:00:00 +0000</pubDate>
+<description>Polyfill.io CDN (Software supply chain): Malicious JavaScript injected via a compromised third-party CDN script. A free script embedded on 100,000+ websites began secretly redirecting some mobile visitors to scam and betting sites.</description>
+<category>software</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Snowflake customer accounts (UNC5537) took 57 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</guid>
+<pubDate>Sun, 09 Jun 2024 14:00:00 +0000</pubDate>
+<description>Snowflake customer accounts (UNC5537) (Cloud / SaaS): Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion. Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>ransomware</category>
+<category>software</category>
+</item>
+<item>
+<title>XZ Utils backdoor (liblzma) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/xz-utils-backdoor-2024-03/</guid>
+<pubDate>Thu, 28 Mar 2024 13:00:00 +0000</pubDate>
+<description>XZ Utils backdoor (liblzma) (Software supply chain): Malicious maintainer backdoor in open-source library (CVE-2024-3094). A long-con contributor slipped a backdoor into a core Linux compression tool that could have let attackers into SSH servers; it was found by chance before wide rollout.</description>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>MOVEit Transfer (Progress Software) took 4 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/</guid>
+<pubDate>Tue, 30 May 2023 14:00:00 +0000</pubDate>
+<description>MOVEit Transfer (Progress Software) (Software supply chain): Zero-day SQL injection (CVE-2023-34362) mass-exploited for data theft and extortion by CL0P. The CL0P gang mass-exploited a flaw in a popular file-transfer product to steal data from organisations worldwide, then extorted them.</description>
+<category>data-breach</category>
+<category>ransomware</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>3CX Desktop App (3CX) took 26 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/</guid>
+<pubDate>Tue, 28 Mar 2023 13:00:00 +0000</pubDate>
+<description>3CX Desktop App (3CX) (Software supply chain): Trojanised signed software update (supply-chain compromise, North Korea-linked UNC4736). A legitimate, signed version of the 3CX business phone app for Windows and Mac was laced with info-stealing malware; 3CX says it has 600,000+ customer companies.</description>
+<category>encryption</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>Log4j / Log4Shell (Apache) took 9 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/log4j-log4shell-2021-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/log4j-log4shell-2021-12/</guid>
+<pubDate>Thu, 09 Dec 2021 13:00:00 +0000</pubDate>
+<description>Log4j / Log4Shell (Apache) (Software supply chain): Critical remote code execution vulnerability (CVE-2021-44228) in a widely used open-source logging library. A flaw in a logging library built into countless Java apps let attackers take over servers; the ACSC confirmed active exploitation in Australia.</description>
+<category>policy</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>Kaseya VSA (REvil ransomware via MSPs) told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/kaseya-vsa-2021-07/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/kaseya-vsa-2021-07/</guid>
+<pubDate>Fri, 02 Jul 2021 14:00:00 +0000</pubDate>
+<description>Kaseya VSA (REvil ransomware via MSPs) (Software supply chain): Supply-chain ransomware (exploited remote management software, fake 'VSA Agent Hot-fix'). REvil ransomware was pushed through Kaseya's IT management tool to managed service providers, encrypting more than 1,000 businesses worldwide.</description>
+<category>policy</category>
+<category>ransomware</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+</channel>
+</rss>

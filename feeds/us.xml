@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in United States</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in United States, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Mon, 06 Jan 2025 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/us.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>PowerSchool took 16 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/powerschool-2025-01/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/powerschool-2025-01/</guid>
+<pubDate>Mon, 06 Jan 2025 13:00:00 +0000</pubDate>
+<description>PowerSchool (Education technology): Data theft using a compromised credential on the PowerSource support portal; extortion. Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Change Healthcare (UnitedHealth Group) took 9 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/change-healthcare-2024-02/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/change-healthcare-2024-02/</guid>
+<pubDate>Tue, 20 Feb 2024 13:00:00 +0000</pubDate>
+<description>Change Healthcare (UnitedHealth Group) (Healthcare / payments): Ransomware (ALPHV/BlackCat) via stolen credentials on a remote-access portal without MFA. The largest US health data breach: about 190 million people. Prescription and claims processing across the US stalled for weeks. UnitedHealth paid a reported US$22m ransom.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>financial</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+<item>
+<title>Colonial Pipeline took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/colonial-pipeline-2021-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/colonial-pipeline-2021-05/</guid>
+<pubDate>Fri, 07 May 2021 14:00:00 +0000</pubDate>
+<description>Colonial Pipeline (Energy): Ransomware (DarkSide) via a leaked VPN password. The largest US fuel pipeline shut down for six days, causing fuel shortages and panic buying on the US East Coast. Colonial paid about US$4.4m in ransom; the FBI later recovered part of it.</description>
+<category>credentials</category>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>

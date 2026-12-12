@@ -56,7 +56,17 @@ Every week another Australian brand gets breached, and most people hear about it
 
 ## Feeds
 
-- `feed.xml` (RSS 2.0) and `feed.json` (JSON Feed 1.1): the 50 newest incidents, tagged with the shared vocabulary in `data/tags.json`.
+- `feed.xml` (RSS 2.0), `atom.xml` (Atom 1.0) and `feed.json` (JSON Feed 1.1): the 50 newest verified incidents, tagged with the shared vocabulary in `data/tags.json`.
+- One RSS feed per country (`feeds/au.xml`, `feeds/nz.xml`, ...) and per sector (`feeds/sector/healthcare.xml`, ...). All of them are listed at [`/feeds/`](https://cyberxposed.vercel.app/feeds/).
+- Every feed is built by `scripts/build.py` from `data/incidents.json`, and CI fails if a committed feed is out of date. Unverified leak-site claims are left out.
+
+### Weekly email digest
+
+Readers can sign up in the **Subscribe** section of the home page. Every Monday at 7:00 AEDT, `.github/workflows/weekly-digest.yml` runs `scripts/digest.py`, which builds one email from the incidents added to `main` in the past seven days (with updates to earlier ones and a stay-safe tip) and sends it with [Buttondown](https://buttondown.com) ([privacy policy](https://buttondown.com/legal/privacy)). Weeks with nothing new send nothing.
+
+- **Privacy:** the signup is a plain HTML form that posts to Buttondown. No Buttondown script, cookie or pixel is added to the site. Buttondown stores only the subscriber's email address. Open and click tracking is turned off in the newsletter settings.
+- **Preview locally:** `python3 scripts/digest.py preview 2026-12-14` writes `digest-preview.html` for the week ending on that date.
+- **Maintainers, one-time setup:** create a Buttondown account with the username `cyberxposed` (free up to 100 subscribers), turn off open and click tracking under Settings, then add the API key as the repository secret `BUTTONDOWN_API_KEY`. Run the workflow by hand with `draft` to check an issue in Buttondown before anything is sent.
 - Incident pages show **Related on PQXposed** posts, and Latest Xposures mixes in a few labelled **From PQXposed** cards. These are never counted in stats, the map or the tracker. See CONTRIBUTING.md.
 
 ## Open data API and embed

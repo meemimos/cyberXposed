@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the education sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the education sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Wed, 09 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/education.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>James Cook University took 16 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected</description>
+</item>
+<item>
+<title>University of Notre Dame Australia took 8 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</guid>
+<pubDate>Mon, 27 Jan 2025 13:00:00 +0000</pubDate>
+<description>University of Notre Dame Australia (Education): Cyber attack (Fog ransomware group claimed). Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.</description>
+<category>ransomware</category>
+</item>
+<item>
+<title>Western Sydney University took 370 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/</guid>
+<pubDate>Mon, 20 May 2024 14:00:00 +0000</pubDate>
+<description>Western Sydney University (Education): Unauthorised access (Microsoft 365 / SharePoint compromise). Hackers accessed university email accounts and SharePoint files, exposing student and staff personal details; data later published online</description>
+<category>data-breach</category>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the cloud sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the cloud sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Mon, 07 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/cloud.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Megaport (Latitude.sh) took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/megaport-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/megaport-2026-12/</guid>
+<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+<description>Megaport (Latitude.sh) (Cloud / Tech): Unauthorised server access. 20 physical servers accessed (5 compromised); back-office DB with limited customer info; Megaport Network unaffected</description>
+<category>software</category>
+</item>
+<item>
+<title>Salesloft Drift / Salesforce (UNC6395) took 19 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</guid>
+<pubDate>Tue, 26 Aug 2025 14:00:00 +0000</pubDate>
+<description>Salesloft Drift / Salesforce (UNC6395) (Cloud / SaaS supply chain): Stolen OAuth tokens from third-party chatbot integration used for mass data theft from Salesforce instances. Hackers used stolen tokens from the Drift chat app to pull data out of hundreds of companies' Salesforce systems, hunting for passwords and cloud keys.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>software</category>
+<category>supply-chain</category>
+<category>vulnerability</category>
+</item>
+<item>
+<title>Snowflake customer accounts (UNC5537) took 57 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/</guid>
+<pubDate>Sun, 09 Jun 2024 14:00:00 +0000</pubDate>
+<description>Snowflake customer accounts (UNC5537) (Cloud / SaaS): Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion. Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>ransomware</category>
+<category>software</category>
+</item>
+</channel>
+</rss>

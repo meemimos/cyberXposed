@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the hospitality sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the hospitality sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Wed, 09 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/hospitality.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>TFE Hotels took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/tfe-hotels-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tfe-hotels-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>TFE Hotels (Hospitality): Third-party platform access. Subset of guest reservation details: names, contact details, stay dates and/or booking references; no card, bank or ID data; internal systems unaffected</description>
+<category>financial</category>
+<category>health</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Outabox (NSW &amp; ACT clubs) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/outabox-2024-05/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/outabox-2024-05/</guid>
+<pubDate>Wed, 01 May 2024 14:00:00 +0000</pubDate>
+<description>Outabox (NSW &amp; ACT clubs) (Hospitality / IT services): Data leak / extortion (third-party IT provider). Sign-in kiosk data of patrons at clubs in NSW and ACT (names, partial addresses, DOB, venue visits) posted to a public site</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+<category>supply-chain</category>
+</item>
+</channel>
+</rss>

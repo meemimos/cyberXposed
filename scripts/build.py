@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from crosspost import load_posts, own_feeds, vocab  # noqa: E402
+from crosspost import load_posts, vocab  # noqa: E402
 from pages import assign_slugs, build_incident_pages, check_og, headline, url  # noqa: E402
 from seo import browse_links, build_landing_pages, build_sitemap, home_head  # noqa: E402
 
@@ -47,7 +47,7 @@ def uri(f, mime): return f"data:{mime};base64," + base64.b64encode((root / "asse
 import icons  # noqa: E402
 html = (root / "src" / "index.html").read_text(encoding="utf-8").replace("__DATA__", js)
 html = html.replace("/*__ICON_CSS__*/", icons.CSS).replace("__ICONS__", icons.js())
-for name in ("copy", "fx", "multi", "close", "search"):
+for name in ("copy", "fx", "multi", "close", "search", "mail", "rss", "next"):
     html = html.replace(f"__IC_{name.upper()}__", icons.svg(name))
 html = html.replace("__LOGO__", uri("logo.webp", "image/webp")).replace("__FAV__", uri("favicon-32.png", "image/png")).replace("__FAVSVG__", uri("favicon.svg", "image/svg+xml"))
 import scorecard  # noqa: E402  (scripts/ is on sys.path when run as a script)
@@ -68,12 +68,11 @@ if len(sys.argv) == 1:
     chrome.UPD = f"Latest disclosure: {fmt(max(r['date_disclosed'] for r in inc))} · {len(inc)} incidents"
     chrome.write_css(root)
     print(f"Wrote {build_incident_pages(inc, gd, root)} incident pages to incident/")
-    fj, fx = own_feeds(inc, tv, headline, url)
-    (root / "feed.json").write_text(fj, encoding="utf-8"); (root / "feed.xml").write_text(fx, encoding="utf-8")
-    print("Wrote feed.json and feed.xml")
+    from feeds import write_feeds  # noqa: E402
+    print(f"Wrote {write_feeds(inc, tv, headline, url, root)} feeds (feed.xml, atom.xml, feed.json, feeds/)")
     import api  # noqa: E402
     print(f"Wrote {api.build(inc, root)} API files to api/v1/, the API page and embed/latest/")
-    landing = build_landing_pages(inc, root)
+    landing = build_landing_pages(inc, root) + ["feeds/"]
     print(f"Wrote {len(landing)} year and sector pages; sitemap.xml lists {build_sitemap(inc, landing, root)} URLs")
     pwa.write(root)
     print("Wrote manifest.webmanifest, offline.html and sw.js")

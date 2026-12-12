@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the banking sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the banking sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/banking.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Regional Australia Bank took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Regional Australia Bank (Banking): Unauthorised access. Contact, account and historical transaction details may be involved; affected members not yet confirmed. Core banking, internet banking and app not compromised; no evidence card numbers, PINs or passwords taken.</description>
+<category>credentials</category>
+<category>financial</category>
+</item>
+<item>
+<title>NAB told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/nab-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nab-2026-12/</guid>
+<pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
+<description>NAB (Banking): DDoS. Internet, app &amp; NAB Connect banking down for hours; no data taken</description>
+<category>financial</category>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the retail sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the retail sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/retail.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>David Jones cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/david-jones-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/david-jones-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>David Jones (Retail): Unauthorised access to customer information system. Names, emails, postal addresses, phones, dates of birth and historical purchase details; Rewards voucher details stored in the system; no credit card details. In-store redemption of emailed vouchers paused; password resets required.</description>
+<category>credentials</category>
+</item>
+<item>
+<title>Bunnings (Wesfarmers) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/bunnings-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bunnings-2026-12/</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+<description>Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
+<title>4WD Supacentre took 9 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/</guid>
+<pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
+<description>4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones</description>
+</item>
+<item>
+<title>Woolworths took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/woolworths-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/woolworths-2026-12/</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+<description>Woolworths (Retail): Unauthorised database access. Customer database of ~14M records; sample posted on dark web</description>
+<category>data-breach</category>
+</item>
+<item>
+<title>Dan Murphy's (Endeavour Group) took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+<description>Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). &lt;0.5% of My Dan's members (Cyber Daily: &lt;20k); names, emails, phones, DOB; no payment details or passwords</description>
+<category>credentials</category>
+<category>financial</category>
+<category>policy</category>
+</item>
+<item>
+<title>Coles took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/coles-2026-11/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/coles-2026-11/</guid>
+<pubDate>Sun, 15 Nov 2026 13:00:00 +0000</pubDate>
+<description>Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken</description>
+</item>
+<item>
+<title>Co-op (Co-operative Group) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/co-op-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/co-op-2025-04/</guid>
+<pubDate>Tue, 29 Apr 2025 14:00:00 +0000</pubDate>
+<description>Co-op (Co-operative Group) (Retail): Network intrusion and data theft; attributed by experts to Scattered Spider. Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.</description>
+<category>data-breach</category>
+<category>financial</category>
+</item>
+<item>
+<title>Marks &amp; Spencer took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</guid>
+<pubDate>Mon, 21 Apr 2025 14:00:00 +0000</pubDate>
+<description>Marks &amp; Spencer (Retail): Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider. Contactless payments and Click &amp; Collect failed, then online orders were paused for about seven weeks. M&amp;S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.</description>
+<category>credentials</category>
+<category>financial</category>
+<category>ransomware</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>THE ICONIC took 70 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/the-iconic-2024-01/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/the-iconic-2024-01/</guid>
+<pubDate>Tue, 09 Jan 2024 13:00:00 +0000</pubDate>
+<description>THE ICONIC (Retail / e-commerce): Credential stuffing. Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.</description>
+<category>credentials</category>
+</item>
+<item>
+<title>Pizza Hut Australia took 19 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</guid>
+<pubDate>Tue, 19 Sep 2023 14:00:00 +0000</pubDate>
+<description>Pizza Hut Australia (Retail / food delivery): Unauthorised access to customer data. Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
+<title>Dymocks took 99 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/dymocks-2023-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dymocks-2023-09/</guid>
+<pubDate>Thu, 07 Sep 2023 14:00:00 +0000</pubDate>
+<description>Dymocks (Retail): Data breach via external data partner; customer database leaked on hacking forum. Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.</description>
+<category>data-breach</category>
+</item>
+<item>
+<title>Vinomofo cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/vinomofo-2022-10/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/vinomofo-2022-10/</guid>
+<pubDate>Sun, 16 Oct 2022 13:00:00 +0000</pubDate>
+<description>Vinomofo (Retail / e-commerce (wine)): Data breach (unauthorised access to a testing platform holding real customer data). Names, genders, dates of birth, addresses, emails and phone numbers of customers and members accessed; no passwords or financial data, per Vinomofo.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>financial</category>
+<category>policy</category>
+</item>
+<item>
+<title>MyDeal (Woolworths Group) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/mydeal-2022-10/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mydeal-2022-10/</guid>
+<pubDate>Thu, 13 Oct 2022 13:00:00 +0000</pubDate>
+<description>MyDeal (Woolworths Group) (Retail / e-commerce): Data breach via compromised user credential (CRM access). Names, emails, phone numbers and delivery addresses of MyDeal customers exposed, plus dates of birth for some; no passwords or payment data.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>financial</category>
+</item>
+</channel>
+</rss>
