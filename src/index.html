@@ -770,8 +770,8 @@ const today = () => { const p = parts(); return `${p.year}-${p.month}-${p.day}`;
 const ago = (iso) => { const d = days(iso, today()); return d == null ? "" : d <= 0 ? "today" : d === 1 ? "yesterday" : d < 30 ? `${d} days ago` : fmt(iso); };
 const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
 const initials = (s) => s.replace(/\(.*?\)/g, "").split(/[\s/&-]+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
-// logos are inlined by scripts/build.py as data: URIs (see assets/logos/SOURCES.md); anything else is ignored
-const hasLogo = (r) => Boolean(r.logo) && !r.unverified && /^data:image\/(svg\+xml|png|webp);base64,/.test(r.logo);
+// logos are self-hosted files in assets/logos/ (see SOURCES.md); anything else is ignored
+const hasLogo = (r) => Boolean(r.logo) && !r.unverified && /^assets\/logos\/[a-z0-9-]+\.(svg|png|webp)$/.test(r.logo);
 const logo = (r) => hasLogo(r)
   ? `<span class="logo"><img src="${esc(r.logo)}" alt="" loading="lazy"></span>`
   : `<span class="logo" style="--lc:hsl(${hue(r.organisation)} 80% 74%)" aria-hidden="true">${esc(initials(r.organisation))}</span>`;
