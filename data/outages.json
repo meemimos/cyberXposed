@@ -233,5 +233,26 @@
       }
     ],
     "notes": "Times converted from UTC (15:45 on 29 Oct to 00:05 on 30 Oct) to AEDT (UTC+11)."
+  },
+  {
+    "service": "CommBank app and NetBank",
+    "provider": "Commonwealth Bank of Australia",
+    "start_aedt": "2026-12-12T18:00",
+    "end_aedt": null,
+    "end_approx": true,
+    "end_text": "Ongoing as of about 7:40pm AEDT on 12 Dec; CBA said it was urgently working on a fix. End time not yet confirmed.",
+    "cause": "Not a cyber incident so far: a CBA spokesperson said there was no indication the NetBank or app issues were related to a cyber incident. Cause not yet disclosed.",
+    "impact": "The CommBank app and NetBank were intermittently unavailable for some customers, with logins failing; card payments, online payments and ATMs kept working. More than 3,000 Downdetector reports by about 6pm",
+    "sources": [
+      {
+        "label": "ABC News (12 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
+      },
+      {
+        "label": "Yahoo News Australia (12 Dec)",
+        "url": "https://au.news.yahoo.com/major-aus-bank-hit-outage-073038672.html"
+      }
+    ],
+    "notes": "Start time approximate (Downdetector peak reported as of 6pm AEDT)."
   }
 ]

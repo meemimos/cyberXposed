@@ -7,6 +7,38 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
+      "title": "Deloitte (US) took 82 days to tell the public",
+      "summary": "Deloitte (US) (Professional services): Unauthorised access to payroll records. Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.",
+      "date_published": "2026-12-12T00:00:00+11:00",
+      "tags": [
+        "data-breach"
+      ],
+      "_cyberxposed": {
+        "organisation": "Deloitte (US)",
+        "sector": "Professional services",
+        "country": "US",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/",
+      "title": "Virgin Australia cyber incident: hit date not disclosed",
+      "summary": "Virgin Australia (Aviation): Third-party provider access. Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
+      "date_published": "2026-12-11T00:00:00+11:00",
+      "tags": [
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Virgin Australia",
+        "sector": "Aviation",
+        "country": "AU",
+        "status": "Unknown"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/",
       "title": "Regional Australia Bank took 2 days to tell the public",
@@ -377,6 +409,23 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
+      "title": "Crown Resorts cyber incident: hit date not disclosed",
+      "summary": "Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
+      "date_published": "2026-12-03T00:00:00+11:00",
+      "tags": [
+        "policy",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Crown Resorts",
+        "sector": "Entertainment",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
       "title": "Cabrini Health told the public the same day",
@@ -390,6 +439,24 @@
         "sector": "Healthcare",
         "country": "AU",
         "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
+      "title": "Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public",
+      "summary": "Bazaarvoice (JB Hi-Fi, Officeworks review platform) (Technology / retail services): Third-party platform breach. Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
+      "date_published": "2026-12-02T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
+        "sector": "Technology / retail services",
+        "country": "GLOBAL",
+        "status": "Unknown"
       }
     },
     {
@@ -791,76 +858,6 @@
         "sector": "Financial services / Superannuation",
         "country": "AU",
         "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/",
-      "url": "https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/",
-      "title": "NSW Online Registry (Department of Communities and Justice) took 56 days to tell the public",
-      "summary": "NSW Online Registry (Department of Communities and Justice) (Government / Justice): Unauthorised access (compromised registered-user account). About 9,000 sensitive court documents, including AVOs and affidavits, downloaded from the NSW Online Registry website",
-      "date_published": "2025-03-26T00:00:00+11:00",
-      "tags": [
-        "data-breach",
-        "government"
-      ],
-      "_cyberxposed": {
-        "organisation": "NSW Online Registry (Department of Communities and Justice)",
-        "sector": "Government / Justice",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/genea-2025-02/",
-      "url": "https://cyberxposed.vercel.app/incident/genea-2025-02/",
-      "title": "Genea took 5 days to tell the public",
-      "summary": "Genea (Healthcare (fertility)): Ransomware / data theft. IVF provider's patient management data (names, Medicare numbers, diagnoses, clinical notes) stolen and published on the dark web",
-      "date_published": "2025-02-19T00:00:00+11:00",
-      "tags": [
-        "data-breach",
-        "health",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "Genea",
-        "sector": "Healthcare (fertility)",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/",
-      "url": "https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/",
-      "title": "University of Notre Dame Australia took 8 days to tell the public",
-      "summary": "University of Notre Dame Australia (Education): Cyber attack (Fog ransomware group claimed). Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.",
-      "date_published": "2025-01-28T00:00:00+11:00",
-      "tags": [
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "University of Notre Dame Australia",
-        "sector": "Education",
-        "country": "AU",
-        "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/powerschool-2025-01/",
-      "url": "https://cyberxposed.vercel.app/incident/powerschool-2025-01/",
-      "title": "PowerSchool took 16 days to tell the public",
-      "summary": "PowerSchool (Education technology): Data theft using a compromised credential on the PowerSource support portal; extortion. Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.",
-      "date_published": "2025-01-07T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "data-breach",
-        "health",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "PowerSchool",
-        "sector": "Education technology",
-        "country": "US",
-        "status": "Resolved"
       }
     }
   ]

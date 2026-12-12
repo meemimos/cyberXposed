@@ -17,11 +17,11 @@ a.r:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;border-radius
 .m{grid-column:2/-1;font-size:13px;color:var(--mute)}
 .p{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:var(--pill);font-size:11px;font-weight:600;color:var(--mute);vertical-align:1px}
 .f{display:flex;justify-content:space-between;gap:10px;margin-top:6px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;color:var(--mute)}
-.f a{color:var(--cyan);text-decoration:none;font-weight:600;display:inline-flex;gap:4px;align-items:center}.f a:hover{text-decoration:underline}
+.f a{color:var(--mute);text-decoration:none;font-weight:500;display:inline-flex;gap:6px;align-items:center}.f a img{display:block;height:20px;width:auto}.f a:hover img{opacity:.85}
+.light .f a img{filter:brightness(.72) saturate(1.6)}@media (prefers-color-scheme:light){.auto .f a img{filter:brightness(.72) saturate(1.6)}}
 .e{color:var(--mute);font-size:13px;padding:12px 0}
 </style></head><body class="auto"><div class="w"><h1>Latest cyber incidents<small id="s"></small></h1><ol id="l" aria-live="polite"><li class="e">Loading…</li></ol>
-<div class="f"><span>Data CC BY 4.0</span><a id="v" href="https://cyberxposed.vercel.app/" target="_blank" rel="noopener">via cyberXposed
-<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-8 8M11 5H6a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1v-5"/></svg></a></div></div>
+<div class="f"><span>Data CC BY 4.0</span><a id="v" href="https://cyberxposed.vercel.app/" target="_blank" rel="noopener" aria-label="via cyberXposed">via <img src="../../assets/logo-embed.webp" alt="cyberXposed" width="111" height="20"></a></div></div>
 <script>
 (function(){
 var q=new URLSearchParams(location.search),n=Math.min(10,Math.max(1,parseInt(q.get("n"),10)||5)),
