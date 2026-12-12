@@ -1,0 +1,784 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-09",
+  "count": 16,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "healthcare"
+ },
+ "data": [
+  {
+   "slug": "4cyte-pathology-2026-12",
+   "organisation": "4Cyte Pathology",
+   "aliases": [
+    "4Cyte",
+    "Foresight Pathology"
+   ],
+   "sector": "Healthcare",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access (one device)",
+   "impact": "4Cyte: limited to one device; some staff records may be affected; no test results confirmed accessed",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Early Dec 2026 (leak post 7 Dec)",
+   "est_hit_date": "2026-12-01",
+   "date_disclosed": "2026-12-09",
+   "disclosure_time_aedt": null,
+   "unverified": true,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
+    },
+    {
+     "label": "ransomware.live",
+     "url": "https://www.ransomware.live/id/NEN5dGUgUGF0aG9sb2d5QDIwMjcgRGF0YWxlYWtz"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. UNVERIFIED: 2027 Dataleaks claims lab & staff data. No official notice found; 4Cyte statement via Cyber Daily",
+   "sector_slug": "healthcare",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/4cyte-pathology-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/4cyte-pathology-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/4cyte-pathology-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "mind-australia-2026-12",
+   "organisation": "Mind Australia",
+   "aliases": [
+    "Mind",
+    "Mind Australia Limited",
+    "Mindlink"
+   ],
+   "sector": "Healthcare / Community mental health & NDIS services",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Data theft / extortion (ransomware leak-site claim)",
+   "impact": "The 2027 Dataleaks group says it stole and published client, billing, NDIS and payroll data. It claims this includes a client workbook with 9,522 contact IDs, about 127,821 Mindlink billing and service entries, 1,685 NDIS IDs, 42,075 claim references and payroll line items linked to 593 staff IDs.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "health",
+    "financial"
+   ],
+   "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-08",
+   "disclosure_time_aedt": "08:53",
+   "unverified": true,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.75,
+    "lon": 145.05
+   },
+   "sources": [
+    {
+     "label": "Ransomware.live – Victim: Mind Australia",
+     "url": "https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M"
+    },
+    {
+     "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+    },
+    {
+     "label": "HookPhish – Mind Australia 2027 Dataleaks ransomware claim",
+     "url": "https://www.hookphish.com/blog/ransomware-group-2027-dataleaks-hits-mind-australia/"
+    }
+   ],
+   "updates": [],
+   "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site. Mind Australia had not posted a notice in its media centre when BreachNews checked. I found no official statement and no coverage from a major outlet, so the sources are leak-site trackers. The listing was first seen at 2026-12-07 21:53 UTC (08:53 AEDT on 8 Dec). It was part of a batch of eight Australian healthcare listings from the same group, including tracked victims Albury Wodonga Health, Cabrini, Regis and 4Cyte. The 9,522 contact-ID figure is the attacker's claim, so records_impacted is left null. [auto-added by weekly incident search]",
+   "sector_slug": "healthcare",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/mind-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mind-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/mind-australia-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "forhealth-group-australia-2026-12",
+   "organisation": "ForHealth Group Australia",
+   "aliases": [
+    "ForHealth",
+    "For Health",
+    "ForHealth Group"
+   ],
+   "sector": "Healthcare / Primary care (medical & dental centres)",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Data theft / extortion (ransomware leak-site claim)",
+   "impact": "The 2027 Dataleaks group says it stole and published staff records (demographics, expense claims, payroll) and clinical data. ForHealth runs a national network of medical and dental centres, urgent care clinics and specialist services.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "health",
+    "financial"
+   ],
+   "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-08",
+   "disclosure_time_aedt": "06:20",
+   "unverified": true,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Ransomware.live – Victim: ForHealth Group Australia",
+     "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw"
+    },
+    {
+     "label": "ThreatIntel NZ – Multiple Australian healthcare companies listed as victims",
+     "url": "https://www.threatintel.co.nz/multiple-australian-healthcare-companies-listed-as-victims/"
+    },
+    {
+     "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+    }
+   ],
+   "updates": [],
+   "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site, and Ransomware.live calls the group new and says the claim should be treated with caution. ForHealth had made no public statement when BreachNews published. The listing was first seen at 2026-12-07 19:20 UTC (06:20 AEDT on 8 Dec). It was part of the same batch of eight Australian healthcare listings. The head-office location is approximate. [auto-added by weekly incident search]",
+   "sector_slug": "healthcare",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/forhealth-group-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/forhealth-group-australia-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "monash-ivf-2026-12",
+   "organisation": "Monash IVF",
+   "aliases": [
+    "Monash IVF Group"
+   ],
+   "sector": "Healthcare",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Social engineering + website vulnerability",
+   "impact": "Health, treatment, Medicare & bank details copied",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "medicare",
+    "health",
+    "financial"
+   ],
+   "date_hit_text": "1–2 Dec 2026",
+   "est_hit_date": "2026-12-01",
+   "date_disclosed": "2026-12-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "BleepingComputer",
+     "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+    },
+    {
+     "label": "Insurance Business",
+     "url": "https://www.insurancebusinessmag.com/au/news/cyber/monash-ivf-hacked--highly-sensitive-data-stolen-599871.aspx"
+    }
+   ],
+   "updates": [],
+   "notes": "ASX trading halt 3 Dec",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 3,
+   "url": "https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/monash-ivf-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/monash-ivf-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "cabrini-health-2026-12",
+   "organisation": "Cabrini Health",
+   "aliases": [
+    "Cabrini",
+    "Cabrini Hospital"
+   ],
+   "sector": "Healthcare",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Compromised staff account",
+   "impact": "Mainly admin data; some limited patient info",
+   "records_impacted": null,
+   "data_exposed": [
+    "health"
+   ],
+   "date_hit_text": "2026-12-03",
+   "est_hit_date": "2026-12-03",
+   "date_disclosed": "2026-12-03",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Cabrini (9 Dec update)",
+     "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
+    },
+    {
+     "label": "Cabrini (3 Dec)",
+     "url": "https://www.cabrini.com.au/cyber-incident-detected-and-under-investigation/"
+    }
+   ],
+   "updates": [],
+   "notes": "Listed by 2027 Dataleaks",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/cabrini-health-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/cabrini-health-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "albury-wodonga-health-2026-12",
+   "organisation": "Albury Wodonga Health",
+   "aliases": [
+    "AWH",
+    "Albury Hospital",
+    "Wodonga Hospital"
+   ],
+   "sector": "Healthcare",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access",
+   "impact": "Internal information accessed; no impact on patient care",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "2026-12-01",
+   "est_hit_date": "2026-12-01",
+   "date_disclosed": "2026-12-03",
+   "disclosure_time_aedt": null,
+   "unverified": true,
+   "location": {
+    "city": "Albury",
+    "lat": -36.08,
+    "lon": 146.92
+   },
+   "sources": [
+    {
+     "label": "Albury Wodonga Health",
+     "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/"
+    },
+    {
+     "label": "BreachNews",
+     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+    }
+   ],
+   "updates": [],
+   "notes": "UNVERIFIED: 2027 Dataleaks claims patient records (leak site)",
+   "sector_slug": "healthcare",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/albury-wodonga-health-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/albury-wodonga-health-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/albury-wodonga-health-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "manage-my-health-2025-12",
+   "organisation": "Manage My Health",
+   "aliases": [
+    "MMH",
+    "ManageMyHealth",
+    "Kazu"
+   ],
+   "sector": "Healthcare (patient portal)",
+   "country": "NZ",
+   "status": "Resolved",
+   "attack_type": "Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'",
+   "impact": "Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "health"
+   ],
+   "date_hit_text": "End of December 2025 (attacker's claim posted 30 December)",
+   "est_hit_date": null,
+   "date_disclosed": "2025-12-31",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Auckland",
+    "lat": -36.85,
+    "lon": 174.76
+   },
+   "sources": [
+    {
+     "label": "NCSC New Zealand – ManageMyHealth cyber security breach involving patient information",
+     "url": "https://www.ncsc.govt.nz/news/managemyhealth-mmh-cyber-security-breach-involving-patient-information/"
+    },
+    {
+     "label": "RNZ – Manage My Health data breach: a timeline of what happened",
+     "url": "https://www.rnz.co.nz/news/top/584053/manage-my-health-data-breach-a-timeline-of-what-happened-and-everything-we-know-so-far"
+    }
+   ],
+   "updates": [],
+   "notes": "Company confirmed the breach on 31 December 2025 (NZ time). Start of access not disclosed.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/manage-my-health-2025-12.json",
+   "image": "https://cyberxposed.vercel.app/og/manage-my-health-2025-12.png",
+   "logo": null
+  },
+  {
+   "slug": "genea-2025-02",
+   "organisation": "Genea",
+   "aliases": [
+    "Genea Fertility",
+    "Genea IVF"
+   ],
+   "sector": "Healthcare (fertility)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Ransomware / data theft",
+   "impact": "IVF provider's patient management data (names, Medicare numbers, diagnoses, clinical notes) stolen and published on the dark web",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "medicare",
+    "health"
+   ],
+   "date_hit_text": "Mid-February 2025 (phone lines and app down from about 14 Feb)",
+   "est_hit_date": "2025-02-14",
+   "date_disclosed": "2025-02-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "iTnews",
+     "url": "https://www.itnews.com.au/news/australian-ivf-provider-genea-in-cyber-incident-615128"
+    },
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/12418-genea-ivf-notifies-customers-of-data-stolen-during-february-cyber-attack"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Genea flagged outages on 14 Feb but first confirmed a cyber incident on 19 Feb 2025 (AEDT). Claimed by Termite ransomware; Genea later confirmed data published and obtained an injunction; customers notified Jul 2025. Number affected not disclosed. No official Genea page could be opened; both sources are news outlets.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 5,
+   "url": "https://cyberxposed.vercel.app/incident/genea-2025-02/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/genea-2025-02.json",
+   "image": "https://cyberxposed.vercel.app/og/genea-2025-02.png",
+   "logo": null
+  },
+  {
+   "slug": "synnovis-2024-06",
+   "organisation": "Synnovis (NHS pathology, London)",
+   "aliases": [
+    "Synnovis",
+    "Qilin",
+    "NHS London",
+    "Guy's and St Thomas'",
+    "King's College Hospital"
+   ],
+   "sector": "Healthcare / pathology",
+   "country": "UK",
+   "status": "Resolved",
+   "attack_type": "Ransomware (Qilin)",
+   "impact": "Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "dob",
+    "health"
+   ],
+   "date_hit_text": "Monday 3 June 2024",
+   "est_hit_date": "2024-06-03",
+   "date_disclosed": "2024-06-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "London",
+    "lat": 51.5,
+    "lon": -0.09
+   },
+   "sources": [
+    {
+     "label": "NHS England (London) – Statement on Synnovis ransomware cyber attack",
+     "url": "https://www.england.nhs.uk/london/2024/06/04/nhs-london-statement-on-synnovis-ransomware-cyber-attack/"
+    },
+    {
+     "label": "BleepingComputer – Synnovis notifies of data breach after 2024 ransomware attack",
+     "url": "https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/"
+    }
+   ],
+   "updates": [],
+   "notes": "Around 900,000 patients' records were reportedly in the leaked data.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/synnovis-2024-06/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/synnovis-2024-06.json",
+   "image": "https://cyberxposed.vercel.app/og/synnovis-2024-06.png",
+   "logo": null
+  },
+  {
+   "slug": "medisecure-2024-05",
+   "organisation": "MediSecure",
+   "aliases": [
+    "MediSecure Ltd",
+    "e-script data breach"
+   ],
+   "sector": "Healthcare",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Ransomware / data theft",
+   "impact": "E-script provider's prescription data stolen (names, DOB, Medicare numbers, prescriptions); 6.5TB taken and some posted online",
+   "records_impacted": 12900000,
+   "data_exposed": [
+    "name",
+    "dob",
+    "medicare",
+    "health"
+   ],
+   "date_hit_text": "13 April 2024 (suspected ransomware found on a database server)",
+   "est_hit_date": "2024-04-13",
+   "date_disclosed": "2024-05-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "National Cyber Security Coordinator (Home Affairs)",
+     "url": "https://www.homeaffairs.gov.au/about-us/our-portfolios/cyber-security/cyber-coordinator/medisecure-cyber-security-incident"
+    },
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/10574-breaking-ncsc-warns-of-large-scale-ransomware-data-breach-incident-at-australian-healthcare-org"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2024-07-18",
+     "summary": "MediSecure said about 12.9 million people may have had personal and health information exposed.",
+     "source": {
+      "label": "iTnews (18 Jul 2024)",
+      "url": "https://www.itnews.com.au/news/medisecure-data-breach-affects-about-129-million-australians-609924"
+     }
+    }
+   ],
+   "notes": "Coordinator announced an unnamed 'large-scale ransomware data breach' on 16 May 2024 (AEST); MediSecure identified itself later that day (exact time not given). 12.9M figure announced 18 Jul 2024. Company entered voluntary administration shortly after. Data covers prescriptions Mar 2019-Nov 2023. Hit date is detection date per SBS.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 33,
+   "url": "https://cyberxposed.vercel.app/incident/medisecure-2024-05/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/medisecure-2024-05.json",
+   "image": "https://cyberxposed.vercel.app/og/medisecure-2024-05.png",
+   "logo": null
+  },
+  {
+   "slug": "change-healthcare-2024-02",
+   "organisation": "Change Healthcare (UnitedHealth Group)",
+   "aliases": [
+    "Change Healthcare",
+    "UnitedHealth",
+    "Optum",
+    "ALPHV",
+    "BlackCat"
+   ],
+   "sector": "Healthcare / payments",
+   "country": "US",
+   "status": "Resolved",
+   "attack_type": "Ransomware (ALPHV/BlackCat) via stolen credentials on a remote-access portal without MFA",
+   "impact": "The largest US health data breach: about 190 million people. Prescription and claims processing across the US stalled for weeks. UnitedHealth paid a reported US$22m ransom.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "address",
+    "phone",
+    "email",
+    "dob",
+    "health",
+    "financial"
+   ],
+   "date_hit_text": "Intruders in from about 12 February 2024; detected 21 February",
+   "est_hit_date": "2024-02-12",
+   "date_disclosed": "2024-02-21",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Nashville",
+    "lat": 36.16,
+    "lon": -86.78
+   },
+   "sources": [
+    {
+     "label": "TechCrunch – How the ransomware attack at Change Healthcare went down: a timeline",
+     "url": "https://techcrunch.com/2025/01/27/how-the-ransomware-attack-at-Change-Healthcare-went-down-a-timeline/"
+    },
+    {
+     "label": "CTV News – UnitedHealth says hack at tech unit impacted 190 million people",
+     "url": "https://ctvnews.ca/business/article/unitedhealth-says-hack-at-tech-unit-impacted-190-million-people"
+    }
+   ],
+   "updates": [],
+   "notes": "Disclosed 21 February 2024 (US time; 22 February in Australia). 190 million figure confirmed 24 January 2025.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 9,
+   "url": "https://cyberxposed.vercel.app/incident/change-healthcare-2024-02/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/change-healthcare-2024-02.json",
+   "image": "https://cyberxposed.vercel.app/og/change-healthcare-2024-02.png",
+   "logo": null
+  },
+  {
+   "slug": "st-vincents-health-australia-2023-12",
+   "organisation": "St Vincent's Health Australia",
+   "aliases": [
+    "St Vincent's",
+    "SVHA",
+    "St Vincent's Hospital",
+    "St Vincent's Health"
+   ],
+   "sector": "Healthcare",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Network intrusion with data exfiltration",
+   "impact": "About 4.3GB of system, configuration and network credential data stolen; forensic review found no evidence patient medical, ID or banking data was taken.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Detected Tuesday 19 December 2023",
+   "est_hit_date": "2023-12-19",
+   "date_disclosed": "2023-12-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "St Vincent's Health Australia - Update on cyber security incident and forensic investigation (25 Jan 2024)",
+     "url": "https://www.svha.org.au/news/latest/update-on-cyber-security-incident-and-forensic-investigation"
+    },
+    {
+     "label": "iTnews - St Vincent's Health says data stolen in cyber attack",
+     "url": "https://www.itnews.com.au/news/st-vincents-health-says-data-stolen-in-cyber-attack-603661"
+    }
+   ],
+   "updates": [],
+   "notes": "Disclosure date 22 Dec 2023 based on SVHA statement dated 22 December 2023 (seen in search results, not opened) and iTnews report of 23 Dec; some outlets reported the statement on 21-22 Dec, so date may be off by a day. CyberCX forensic investigation completed 24 Jan 2024; no stolen data seen on the dark web.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 3,
+   "url": "https://cyberxposed.vercel.app/incident/st-vincents-health-australia-2023-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/st-vincents-health-australia-2023-12.json",
+   "image": "https://cyberxposed.vercel.app/og/st-vincents-health-australia-2023-12.png",
+   "logo": null
+  },
+  {
+   "slug": "australian-clinical-labs-2022-10",
+   "organisation": "Australian Clinical Labs (Medlab Pathology)",
+   "aliases": [
+    "ACL",
+    "Medlab",
+    "Medlab Pathology",
+    "Australian Clinical Labs"
+   ],
+   "sector": "Healthcare / pathology",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Ransomware / data theft (data later posted on the dark web)",
+   "impact": "Personal, Medicare, credit card and some pathology data of patients and staff stolen from Medlab's IT system and later published online.",
+   "records_impacted": 223000,
+   "data_exposed": [
+    "name",
+    "medicare",
+    "financial",
+    "health"
+   ],
+   "date_hit_text": "February 2022",
+   "est_hit_date": "2022-02-01",
+   "date_disclosed": "2022-10-27",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Australian Clinical Labs ASX announcement: Medlab cyber incident (27 Oct 2022)",
+     "url": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf"
+    },
+    {
+     "label": "iTnews: Medlab Pathology discloses February data breach",
+     "url": "https://www.itnews.com.au/news/medlab-pathology-discloses-february-data-breach-587030"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Medlab became aware in February 2022 but did not disclose publicly until 27 Oct 2022 after data appeared online in June. Ransomware group not named in cited sources. The OAIC later secured a $5.8m Federal Court penalty against ACL over the breach. Server decommissioned.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 268,
+   "url": "https://cyberxposed.vercel.app/incident/australian-clinical-labs-2022-10/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-clinical-labs-2022-10.json",
+   "image": "https://cyberxposed.vercel.app/og/australian-clinical-labs-2022-10.png",
+   "logo": null
+  },
+  {
+   "slug": "waikato-dhb-2021-05",
+   "organisation": "Waikato District Health Board",
+   "aliases": [
+    "Waikato DHB",
+    "Te Whatu Ora Waikato",
+    "Waikato Hospital"
+   ],
+   "sector": "Healthcare / public hospitals",
+   "country": "NZ",
+   "status": "Resolved",
+   "attack_type": "Ransomware",
+   "impact": "A full IT outage across Waikato's five hospitals: surgeries were cancelled and patients diverted for weeks. Stolen patient and staff data was later leaked.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "health"
+   ],
+   "date_hit_text": "Overnight 17–18 May 2021",
+   "est_hit_date": "2021-05-18",
+   "date_disclosed": "2021-05-18",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Hamilton",
+    "lat": -37.79,
+    "lon": 175.28
+   },
+   "sources": [
+    {
+     "label": "RNZ – Waikato hospitals hit by major technical outage",
+     "url": "https://www.rnz.co.nz/news/national/442795/waikato-hospitals-hit-by-major-technical-outage"
+    },
+    {
+     "label": "NZ Herald – Major cyber attack at Waikato District Health Board",
+     "url": "https://www.nzherald.co.nz/waikato-news/news/major-cyber-attack-at-waikato-district-health-board-all-clinical-services-affected/Y4W3S3LOQECJLU5Q6KCACS7DSE"
+    }
+   ],
+   "updates": [],
+   "notes": null,
+   "sector_slug": "healthcare",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/waikato-dhb-2021-05/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/waikato-dhb-2021-05.json",
+   "image": "https://cyberxposed.vercel.app/og/waikato-dhb-2021-05.png",
+   "logo": null
+  },
+  {
+   "slug": "unitingcare-queensland-2021-04",
+   "organisation": "UnitingCare Queensland",
+   "aliases": [
+    "UCQ",
+    "UnitingCare"
+   ],
+   "sector": "Healthcare / Aged care",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Ransomware (REvil/Sodinokibi)",
+   "impact": "IT systems at hospitals (including The Wesley and St Andrew's War Memorial) and aged care homes taken offline; staff switched to paper; some services rescheduled.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Sunday 25 April 2021",
+   "est_hit_date": "2021-04-25",
+   "date_disclosed": "2021-04-26",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "iTnews (26 Apr 2021)",
+     "url": "https://www.itnews.com.au/news/unitingcare-queensland-hit-by-cyber-attack-563812"
+    },
+    {
+     "label": "Computer Weekly (27 Apr 2021)",
+     "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
+    }
+   ],
+   "updates": [],
+   "notes": "UnitingCare confirmed REvil on 6 May 2021 (iTnews). Status Contained: key systems were restored over following weeks; data theft was not confirmed in the cited sources.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/unitingcare-queensland-2021-04/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/unitingcare-queensland-2021-04.json",
+   "image": "https://cyberxposed.vercel.app/og/unitingcare-queensland-2021-04.png",
+   "logo": null
+  },
+  {
+   "slug": "eastern-health-2021-03",
+   "organisation": "Eastern Health",
+   "aliases": [
+    "Box Hill Hospital",
+    "Maroondah Hospital",
+    "Angliss Hospital",
+    "Eastern Health Victoria"
+   ],
+   "sector": "Healthcare / public hospitals",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Ransomware",
+   "impact": "Melbourne hospital IT systems (Box Hill, Maroondah, Angliss, Healesville and others) taken offline; less urgent elective surgery postponed for about three weeks.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Evening of Tuesday 16 March 2021",
+   "est_hit_date": "2021-03-16",
+   "date_disclosed": "2021-03-18",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "iTnews: Melbourne's Eastern Health hit by suspected cyber attack",
+     "url": "https://www.itnews.com.au/news/melbournes-eastern-health-hit-by-suspected-cyber-attack-562325"
+    },
+    {
+     "label": "Pulse+IT: Eastern Health restores systems, confirms ransomware attack",
+     "url": "https://www.pulseit.news/australian-digital-health/eastern-health-restores-systems-confirms-ransomware-attack"
+    }
+   ],
+   "updates": [],
+   "notes": "date_disclosed is the earliest verified media report of Eastern Health's statement (18 Mar 2021); Eastern Health may have made a statement on 17 Mar that could not be confirmed. Its CIO said there was no sign of data exfiltration. No official Eastern Health release located; Pulse+IT article partly paywalled.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/eastern-health-2021-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/eastern-health-2021-03.json",
+   "image": "https://cyberxposed.vercel.app/og/eastern-health-2021-03.png",
+   "logo": null
+  }
+ ]
+}

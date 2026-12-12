@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-09-02",
+  "count": 2,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "automotive"
+ },
+ "data": [
+  {
+   "slug": "jaguar-land-rover-2025-09",
+   "organisation": "Jaguar Land Rover",
+   "aliases": [
+    "JLR",
+    "Jaguar",
+    "Land Rover",
+    "Tata Motors"
+   ],
+   "sector": "Automotive / manufacturing",
+   "country": "UK",
+   "status": "Resolved",
+   "attack_type": "Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'",
+   "impact": "JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Weekend of 30–31 August 2025",
+   "est_hit_date": "2025-08-31",
+   "date_disclosed": "2025-09-02",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Coventry",
+    "lat": 52.41,
+    "lon": -1.51
+   },
+   "sources": [
+    {
+     "label": "JLR – Statement on Cyber Incident",
+     "url": "https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident"
+    },
+    {
+     "label": "Infosecurity Magazine – Jaguar Land Rover cyber incident disrupts production",
+     "url": "https://www.infosecurity-magazine.com/news/jaguar-cyber-incident-disrupts/"
+    }
+   ],
+   "updates": [],
+   "notes": "Statement issued 2 September 2025 (UK time). Production restarted in phases from early October 2025. Hit date approximate.",
+   "sector_slug": "automotive",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/jaguar-land-rover-2025-09.json",
+   "image": "https://cyberxposed.vercel.app/og/jaguar-land-rover-2025-09.png",
+   "logo": null
+  },
+  {
+   "slug": "nissan-oceania-2023-12",
+   "organisation": "Nissan Oceania",
+   "aliases": [
+    "Nissan",
+    "Nissan Motor Co. (Australia)",
+    "Nissan Financial Services",
+    "Nissan Motor Corporation Australia"
+   ],
+   "sector": "Automotive / financial services",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Ransomware gang intrusion and data theft (Akira claimed; Nissan did not confirm ransomware)",
+   "impact": "Personal data of about 100,000 Nissan and Nissan Financial Services customers, staff and dealers in Australia and NZ stolen, including some Medicare, licence, passport and tax file numbers.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "medicare",
+    "drivers_licence",
+    "passport",
+    "tfn"
+   ],
+   "date_hit_text": "Early December 2023",
+   "est_hit_date": "2023-12-01",
+   "date_disclosed": "2023-12-05",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Nissan Australia - Cyber incident website update",
+     "url": "https://www.Nissan.com.au/website-update.html"
+    },
+    {
+     "label": "The Register - Nissan Oceania says 100k affected",
+     "url": "https://www.theregister.com/2024/03/14/nissan_oceania_100k_affected/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (reported only as December 2023). date_disclosed UNCERTAIN: Nissan's initial website statement is understood to be 5 Dec 2023 but could not be opened; the earliest opened report is RNZ, 7 Dec 2023, quoting Nissan's statement. ~100,000 affected across Australia and New Zealand with no country split, so records_impacted left null; up to 10% had government IDs taken (~4,000 Medicare cards, ~7,500 licences, ~220 passports, ~1,300 TFNs). Akira claimed ~100GB and published data. Separate follow-on breach at Nissan's call-centre provider OracleCMS detected April 2024.",
+   "sector_slug": "automotive",
+   "days_to_disclose": 4,
+   "url": "https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nissan-oceania-2023-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nissan-oceania-2023-12.png",
+   "logo": null
+  }
+ ]
+}

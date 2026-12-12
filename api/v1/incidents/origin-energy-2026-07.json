@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-07-22",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "origin-energy-2026-07",
+  "organisation": "Origin Energy",
+  "aliases": [
+   "Origin"
+  ],
+  "sector": "Energy",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Unauthorised access",
+  "impact": "~900k current & former customers; partial card/bank details",
+  "records_impacted": 900000,
+  "data_exposed": [],
+  "date_hit_text": "Early Jul 2026",
+  "est_hit_date": "2026-07-01",
+  "date_disclosed": "2026-07-22",
+  "disclosure_time_aedt": "~1:30 PM (ASX)",
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily (22 Jul)",
+    "url": "https://www.cyberdaily.au/security/13942-breached-origin-energy-discloses-data-breach-to-asx"
+   },
+   {
+    "label": "Cyber Daily (28 Jul)",
+    "url": "https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate; 900k count confirmed 28 Jul",
+  "sector_slug": "energy",
+  "days_to_disclose": 21,
+  "url": "https://cyberxposed.vercel.app/incident/origin-energy-2026-07/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/origin-energy-2026-07.json",
+  "image": "https://cyberxposed.vercel.app/og/origin-energy-2026-07.png",
+  "logo": null
+ }
+}

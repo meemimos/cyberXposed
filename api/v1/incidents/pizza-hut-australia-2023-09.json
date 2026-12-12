@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-09-20",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "pizza-hut-australia-2023-09",
+  "organisation": "Pizza Hut Australia",
+  "aliases": [
+   "Pizza Hut"
+  ],
+  "sector": "Retail / food delivery",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Unauthorised access to customer data",
+  "impact": "Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
+  "records_impacted": 193000,
+  "data_exposed": null,
+  "date_hit_text": "Early Sep 2023 (when Pizza Hut became aware)",
+  "est_hit_date": "2023-09-01",
+  "date_disclosed": "2023-09-20",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Yahoo Finance AU (20 Sep 2023)",
+    "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
+   },
+   {
+    "label": "Cyber Daily (20 Sep 2023)",
+    "url": "https://www.cyberdaily.au/security/9587-pizza-hut-warns-customers-of-possible-data-breach"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Disclosed by email to customers on 20 Sep 2023; no official web statement found, so two outlets quoting the email are used. ShinyHunters claimed 30M+ order records and 1M+ customers (unverified claim; not counted).",
+  "sector_slug": "retail",
+  "days_to_disclose": 19,
+  "url": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/pizza-hut-australia-2023-09.json",
+  "image": "https://cyberxposed.vercel.app/og/pizza-hut-australia-2023-09.png",
+  "logo": null
+ }
+}

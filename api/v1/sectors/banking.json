@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-09",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "banking"
+ },
+ "data": [
+  {
+   "slug": "nab-2026-12",
+   "organisation": "NAB",
+   "aliases": [
+    "National Australia Bank",
+    "NAB Connect"
+   ],
+   "sector": "Banking",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "DDoS",
+   "impact": "Internet, app & NAB Connect banking down for hours; no data taken",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "2026-12-09",
+   "est_hit_date": "2026-12-09",
+   "date_disclosed": "2026-12-09",
+   "disclosure_time_aedt": "~4:45 PM",
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+    },
+    {
+     "label": "BreachNews",
+     "url": "https://breachnews.com/cyber-attacks/nab-ddos-attack-online-banking-outage/"
+    }
+   ],
+   "updates": [],
+   "notes": "ABC reports two other big-four banks fended off DDoS the same day",
+   "sector_slug": "banking",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/nab-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nab-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nab-2026-12.png",
+   "logo": null
+  }
+ ]
+}

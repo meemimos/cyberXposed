@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-08",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "forhealth-group-australia-2026-12",
+  "organisation": "ForHealth Group Australia",
+  "aliases": [
+   "ForHealth",
+   "For Health",
+   "ForHealth Group"
+  ],
+  "sector": "Healthcare / Primary care (medical & dental centres)",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Data theft / extortion (ransomware leak-site claim)",
+  "impact": "The 2027 Dataleaks group says it stole and published staff records (demographics, expense claims, payroll) and clinical data. ForHealth runs a national network of medical and dental centres, urgent care clinics and specialist services.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "health",
+   "financial"
+  ],
+  "date_hit_text": "Unknown (listed on leak site 7 December 2026 UTC)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-08",
+  "disclosure_time_aedt": "06:20",
+  "unverified": true,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Ransomware.live – Victim: ForHealth Group Australia",
+    "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw"
+   },
+   {
+    "label": "ThreatIntel NZ – Multiple Australian healthcare companies listed as victims",
+    "url": "https://www.threatintel.co.nz/multiple-australian-healthcare-companies-listed-as-victims/"
+   },
+   {
+    "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+    "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+   }
+  ],
+  "updates": [],
+  "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site, and Ransomware.live calls the group new and says the claim should be treated with caution. ForHealth had made no public statement when BreachNews published. The listing was first seen at 2026-12-07 19:20 UTC (06:20 AEDT on 8 Dec). It was part of the same batch of eight Australian healthcare listings. The head-office location is approximate. [auto-added by weekly incident search]",
+  "sector_slug": "healthcare",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/forhealth-group-australia-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/forhealth-group-australia-2026-12.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-03-26",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "nsw-online-registry-2025-03",
+  "organisation": "NSW Online Registry (Department of Communities and Justice)",
+  "aliases": [
+   "NSW Courts",
+   "DCJ",
+   "NSW Online Registry",
+   "NSW court documents breach"
+  ],
+  "sector": "Government / Justice",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access (compromised registered-user account)",
+  "impact": "About 9,000 sensitive court documents, including AVOs and affidavits, downloaded from the NSW Online Registry website",
+  "records_impacted": null,
+  "data_exposed": [
+   "name"
+  ],
+  "date_hit_text": "29 January - 20 March 2025",
+  "est_hit_date": "2025-01-29",
+  "date_disclosed": "2025-03-26",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "NSW DCJ media release",
+    "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
+   },
+   {
+    "label": "iTnews",
+    "url": "https://www.itnews.com.au/news/thousands-of-nsw-court-documents-downloaded-in-major-data-breach-615999"
+   }
+  ],
+  "updates": [],
+  "notes": "First disclosed by NSW Police (likely evening of 26 Mar 2025 AEDT; iTnews story timestamped 12:04 AM 27 Mar); DCJ release dated 27 Mar. Exact disclosure date may be 26 or 27 Mar. 8,769 documents accessed (ACS Information Age); records count left null as it counts documents not people. 38-year-old man charged Apr 2025.",
+  "sector_slug": "government",
+  "days_to_disclose": 56,
+  "url": "https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-online-registry-2025-03.json",
+  "image": "https://cyberxposed.vercel.app/og/nsw-online-registry-2025-03.png",
+  "logo": null
+ }
+}

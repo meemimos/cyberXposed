@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-08-05",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "chaindrop-npm-worm-2026-08",
+  "organisation": "ChainDrop npm worm (Keyv, cache-manager & others)",
+  "aliases": [
+   "ChainDrop",
+   "Shai-Hulud",
+   "Keyv",
+   "cache-manager",
+   "npm",
+   "Node",
+   "Node.js"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Unknown",
+  "attack_type": "Supply chain: self-spreading credential-stealing worm (Shai-Hulud family)",
+  "impact": "400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Not disclosed (before 4 Aug 2026)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-08-05",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "San Francisco, USA",
+   "lat": 37.77,
+   "lon": -122.42
+  },
+  "sources": [
+   {
+    "label": "Microsoft Security",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm/"
+   },
+   {
+    "label": "CSA Singapore advisory",
+    "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-009/"
+   }
+  ],
+  "updates": [],
+  "notes": "Microsoft blog 4 Aug US time = 5 Aug in Australia (AEST). Hit date not disclosed. Rotate developer credentials if affected versions were installed",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/chaindrop-npm-worm-2026-08.json",
+  "image": "https://cyberxposed.vercel.app/og/chaindrop-npm-worm-2026-08.png",
+  "logo": null
+ }
+}

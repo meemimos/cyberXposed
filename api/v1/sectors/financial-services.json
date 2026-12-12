@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-11-20",
+  "count": 3,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "financial-services"
+ },
+ "data": [
+  {
+   "slug": "bell-financial-group-2026-11",
+   "organisation": "Bell Financial Group",
+   "aliases": [
+    "Bell Financial",
+    "Bell Potter"
+   ],
+   "sector": "Financial services",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access",
+   "impact": "Some client data likely accessed across limited IT systems; client assets safe",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-11-20",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "iTnews",
+     "url": "https://www.itnews.com.au/news/australias-bell-financial-says-some-client-data-likely-accessed-630479"
+    },
+    {
+     "label": "Grafa",
+     "url": "https://grafa.com/en/news/australia/bell-financial-group-reports-contained-data-security-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "ASX-disclosed; hit date not disclosed. ACSC, AFP & OAIC notified",
+   "sector_slug": "financial-services",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bell-financial-group-2026-11.json",
+   "image": "https://cyberxposed.vercel.app/og/bell-financial-group-2026-11.png",
+   "logo": null
+  },
+  {
+   "slug": "australian-superannuation-funds-2025-04",
+   "organisation": "Australian superannuation funds (AustralianSuper, Rest and others)",
+   "aliases": [
+    "AustralianSuper",
+    "Rest Super",
+    "Hostplus",
+    "Insignia Financial",
+    "Australian Retirement Trust",
+    "Cbus",
+    "super fund hack"
+   ],
+   "sector": "Financial services / Superannuation",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Credential stuffing / account takeover",
+   "impact": "Coordinated logins with stolen passwords hit member accounts at several super funds; some retirement savings withdrawn (AustralianSuper: 10 members, reimbursed)",
+   "records_impacted": null,
+   "data_exposed": [
+    "password",
+    "financial"
+   ],
+   "date_hit_text": "Weekend of 29-30 March 2025",
+   "est_hit_date": "2025-03-29",
+   "date_disclosed": "2025-04-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Rest account security update",
+     "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update"
+    },
+    {
+     "label": "iTnews",
+     "url": "https://www.itnews.com.au/news/aussie-super-funds-targeted-by-fraudsters-using-stolen-creds-616269?edate=20250407&eid=1"
+    }
+   ],
+   "updates": [],
+   "notes": "Multi-organisation event. Rest: ~8,000 members may have had limited details accessed, no money transferred (The Register). AustralianSuper: ~600 accounts locked, funds stolen from 10 (Cyber Daily, 17 Apr 2025). Hostplus, Insignia (Expand), ART, Cbus and Media Super also reported affected. No combined total, so records null.",
+   "sector_slug": "financial-services",
+   "days_to_disclose": 6,
+   "url": "https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-superannuation-funds-2025-04.json",
+   "image": "https://cyberxposed.vercel.app/og/australian-superannuation-funds-2025-04.png",
+   "logo": null
+  },
+  {
+   "slug": "latitude-financial-services-2023-03",
+   "organisation": "Latitude Financial Services",
+   "aliases": [
+    "Latitude",
+    "Latitude Group Holdings",
+    "Latitude Financial",
+    "Gem Visa",
+    "GO Mastercard",
+    "28 Degrees",
+    "Latitude Pay"
+   ],
+   "sector": "Financial services",
+   "country": "AU",
+   "status": "Resolved",
+   "attack_type": "Data theft via compromised vendor/employee credentials (cyber attack originating from a major vendor)",
+   "impact": "Driver licence, passport and personal details of about 14 million Australian and New Zealand customers and applicants stolen.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "drivers_licence",
+    "passport"
+   ],
+   "date_hit_text": "Unusual activity detected \"over the last few days\" before 16 March 2023 (mid-March 2023)",
+   "est_hit_date": "2023-03-15",
+   "date_disclosed": "2023-03-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Latitude Financial - Cybercrime update (27 March 2023)",
+     "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-27-03-2023.html"
+    },
+    {
+     "label": "Cyber Daily - Latitude reveals full extent of data breach, 14 million customers affected",
+     "url": "https://www.cyberdaily.au/commercial/8851-latitude-reveals-full-extent-of-data-breach-14-million-customers-affected-by-hack"
+    }
+   ],
+   "updates": [
+    {
+     "date": "2023-03-27",
+     "summary": "Revised the number of stolen records from about 328,000 to about 14 million across Australia and New Zealand.",
+     "source": {
+      "label": "Latitude cybercrime update (27 Mar 2023)",
+      "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-27-03-2023.html"
+     }
+    },
+    {
+     "date": "2023-04-11",
+     "summary": "Received an extortion demand and said it would not pay a ransom.",
+     "source": {
+      "label": "Latitude cybercrime update (11 Apr 2023)",
+      "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-11-04-2023.html"
+     }
+    }
+   ],
+   "notes": "Hit date approximate: ASX release of 16 March 2023 said unusual activity was detected 'over the last few days'; Latitude says no suspicious activity after 16 March. Initial disclosure (16 March ASX) cited ~328,000 records (103k ID documents + 225k customer records); revised on 27 March to ~14 million total (about 7.9m driver licence numbers, 53k passport numbers, 6.1m other records) across Australia AND New Zealand with no country split published, so records_impacted left null. Exact time of the 16 March ASX release not verified. Latitude refused a ransom demand (reported by iTnews). Status 'Resolved' refers to the intrusion; regulatory investigations (OAIC/NZ OPC) followed and may still be ongoing.",
+   "sector_slug": "financial-services",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/latitude-financial-services-2023-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/latitude-financial-services-2023-03.json",
+   "image": "https://cyberxposed.vercel.app/og/latitude-financial-services-2023-03.png",
+   "logo": null
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://cyberxposed.vercel.app/api/v1/schema.json",
+ "title": "cyberXposed incident (API v1)",
+ "type": "object",
+ "required": [
+  "slug",
+  "organisation",
+  "sector",
+  "sector_slug",
+  "country",
+  "status",
+  "attack_type",
+  "date_disclosed",
+  "unverified",
+  "sources",
+  "url",
+  "api_url"
+ ],
+ "properties": {
+  "slug": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+   "description": "Stable id; never changes once published."
+  },
+  "organisation": {
+   "type": "string"
+  },
+  "aliases": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "sector": {
+   "type": "string"
+  },
+  "sector_slug": {
+   "type": "string",
+   "description": "Primary sector, as used in /sector/<slug>/ and api/v1/sectors/<slug>.json"
+  },
+  "country": {
+   "type": "string",
+   "description": "AU, NZ, UK, US, CA or GLOBAL"
+  },
+  "status": {
+   "enum": [
+    "Investigating",
+    "Contained",
+    "Resolved",
+    "Unknown"
+   ]
+  },
+  "attack_type": {
+   "type": "string"
+  },
+  "impact": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "records_impacted": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "Australian records where known."
+  },
+  "data_exposed": {
+   "type": [
+    "array",
+    "null"
+   ],
+   "items": {
+    "type": "string"
+   },
+   "description": "null = not yet known; [] = a source says no personal data was taken."
+  },
+  "date_hit_text": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "description": "Hit date as the sources word it."
+  },
+  "est_hit_date": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "format": "date"
+  },
+  "date_disclosed": {
+   "type": "string",
+   "format": "date",
+   "description": "First public statement, AEDT."
+  },
+  "disclosure_time_aedt": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "days_to_disclose": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "date_disclosed - est_hit_date; null if unknown or unverified."
+  },
+  "unverified": {
+   "type": "boolean",
+   "description": "true = a leak-site or third-party claim the organisation has not confirmed."
+  },
+  "location": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "sources": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "label",
+     "url"
+    ],
+    "properties": {
+     "label": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "updates": {
+   "type": "array"
+  },
+  "notes": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "url": {
+   "type": "string"
+  },
+  "api_url": {
+   "type": "string"
+  },
+  "image": {
+   "type": "string"
+  },
+  "logo": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ }
+}

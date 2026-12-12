@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2022-09-22",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "optus-2022-09",
+  "organisation": "Optus",
+  "aliases": [
+   "Singtel Optus",
+   "Singtel",
+   "Optus data breach",
+   "Optus hack"
+  ],
+  "sector": "Telecommunications",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Data breach (unauthorised access to customer data)",
+  "impact": "Names, dates of birth, phone numbers and emails of current and former customers exposed, plus addresses and licence/passport numbers for a subset.",
+  "records_impacted": 9800000,
+  "data_exposed": [
+   "name",
+   "dob",
+   "phone",
+   "email",
+   "address",
+   "drivers_licence",
+   "passport"
+  ],
+  "date_hit_text": "Not disclosed in cited sources; Optus said it shut the attack down immediately upon discovery",
+  "est_hit_date": null,
+  "date_disclosed": "2022-09-22",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Optus media release: Optus notifies customers of cyberattack (22 Sep 2022)",
+    "url": "https://www.optus.com.au/about/media-centre/media-releases/2022/09/optus-notifies-customers-of-cyberattack"
+   },
+   {
+    "label": "Al Jazeera: Nearly 10 million Australians' data possibly compromised in hack",
+    "url": "https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack"
+   }
+  ],
+  "updates": [
+   {
+    "date": "2022-10-03",
+    "summary": "Confirmed about 2.1 million customers had an ID document number exposed (about 1.2 million current, 900,000 expired).",
+    "source": {
+     "label": "InDaily (3 Oct 2022)",
+     "url": "https://www.indailysa.com.au/news/archive/2022/10/03/optus-confirms-extent-of-personal-data-hack"
+    }
+   },
+   {
+    "date": "2024-05-23",
+    "summary": "The ACMA filed Federal Court proceedings alleging Optus failed to protect customers' personal information.",
+    "source": {
+     "label": "iTnews (23 May 2024)",
+     "url": "https://www.itnews.com.au/news/optus-to-face-acma-filed-court-case-over-data-breach-608235"
+    }
+   },
+   {
+    "date": "2025-08-08",
+    "summary": "The OAIC filed civil penalty proceedings in the Federal Court over the breach.",
+    "source": {
+     "label": "iTnews (8 Aug 2025)",
+     "url": "https://www.itnews.com.au/news/optus-to-answer-privacy-court-case-stemming-from-2022-data-breach-619417"
+    }
+   }
+  ],
+  "notes": "records_impacted is Optus's 'up to 9.8 million' worst-case figure as reported on 23 Sep 2022 (includes current and former customers); later revisions not verified here. Hit date not stated in the cited sources, so est_hit_date is null. Status reflects the incident itself; regulatory and legal proceedings continued for years afterwards.",
+  "sector_slug": "telecommunications",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/optus-2022-09/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/optus-2022-09.json",
+  "image": "https://cyberxposed.vercel.app/og/optus-2022-09.png",
+  "logo": null
+ }
+}

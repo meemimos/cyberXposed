@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-06-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "snowflake-customer-accounts-2024-06",
+  "organisation": "Snowflake customer accounts (UNC5537)",
+  "aliases": [
+   "Snowflake",
+   "UNC5537",
+   "Ticketmaster",
+   "Santander"
+  ],
+  "sector": "Cloud / SaaS",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion",
+  "impact": "Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "From at least mid-April 2024 (earliest logged access 14 April 2024)",
+  "est_hit_date": "2024-04-14",
+  "date_disclosed": "2024-06-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Bozeman, USA",
+   "lat": 45.68,
+   "lon": -111.04
+  },
+  "sources": [
+   {
+    "label": "Google Cloud / Mandiant – UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+   },
+   {
+    "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",
+    "url": "https://www.computerweekly.com/news/366588696/More-than-160-Snowflake-customers-hit-in-targeted-data-theft-spree"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Disclosure date is Mandiant's report; Snowflake's own earlier notice was not opened. Not a breach of Snowflake's own platform. Victims named in sources include Ticketmaster and Santander; Australian victims not verified in opened sources.",
+  "sector_slug": "cloud",
+  "days_to_disclose": 57,
+  "url": "https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/snowflake-customer-accounts-2024-06.json",
+  "image": "https://cyberxposed.vercel.app/og/snowflake-customer-accounts-2024-06.png",
+  "logo": null
+ }
+}

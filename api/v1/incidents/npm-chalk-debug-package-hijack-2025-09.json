@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-09-08",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "npm-chalk-debug-package-hijack-2025-09",
+  "organisation": "npm 'chalk' / 'debug' package hijack",
+  "aliases": [
+   "chalk",
+   "debug",
+   "npm",
+   "Qix",
+   "npmjs.help"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Maintainer account phishing leading to malicious package versions (crypto-stealer)",
+  "impact": "A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "8 September 2025",
+  "est_hit_date": "2025-09-08",
+  "date_disclosed": "2025-09-08",
+  "disclosure_time_aedt": "About 23:16 (AEST) 8 Sep 2025 – Aikido detection (13:16 UTC)",
+  "unverified": false,
+  "location": {
+   "city": "San Francisco, USA",
+   "lat": 37.77,
+   "lon": -122.42
+  },
+  "sources": [
+   {
+    "label": "Semgrep – chalk, debug and color on npm compromised in new supply chain attack",
+    "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack"
+   },
+   {
+    "label": "The Register – npm developer phished; popular packages hijacked (8 Sep 2025)",
+    "url": "https://www.theregister.com/2025/09/08/dev_falls_for_phishing_email"
+   }
+  ],
+  "updates": [],
+  "notes": "Phishing came from fake domain npmjs.help. Malicious versions largely removed within ~1–2 hours; reported financial losses were minimal. Semgrep is a security vendor (no single official npm/GitHub advisory opened).",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 0,
+  "url": "https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/npm-chalk-debug-package-hijack-2025-09.json",
+  "image": "https://cyberxposed.vercel.app/og/npm-chalk-debug-package-hijack-2025-09.png",
+  "logo": null
+ }
+}

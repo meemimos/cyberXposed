@@ -4,6 +4,7 @@
 1. Inline data/*.json and assets into src/index.html -> index.html (one file, no server needed).
 2. Write a static page per incident: incident/<slug>/index.html (see scripts/pages.py).
 3. Write year and sector landing pages, sitemap.xml and robots.txt (see scripts/seo.py).
+4. Write the public JSON API (api/v1/), its docs page and the latest-incidents widget (see scripts/api.py).
 
 New incidents without a `slug` get one here, written back to data/incidents.json.
 Share images (og/<slug>.png) are drawn by scripts/build_og.py; this script fails if any is missing or stale.
@@ -68,6 +69,8 @@ if len(sys.argv) == 1:
     fj, fx = own_feeds(inc, tv, headline, url)
     (root / "feed.json").write_text(fj, encoding="utf-8"); (root / "feed.xml").write_text(fx, encoding="utf-8")
     print("Wrote feed.json and feed.xml")
+    import api  # noqa: E402
+    print(f"Wrote {api.build(inc, root)} API files to api/v1/, the API page and embed/latest/")
     landing = build_landing_pages(inc, root)
     print(f"Wrote {len(landing)} year and sector pages; sitemap.xml lists {build_sitemap(inc, landing, root)} URLs")
     stale = check_og(inc, root)

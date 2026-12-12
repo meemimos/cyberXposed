@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-09",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "4wd-supacentre-2026-12",
+  "organisation": "4WD Supacentre",
+  "aliases": [
+   "4WD Supa Centre",
+   "4WD Supercentre",
+   "Four Wheel Drive Supacentre"
+  ],
+  "sector": "Retail",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Web store compromise",
+  "impact": "Card details, names, addresses, emails, phones",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "address",
+   "email",
+   "phone",
+   "financial"
+  ],
+  "date_hit_text": "30 Nov – 9 Dec 2026",
+  "est_hit_date": "2026-11-30",
+  "date_disclosed": "2026-12-09",
+  "disclosure_time_aedt": "Evening",
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Yahoo News AU",
+    "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
+   },
+   {
+    "label": "4X4 Australia",
+    "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
+   }
+  ],
+  "updates": [],
+  "notes": "Website taken offline; in-store trading continues",
+  "sector_slug": "retail",
+  "days_to_disclose": 9,
+  "url": "https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/4wd-supacentre-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/4wd-supacentre-2026-12.png",
+  "logo": null
+ }
+}

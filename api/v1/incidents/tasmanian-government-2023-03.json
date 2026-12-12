@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-03-31",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "tasmanian-government-2023-03",
+  "organisation": "Tasmanian Government (Department for Education, Children and Young People)",
+  "aliases": [
+   "Tasmanian Government",
+   "Department for Education, Children and Young People",
+   "DECYP",
+   "Tasmania Department of Education"
+  ],
+  "sector": "Government",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Third-party file transfer (GoAnywhere MFT, CVE-2023-0669) zero-day exploitation and data theft (Clop)",
+  "impact": "About 16,000 Education department documents (including invoices, bank details and student information) were leaked on the dark web.",
+  "records_impacted": 150000,
+  "data_exposed": [
+   "name",
+   "financial"
+  ],
+  "date_hit_text": "Not disclosed; GoAnywhere MFT vulnerability exploited by Clop in the weeks before late March 2023",
+  "est_hit_date": null,
+  "date_disclosed": "2023-03-31",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Hobart",
+   "lat": -42.88,
+   "lon": 147.33
+  },
+  "sources": [
+   {
+    "label": "Tasmanian Government (DPAC) - Head of the State Service message on cyber incident (5 Apr 2023)",
+    "url": "https://www.dpac.tas.gov.au/divisions/ssmo/about_ssmo/message_from_the_head_of_the_state_service/no-image/cyber-incident"
+   },
+   {
+    "label": "The Record - Tasmania data breach: Clop, 150,000 affected",
+    "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected"
+   }
+  ],
+  "updates": [],
+  "notes": "Exact hit date not disclosed. date_disclosed approximate: iTnews (3 Apr 2023) references an ABC report of 31 Mar 2023 on the government's initial statement about a third-party file transfer service; the government named GoAnywhere around 2 Apr. records_impacted = ~150,000 'individuals and businesses' per the government (reported by The Record, 14 Apr 2023); a separate ~14,000 additional individuals were also mentioned and the relationship between figures was unclear.",
+  "sector_slug": "government",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2023-03/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmanian-government-2023-03.json",
+  "image": "https://cyberxposed.vercel.app/og/tasmanian-government-2023-03.png",
+  "logo": null
+ }
+}

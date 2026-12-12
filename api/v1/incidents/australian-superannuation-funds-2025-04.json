@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-04-04",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "australian-superannuation-funds-2025-04",
+  "organisation": "Australian superannuation funds (AustralianSuper, Rest and others)",
+  "aliases": [
+   "AustralianSuper",
+   "Rest Super",
+   "Hostplus",
+   "Insignia Financial",
+   "Australian Retirement Trust",
+   "Cbus",
+   "super fund hack"
+  ],
+  "sector": "Financial services / Superannuation",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Credential stuffing / account takeover",
+  "impact": "Coordinated logins with stolen passwords hit member accounts at several super funds; some retirement savings withdrawn (AustralianSuper: 10 members, reimbursed)",
+  "records_impacted": null,
+  "data_exposed": [
+   "password",
+   "financial"
+  ],
+  "date_hit_text": "Weekend of 29-30 March 2025",
+  "est_hit_date": "2025-03-29",
+  "date_disclosed": "2025-04-04",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Rest account security update",
+    "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update"
+   },
+   {
+    "label": "iTnews",
+    "url": "https://www.itnews.com.au/news/aussie-super-funds-targeted-by-fraudsters-using-stolen-creds-616269?edate=20250407&eid=1"
+   }
+  ],
+  "updates": [],
+  "notes": "Multi-organisation event. Rest: ~8,000 members may have had limited details accessed, no money transferred (The Register). AustralianSuper: ~600 accounts locked, funds stolen from 10 (Cyber Daily, 17 Apr 2025). Hostplus, Insignia (Expand), ART, Cbus and Media Super also reported affected. No combined total, so records null.",
+  "sector_slug": "financial-services",
+  "days_to_disclose": 6,
+  "url": "https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-superannuation-funds-2025-04.json",
+  "image": "https://cyberxposed.vercel.app/og/australian-superannuation-funds-2025-04.png",
+  "logo": null
+ }
+}

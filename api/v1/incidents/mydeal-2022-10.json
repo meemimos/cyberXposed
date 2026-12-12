@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2022-10-14",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "mydeal-2022-10",
+  "organisation": "MyDeal (Woolworths Group)",
+  "aliases": [
+   "MyDeal",
+   "Woolworths",
+   "Woolies",
+   "Woolworths Group"
+  ],
+  "sector": "Retail / e-commerce",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Data breach via compromised user credential (CRM access)",
+  "impact": "Names, emails, phone numbers and delivery addresses of MyDeal customers exposed, plus dates of birth for some; no passwords or payment data.",
+  "records_impacted": 2200000,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone",
+   "address",
+   "dob"
+  ],
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2022-10-14",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Woolworths Group: MyDeal data breach notification (14 Oct 2022)",
+    "url": "https://www.woolworthsgroup.com.au/au/en/media/latest-news/2022/mydeal-data-breach-notification.html"
+   },
+   {
+    "label": "SecurityWeek: Retail giant Woolworths discloses data breach impacting 2.2 million MyDeal customers",
+    "url": "https://www.securityweek.com/retail-giant-woolworths-discloses-data-breach-impacting-22-million-mydeal-customers/"
+   }
+  ],
+  "updates": [],
+  "notes": "About 1.2 million of the 2.2 million had only an email address exposed. Woolworths' own systems were not affected. Hit date not disclosed. An alternative Woolworths URL (woolworthsgroup.com.au/au/en/our-newsroom/...) now shows unrelated content, so the /media/latest-news/ URL is used.",
+  "sector_slug": "retail",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/mydeal-2022-10/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mydeal-2022-10.json",
+  "image": "https://cyberxposed.vercel.app/og/mydeal-2022-10.png",
+  "logo": null
+ }
+}

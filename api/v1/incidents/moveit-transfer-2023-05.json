@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-05-31",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "moveit-transfer-2023-05",
+  "organisation": "MOVEit Transfer (Progress Software)",
+  "aliases": [
+   "MOVEit",
+   "CVE-2023-34362",
+   "CL0P",
+   "Clop",
+   "LEMURLOOT"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Zero-day SQL injection (CVE-2023-34362) mass-exploited for data theft and extortion by CL0P",
+  "impact": "The CL0P gang mass-exploited a flaw in a popular file-transfer product to steal data from organisations worldwide, then extorted them.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "From 27 May 2023 (US Memorial Day weekend)",
+  "est_hit_date": "2023-05-27",
+  "date_disclosed": "2023-05-31",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Burlington, USA",
+   "lat": 42.5,
+   "lon": -71.2
+  },
+  "sources": [
+   {
+    "label": "CISA/FBI – #StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability (AA23-158A)",
+    "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+   },
+   {
+    "label": "BleepingComputer – New MOVEit Transfer zero-day mass-exploited in data theft attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/new-moveit-transfer-zero-day-mass-exploited-in-data-theft-attacks/amp/"
+   }
+  ],
+  "updates": [],
+  "notes": "Disclosure date is Progress Software's critical advisory (31 May 2023, US time; 1 June in Australia). MOVEit Cloud was also affected and taken offline.",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 4,
+  "url": "https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/moveit-transfer-2023-05.json",
+  "image": "https://cyberxposed.vercel.app/og/moveit-transfer-2023-05.png",
+  "logo": null
+ }
+}

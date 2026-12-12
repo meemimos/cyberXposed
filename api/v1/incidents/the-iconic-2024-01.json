@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-01-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "the-iconic-2024-01",
+  "organisation": "THE ICONIC",
+  "aliases": [
+   "The Iconic",
+   "Iconic"
+  ],
+  "sector": "Retail / e-commerce",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Credential stuffing",
+  "impact": "Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "From Nov 2023 (fraudulent orders reported as far back as November)",
+  "est_hit_date": "2023-11-01",
+  "date_disclosed": "2024-01-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.89,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily (10 Jan 2024)",
+    "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
+   },
+   {
+    "label": "SBS News (10 Jan 2024)",
+    "url": "https://www.sbs.com.au/news/article/the-iconic-has-been-hit-by-credential-stuffing-what-is-it-and-how-can-you-stay-safe/ssmjcwvwd"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. No official web statement found; both outlets quote The Iconic. Number of affected accounts not published.",
+  "sector_slug": "retail",
+  "days_to_disclose": 70,
+  "url": "https://cyberxposed.vercel.app/incident/the-iconic-2024-01/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/the-iconic-2024-01.json",
+  "image": "https://cyberxposed.vercel.app/og/the-iconic-2024-01.png",
+  "logo": null
+ }
+}

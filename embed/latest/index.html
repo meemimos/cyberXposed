@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Latest cyber incidents | cyberXposed</title><meta name="robots" content="noindex">
+<style>
+:root{color-scheme:light dark}body{--bg:#000;--card:#0f0f11;--ink:#f5f5f7;--mute:#9a9aa0;--line:#1c1c20;--cyan:#2ee6f2;--pill:#1c1c20}
+.light{--bg:#fff;--card:#f5f5f7;--ink:#1d1d1f;--mute:#5f5f66;--line:#e5e5ea;--cyan:#0071a4;--pill:#e8e8ed}
+@media (prefers-color-scheme:light){.auto{--bg:#fff;--card:#f5f5f7;--ink:#1d1d1f;--mute:#5f5f66;--line:#e5e5ea;--cyan:#0071a4;--pill:#e8e8ed}}
+*{box-sizing:border-box}html{background:transparent}body{margin:0;background:transparent;color:var(--ink);font:15px/1.45 -apple-system,system-ui,"Segoe UI",sans-serif}
+.w{background:var(--card);border-radius:18px;padding:16px 18px 12px}
+h1{margin:0 0 4px;font-size:15px;font-weight:650;letter-spacing:-.01em}h1 small{font-weight:500;color:var(--mute);font-size:13px;margin-left:6px}
+ol{list-style:none;margin:0;padding:0}li+li{border-top:1px solid var(--line)}
+a.r{display:grid;grid-template-columns:10px 1fr auto;gap:2px 10px;align-items:baseline;padding:11px 0;color:inherit;text-decoration:none}
+a.r:focus-visible{outline:2px solid var(--cyan);outline-offset:2px;border-radius:8px}
+.d{width:8px;height:8px;border-radius:50%;align-self:center}
+.o{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}a.r:hover .o{color:var(--cyan)}
+.t{font:500 12px ui-monospace,Menlo,Consolas,monospace;color:var(--mute);white-space:nowrap}
+.m{grid-column:2/-1;font-size:13px;color:var(--mute)}
+.p{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:99px;background:var(--pill);font-size:11px;font-weight:600;color:var(--mute);vertical-align:1px}
+.f{display:flex;justify-content:space-between;gap:10px;margin-top:6px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;color:var(--mute)}
+.f a{color:var(--cyan);text-decoration:none;font-weight:600;display:inline-flex;gap:4px;align-items:center}.f a:hover{text-decoration:underline}
+.e{color:var(--mute);font-size:13px;padding:12px 0}
+</style></head><body class="auto"><div class="w"><h1>Latest cyber incidents<small id="s"></small></h1><ol id="l" aria-live="polite"><li class="e">Loading…</li></ol>
+<div class="f"><span>Data CC BY 4.0</span><a id="v" href="https://cyberxposed.vercel.app/" target="_blank" rel="noopener">via cyberXposed
+<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-8 8M11 5H6a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1v-5"/></svg></a></div></div>
+<script>
+(function(){
+var q=new URLSearchParams(location.search),n=Math.min(10,Math.max(1,parseInt(q.get("n"),10)||5)),
+c=(q.get("country")||"au").toUpperCase(),s=q.get("sector")||"",th=q.get("theme"),ver=q.get("verified")==="1",
+C={Investigating:"#ff3d5e",Unknown:"#ffb020",Contained:"#6f9bff",Resolved:"#3dff8f"},
+N={AU:"Australia",NZ:"New Zealand",UK:"United Kingdom",US:"United States",CA:"Canada",GLOBAL:"Global"},
+M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],l=document.getElementById("l");
+if(th==="dark"||th==="light")document.body.className=th==="light"?"light":"";
+document.getElementById("s").textContent=(c==="ALL"?"":N[c]||c)+(s?" · "+s.replace(/-/g," "):"");
+function e(t){var d=document.createElement("div");d.textContent=t;return d.innerHTML}
+function f(d){var p=d.split("-");return +p[2]+" "+M[p[1]-1]}
+function size(){parent.postMessage({cxEmbed:"latest",height:document.documentElement.scrollHeight},"*")}
+fetch("../../api/v1/latest.json").then(function(r){return r.json()}).then(function(j){
+var rows=j.data.filter(function(r){return(c==="ALL"||r.country===c)&&(!s||r.sector_slug===s)&&!(ver&&r.unverified)}).slice(0,n);
+l.innerHTML=rows.length?rows.map(function(r){
+var k=r.unverified?"Unverified claim":r.days_to_disclose==null?"Hit date not disclosed":r.days_to_disclose===0?"Disclosed same day":"Took "+r.days_to_disclose+" day"+(r.days_to_disclose===1?"":"s")+" to disclose";
+return'<li><a class="r" href="'+e(r.url)+'?ref=embed" target="_blank" rel="noopener"><span class="d" style="background:'+(C[r.status]||"#9a9aa0")+'" title="'+e(r.status)+'"></span><span class="o">'+e(r.organisation)+(r.unverified?'<span class="p">ⓘ Unverified claim</span>':"")+'</span><span class="t">'+f(r.date_disclosed)+'</span><span class="m">'+e(r.attack_type)+" · "+k+"</span></a></li>"}).join(""):'<li class="e">No incidents match.</li>';
+size()}).catch(function(){l.innerHTML='<li class="e">Couldn\u2019t load incidents. <a href="https://cyberxposed.vercel.app/" target="_blank" rel="noopener">Open cyberXposed</a></li>';size()});
+addEventListener("resize",size)})();
+</script></body></html>

@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-04",
+  "count": 3,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "entertainment"
+ },
+ "data": [
+  {
+   "slug": "village-roadshow-theme-parks-2026-12",
+   "organisation": "Village Roadshow Theme Parks (accesso)",
+   "aliases": [
+    "Village Roadshow",
+    "Movie World",
+    "Warner Bros Movie World",
+    "Sea World",
+    "Wet'n'Wild",
+    "Wet n Wild",
+    "accesso"
+   ],
+   "sector": "Entertainment",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party ticketing (accesso)",
+   "impact": "Names, emails, phones; some DOB, addresses, ticket barcodes; no payment data",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "dob",
+    "address"
+   ],
+   "date_hit_text": "2026-11-22",
+   "est_hit_date": "2026-11-22",
+   "date_disclosed": "2026-12-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Gold Coast",
+    "lat": -28.0,
+    "lon": 153.43
+   },
+   "sources": [
+    {
+     "label": "Village Roadshow notice",
+     "url": "https://themeparks.com.au/update"
+    },
+    {
+     "label": "Australasian Leisure Mgmt",
+     "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "Disclosure ~4 Dec ('late yesterday' per 5 Dec report)",
+   "sector_slug": "entertainment",
+   "days_to_disclose": 12,
+   "url": "https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/village-roadshow-theme-parks-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/village-roadshow-theme-parks-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "ticketek-2024-05",
+   "organisation": "Ticketek",
+   "aliases": [
+    "TEG",
+    "Ticketek Australia",
+    "TEG Pty Ltd"
+   ],
+   "sector": "Entertainment / Ticketing",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party cloud platform breach",
+   "impact": "Ticketek Australia account holders' names, dates of birth and email addresses exposed via a third-party cloud supplier",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "dob",
+    "email"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2024-05-31",
+   "disclosure_time_aedt": "Evening (AEST)",
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "TEG statement regarding Ticketek cyber incident",
+     "url": "https://www.teg.com.au/statement-regarding-ticketek-cyber-incident/"
+    },
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/culture/10651-ticketek-customer-information-exposed-in-third-party-cyber-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date never disclosed. Supplier unnamed by Ticketek (widely linked to the 2024 Snowflake campaign, unconfirmed). Ticketek has not given a count; Have I Been Pwned listed ~17.6M email addresses, not an official figure. Injunction obtained Jun 2024.",
+   "sector_slug": "entertainment",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/ticketek-2024-05/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/ticketek-2024-05.json",
+   "image": "https://cyberxposed.vercel.app/og/ticketek-2024-05.png",
+   "logo": null
+  },
+  {
+   "slug": "crown-resorts-2023-03",
+   "organisation": "Crown Resorts",
+   "aliases": [
+    "Crown",
+    "Crown Casino"
+   ],
+   "sector": "Entertainment",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Third-party file transfer exploitation (GoAnywhere MFT, Clop)",
+   "impact": "Ransomware group claimed to hold a limited number of Crown files; Crown said no customer data was compromised and operations were unaffected.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed; linked to the GoAnywhere MFT zero-day exploited from late Jan 2023",
+   "est_hit_date": null,
+   "date_disclosed": "2023-03-28",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.82,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily (28 Mar 2023)",
+     "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
+    },
+    {
+     "label": "Cybersecurity Dive (30 Mar 2023)",
+     "url": "https://www.cybersecuritydive.com/news/crown-resorts-clop-ransomware/646419/"
+    }
+   ],
+   "updates": [],
+   "notes": "Crown confirmed the incident to media; no official web statement found. Hit date not disclosed.",
+   "sector_slug": "entertainment",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2023-03/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/crown-resorts-2023-03.json",
+   "image": "https://cyberxposed.vercel.app/og/crown-resorts-2023-03.png",
+   "logo": null
+  }
+ ]
+}

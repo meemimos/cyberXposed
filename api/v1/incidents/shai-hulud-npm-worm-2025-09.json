@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2025-09-23",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "shai-hulud-npm-worm-2025-09",
+  "organisation": "Shai-Hulud npm worm",
+  "aliases": [
+   "Shai-Hulud",
+   "npm worm"
+  ],
+  "sector": "Software supply chain",
+  "country": "GLOBAL",
+  "status": "Resolved",
+  "attack_type": "Self-replicating worm in npm packages stealing developer and cloud credentials",
+  "impact": "A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Mid-September 2025 (GitHub notified 14 September)",
+  "est_hit_date": "2025-09-14",
+  "date_disclosed": "2025-09-23",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "San Francisco, USA",
+   "lat": 37.77,
+   "lon": -122.42
+  },
+  "sources": [
+   {
+    "label": "CISA – Widespread Supply Chain Compromise Impacting npm Ecosystem",
+    "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
+   },
+   {
+    "label": "The Record – CISA urges orgs to review software after 'Shai-Hulud' supply chain compromise",
+    "url": "https://therecord.media/cisa-urges-software-reviews-malicious-packages"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Disclosure date is CISA's alert; researcher reports cited by CISA date from 15–17 Sep 2025. GitHub removed 500+ packages (GitHub blog, 22 Sep 2025: https://github.blog/security/supply-chain-security/our-plan-for-a-more-secure-npm-supply-chain/). A later 'Shai-Hulud 2.0' wave is not covered here.",
+  "sector_slug": "software-supply-chain",
+  "days_to_disclose": 9,
+  "url": "https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/shai-hulud-npm-worm-2025-09.json",
+  "image": "https://cyberxposed.vercel.app/og/shai-hulud-npm-worm-2025-09.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2021-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "frontier-software-2021-12",
+  "organisation": "Frontier Software (SA Government payroll)",
+  "aliases": [
+   "Frontier Software",
+   "SA Government payroll"
+  ],
+  "sector": "Government / Payroll software",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Ransomware / data theft at payroll provider",
+  "impact": "Payroll data of at least 38,000 and up to 80,000 SA Government employees stolen: names, DOB, tax file numbers, addresses, bank details and pay information.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Nov 2021",
+  "est_hit_date": "2021-11-01",
+  "date_disclosed": "2021-12-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "iTnews (10 Dec 2021)",
+    "url": "https://www.itnews.com.au/news/sa-gov-employee-data-stolen-in-frontier-software-ransomware-attack-573880"
+   },
+   {
+    "label": "InDaily (10 Dec 2021)",
+    "url": "https://www.indailysa.com.au/news/archive/2021/12/10/cyber-attack-steals-personal-data-of-up-to-80000-sa-public-servants"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate (attack reported as 'last month'). Disclosed by the SA Government on 10 Dec 2021; no official page found, so two outlets are used. Count was still being refined at disclosure, so records_impacted is null.",
+  "sector_slug": "government",
+  "days_to_disclose": 39,
+  "url": "https://cyberxposed.vercel.app/incident/frontier-software-2021-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/frontier-software-2021-12.json",
+  "image": "https://cyberxposed.vercel.app/og/frontier-software-2021-12.png",
+  "logo": null
+ }
+}

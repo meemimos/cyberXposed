@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2023-09-08",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "dymocks-2023-09",
+  "organisation": "Dymocks",
+  "aliases": [
+   "Dymocks Booksellers",
+   "Dymocks Booklover"
+  ],
+  "sector": "Retail",
+  "country": "AU",
+  "status": "Resolved",
+  "attack_type": "Data breach via external data partner; customer database leaked on hacking forum",
+  "impact": "Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "dob",
+   "address",
+   "phone"
+  ],
+  "date_hit_text": "Data circulating on Telegram/hacking forums since at least June 2023 (HIBP lists breach date 20 June 2023); Dymocks aware Wednesday 6 September 2023",
+  "est_hit_date": "2023-06-01",
+  "date_disclosed": "2023-09-08",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "SBS News - Dymocks warns customers of possible dark web data breach",
+    "url": "https://www.sbs.com.au/news/article/australian-bookstore-chain-dymocks-warns-customers-of-possible-dark-web-data-breach/8kqilymly"
+   },
+   {
+    "label": "BleepingComputer - Dymocks Booksellers suffers data breach impacting 836k customers",
+    "url": "https://www.bleepingcomputer.com/news/security/dymocks-booksellers-suffers-data-breach-impacting-836k-customers/"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Dymocks emailed customers Friday 8 Sep 2023 after being alerted by Troy Hunt (HIBP) on 6 Sep; later blamed an 'external data partner'. Have I Been Pwned counted 1.2 million records / 836,120 unique email addresses; Dymocks did not confirm a figure, so records_impacted left null. Dymocks' own customer notice page could not be opened, so no official source is included.",
+  "sector_slug": "retail",
+  "days_to_disclose": 99,
+  "url": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dymocks-2023-09.json",
+  "image": "https://cyberxposed.vercel.app/og/dymocks-2023-09.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-08",
+  "count": 3,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "cloud"
+ },
+ "data": [
+  {
+   "slug": "megaport-2026-12",
+   "organisation": "Megaport (Latitude.sh)",
+   "aliases": [
+    "Megaport",
+    "Latitude.sh",
+    "Latitude"
+   ],
+   "sector": "Cloud / Tech",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised server access",
+   "impact": "20 physical servers accessed (5 compromised); back-office DB with limited customer info; Megaport Network unaffected",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "7–8 Dec 2026",
+   "est_hit_date": "2026-12-07",
+   "date_disclosed": "2026-12-08",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "ASX announcement (Market Index)",
+     "url": "https://www.marketindex.com.au/asx/mp1/announcements/cyber-security-incident-2A1716111"
+    },
+    {
+     "label": "Stockwire",
+     "url": "https://stockwirex.com/asx-stock-news/tech-ai/mp1-megaport-latitude-sh-cyber-incident-december-2026/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Trading halt 8 Dec; detail update 9 Dec. ~13k of 16k servers analysed so far",
+   "sector_slug": "cloud",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/megaport-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/megaport-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/megaport-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "salesloft-drift-salesforce-2025-08",
+   "organisation": "Salesloft Drift / Salesforce (UNC6395)",
+   "aliases": [
+    "Salesloft",
+    "Drift",
+    "Salesforce",
+    "UNC6395"
+   ],
+   "sector": "Cloud / SaaS supply chain",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Stolen OAuth tokens from third-party chatbot integration used for mass data theft from Salesforce instances",
+   "impact": "Hackers used stolen tokens from the Drift chat app to pull data out of hundreds of companies' Salesforce systems, hunting for passwords and cloud keys.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "8–18 August 2025",
+   "est_hit_date": "2025-08-08",
+   "date_disclosed": "2025-08-27",
+   "disclosure_time_aedt": "09:29 (AEST) 27 Aug 2025 – Google Threat Intelligence advisory (19:29 EDT 26 Aug)",
+   "unverified": false,
+   "location": {
+    "city": "Atlanta, USA",
+    "lat": 33.75,
+    "lon": -84.39
+   },
+   "sources": [
+    {
+     "label": "Google Cloud / GTIG – Widespread Data Theft Targets Salesforce Instances via Salesloft Drift",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
+    },
+    {
+     "label": "SecurityWeek – Hundreds of Salesforce customers hit by widespread data theft campaign",
+     "url": "https://www.securityweek.com/hundreds-of-salesforce-customers-hit-by-widespread-data-theft-campaign/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (range). Salesloft and Salesforce revoked all Drift tokens on 20 Aug 2025 (US). Not a flaw in core Salesforce. GTIG says hundreds of organisations; Salesforce says a small number of instances.",
+   "sector_slug": "cloud",
+   "days_to_disclose": 19,
+   "url": "https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/salesloft-drift-salesforce-2025-08.json",
+   "image": "https://cyberxposed.vercel.app/og/salesloft-drift-salesforce-2025-08.png",
+   "logo": null
+  },
+  {
+   "slug": "snowflake-customer-accounts-2024-06",
+   "organisation": "Snowflake customer accounts (UNC5537)",
+   "aliases": [
+    "Snowflake",
+    "UNC5537",
+    "Ticketmaster",
+    "Santander"
+   ],
+   "sector": "Cloud / SaaS",
+   "country": "GLOBAL",
+   "status": "Resolved",
+   "attack_type": "Credential stuffing with infostealer-stolen logins against cloud data accounts without MFA; data theft and extortion",
+   "impact": "Criminals used stolen passwords to log into about 165 companies' Snowflake cloud databases (no MFA) and stole and extorted their customer data.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "From at least mid-April 2024 (earliest logged access 14 April 2024)",
+   "est_hit_date": "2024-04-14",
+   "date_disclosed": "2024-06-10",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Bozeman, USA",
+    "lat": 45.68,
+    "lon": -111.04
+   },
+   "sources": [
+    {
+     "label": "Google Cloud / Mandiant – UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+    },
+    {
+     "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",
+     "url": "https://www.computerweekly.com/news/366588696/More-than-160-Snowflake-customers-hit-in-targeted-data-theft-spree"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Disclosure date is Mandiant's report; Snowflake's own earlier notice was not opened. Not a breach of Snowflake's own platform. Victims named in sources include Ticketmaster and Santander; Australian victims not verified in opened sources.",
+   "sector_slug": "cloud",
+   "days_to_disclose": 57,
+   "url": "https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/snowflake-customer-accounts-2024-06.json",
+   "image": "https://cyberxposed.vercel.app/og/snowflake-customer-accounts-2024-06.png",
+   "logo": null
+  }
+ ]
+}

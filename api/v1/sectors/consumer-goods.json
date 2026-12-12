@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "consumer-goods"
+ },
+ "data": [
+  {
+   "slug": "mcphersons-2026-12",
+   "organisation": "McPherson's",
+   "aliases": [
+    "McPherson's Limited",
+    "MCP"
+   ],
+   "sector": "Consumer goods",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised IT system access",
+   "impact": "Unable to fulfil orders placed from 9 Dec; data impact not disclosed; financial impact not yet determined",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "2026-12-09",
+   "est_hit_date": "2026-12-09",
+   "date_disclosed": "2026-12-10",
+   "disclosure_time_aedt": "9:45 AM (ASX)",
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Stockwire (ASX announcement summary)",
+     "url": "https://stockwirex.com/asx-stock-news/consumer-staples/mcp-mcphersons-cyber-security-incident-december-2026/"
+    },
+    {
+     "label": "ABC News markets blog (10 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+    }
+   ],
+   "updates": [],
+   "notes": "ASX announcement 'Cyber Security Incident' 10 Dec 2026; sources quote it (no direct ASX link). External forensic specialists engaged; restoring systems.",
+   "sector_slug": "consumer-goods",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/mcphersons-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mcphersons-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/mcphersons-2026-12.png",
+   "logo": null
+  }
+ ]
+}

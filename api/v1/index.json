@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 91,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "endpoints": {
+  "incidents": "https://cyberxposed.vercel.app/api/v1/incidents.json",
+  "incident": "https://cyberxposed.vercel.app/api/v1/incidents/{slug}.json",
+  "country": "https://cyberxposed.vercel.app/api/v1/countries/{code}.json",
+  "sector": "https://cyberxposed.vercel.app/api/v1/sectors/{slug}.json",
+  "latest": "https://cyberxposed.vercel.app/api/v1/latest.json",
+  "stats": "https://cyberxposed.vercel.app/api/v1/stats.json",
+  "schema": "https://cyberxposed.vercel.app/api/v1/schema.json"
+ },
+ "countries": [
+  "au",
+  "ca",
+  "global",
+  "nz",
+  "uk",
+  "us"
+ ],
+ "sectors": [
+  "aged-care",
+  "automotive",
+  "aviation",
+  "banking",
+  "cloud",
+  "consumer-goods",
+  "education",
+  "education-technology",
+  "energy",
+  "entertainment",
+  "financial-services",
+  "food-beverage-retail",
+  "food-delivery",
+  "fundraising",
+  "government",
+  "health-insurance",
+  "healthcare",
+  "hospitality",
+  "insurance",
+  "legal-services",
+  "logistics",
+  "media",
+  "online-marketplace",
+  "retail",
+  "software-supply-chain",
+  "telecommunications",
+  "transport",
+  "transport-and-logistics",
+  "travel"
+ ]
+}

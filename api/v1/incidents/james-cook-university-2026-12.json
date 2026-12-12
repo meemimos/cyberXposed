@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "james-cook-university-2026-12",
+  "organisation": "James Cook University",
+  "aliases": [
+   "JCU",
+   "James Cook University Singapore"
+  ],
+  "sector": "Education",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised database access (automated queries)",
+  "impact": "Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "address",
+   "passport"
+  ],
+  "date_hit_text": "Detected 24 Nov 2026",
+  "est_hit_date": "2026-11-24",
+  "date_disclosed": "2026-12-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Townsville",
+   "lat": -19.26,
+   "lon": 146.82
+  },
+  "sources": [
+   {
+    "label": "AsiaOne",
+    "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
+   },
+   {
+    "label": "The Straits Times (via Yahoo News SG)",
+    "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
+   }
+  ],
+  "updates": [],
+  "notes": "No official JCU notice found; both outlets quote JCU's statement. CyberCX engaged; activity consistent with an AI agent. No evidence data was downloaded.",
+  "sector_slug": "education",
+  "days_to_disclose": 16,
+  "url": "https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/james-cook-university-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/james-cook-university-2026-12.png",
+  "logo": null
+ }
+}

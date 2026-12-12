@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2024-05-31",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "ticketek-2024-05",
+  "organisation": "Ticketek",
+  "aliases": [
+   "TEG",
+   "Ticketek Australia",
+   "TEG Pty Ltd"
+  ],
+  "sector": "Entertainment / Ticketing",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Third-party cloud platform breach",
+  "impact": "Ticketek Australia account holders' names, dates of birth and email addresses exposed via a third-party cloud supplier",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "dob",
+   "email"
+  ],
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2024-05-31",
+  "disclosure_time_aedt": "Evening (AEST)",
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "TEG statement regarding Ticketek cyber incident",
+    "url": "https://www.teg.com.au/statement-regarding-ticketek-cyber-incident/"
+   },
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/culture/10651-ticketek-customer-information-exposed-in-third-party-cyber-incident"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date never disclosed. Supplier unnamed by Ticketek (widely linked to the 2024 Snowflake campaign, unconfirmed). Ticketek has not given a count; Have I Been Pwned listed ~17.6M email addresses, not an official figure. Injunction obtained Jun 2024.",
+  "sector_slug": "entertainment",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/ticketek-2024-05/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/ticketek-2024-05.json",
+  "image": "https://cyberxposed.vercel.app/og/ticketek-2024-05.png",
+  "logo": null
+ }
+}
