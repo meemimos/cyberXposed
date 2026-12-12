@@ -15,7 +15,8 @@ UPD = ""  # "Latest disclosure: <date> · N incidents", set by build.py
 # CSS rules from the home page that the header and footer need (matched by how each line starts).
 CSS_PREFIXES = (".nav{", ".nrow", ".nav-logo", ".logo-img", ".links", ".navr{", ".gh-btn", ".gh-count", ".lg{", ".lg ", ".lg-x",
                 ".lg-cur", "@keyframes lgx", "@keyframes lgcur", "@keyframes fglitch", ".foot-", ".site-foot", ".sr{", ".upd{",
-                "@media (max-width:820px){.foot-r", "@media(max-width:700px){.nrow")
+                "@media (max-width:820px){.foot-r", "@media(max-width:700px){.nrow", ".pwa-", "@keyframes pwa",
+                "@media(max-width:700px){.pwa-", "@media(prefers-reduced-motion:reduce){.pwa-")
 
 
 @lru_cache(maxsize=None)

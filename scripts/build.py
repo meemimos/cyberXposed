@@ -55,6 +55,8 @@ html = html.replace("__SCORECARD__", scorecard.section(inc)).replace("/*__SCOREC
 (root / "embed" / "scorecard").mkdir(parents=True, exist_ok=True)
 (root / "embed" / "scorecard" / "index.html").write_text(scorecard.embed_page(inc, scorecard.CSS), encoding="utf-8")
 html = html.replace("__SEO__", home_head(inc)).replace("__BROWSE__", browse_links(inc))
+import pwa  # noqa: E402
+html = html.replace("__PWA__", pwa.head(""))
 html = html.replace("__XPOSED__", uri("xposed-480.webp", "image/webp"))
 html = html.replace("__WORLD__", (root / "assets" / "world-dots.txt").read_text().strip()).replace("__AUDOTS__", (root / "assets" / "au-dots.txt").read_text().strip())
 out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html, encoding="utf-8"); print("Wrote", out)
@@ -73,6 +75,8 @@ if len(sys.argv) == 1:
     print(f"Wrote {api.build(inc, root)} API files to api/v1/, the API page and embed/latest/")
     landing = build_landing_pages(inc, root)
     print(f"Wrote {len(landing)} year and sector pages; sitemap.xml lists {build_sitemap(inc, landing, root)} URLs")
+    pwa.write(root)
+    print("Wrote manifest.webmanifest, offline.html and sw.js")
     stale = check_og(inc, root)
     if stale:
         print(f"::error::Share images missing or out of date for: {', '.join(stale[:5])}{' and more' if len(stale) > 5 else ''} ({len(stale)}). Run: pip install pillow && python3 scripts/build_og.py")
