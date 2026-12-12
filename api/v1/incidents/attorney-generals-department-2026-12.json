@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-11",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "attorney-generals-department-2026-12",
+  "organisation": "Attorney-General's Department (Family Dispute Resolution Register)",
+  "aliases": [
+   "AGD",
+   "Attorney-General's Department",
+   "FDR Register"
+  ],
+  "sector": "Government / Justice",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised access to public-facing register",
+  "impact": "Personal and contact details of a small cohort of the ~2,500 registered family dispute resolution practitioners may have been accessed: names (and pseudonyms), gender, emails, phones, home addresses, dates of birth. No evidence ID documents accessed; no client or financial records on the register.",
+  "records_impacted": null,
+  "data_exposed": [
+   "name",
+   "email",
+   "phone",
+   "address",
+   "dob"
+  ],
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-11",
+  "disclosure_time_aedt": "~11:30 AM",
+  "unverified": false,
+  "location": {
+   "city": "Canberra",
+   "lat": -35.28,
+   "lon": 149.13
+  },
+  "sources": [
+   {
+    "label": "SBS News (11 Dec)",
+    "url": "https://www.sbs.com.au/news/article/attorney-generals-department-hit-by-cyber-attack-prompting-warning-over-personal-details/8u1s93vd0"
+   },
+   {
+    "label": "The Nightly (hacks list)",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "updates": [],
+  "notes": "No standalone official notice found; both outlets quote the department's statement of 11 Dec. The Nightly lists the incident under 10 Dec.",
+  "sector_slug": "government",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/attorney-generals-department-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/attorney-generals-department-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/attorney-generals-department-2026-12.png",
+  "logo": null
+ }
+}

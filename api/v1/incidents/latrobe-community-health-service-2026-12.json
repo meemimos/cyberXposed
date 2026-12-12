@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "latrobe-community-health-service-2026-12",
+  "organisation": "Latrobe Community Health Service",
+  "aliases": [
+   "LCHS",
+   "Latrobe Community Health"
+  ],
+  "sector": "Healthcare / Community health & NDIS",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Data theft / extortion",
+  "impact": "Unauthorised external access to internal information; LCHS says some client and staff data has been published online. No bank or financial institution details found. 2027 Dataleaks claims client health records, staff pay data and booking records (claim details unverified).",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed (leak-site listing ~7 Dec 2026)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-10",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Morwell",
+   "lat": -38.23,
+   "lon": 146.4
+  },
+  "sources": [
+   {
+    "label": "LCHS cyber security incident updates",
+    "url": "https://www.lchs.com.au/updates/"
+   },
+   {
+    "label": "The Nightly (hacks list)",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "updates": [],
+  "notes": "LCHS confirmed the incident and that data was published; the specific data types are the attacker's claim. No disruption to client care.",
+  "sector_slug": "healthcare",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/latrobe-community-health-service-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/latrobe-community-health-service-2026-12.png",
+  "logo": null
+ }
+}

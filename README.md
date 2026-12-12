@@ -59,6 +59,14 @@ Every week another Australian brand gets breached, and most people hear about it
 - `feed.xml` (RSS 2.0) and `feed.json` (JSON Feed 1.1): the 50 newest incidents, tagged with the shared vocabulary in `data/tags.json`.
 - Incident pages show **Related on PQXposed** posts, and Latest Xposures mixes in a few labelled **From PQXposed** cards. These are never counted in stats, the map or the tracker. See CONTRIBUTING.md.
 
+## Open data API and embed
+
+Every incident is published as static JSON at `https://cyberxposed.vercel.app/api/v1/` (no key, CORS open): `incidents.json`, `incidents/<slug>.json`, `countries/<code>.json`, `sectors/<slug>.json`, `latest.json`, `stats.json` and `schema.json`. Unverified leak-site claims are included with `"unverified": true` and no `days_to_disclose`; `stats.json` leaves them out. `v1` only gains fields; breaking changes ship as `v2`.
+
+A latest-incidents widget for blogs and newsletters lives at `/embed/latest/` (options: `n`, `country`, `sector`, `theme`, `verified=1`). Docs, examples and the embed snippet: [cyberxposed.vercel.app/api/](https://cyberxposed.vercel.app/api/). The files are written by `scripts/api.py` during `scripts/build.py`, which fails if any record breaks the schema.
+
+Data licence: CC BY 4.0. Credit "cyberXposed" with a link and keep the original sources linked.
+
 ## Install as an app
 
 cyberXposed is a Progressive Web App. In Chrome, Edge or on Android an **Install app** button appears in the header when the browser allows it; on iPhone and iPad the same button shows the three Safari steps (Share, Add to Home Screen, Add). The installed app is the live site in its own window.

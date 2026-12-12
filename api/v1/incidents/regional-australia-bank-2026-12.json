@@ -1,0 +1,60 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-11",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "regional-australia-bank-2026-12",
+  "organisation": "Regional Australia Bank",
+  "aliases": [
+   "RAB",
+   "Regional Australia Bank Ltd"
+  ],
+  "sector": "Banking",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access",
+  "impact": "Contact, account and historical transaction details may be involved; affected members not yet confirmed. Core banking, internet banking and app not compromised; no evidence card numbers, PINs or passwords taken.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Morning of Wednesday 9 Dec 2026",
+  "est_hit_date": "2026-12-09",
+  "date_disclosed": "2026-12-11",
+  "disclosure_time_aedt": "Afternoon (SMS to customers)",
+  "unverified": false,
+  "location": {
+   "city": "Armidale",
+   "lat": -30.51,
+   "lon": 151.67
+  },
+  "sources": [
+   {
+    "label": "ABC News live blog (11 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+   },
+   {
+    "label": "Northern Rivers / NE Times (11 Dec)",
+    "url": "https://www.netimes.com.au/2026/12/11/regional-australia-bank-the-latest-to-be-targeted-in-wave-of-cyber-security-incidents/"
+   },
+   {
+    "label": "The Nightly (hacks list)",
+    "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+   }
+  ],
+  "updates": [],
+  "notes": "No standalone official notice found; outlets quote CEO David Heine. Customers were texted on Friday afternoon, 11 Dec.",
+  "sector_slug": "banking",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/regional-australia-bank-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/regional-australia-bank-2026-12.png",
+  "logo": null
+ }
+}
