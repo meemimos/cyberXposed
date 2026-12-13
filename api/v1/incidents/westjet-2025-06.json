@@ -58,6 +58,6 @@
   "url": "https://cyberxposed.vercel.app/incident/westjet-2025-06/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/westjet-2025-06.json",
   "image": "https://cyberxposed.vercel.app/og/westjet-2025-06.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/westjet.webp"
  }
 }

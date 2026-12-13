@@ -5,8 +5,24 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Australia, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/au.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Tasmanian Government took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+<description>Tasmanian Government (Government): Unauthorised access to internal ICT system. Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services</description>
+<category>government</category>
+</item>
+<item>
+<title>Virgin Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Virgin Australia (Aviation): Third-party provider access. Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected</description>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Regional Australia Bank took 2 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</link>
@@ -202,6 +218,15 @@
 <category>credentials</category>
 <category>financial</category>
 <category>policy</category>
+</item>
+<item>
+<title>Crown Resorts cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
+<description>Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents</description>
+<category>policy</category>
+<category>supply-chain</category>
 </item>
 <item>
 <title>Cabrini Health told the public the same day</title>
@@ -426,33 +451,6 @@
 <description>DP World Australia (Transport and logistics (ports)): Network intrusion with data exfiltration (no ransomware deployed). Container terminals in Sydney, Melbourne, Brisbane and Fremantle halted for three days, backlogging about 30,000 containers; current and former employee personal data stolen.</description>
 <category>data-breach</category>
 <category>policy</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Pizza Hut Australia took 19 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/</guid>
-<pubDate>Tue, 19 Sep 2023 14:00:00 +0000</pubDate>
-<description>Pizza Hut Australia (Retail / food delivery): Unauthorised access to customer data. Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.</description>
-<category>credentials</category>
-<category>data-breach</category>
-</item>
-<item>
-<title>Dymocks took 99 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/dymocks-2023-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dymocks-2023-09/</guid>
-<pubDate>Thu, 07 Sep 2023 14:00:00 +0000</pubDate>
-<description>Dymocks (Retail): Data breach via external data partner; customer database leaked on hacking forum. Names, emails, dates of birth, addresses and phone numbers of Dymocks Booklover customers leaked online.</description>
-<category>data-breach</category>
-</item>
-<item>
-<title>Pareto Phone took 143 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/pareto-phone-2023-08/</guid>
-<pubDate>Mon, 21 Aug 2023 14:00:00 +0000</pubDate>
-<description>Pareto Phone (Fundraising / telemarketing (charities)): Ransomware gang data theft and leak (LockBit claimed). Personal details of donors to dozens of Australian and NZ charities (e.g. Cancer Council, Canteen, Fred Hollows Foundation) stolen and posted on the dark web.</description>
-<category>data-breach</category>
-<category>government</category>
 <category>ransomware</category>
 </item>
 </channel>

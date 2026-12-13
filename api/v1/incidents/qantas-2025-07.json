@@ -83,6 +83,6 @@
   "url": "https://cyberxposed.vercel.app/incident/qantas-2025-07/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/qantas-2025-07.json",
   "image": "https://cyberxposed.vercel.app/og/qantas-2025-07.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/qantas.webp"
  }
 }

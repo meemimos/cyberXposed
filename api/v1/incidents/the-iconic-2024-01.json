@@ -51,6 +51,6 @@
   "url": "https://cyberxposed.vercel.app/incident/the-iconic-2024-01/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/the-iconic-2024-01.json",
   "image": "https://cyberxposed.vercel.app/og/the-iconic-2024-01.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/the-iconic.webp"
  }
 }

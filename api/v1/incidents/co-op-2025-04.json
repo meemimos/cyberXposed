@@ -57,6 +57,6 @@
   "url": "https://cyberxposed.vercel.app/incident/co-op-2025-04/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/co-op-2025-04.json",
   "image": "https://cyberxposed.vercel.app/og/co-op-2025-04.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/co-op.webp"
  }
 }

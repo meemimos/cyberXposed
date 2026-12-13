@@ -1,5 +1,41 @@
 [
   {
+    "slug": "deloitte-2026-12",
+    "organisation": "Deloitte (US)",
+    "sector": "Professional services",
+    "date_hit_text": "21 Sep 2026 (US time; identified and blocked the same day)",
+    "est_hit_date": "2026-09-21",
+    "date_disclosed": "2026-12-12",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to payroll records",
+    "impact": "Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Bloomberg – Deloitte US payroll data hacked in September cyber incident",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
+      },
+      {
+        "label": "Reuters via The Star – Deloitte says US employee payroll data affected",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident"
+      }
+    ],
+    "notes": "Global (non-AU) record. Disclosed Friday 11 Dec US time = 12 Dec AEDT. Hit date is the US date. Deloitte finished its analysis on 12 Nov; notification letters dated 11 Dec. No official Deloitte notice found; both outlets quote Deloitte's statement.",
+    "country": "US",
+    "aliases": [
+      "Deloitte",
+      "Deloitte LLP",
+      "Deloitte & Touche"
+    ],
+    "location": {
+      "city": "New York",
+      "lat": 40.71,
+      "lon": -74.01
+    }
+  },
+  {
     "slug": "david-jones-2026-12",
     "organisation": "David Jones",
     "sector": "Retail",
@@ -39,7 +75,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/david-jones.webp"
   },
   {
     "slug": "attorney-generals-department-2026-12",
@@ -82,7 +119,8 @@
       "city": "Canberra",
       "lat": -35.28,
       "lon": 149.13
-    }
+    },
+    "logo": "assets/logos/attorney-general-s-department.webp"
   },
   {
     "slug": "regional-australia-bank-2026-12",
@@ -121,7 +159,8 @@
       "city": "Armidale",
       "lat": -30.51,
       "lon": 151.67
-    }
+    },
+    "logo": "assets/logos/regional-australia-bank.webp"
   },
   {
     "slug": "latrobe-community-health-service-2026-12",
@@ -200,7 +239,8 @@
       "name",
       "email",
       "phone"
-    ]
+    ],
+    "logo": "assets/logos/bunnings.webp"
   },
   {
     "slug": "boost-juice-2026-12",
@@ -235,7 +275,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/boost-juice.webp"
   },
   {
     "slug": "queensland-department-of-justice-2026-12",
@@ -421,7 +462,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/nab.webp"
   },
   {
     "slug": "4wd-supacentre-2026-12",
@@ -659,7 +701,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/australia-post.webp"
   },
   {
     "slug": "megaport-2026-12",
@@ -773,7 +816,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/woolworths.webp"
   },
   {
     "slug": "monash-ivf-2026-12",
@@ -854,7 +898,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/doordash.webp"
   },
   {
     "slug": "regis-healthcare-2026-12",
@@ -938,7 +983,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/dan-murphy-s.webp"
   },
   {
     "slug": "village-roadshow-theme-parks-2026-12",
@@ -985,7 +1031,8 @@
       "city": "Gold Coast",
       "lat": -28.0,
       "lon": 153.43
-    }
+    },
+    "logo": "assets/logos/village-roadshow-theme-parks.webp"
   },
   {
     "slug": "cabrini-health-2026-12",
@@ -1099,7 +1146,8 @@
       "city": "Brisbane",
       "lat": -27.47,
       "lon": 153.03
-    }
+    },
+    "logo": "assets/logos/flight-centre.webp"
   },
   {
     "slug": "bell-financial-group-2026-11",
@@ -1210,7 +1258,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/coles.webp"
   },
   {
     "slug": "airtasker-2026-11",
@@ -1251,7 +1300,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/airtasker.webp"
   },
   {
     "slug": "vcaa-2026-11",
@@ -1362,7 +1412,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/qantas.webp"
   },
   {
     "slug": "chaindrop-npm-worm-2026-08",
@@ -1438,7 +1489,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/origin-energy.webp"
   },
   {
     "slug": "packagist-2026-05",
@@ -1472,7 +1524,8 @@
       "Composer",
       "Laravel"
     ],
-    "location": null
+    "location": null,
+    "logo": "assets/logos/packagist.webp"
   },
   {
     "slug": "axios-2026-03",
@@ -1623,7 +1676,8 @@
       "city": "Atlanta, USA",
       "lat": 33.75,
       "lon": -84.39
-    }
+    },
+    "logo": "assets/logos/salesloft.webp"
   },
   {
     "slug": "iinet-2025-08",
@@ -1663,7 +1717,8 @@
       "city": "Perth",
       "lat": -31.95,
       "lon": 115.86
-    }
+    },
+    "logo": "assets/logos/iinet.webp"
   },
   {
     "slug": "qantas-2025-07",
@@ -1732,7 +1787,8 @@
           "url": "https://www.insurancejournal.com/news/international/2025/10/14/843545.htm"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/qantas.webp"
   },
   {
     "slug": "australian-superannuation-funds-2025-04",
@@ -1816,7 +1872,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/nsw-online-registry.webp"
   },
   {
     "slug": "genea-2025-02",
@@ -1927,7 +1984,8 @@
       "city": "Bozeman, USA",
       "lat": 45.68,
       "lon": -111.04
-    }
+    },
+    "logo": "assets/logos/snowflake.webp"
   },
   {
     "slug": "ticketek-2024-05",
@@ -1968,7 +2026,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/ticketek.webp"
   },
   {
     "slug": "western-sydney-university-2024-05",
@@ -2006,7 +2065,8 @@
       "city": "Parramatta",
       "lat": -33.81,
       "lon": 151.0
-    }
+    },
+    "logo": "assets/logos/western-sydney-university.webp"
   },
   {
     "slug": "medisecure-2024-05",
@@ -2294,7 +2354,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/nissan-oceania.webp"
   },
   {
     "slug": "dp-world-australia-2023-11",
@@ -2333,7 +2394,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/dp-world-australia.webp"
   },
   {
     "slug": "dymocks-2023-09",
@@ -2375,7 +2437,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/dymocks.webp"
   },
   {
     "slug": "pareto-phone-2023-08",
@@ -2451,7 +2514,8 @@
       "city": "Burlington, USA",
       "lat": 42.5,
       "lon": -71.2
-    }
+    },
+    "logo": "assets/logos/moveit-transfer.webp"
   },
   {
     "slug": "hwl-ebsworth-2023-05",
@@ -2486,7 +2550,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/hwl-ebsworth.webp"
   },
   {
     "slug": "tasmanian-government-2023-03",
@@ -2566,7 +2631,8 @@
       "city": "Limassol, Cyprus",
       "lat": 34.68,
       "lon": 33.04
-    }
+    },
+    "logo": "assets/logos/3cx-desktop-app.webp"
   },
   {
     "slug": "latitude-financial-services-2023-03",
@@ -2629,7 +2695,8 @@
           "url": "https://www.latitudefinancial.com.au/about-us/media-releases/cybercrime-update-11-04-2023.html"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/latitude-financial.webp"
   },
   {
     "slug": "australian-clinical-labs-2022-10",
@@ -2758,7 +2825,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/mydeal.webp"
   },
   {
     "slug": "medibank-2022-10",
@@ -2817,7 +2885,8 @@
           "url": "https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/medibank.webp"
   },
   {
     "slug": "optus-2022-09",
@@ -2889,7 +2958,8 @@
           "url": "https://www.itnews.com.au/news/optus-to-answer-privacy-court-case-stemming-from-2022-data-breach-619417"
         }
       }
-    ]
+    ],
+    "logo": "assets/logos/optus.webp"
   },
   {
     "slug": "log4j-log4shell-2021-12",
@@ -2923,7 +2993,8 @@
       "CVE-2021-44228",
       "Apache Log4j2"
     ],
-    "location": null
+    "location": null,
+    "logo": "assets/logos/log4j-log4shell.webp"
   },
   {
     "slug": "kaseya-vsa-2021-07",
@@ -2961,7 +3032,8 @@
       "city": "Miami, USA",
       "lat": 25.76,
       "lon": -80.19
-    }
+    },
+    "logo": "assets/logos/kaseya-vsa.webp"
   },
   {
     "slug": "nine-entertainment-2021-03",
@@ -2999,7 +3071,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/nine-entertainment.webp"
   },
   {
     "slug": "eastern-health-2021-03",
@@ -3071,7 +3144,8 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/telstra.webp"
   },
   {
     "slug": "pizza-hut-australia-2023-09",
@@ -3105,7 +3179,8 @@
       "city": "Sydney",
       "lat": -33.87,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/pizza-hut-australia.webp"
   },
   {
     "slug": "unitingcare-queensland-2021-04",
@@ -3174,7 +3249,8 @@
       "city": "Brisbane",
       "lat": -27.47,
       "lon": 153.03
-    }
+    },
+    "logo": "assets/logos/cs-energy.webp"
   },
   {
     "slug": "frontier-software-2021-12",
@@ -3244,7 +3320,8 @@
       "city": "Melbourne",
       "lat": -37.82,
       "lon": 144.96
-    }
+    },
+    "logo": "assets/logos/crown-resorts.webp"
   },
   {
     "slug": "university-of-notre-dame-australia-2025-01",
@@ -3279,7 +3356,8 @@
       "city": "Fremantle",
       "lat": -32.06,
       "lon": 115.75
-    }
+    },
+    "logo": "assets/logos/university-of-notre-dame-australia.webp"
   },
   {
     "slug": "the-iconic-2024-01",
@@ -3314,7 +3392,8 @@
       "city": "Sydney",
       "lat": -33.89,
       "lon": 151.21
-    }
+    },
+    "logo": "assets/logos/the-iconic.webp"
   },
   {
     "slug": "nsw-reconstruction-authority-2025-10",
@@ -3393,7 +3472,8 @@
       "phone",
       "address",
       "dob"
-    ]
+    ],
+    "logo": "assets/logos/marks-spencer.webp"
   },
   {
     "slug": "co-op-2025-04",
@@ -3435,7 +3515,8 @@
       "email",
       "phone",
       "address"
-    ]
+    ],
+    "logo": "assets/logos/co-op.webp"
   },
   {
     "slug": "jaguar-land-rover-2025-09",
@@ -3472,7 +3553,8 @@
       "city": "Coventry",
       "lat": 52.41,
       "lon": -1.51
-    }
+    },
+    "logo": "assets/logos/jaguar-land-rover.webp"
   },
   {
     "slug": "synnovis-2024-06",
@@ -3763,7 +3845,8 @@
       "email",
       "drivers_licence",
       "financial"
-    ]
+    ],
+    "logo": "assets/logos/nova-scotia-power.webp"
   },
   {
     "slug": "westjet-2025-06",
@@ -3806,6 +3889,157 @@
       "address",
       "dob",
       "passport"
-    ]
+    ],
+    "logo": "assets/logos/westjet.webp"
+  },
+  {
+    "slug": "crown-resorts-2026-12",
+    "organisation": "Crown Resorts",
+    "sector": "Entertainment",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-03",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party provider access",
+    "impact": "About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
+    "records_impacted": 10000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Crown Resorts: Security Incident Update (3 Dec)",
+        "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+      },
+      {
+        "label": "SmartCompany (11 Dec)",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"
+      }
+    ],
+    "notes": "Provider not named; Crown says customers of several organisations worldwide were affected. Referred to AFP and ACSC; 12 months ID protection and IDCARE support. ~10,000 figure from SmartCompany, not Crown.",
+    "country": "AU",
+    "aliases": [
+      "Crown Rewards",
+      "Crown Melbourne",
+      "Crown Sydney",
+      "Crown Perth"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.82,
+      "lon": 144.96
+    },
+    "logo": "assets/logos/crown-resorts.webp"
+  },
+  {
+    "slug": "virgin-australia-2026-12",
+    "organisation": "Virgin Australia",
+    "sector": "Aviation",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-11",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party provider access",
+    "impact": "Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Reuters factbox via StreetInsider (11 Dec)",
+        "url": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
+      },
+      {
+        "label": "SBS News (12 Dec)",
+        "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
+      }
+    ],
+    "notes": "No official notice found; both outlets report Virgin's statement. Staff data only, no customer data reported. Provider not named.",
+    "country": "AU",
+    "aliases": [
+      "Virgin"
+    ],
+    "data_exposed": [
+      "name",
+      "email"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.4,
+      "lon": 153.12
+    }
+  },
+  {
+    "slug": "bazaarvoice-2026-12",
+    "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
+    "sector": "Technology / retail services",
+    "date_hit_text": "15–22 Oct 2026",
+    "est_hit_date": "2026-10-15",
+    "date_disclosed": "2026-12-02",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party platform breach",
+    "impact": "Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ChannelNews (10 Dec)",
+        "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
+      },
+      {
+        "label": "Cyber Daily (1 Dec)",
+        "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+      }
+    ],
+    "notes": "Hit date approximate (access window 15–22 Oct). Retailers notified from 28 Nov; public notice 2 Dec (US time). Number of Australian customers not disclosed; JB Hi-Fi and Officeworks have made no public statement.",
+    "country": "GLOBAL",
+    "aliases": [
+      "JB Hi-Fi",
+      "Officeworks"
+    ],
+    "data_exposed": [
+      "name",
+      "email"
+    ],
+    "location": {
+      "city": "Austin",
+      "lat": 30.27,
+      "lon": -97.74
+    }
+  },
+  {
+    "slug": "tasmanian-government-2026-12",
+    "organisation": "Tasmanian Government",
+    "sector": "Government",
+    "date_hit_text": "Overnight 11–12 Dec 2026",
+    "est_hit_date": "2026-12-11",
+    "date_disclosed": "2026-12-12",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to internal ICT system",
+    "impact": "Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Tasmanian Government release via National Tribune (12 Dec)",
+        "url": "https://www.nationaltribune.com.au/cybersecurity-incident-confirmed-overnight"
+      },
+      {
+        "label": "ABC News (12 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+      }
+    ],
+    "notes": "Hit date approximate (identified overnight). Department not named; confirmed by Science Minister Felix Ellis. Investigations continuing with the Australian Government.",
+    "country": "AU",
+    "aliases": [
+      "Tasmania",
+      "Tas Government"
+    ],
+    "location": {
+      "city": "Hobart",
+      "lat": -42.88,
+      "lon": 147.33
+    }
   }
 ]

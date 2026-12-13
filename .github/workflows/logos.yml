@@ -1,0 +1,30 @@
+name: Fetch logos
+# Runs only when data/logo-sources.json changes on a feature branch (or by hand).
+# Downloads new logos, links them to incidents, rebuilds the site and commits the result to the same branch.
+on:
+  push:
+    branches-ignore: [main]
+    paths: [data/logo-sources.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow cairosvg
+      - run: python3 scripts/fetch_logos.py
+      - run: python3 scripts/validate.py
+      - run: python3 scripts/export_csv.py && python3 scripts/build.py
+      - name: Commit logos to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898208+github-actions[bot]@users.noreply.github.com"
+          git add -A assets/logos data index.html incident 20* sector sitemap.xml feed.xml feed.json api embed og || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Add organisation logos from data/logo-sources.json"
+          git push

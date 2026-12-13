@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 95,
+  "updated": "2026-12-12",
+  "count": 100,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,6 +11,138 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": [
+  {
+   "slug": "tasmanian-government-2026-12",
+   "organisation": "Tasmanian Government",
+   "aliases": [
+    "Tasmania",
+    "Tas Government"
+   ],
+   "sector": "Government",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to internal ICT system",
+   "impact": "Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Overnight 11–12 Dec 2026",
+   "est_hit_date": "2026-12-11",
+   "date_disclosed": "2026-12-12",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Hobart",
+    "lat": -42.88,
+    "lon": 147.33
+   },
+   "sources": [
+    {
+     "label": "Tasmanian Government release via National Tribune (12 Dec)",
+     "url": "https://www.nationaltribune.com.au/cybersecurity-incident-confirmed-overnight"
+    },
+    {
+     "label": "ABC News (12 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (identified overnight). Department not named; confirmed by Science Minister Felix Ellis. Investigations continuing with the Australian Government.",
+   "sector_slug": "government",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmanian-government-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/tasmanian-government-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "deloitte-2026-12",
+   "organisation": "Deloitte (US)",
+   "aliases": [
+    "Deloitte",
+    "Deloitte LLP",
+    "Deloitte & Touche"
+   ],
+   "sector": "Professional services",
+   "country": "US",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to payroll records",
+   "impact": "Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "21 Sep 2026 (US time; identified and blocked the same day)",
+   "est_hit_date": "2026-09-21",
+   "date_disclosed": "2026-12-12",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "New York",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "sources": [
+    {
+     "label": "Bloomberg – Deloitte US payroll data hacked in September cyber incident",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/deloitte-us-payroll-data-hacked-in-september-cyber-incident"
+    },
+    {
+     "label": "Reuters via The Star – Deloitte says US employee payroll data affected",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident"
+    }
+   ],
+   "updates": [],
+   "notes": "Global (non-AU) record. Disclosed Friday 11 Dec US time = 12 Dec AEDT. Hit date is the US date. Deloitte finished its analysis on 12 Nov; notification letters dated 11 Dec. No official Deloitte notice found; both outlets quote Deloitte's statement.",
+   "sector_slug": "professional-services",
+   "days_to_disclose": 82,
+   "url": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/deloitte-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/deloitte-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "virgin-australia-2026-12",
+   "organisation": "Virgin Australia",
+   "aliases": [
+    "Virgin"
+   ],
+   "sector": "Aviation",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Third-party provider access",
+   "impact": "Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.4,
+    "lon": 153.12
+   },
+   "sources": [
+    {
+     "label": "Reuters factbox via StreetInsider (11 Dec)",
+     "url": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
+    },
+    {
+     "label": "SBS News (12 Dec)",
+     "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
+    }
+   ],
+   "updates": [],
+   "notes": "No official notice found; both outlets report Virgin's statement. Staff data only, no customer data reported. Provider not named.",
+   "sector_slug": "aviation",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/virgin-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/virgin-australia-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "regional-australia-bank-2026-12",
    "organisation": "Regional Australia Bank",
@@ -56,7 +188,7 @@
    "url": "https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/regional-australia-bank-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/regional-australia-bank-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/regional-australia-bank.webp"
   },
   {
    "slug": "david-jones-2026-12",
@@ -105,7 +237,7 @@
    "url": "https://cyberxposed.vercel.app/incident/david-jones-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/david-jones-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/david-jones-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/david-jones.webp"
   },
   {
    "slug": "attorney-generals-department-2026-12",
@@ -155,7 +287,7 @@
    "url": "https://cyberxposed.vercel.app/incident/attorney-generals-department-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/attorney-generals-department-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/attorney-generals-department-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/attorney-general-s-department.webp"
   },
   {
    "slug": "tfe-hotels-2026-12",
@@ -481,7 +613,7 @@
    "url": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bunnings-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/bunnings-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/bunnings.webp"
   },
   {
    "slug": "boost-juice-2026-12",
@@ -524,7 +656,7 @@
    "url": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/boost-juice-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/boost-juice-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/boost-juice.webp"
   },
   {
    "slug": "nab-2026-12",
@@ -567,7 +699,7 @@
    "url": "https://cyberxposed.vercel.app/incident/nab-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nab-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/nab-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/nab.webp"
   },
   {
    "slug": "4wd-supacentre-2026-12",
@@ -843,7 +975,7 @@
    "url": "https://cyberxposed.vercel.app/incident/australia-post-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australia-post-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/australia-post-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/australia-post.webp"
   },
   {
    "slug": "petsure-2026-12",
@@ -936,7 +1068,7 @@
    "url": "https://cyberxposed.vercel.app/incident/woolworths-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/woolworths-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/woolworths-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/woolworths.webp"
   },
   {
    "slug": "village-roadshow-theme-parks-2026-12",
@@ -990,7 +1122,7 @@
    "url": "https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/village-roadshow-theme-parks-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/village-roadshow-theme-parks-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/village-roadshow-theme-parks.webp"
   },
   {
    "slug": "regis-healthcare-2026-12",
@@ -1130,7 +1262,7 @@
    "url": "https://cyberxposed.vercel.app/incident/doordash-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/doordash-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/doordash-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/doordash.webp"
   },
   {
    "slug": "dan-murphys-2026-12",
@@ -1183,7 +1315,52 @@
    "url": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dan-murphys-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/dan-murphys-2026-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/dan-murphy-s.webp"
+  },
+  {
+   "slug": "crown-resorts-2026-12",
+   "organisation": "Crown Resorts",
+   "aliases": [
+    "Crown Rewards",
+    "Crown Melbourne",
+    "Crown Sydney",
+    "Crown Perth"
+   ],
+   "sector": "Entertainment",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party provider access",
+   "impact": "About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
+   "records_impacted": 10000,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-03",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.82,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Crown Resorts: Security Incident Update (3 Dec)",
+     "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+    },
+    {
+     "label": "SmartCompany (11 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"
+    }
+   ],
+   "updates": [],
+   "notes": "Provider not named; Crown says customers of several organisations worldwide were affected. Referred to AFP and ACSC; 12 months ID protection and IDCARE support. ~10,000 figure from SmartCompany, not Crown.",
+   "sector_slug": "entertainment",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/crown-resorts-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/crown-resorts-2026-12.png",
+   "logo": "https://cyberxposed.vercel.app/assets/logos/crown-resorts.webp"
   },
   {
    "slug": "cabrini-health-2026-12",
@@ -1275,6 +1452,52 @@
    "logo": null
   },
   {
+   "slug": "bazaarvoice-2026-12",
+   "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
+   "aliases": [
+    "JB Hi-Fi",
+    "Officeworks"
+   ],
+   "sector": "Technology / retail services",
+   "country": "GLOBAL",
+   "status": "Unknown",
+   "attack_type": "Third-party platform breach",
+   "impact": "Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email"
+   ],
+   "date_hit_text": "15–22 Oct 2026",
+   "est_hit_date": "2026-10-15",
+   "date_disclosed": "2026-12-02",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Austin",
+    "lat": 30.27,
+    "lon": -97.74
+   },
+   "sources": [
+    {
+     "label": "ChannelNews (10 Dec)",
+     "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
+    },
+    {
+     "label": "Cyber Daily (1 Dec)",
+     "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (access window 15–22 Oct). Retailers notified from 28 Nov; public notice 2 Dec (US time). Number of Australian customers not disclosed; JB Hi-Fi and Officeworks have made no public statement.",
+   "sector_slug": "technology",
+   "days_to_disclose": 48,
+   "url": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/bazaarvoice-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/bazaarvoice-2026-12.png",
+   "logo": null
+  },
+  {
    "slug": "flight-centre-travel-group-2026-11",
    "organisation": "Flight Centre Travel Group",
    "aliases": [
@@ -1319,7 +1542,7 @@
    "url": "https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/flight-centre-travel-group-2026-11.json",
    "image": "https://cyberxposed.vercel.app/og/flight-centre-travel-group-2026-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/flight-centre.webp"
   },
   {
    "slug": "bell-financial-group-2026-11",
@@ -1452,7 +1675,7 @@
    "url": "https://cyberxposed.vercel.app/incident/coles-2026-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/coles-2026-11.json",
    "image": "https://cyberxposed.vercel.app/og/coles-2026-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/coles.webp"
   },
   {
    "slug": "airtasker-2026-11",
@@ -1500,7 +1723,7 @@
    "url": "https://cyberxposed.vercel.app/incident/airtasker-2026-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/airtasker-2026-11.json",
    "image": "https://cyberxposed.vercel.app/og/airtasker-2026-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/airtasker.webp"
   },
   {
    "slug": "vcaa-2026-11",
@@ -1633,7 +1856,7 @@
    "url": "https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/qantas-amadeus-2026-11.json",
    "image": "https://cyberxposed.vercel.app/og/qantas-amadeus-2026-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/qantas.webp"
   },
   {
    "slug": "chaindrop-npm-worm-2026-08",
@@ -1723,7 +1946,7 @@
    "url": "https://cyberxposed.vercel.app/incident/origin-energy-2026-07/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/origin-energy-2026-07.json",
    "image": "https://cyberxposed.vercel.app/og/origin-energy-2026-07.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/origin-energy.webp"
   },
   {
    "slug": "packagist-2026-05",
@@ -1764,7 +1987,7 @@
    "url": "https://cyberxposed.vercel.app/incident/packagist-2026-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/packagist-2026-05.json",
    "image": "https://cyberxposed.vercel.app/og/packagist-2026-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/packagist.webp"
   },
   {
    "slug": "axios-2026-03",
@@ -2034,7 +2257,7 @@
    "url": "https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/jaguar-land-rover-2025-09.json",
    "image": "https://cyberxposed.vercel.app/og/jaguar-land-rover-2025-09.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/jaguar-land-rover.webp"
   },
   {
    "slug": "salesloft-drift-salesforce-2025-08",
@@ -2079,7 +2302,7 @@
    "url": "https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/salesloft-drift-salesforce-2025-08.json",
    "image": "https://cyberxposed.vercel.app/og/salesloft-drift-salesforce-2025-08.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/salesloft.webp"
   },
   {
    "slug": "iinet-2025-08",
@@ -2126,7 +2349,7 @@
    "url": "https://cyberxposed.vercel.app/incident/iinet-2025-08/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/iinet-2025-08.json",
    "image": "https://cyberxposed.vercel.app/og/iinet-2025-08.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/iinet.webp"
   },
   {
    "slug": "qantas-2025-07",
@@ -2201,7 +2424,7 @@
    "url": "https://cyberxposed.vercel.app/incident/qantas-2025-07/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/qantas-2025-07.json",
    "image": "https://cyberxposed.vercel.app/og/qantas-2025-07.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/qantas.webp"
   },
   {
    "slug": "westjet-2025-06",
@@ -2251,7 +2474,7 @@
    "url": "https://cyberxposed.vercel.app/incident/westjet-2025-06/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/westjet-2025-06.json",
    "image": "https://cyberxposed.vercel.app/og/westjet-2025-06.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/westjet.webp"
   },
   {
    "slug": "co-op-2025-04",
@@ -2300,7 +2523,7 @@
    "url": "https://cyberxposed.vercel.app/incident/co-op-2025-04/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/co-op-2025-04.json",
    "image": "https://cyberxposed.vercel.app/og/co-op-2025-04.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/co-op.webp"
   },
   {
    "slug": "nova-scotia-power-2025-04",
@@ -2350,7 +2573,7 @@
    "url": "https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nova-scotia-power-2025-04.json",
    "image": "https://cyberxposed.vercel.app/og/nova-scotia-power-2025-04.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/nova-scotia-power.webp"
   },
   {
    "slug": "marks-and-spencer-2025-04",
@@ -2401,7 +2624,7 @@
    "url": "https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/marks-and-spencer-2025-04.json",
    "image": "https://cyberxposed.vercel.app/og/marks-and-spencer-2025-04.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/marks-spencer.webp"
   },
   {
    "slug": "australian-superannuation-funds-2025-04",
@@ -2499,7 +2722,7 @@
    "url": "https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-online-registry-2025-03.json",
    "image": "https://cyberxposed.vercel.app/og/nsw-online-registry-2025-03.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/nsw-online-registry.webp"
   },
   {
    "slug": "genea-2025-02",
@@ -2589,7 +2812,7 @@
    "url": "https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/university-of-notre-dame-australia-2025-01.json",
    "image": "https://cyberxposed.vercel.app/og/university-of-notre-dame-australia-2025-01.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/university-of-notre-dame-australia.webp"
   },
   {
    "slug": "powerschool-2025-01",
@@ -2725,7 +2948,7 @@
    "url": "https://cyberxposed.vercel.app/incident/snowflake-customer-accounts-2024-06/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/snowflake-customer-accounts-2024-06.json",
    "image": "https://cyberxposed.vercel.app/og/snowflake-customer-accounts-2024-06.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/snowflake.webp"
   },
   {
    "slug": "synnovis-2024-06",
@@ -2823,7 +3046,7 @@
    "url": "https://cyberxposed.vercel.app/incident/ticketek-2024-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/ticketek-2024-05.json",
    "image": "https://cyberxposed.vercel.app/og/ticketek-2024-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/ticketek.webp"
   },
   {
    "slug": "western-sydney-university-2024-05",
@@ -2868,7 +3091,7 @@
    "url": "https://cyberxposed.vercel.app/incident/western-sydney-university-2024-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/western-sydney-university-2024-05.json",
    "image": "https://cyberxposed.vercel.app/og/western-sydney-university-2024-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/western-sydney-university.webp"
   },
   {
    "slug": "medisecure-2024-05",
@@ -3161,7 +3384,7 @@
    "url": "https://cyberxposed.vercel.app/incident/the-iconic-2024-01/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/the-iconic-2024-01.json",
    "image": "https://cyberxposed.vercel.app/og/the-iconic-2024-01.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/the-iconic.webp"
   },
   {
    "slug": "court-services-victoria-2024-01",
@@ -3302,7 +3525,7 @@
    "url": "https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nissan-oceania-2023-12.json",
    "image": "https://cyberxposed.vercel.app/og/nissan-oceania-2023-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/nissan-oceania.webp"
   },
   {
    "slug": "dp-world-australia-2023-11",
@@ -3348,7 +3571,7 @@
    "url": "https://cyberxposed.vercel.app/incident/dp-world-australia-2023-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dp-world-australia-2023-11.json",
    "image": "https://cyberxposed.vercel.app/og/dp-world-australia-2023-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/dp-world-australia.webp"
   },
   {
    "slug": "pizza-hut-australia-2023-09",
@@ -3390,7 +3613,7 @@
    "url": "https://cyberxposed.vercel.app/incident/pizza-hut-australia-2023-09/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/pizza-hut-australia-2023-09.json",
    "image": "https://cyberxposed.vercel.app/og/pizza-hut-australia-2023-09.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/pizza-hut-australia.webp"
   },
   {
    "slug": "dymocks-2023-09",
@@ -3439,7 +3662,7 @@
    "url": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dymocks-2023-09.json",
    "image": "https://cyberxposed.vercel.app/og/dymocks-2023-09.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/dymocks.webp"
   },
   {
    "slug": "pareto-phone-2023-08",
@@ -3530,7 +3753,7 @@
    "url": "https://cyberxposed.vercel.app/incident/moveit-transfer-2023-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/moveit-transfer-2023-05.json",
    "image": "https://cyberxposed.vercel.app/og/moveit-transfer-2023-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/moveit-transfer.webp"
   },
   {
    "slug": "hwl-ebsworth-2023-05",
@@ -3573,7 +3796,7 @@
    "url": "https://cyberxposed.vercel.app/incident/hwl-ebsworth-2023-05/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/hwl-ebsworth-2023-05.json",
    "image": "https://cyberxposed.vercel.app/og/hwl-ebsworth-2023-05.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/hwl-ebsworth.webp"
   },
   {
    "slug": "tasmanian-government-2023-03",
@@ -3667,7 +3890,7 @@
    "url": "https://cyberxposed.vercel.app/incident/3cx-desktop-app-2023-03/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/3cx-desktop-app-2023-03.json",
    "image": "https://cyberxposed.vercel.app/og/3cx-desktop-app-2023-03.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/3cx-desktop-app.webp"
   },
   {
    "slug": "crown-resorts-2023-03",
@@ -3710,7 +3933,7 @@
    "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2023-03/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/crown-resorts-2023-03.json",
    "image": "https://cyberxposed.vercel.app/og/crown-resorts-2023-03.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/crown-resorts.webp"
   },
   {
    "slug": "latitude-financial-services-2023-03",
@@ -3779,7 +4002,7 @@
    "url": "https://cyberxposed.vercel.app/incident/latitude-financial-services-2023-03/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/latitude-financial-services-2023-03.json",
    "image": "https://cyberxposed.vercel.app/og/latitude-financial-services-2023-03.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/latitude-financial.webp"
   },
   {
    "slug": "australian-clinical-labs-2022-10",
@@ -3929,7 +4152,7 @@
    "url": "https://cyberxposed.vercel.app/incident/mydeal-2022-10/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/mydeal-2022-10.json",
    "image": "https://cyberxposed.vercel.app/og/mydeal-2022-10.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/mydeal.webp"
   },
   {
    "slug": "medibank-2022-10",
@@ -3994,7 +4217,7 @@
    "url": "https://cyberxposed.vercel.app/incident/medibank-2022-10/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/medibank-2022-10.json",
    "image": "https://cyberxposed.vercel.app/og/medibank-2022-10.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/medibank.webp"
   },
   {
    "slug": "telstra-2022-10",
@@ -4036,7 +4259,7 @@
    "url": "https://cyberxposed.vercel.app/incident/telstra-2022-10/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/telstra-2022-10.json",
    "image": "https://cyberxposed.vercel.app/og/telstra-2022-10.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/telstra.webp"
   },
   {
    "slug": "optus-2022-09",
@@ -4114,7 +4337,7 @@
    "url": "https://cyberxposed.vercel.app/incident/optus-2022-09/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/optus-2022-09.json",
    "image": "https://cyberxposed.vercel.app/og/optus-2022-09.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/optus.webp"
   },
   {
    "slug": "log4j-log4shell-2021-12",
@@ -4155,7 +4378,7 @@
    "url": "https://cyberxposed.vercel.app/incident/log4j-log4shell-2021-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/log4j-log4shell-2021-12.json",
    "image": "https://cyberxposed.vercel.app/og/log4j-log4shell-2021-12.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/log4j-log4shell.webp"
   },
   {
    "slug": "frontier-software-2021-12",
@@ -4240,7 +4463,7 @@
    "url": "https://cyberxposed.vercel.app/incident/cs-energy-2021-11/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/cs-energy-2021-11.json",
    "image": "https://cyberxposed.vercel.app/og/cs-energy-2021-11.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/cs-energy.webp"
   },
   {
    "slug": "kaseya-vsa-2021-07",
@@ -4285,7 +4508,7 @@
    "url": "https://cyberxposed.vercel.app/incident/kaseya-vsa-2021-07/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/kaseya-vsa-2021-07.json",
    "image": "https://cyberxposed.vercel.app/og/kaseya-vsa-2021-07.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/kaseya-vsa.webp"
   },
   {
    "slug": "waikato-dhb-2021-05",
@@ -4463,7 +4686,7 @@
    "url": "https://cyberxposed.vercel.app/incident/nine-entertainment-2021-03/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nine-entertainment-2021-03.json",
    "image": "https://cyberxposed.vercel.app/og/nine-entertainment-2021-03.png",
-   "logo": null
+   "logo": "https://cyberxposed.vercel.app/assets/logos/nine-entertainment.webp"
   },
   {
    "slug": "eastern-health-2021-03",

@@ -57,6 +57,6 @@
   "url": "https://cyberxposed.vercel.app/incident/dymocks-2023-09/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dymocks-2023-09.json",
   "image": "https://cyberxposed.vercel.app/og/dymocks-2023-09.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/dymocks.webp"
  }
 }

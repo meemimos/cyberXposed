@@ -811,8 +811,8 @@ const today = () => { const p = parts(); return `${p.year}-${p.month}-${p.day}`;
 const ago = (iso) => { const d = days(iso, today()); return d == null ? "" : d <= 0 ? "today" : d === 1 ? "yesterday" : d < 30 ? `${d} days ago` : fmt(iso); };
 const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
 const initials = (s) => s.replace(/\(.*?\)/g, "").split(/[\s/&-]+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
-// logos are inlined by scripts/build.py as data: URIs (see assets/logos/SOURCES.md); anything else is ignored
-const hasLogo = (r) => Boolean(r.logo) && !r.unverified && /^data:image\/(svg\+xml|png|webp);base64,/.test(r.logo);
+// logos are self-hosted files in assets/logos/ (see SOURCES.md); anything else is ignored
+const hasLogo = (r) => Boolean(r.logo) && !r.unverified && /^assets\/logos\/[a-z0-9-]+\.(svg|png|webp)$/.test(r.logo);
 const logo = (r) => hasLogo(r)
   ? `<span class="logo"><img src="${esc(r.logo)}" alt="" loading="lazy"></span>`
   : `<span class="logo" style="--lc:hsl(${hue(r.organisation)} 80% 74%)" aria-hidden="true">${esc(initials(r.organisation))}</span>`;
@@ -1250,16 +1250,18 @@ function safe() {
 }
 
 function outages() {
-  const H = (o) => (Date.parse(o.end_aedt + ":00Z") - Date.parse(o.start_aedt + ":00Z")) / 36e5;
+  // end_aedt null = still ongoing: measure to now (AEDT, UTC+11)
+  const nowA = new Date(Date.now() + 11 * 36e5).toISOString().slice(0, 16);
+  const H = (o) => Math.max(0.1, (Date.parse((o.end_aedt || nowA) + ":00Z") - Date.parse(o.start_aedt + ":00Z")) / 36e5);
   const rows = [...OUT].sort((a, b) => b.start_aedt.localeCompare(a.start_aedt));
   if (!rows.length) { $("#outs").innerHTML = `<p class="lead">No outages tracked yet.</p>`; return; }
   const max = Math.ceil(Math.max(...rows.map(H)) / 6) * 6;
   $("#otaxis").innerHTML = Array.from({ length: max / 6 + 1 }, (_, i) => `<span>${i * 6}h</span>`).join("");
   $("#outs").innerHTML = rows.map((o) => {
-    const h = H(o), lbl = (o.end_approx ? "~" : "") + (h >= 10 ? Math.round(h) : h.toFixed(1)) + "h";
+    const h = H(o), on = !o.end_aedt, lbl = on ? "ongoing" : (o.end_approx ? "~" : "") + (h >= 10 ? Math.round(h) : h.toFixed(1)) + "h";
     return `<details><summary>
       <span class="onm"><b>${esc(o.service)}</b><span>${esc(fmt(o.start_aedt.slice(0, 10)))} · ${esc(o.start_aedt.slice(11))} AEDT</span></span>
-      <span class="olane" title="${esc(o.end_text)}"><span class="obar${o.end_approx ? " approx" : ""}" style="width:${(h / max) * 100}%"></span></span>
+      <span class="olane" title="${esc(o.end_text)}"><span class="obar${o.end_approx || on ? " approx" : ""}" style="width:${(h / max) * 100}%"></span></span>
       <span class="ohrs">${lbl}</span></summary>
       <div class="obody">
         <p><span class="st" style="--sc:var(--amber)">OUTAGE</span> <span class="st" style="--sc:var(--green)">Not an attack</span></p>

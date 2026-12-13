@@ -86,6 +86,6 @@
   "url": "https://cyberxposed.vercel.app/incident/optus-2022-09/",
   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/optus-2022-09.json",
   "image": "https://cyberxposed.vercel.app/og/optus-2022-09.png",
-  "logo": null
+  "logo": "https://cyberxposed.vercel.app/assets/logos/optus.webp"
  }
 }

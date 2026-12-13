@@ -32,14 +32,10 @@ gd = json.loads((root / "data" / "guidance.json").read_text(encoding="utf-8"))
 og = json.loads((root / "data" / "outages.json").read_text(encoding="utf-8"))
 tv = vocab(root)
 pqx = [{k: p[k] for k in ("title", "url", "date", "summary", "tags")} for p in load_posts(tv, root)[:6]]
-MIME = {".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp"}
 def page_record(r):
-    """Copy of a record for the page payload: logo inlined as a data URI (never written back to incidents.json)."""
+    """Copy of a record for the page payload: logo kept as its assets/logos/ path, so browsers cache and lazy-load it."""
     r = dict(r)
-    if r.get("logo") and not r.get("unverified"):
-        f = root / r["logo"]
-        r["logo"] = f"data:{MIME[f.suffix]};base64," + base64.b64encode(f.read_bytes()).decode()
-    else:
+    if not (r.get("logo") and not r.get("unverified")):
         r.pop("logo", None)
     return r
 js = ("window.INCIDENTS = " + json.dumps([page_record(r) for r in inc], ensure_ascii=False) + ";\nwindow.GUIDANCE = " + json.dumps(gd, ensure_ascii=False) + ";\nwindow.OUTAGES = " + json.dumps(og, ensure_ascii=False) + ";\nwindow.PQX = " + json.dumps(pqx, ensure_ascii=False) + ";").replace("</", "<\\/")
