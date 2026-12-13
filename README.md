@@ -66,7 +66,7 @@ Readers can sign up in the **Subscribe** section of the home page. Every Monday 
 
 - **Privacy:** the signup is a plain HTML form that posts to Buttondown. No Buttondown script, cookie or pixel is added to the site. Buttondown stores only the subscriber's email address. Open and click tracking is turned off in the newsletter settings.
 - **Preview locally:** `python3 scripts/digest.py preview 2026-12-14` writes `digest-preview.html` for the week ending on that date.
-- **Maintainers, one-time setup:** create a Buttondown account with the username `cyberxposed` (free up to 100 subscribers), turn off open and click tracking under Settings, then add the API key as the repository secret `BUTTONDOWN_API_KEY`. Run the workflow by hand with `draft` to check an issue in Buttondown before anything is sent.
+- **Maintainers, one-time setup:** the digest is sent from the PQXposed Buttondown newsletter, username `pqxposed` (free up to 100 subscribers), with open and click tracking turned off under Settings. Its API key is stored as the repository secret `BUTTONDOWN_API_KEY`. Run the workflow by hand with `draft` to check an issue in Buttondown before anything is sent.
 - Incident pages show **Related on PQXposed** posts, and Latest Xposures mixes in a few labelled **From PQXposed** cards. These are never counted in stats, the map or the tracker. See CONTRIBUTING.md.
 
 ## Open data API and embed
