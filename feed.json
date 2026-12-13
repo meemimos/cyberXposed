@@ -7,6 +7,22 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/",
+      "title": "Tasmanian Government took 1 day to tell the public",
+      "summary": "Tasmanian Government (Government): Unauthorised access to internal ICT system. Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services",
+      "date_published": "2026-12-12T00:00:00+11:00",
+      "tags": [
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "Tasmanian Government",
+        "sector": "Government",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
       "title": "Deloitte (US) took 82 days to tell the public",
@@ -840,24 +856,6 @@
         "sector": "Retail",
         "country": "UK",
         "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/",
-      "url": "https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/",
-      "title": "Australian superannuation funds (AustralianSuper, Rest and others) took 6 days to tell the public",
-      "summary": "Australian superannuation funds (AustralianSuper, Rest and others) (Financial services / Superannuation): Credential stuffing / account takeover. Coordinated logins with stolen passwords hit member accounts at several super funds; some retirement savings withdrawn (AustralianSuper: 10 members, reimbursed)",
-      "date_published": "2025-04-04T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "data-breach",
-        "financial"
-      ],
-      "_cyberxposed": {
-        "organisation": "Australian superannuation funds (AustralianSuper, Rest and others)",
-        "sector": "Financial services / Superannuation",
-        "country": "AU",
-        "status": "Contained"
       }
     }
   ]
