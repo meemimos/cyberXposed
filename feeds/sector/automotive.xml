@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the automotive sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the automotive sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Mon, 01 Sep 2025 14:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/automotive.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Jaguar Land Rover took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</guid>
+<pubDate>Mon, 01 Sep 2025 14:00:00 +0000</pubDate>
+<description>Jaguar Land Rover (Automotive / manufacturing): Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'. JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.</description>
+<category>data-breach</category>
+<category>government</category>
+</item>
+<item>
+<title>Nissan Oceania took 4 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nissan-oceania-2023-12/</guid>
+<pubDate>Mon, 04 Dec 2023 13:00:00 +0000</pubDate>
+<description>Nissan Oceania (Automotive / financial services): Ransomware gang intrusion and data theft (Akira claimed; Nissan did not confirm ransomware). Personal data of about 100,000 Nissan and Nissan Financial Services customers, staff and dealers in Australia and NZ stolen, including some Medicare, licence, passport and tax file numbers.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>government</category>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>

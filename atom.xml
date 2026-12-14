@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-AU">
+<title>cyberXposed: latest verified cyber incidents</title>
+<subtitle>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</subtitle>
+<id>https://cyberxposed.vercel.app/atom.xml</id>
+<link href="https://cyberxposed.vercel.app/"/>
+<link rel="self" href="https://cyberxposed.vercel.app/atom.xml" type="application/atom+xml"/>
+<updated>2026-12-13T13:00:00Z</updated>
+<author><name>cyberXposed</name><uri>https://cyberxposed.vercel.app/</uri></author>
+<entry>
+<title>Australian Finance Group (AFG) – BrokerEngine took 2 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/</id>
+<updated>2026-12-13T13:00:00Z</updated>
+<summary>Australian Finance Group (AFG) – BrokerEngine (Financial services (mortgage aggregation)): Suspicious activity / unauthorised access to a platform. AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.</summary>
+<category term="data-breach"/>
+<category term="financial"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>TAFE Queensland took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/tafe-queensland-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/tafe-queensland-2026-12/</id>
+<updated>2026-12-12T13:00:00Z</updated>
+<summary>TAFE Queensland (Education (vocational)): Suspected intrusion / cyber incident. The Queensland Government announced a new cyber incident affecting TAFE Queensland. Early investigation found no data loss.</summary>
+<category term="government"/>
+</entry>
+<entry>
+<title>Queensland Department of Transport and Main Roads (Maritime Safety Queensland) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/</id>
+<updated>2026-12-12T13:00:00Z</updated>
+<summary>Queensland Department of Transport and Main Roads (Maritime Safety Queensland) (Government (Queensland)): Suspected intrusion into geographical information systems. A suspected cyber incident targeted geographical information systems at Maritime Services Queensland, part of the Department of Transport and Main Roads. The minister said there had been no compromise of that data.</summary>
+<category term="government"/>
+</entry>
+<entry>
+<title>Tasmanian Government took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/</id>
+<updated>2026-12-11T13:00:00Z</updated>
+<summary>Tasmanian Government (Government): Unauthorised access to internal ICT system. Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services</summary>
+<category term="government"/>
+</entry>
+<entry>
+<title>Queensland Rural and Industry Development Authority (QRIDA) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/</id>
+<updated>2026-12-11T13:00:00Z</updated>
+<summary>Queensland Rural and Industry Development Authority (QRIDA) (Government (Queensland)): Unauthorised access to online grants portal. Twelve individual profiles in QRIDA's Apply Online grants portal were accessed without authorisation. The portal was taken offline within an hour and the people affected were contacted.</summary>
+<category term="credentials"/>
+<category term="data-breach"/>
+<category term="government"/>
+</entry>
+<entry>
+<title>Energy Queensland (Yurika metering platform) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/energy-queensland-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/energy-queensland-2026-12/</id>
+<updated>2026-12-11T13:00:00Z</updated>
+<summary>Energy Queensland (Yurika metering platform) (Energy / utilities): Unauthorised access to a third-party platform. A third party gained unauthorised access to a platform that Queenslanders use to check their household energy meters. Yurika, an Energy Queensland subsidiary, uses the platform. It was taken offline.</summary>
+<category term="credentials"/>
+<category term="government"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Deloitte (US) took 82 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/deloitte-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/deloitte-2026-12/</id>
+<updated>2026-12-11T13:00:00Z</updated>
+<summary>Deloitte (US) (Professional services): Unauthorised access to payroll records. Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.</summary>
+<category term="data-breach"/>
+</entry>
+<entry>
+<title>Virgin Australia cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Virgin Australia (Aviation): Third-party provider access. Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected</summary>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Regional Australia Bank took 2 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/regional-australia-bank-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Regional Australia Bank (Banking): Unauthorised access. Contact, account and historical transaction details may be involved; affected members not yet confirmed. Core banking, internet banking and app not compromised; no evidence card numbers, PINs or passwords taken.</summary>
+<category term="credentials"/>
+<category term="financial"/>
+</entry>
+<entry>
+<title>Queensland Parliament took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Queensland Parliament (Government (Queensland legislature)): Attempted intrusion followed by DDoS. The Clerk of Parliament said Parliament was attacked 'reasonably seriously' on Thursday. The attack seemed to be stopped around the time systems were patched and rebooted. On Friday it turned into a DDoS attack, and the website was taken offline while safety checks were done.</summary>
+<category term="government"/>
+</entry>
+<entry>
+<title>David Jones cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/david-jones-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/david-jones-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>David Jones (Retail): Unauthorised access to customer information system. Names, emails, postal addresses, phones, dates of birth and historical purchase details; Rewards voucher details stored in the system; no credit card details. In-store redemption of emailed vouchers paused; password resets required.</summary>
+<category term="credentials"/>
+</entry>
+<entry>
+<title>Australian Finance Group (AFG) – broker websites cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Australian Finance Group (AFG) – broker websites (Financial services (mortgage aggregation)): Unauthorised access to web forms on two ancillary websites. An intruder accessed data that 13 brokers had submitted through online forms on two ancillary AFG websites. AFG took both sites offline and is contacting the brokers directly. AFG says no customer information was taken and its other platforms were not accessed.</summary>
+<category term="data-breach"/>
+<category term="financial"/>
+</entry>
+<entry>
+<title>Attorney-General's Department (Family Dispute Resolution Register) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/attorney-generals-department-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/attorney-generals-department-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Attorney-General's Department (Family Dispute Resolution Register) (Government / Justice): Unauthorised access to public-facing register. Personal and contact details of a small cohort of the ~2,500 registered family dispute resolution practitioners may have been accessed: names (and pseudonyms), gender, emails, phones, home addresses, dates of birth. No evidence ID documents accessed; no client or financial records on the register.</summary>
+<category term="data-breach"/>
+<category term="financial"/>
+<category term="government"/>
+</entry>
+<entry>
+<title>TFE Hotels took 3 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/tfe-hotels-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/tfe-hotels-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>TFE Hotels (Hospitality): Third-party platform access. Subset of guest reservation details: names, contact details, stay dates and/or booking references; no card, bank or ID data; internal systems unaffected</summary>
+<category term="financial"/>
+<category term="health"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Queensland Department of Justice cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/queensland-department-of-justice-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>Queensland Department of Justice (Government / Justice): Phishing (human error). Information may have been obtained by a malicious actor; extent under investigation</summary>
+<category term="credentials"/>
+<category term="government"/>
+<category term="vulnerability"/>
+</entry>
+<entry>
+<title>McPherson's took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/mcphersons-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/mcphersons-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>McPherson's (Consumer goods): Unauthorised IT system access. Unable to fulfil orders placed from 9 Dec; data impact not disclosed; financial impact not yet determined</summary>
+<category term="financial"/>
+</entry>
+<entry>
+<title>Latrobe Community Health Service cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>Latrobe Community Health Service (Healthcare / Community health &amp; NDIS): Data theft / extortion. Unauthorised external access to internal information; LCHS says some client and staff data has been published online. No bank or financial institution details found. 2027 Dataleaks claims client health records, staff pay data and booking records (claim details unverified).</summary>
+<category term="data-breach"/>
+<category term="financial"/>
+<category term="health"/>
+<category term="ransomware"/>
+</entry>
+<entry>
+<title>James Cook University took 16 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected</summary>
+</entry>
+<entry>
+<title>ForHealth Group Australia took 2 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>ForHealth Group Australia (Healthcare / Primary care (medical &amp; dental centres)): Data theft / extortion. ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).</summary>
+<category term="data-breach"/>
+<category term="health"/>
+<category term="ransomware"/>
+</entry>
+<entry>
+<title>Bunnings (Wesfarmers) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/bunnings-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/bunnings-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords</summary>
+<category term="credentials"/>
+<category term="data-breach"/>
+</entry>
+<entry>
+<title>Boost Juice (Retail Zoo) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/boost-juice-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/boost-juice-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>Boost Juice (Retail Zoo) (Food &amp; beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Black Dog Institute (Funraisin) took 20 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>Black Dog Institute (Funraisin) (Not-for-profit / health research): Third-party / supply-chain breach (fundraising platform). Donors who gave in the affected windows were told to cancel their bank cards. Funraisin, the third-party fundraising platform, said card details and contact details may have been exposed.</summary>
+<category term="financial"/>
+<category term="health"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>NAB told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/nab-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/nab-2026-12/</id>
+<updated>2026-12-08T13:00:00Z</updated>
+<summary>NAB (Banking): DDoS. Internet, app &amp; NAB Connect banking down for hours; no data taken</summary>
+<category term="financial"/>
+</entry>
+<entry>
+<title>4WD Supacentre took 9 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/</id>
+<updated>2026-12-08T13:00:00Z</updated>
+<summary>4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones</summary>
+</entry>
+<entry>
+<title>Megaport (Latitude.sh) took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/megaport-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/megaport-2026-12/</id>
+<updated>2026-12-07T13:00:00Z</updated>
+<summary>Megaport (Latitude.sh) (Cloud / Tech): Unauthorised server access. 20 physical servers accessed (5 compromised); back-office DB with limited customer info; Megaport Network unaffected</summary>
+<category term="software"/>
+</entry>
+<entry>
+<title>Australia Post took 4 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/australia-post-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/australia-post-2026-12/</id>
+<updated>2026-12-07T13:00:00Z</updated>
+<summary>Australia Post (Logistics): Unauthorised access (test &amp; payroll systems). ~5M customers + 335k current/former staff</summary>
+<category term="financial"/>
+</entry>
+<entry>
+<title>PetSure took 3 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/petsure-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/petsure-2026-12/</id>
+<updated>2026-12-04T13:00:00Z</updated>
+<summary>PetSure (Insurance): Cloud storage access. Vet claim documents; mainly names &amp; contact details of a limited number of customers</summary>
+<category term="financial"/>
+<category term="software"/>
+</entry>
+<entry>
+<title>Woolworths took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/woolworths-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/woolworths-2026-12/</id>
+<updated>2026-12-03T13:00:00Z</updated>
+<summary>Woolworths (Retail): Unauthorised database access. Customer database of ~14M records; sample posted on dark web</summary>
+<category term="data-breach"/>
+</entry>
+<entry>
+<title>Village Roadshow Theme Parks (accesso) took 12 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/</id>
+<updated>2026-12-03T13:00:00Z</updated>
+<summary>Village Roadshow Theme Parks (accesso) (Entertainment): Third-party ticketing (accesso). Names, emails, phones; some DOB, addresses, ticket barcodes; no payment data</summary>
+<category term="financial"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Regis Healthcare took 3 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/regis-healthcare-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/regis-healthcare-2026-12/</id>
+<updated>2026-12-03T13:00:00Z</updated>
+<summary>Regis Healthcare (Aged care): Unauthorised access. Limited employee, resident &amp; visitor data; no clinical, ID, govt ID or financial data found</summary>
+<category term="financial"/>
+<category term="health"/>
+</entry>
+<entry>
+<title>Monash IVF took 3 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/</id>
+<updated>2026-12-03T13:00:00Z</updated>
+<summary>Monash IVF (Healthcare): Social engineering + website vulnerability. Health, treatment, Medicare &amp; bank details copied</summary>
+<category term="financial"/>
+<category term="health"/>
+<category term="vulnerability"/>
+</entry>
+<entry>
+<title>DoorDash (Global / AU) took 43 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/doordash-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/doordash-2026-12/</id>
+<updated>2026-12-03T13:00:00Z</updated>
+<summary>DoorDash (Global / AU) (Food delivery): AI-assisted intrusion. Contact &amp; delivery data; HIBP loaded ~273.9M emails (global)</summary>
+<category term="data-breach"/>
+</entry>
+<entry>
+<title>Dan Murphy's (Endeavour Group) took 2 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</id>
+<updated>2026-12-03T13:00:00Z</updated>
+<summary>Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). &lt;0.5% of My Dan's members (Cyber Daily: &lt;20k); names, emails, phones, DOB; no payment details or passwords</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>Crown Resorts cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</id>
+<updated>2026-12-02T13:00:00Z</updated>
+<summary>Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents</summary>
+<category term="policy"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Cabrini Health told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</id>
+<updated>2026-12-02T13:00:00Z</updated>
+<summary>Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info</summary>
+<category term="health"/>
+</entry>
+<entry>
+<title>Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</id>
+<updated>2026-12-01T13:00:00Z</updated>
+<summary>Bazaarvoice (JB Hi-Fi, Officeworks review platform) (Technology / retail services): Third-party platform breach. Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Flight Centre Travel Group told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/"/>
+<id>https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</id>
+<updated>2026-11-25T13:00:00Z</updated>
+<summary>Flight Centre Travel Group (Travel): Third-party booking system. ~500k customer names reported; some passport details</summary>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Bell Financial Group cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/"/>
+<id>https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</id>
+<updated>2026-11-19T13:00:00Z</updated>
+<summary>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</summary>
+<category term="financial"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>Cabcharge took 17 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/cabcharge-2026-11/"/>
+<id>https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</id>
+<updated>2026-11-17T13:00:00Z</updated>
+<summary>Cabcharge (Transport / Payments): Third-party CMS compromise. Some account applicants' and cardholders' personal info; no payment info reported</summary>
+<category term="financial"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Coles took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/coles-2026-11/"/>
+<id>https://cyberxposed.vercel.app/incident/coles-2026-11/</id>
+<updated>2026-11-15T13:00:00Z</updated>
+<summary>Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken</summary>
+</entry>
+<entry>
+<title>Airtasker took 4 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/airtasker-2026-11/"/>
+<id>https://cyberxposed.vercel.app/incident/airtasker-2026-11/</id>
+<updated>2026-11-13T13:00:00Z</updated>
+<summary>Airtasker (Online marketplace): Third-party support system access. Support tickets: contact details, some ID documents, small number of card numbers typed into messages</summary>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Qantas / Amadeus took 62 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/"/>
+<id>https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/</id>
+<updated>2026-11-01T13:00:00Z</updated>
+<summary>Qantas / Amadeus (Aviation): Third-party (Amadeus). Bookings possibly exposed; Qantas systems unaffected</summary>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>ChainDrop npm worm (Keyv, cache-manager &amp; others) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/"/>
+<id>https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/</id>
+<updated>2026-08-04T14:00:00Z</updated>
+<summary>ChainDrop npm worm (Keyv, cache-manager &amp; others) (Software supply chain): Supply chain: self-spreading credential-stealing worm (Shai-Hulud family). 400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself</summary>
+<category term="credentials"/>
+<category term="software"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Origin Energy took 21 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/origin-energy-2026-07/"/>
+<id>https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</id>
+<updated>2026-07-21T14:00:00Z</updated>
+<summary>Origin Energy (Energy): Unauthorised access. ~900k current &amp; former customers; partial card/bank details</summary>
+<category term="financial"/>
+</entry>
+<entry>
+<title>Packagist (PHP / Composer packages) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/packagist-2026-05/"/>
+<id>https://cyberxposed.vercel.app/incident/packagist-2026-05/</id>
+<updated>2026-05-21T14:00:00Z</updated>
+<summary>Packagist (PHP / Composer packages) (Software supply chain): Supply chain: malicious install hook. 8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure</summary>
+<category term="software"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Axios (npm package) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/axios-2026-03/"/>
+<id>https://cyberxposed.vercel.app/incident/axios-2026-03/</id>
+<updated>2026-03-30T13:00:00Z</updated>
+<summary>Axios (npm package) (Software supply chain): Supply chain: hijacked maintainer account. Backdoored axios 1.14.1 and 0.30.4 installed a cross-platform remote access trojan; ~100M weekly downloads, live ~3 hours</summary>
+<category term="software"/>
+<category term="supply-chain"/>
+<category term="vulnerability"/>
+</entry>
+<entry>
+<title>Manage My Health cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/"/>
+<id>https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</id>
+<updated>2025-12-30T13:00:00Z</updated>
+<summary>Manage My Health (Healthcare (patient portal)): Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'. Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.</summary>
+<category term="credentials"/>
+<category term="data-breach"/>
+<category term="health"/>
+<category term="ransomware"/>
+</entry>
+<entry>
+<title>NSW Reconstruction Authority took 208 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/"/>
+<id>https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</id>
+<updated>2025-10-05T13:00:00Z</updated>
+<summary>NSW Reconstruction Authority (Government): Unauthorised disclosure (contractor uploaded data to ChatGPT). A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.</summary>
+<category term="data-breach"/>
+<category term="government"/>
+<category term="health"/>
+</entry>
+<entry>
+<title>Shai-Hulud npm worm took 9 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/"/>
+<id>https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</id>
+<updated>2025-09-22T14:00:00Z</updated>
+<summary>Shai-Hulud npm worm (Software supply chain): Self-replicating worm in npm packages stealing developer and cloud credentials. A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.</summary>
+<category term="credentials"/>
+<category term="policy"/>
+<category term="software"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>npm 'chalk' / 'debug' package hijack told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/"/>
+<id>https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</id>
+<updated>2025-09-07T14:00:00Z</updated>
+<summary>npm 'chalk' / 'debug' package hijack (Software supply chain): Maintainer account phishing leading to malicious package versions (crypto-stealer). A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.</summary>
+<category term="credentials"/>
+<category term="crypto-assets"/>
+<category term="financial"/>
+<category term="software"/>
+<category term="supply-chain"/>
+</entry>
+</feed>

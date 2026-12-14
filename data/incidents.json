@@ -70,6 +70,10 @@
       {
         "label": "News USA Today",
         "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+      },
+      {
+        "label": "McGoo Magazine (13 Dec)",
+        "url": "https://www.mcgoo.com.au/hackers-took-11300-files-queensland-was-warned-9-months-ago/"
       }
     ],
     "notes": "Hit date approximate. Disclosed on Sunday morning by Minister Minnikin, who said there was no data loss 'at this stage'. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
@@ -110,6 +114,10 @@
       {
         "label": "Archyde",
         "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+      },
+      {
+        "label": "McGoo Magazine (13 Dec)",
+        "url": "https://www.mcgoo.com.au/hackers-took-11300-files-queensland-was-warned-9-months-ago/"
       }
     ],
     "notes": "Disclosed on Sunday by Minister Minnikin. This is separate from the Qld Department of Justice incident already tracked. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
