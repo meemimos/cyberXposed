@@ -268,5 +268,93 @@
       }
     ],
     "notes": "Start time approximate (more than 3,000 Downdetector reports by about 6pm AEDT); CBA's first service update was at 6:30pm."
+  },
+  {
+    "service": "Telstra mobile network (calls, data and Triple Zero), plus Boost, Aldi, Belong and other Telstra-network brands",
+    "provider": "Telstra",
+    "start_aedt": "2026-07-08T05:00",
+    "end_aedt": "2026-07-08T13:55",
+    "end_approx": true,
+    "end_text": "Communications Minister Anika Wells said just before 2pm (AEST) that the network had 'largely returned to business as usual'; Telstra said just under 90% of calls and data were flowing, with the rest still being restored.",
+    "cause": "Not a cyber attack. Telstra's acting CEO said malfunctioning time-synchronisation 'nodes' in some data centres caused it, and there was no evidence of malicious activity.",
+    "impact": "A nationwide mobile outage that potentially hit millions: NSW regional trains and all V/Line services paused, Canberra's MyWay+ ticketing, hundreds of SA traffic lights, Tyro and CommBank EFTPOS terminals on 4G, and some Triple Zero calls failed (Telstra ran more than 330 welfare checks). ACMA is investigating.",
+    "sources": [
+      {
+        "label": "ABC News – Telstra outage: 'Largely returned to business as usual' after nationwide crash (8 Jul)",
+        "url": "https://www.abc.net.au/news/2026-07-08/telstra-mobile-network-outage-wednesday-morning-july-8/106891176"
+      },
+      {
+        "label": "ABC News – Questions asked about telco regulation after Telstra suffers outage (9 Jul)",
+        "url": "https://www.abc.net.au/news/2026-07-09/questions-about-telco-regulation-after-telstra-outage/106891984"
+      }
+    ],
+    "notes": "Times are AEST (July). Start approximate: Downdetector reports rose from about 5am with a large spike before 6am. End is when the minister said services had largely returned, not full restoration. Reports conflict on how many Triple Zero calls failed."
+  },
+  {
+    "service": "Westpac app, online banking, PayID and Osko payments (also St George and Bank of Melbourne)",
+    "provider": "Westpac",
+    "start_aedt": "2026-11-10T15:32",
+    "end_aedt": "2026-11-11T05:35",
+    "end_approx": false,
+    "end_text": "Westpac posted 'Our services are now available' at 5:35am AEDT on Wednesday 11 November, about 14 hours after problems began.",
+    "cause": "Not a cyber attack. Westpac said its core systems were down because of a technical glitch, not a hack; no detailed cause given.",
+    "impact": "Customers could not log in or make payments (including PayID/Osko) overnight, and some could not pay for groceries or medication; call centre waits were long and some intermittent issues continued after the fix. Other big banks saw small rises in Downdetector reports.",
+    "sources": [
+      {
+        "label": "Westpac on X – 'Our services are now available' (11 Nov)",
+        "url": "https://x.com/Westpac/status/2120223844443308117"
+      },
+      {
+        "label": "Financial Standard – Westpac restores services following overnight outage",
+        "url": "https://www.fst.net.au/news/financial-services/westpac-restores-services-following-overnight-outage"
+      },
+      {
+        "label": "YourLifeChoices – Westpac outage leaves customers unable to pay for everyday essentials",
+        "url": "https://www.yourlifechoices.com.au/finance/westpac-outage-leaves-customers-unable-to-pay-for-everyday-essentials/"
+      }
+    ],
+    "notes": "Start is when reports first appeared on outage trackers (3:32pm AEDT); Westpac's first acknowledgement was at 5:26pm."
+  },
+  {
+    "service": "Apple App Store, Apple Music, Apple TV, iTunes Store and Podcasts (plus App Store Connect and TestFlight)",
+    "provider": "Apple",
+    "start_aedt": "2026-12-09T11:37",
+    "end_aedt": "2026-12-09T16:55",
+    "end_approx": true,
+    "end_text": "Apple's status page showed core store and streaming services restored at 05:55 UTC (4:55pm AEDT); Podcasts had brief intermittent problems after that.",
+    "cause": "Not disclosed by Apple. No sign of a cyber attack has been reported.",
+    "impact": "Worldwide, users could not download or update apps, make purchases, or stream music and video for about five hours; developer tools (TestFlight, receipt verification) were also hit. Downdetector logged more than 2,200 App Store reports at peak.",
+    "sources": [
+      {
+        "label": "MacDailyNews – Worldwide outage disrupts App Store, Apple Music and Apple TV for over five hours",
+        "url": "https://macdailynews.com/2026/12/09/worldwide-outage-disrupts-app-store-apple-music-and-apple-tv-for-over-five-hours/"
+      },
+      {
+        "label": "StatusGator – Apple outage on December 9, 2026 (Apple System Status history)",
+        "url": "https://statusgator.com/services/apple/outages/apple-outage-disrupts-music-app-store-and-other-services-ARyx0s1igz"
+      }
+    ],
+    "notes": "Times converted from UTC (00:37–05:55 UTC). StatusGator records Apple's acknowledgement at 02:22 UTC and restoration at 06:07 UTC. No major Australian outlet found; Australian impact is from global reporting."
+  },
+  {
+    "service": "Facebook, Instagram, WhatsApp and Messenger (plus Ads Manager and Meta AI)",
+    "provider": "Meta",
+    "start_aedt": "2026-12-14T15:00",
+    "end_aedt": "2026-12-14T18:30",
+    "end_approx": true,
+    "end_text": "By about 6:30pm AEDT ABC reported most consumer apps had almost fully recovered in Australia; Meta's AI agent still had issues in some markets.",
+    "cause": "Not disclosed by Meta. Reporting says there is no suggestion it is linked to the recent wave of cyber attacks on Australian organisations.",
+    "impact": "Users in Australia and worldwide could not load feeds or send messages; Instagram alone passed 2,500 Australian Downdetector reports by 4pm. Business tools (WhatsApp Business Platform, Ads Manager, Marketing API) were also disrupted.",
+    "sources": [
+      {
+        "label": "ABC News – Meta investigates after global outage takes down Facebook and Instagram",
+        "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
+      },
+      {
+        "label": "AAP via Michael West Media – Meta outage reports fall after thousands disrupted",
+        "url": "https://michaelwest.com.au/meta-outage-hits-facebook-instagram-and-whatsapp-aap"
+      }
+    ],
+    "notes": "Start and end approximate (Downdetector spike around 3pm AEDT; recovery reported by 6:33pm). Meta had not given a cause or exact restore time at the time of writing."
   }
 ]
