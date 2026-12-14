@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the financial services sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the financial services sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Thu, 19 Nov 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/financial-services.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Bell Financial Group cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</guid>
+<pubDate>Thu, 19 Nov 2026 13:00:00 +0000</pubDate>
+<description>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</description>
+<category>financial</category>
+<category>policy</category>
+</item>
+<item>
+<title>Australian superannuation funds (AustralianSuper, Rest and others) took 6 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/australian-superannuation-funds-2025-04/</guid>
+<pubDate>Thu, 03 Apr 2025 13:00:00 +0000</pubDate>
+<description>Australian superannuation funds (AustralianSuper, Rest and others) (Financial services / Superannuation): Credential stuffing / account takeover. Coordinated logins with stolen passwords hit member accounts at several super funds; some retirement savings withdrawn (AustralianSuper: 10 members, reimbursed)</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>financial</category>
+</item>
+<item>
+<title>Latitude Financial Services took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/latitude-financial-services-2023-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/latitude-financial-services-2023-03/</guid>
+<pubDate>Wed, 15 Mar 2023 13:00:00 +0000</pubDate>
+<description>Latitude Financial Services (Financial services): Data theft via compromised vendor/employee credentials (cyber attack originating from a major vendor). Driver licence, passport and personal details of about 14 million Australian and New Zealand customers and applicants stolen.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>financial</category>
+<category>policy</category>
+<category>supply-chain</category>
+</item>
+</channel>
+</rss>

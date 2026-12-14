@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in United Kingdom</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in United Kingdom, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Mon, 01 Sep 2025 14:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/uk.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Jaguar Land Rover took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</guid>
+<pubDate>Mon, 01 Sep 2025 14:00:00 +0000</pubDate>
+<description>Jaguar Land Rover (Automotive / manufacturing): Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'. JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.</description>
+<category>data-breach</category>
+<category>government</category>
+</item>
+<item>
+<title>Co-op (Co-operative Group) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/co-op-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/co-op-2025-04/</guid>
+<pubDate>Tue, 29 Apr 2025 14:00:00 +0000</pubDate>
+<description>Co-op (Co-operative Group) (Retail): Network intrusion and data theft; attributed by experts to Scattered Spider. Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.</description>
+<category>data-breach</category>
+<category>financial</category>
+</item>
+<item>
+<title>Marks &amp; Spencer took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</guid>
+<pubDate>Mon, 21 Apr 2025 14:00:00 +0000</pubDate>
+<description>Marks &amp; Spencer (Retail): Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider. Contactless payments and Click &amp; Collect failed, then online orders were paused for about seven weeks. M&amp;S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.</description>
+<category>credentials</category>
+<category>financial</category>
+<category>ransomware</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Synnovis (NHS pathology, London) took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/synnovis-2024-06/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/synnovis-2024-06/</guid>
+<pubDate>Mon, 03 Jun 2024 14:00:00 +0000</pubDate>
+<description>Synnovis (NHS pathology, London) (Healthcare / pathology): Ransomware (Qilin). Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.</description>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>

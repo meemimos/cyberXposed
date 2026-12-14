@@ -45,6 +45,8 @@ SHAPES = {
                 '<path class="a" d="M10 13h4"/>'),
     "no": '<circle cx="12" cy="12" r="9"/><path d="M8.5 8.5l7 7"/>',
     "info": '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/>',
+    "rss": '<path d="M5 11a8 8 0 018 8M5 5a14 14 0 0114 14"/><circle class="a" cx="6" cy="18" r="1.4" fill="currentColor"/>',
+    "mail": '<rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path class="a" d="M4 7.5l8 6 8-6"/>',
 }
 
 

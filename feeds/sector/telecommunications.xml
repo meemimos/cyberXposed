@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the telecommunications sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the telecommunications sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Mon, 18 Aug 2025 14:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/telecommunications.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>iiNet took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/iinet-2025-08/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/iinet-2025-08/</guid>
+<pubDate>Mon, 18 Aug 2025 14:00:00 +0000</pubDate>
+<description>iiNet (Telecommunications): Unauthorised access (stolen employee credentials). Order management system accessed with an employee's stolen login; ~280,000 email addresses, ~20,000 landline numbers and ~1,700 modem passwords taken</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
+<item>
+<title>Tangerine Telecom took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tangerine-telecom-2024-02/</guid>
+<pubDate>Tue, 20 Feb 2024 13:00:00 +0000</pubDate>
+<description>Tangerine Telecom (Telecommunications): Unauthorised access (contractor credentials). Legacy customer database accessed with a contractor's login; names, DOB, mobiles, emails, postal addresses and account numbers exposed</description>
+<category>credentials</category>
+</item>
+<item>
+<title>Telstra (third-party rewards supplier) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/telstra-2022-10/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/telstra-2022-10/</guid>
+<pubDate>Mon, 03 Oct 2022 13:00:00 +0000</pubDate>
+<description>Telstra (third-party rewards supplier) (Telecommunications): Third-party supplier data breach. Names and email addresses of about 30,000 current and former Telstra employees, from a 2017 rewards program dataset, posted online; no Telstra systems or customer data affected.</description>
+<category>data-breach</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Optus cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/optus-2022-09/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/optus-2022-09/</guid>
+<pubDate>Wed, 21 Sep 2022 14:00:00 +0000</pubDate>
+<description>Optus (Telecommunications): Data breach (unauthorised access to customer data). Names, dates of birth, phone numbers and emails of current and former customers exposed, plus addresses and licence/passport numbers for a subset.</description>
+<category>data-breach</category>
+<category>policy</category>
+</item>
+</channel>
+</rss>

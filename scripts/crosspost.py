@@ -140,8 +140,14 @@ def fetch(src=FEED_URL):
 
 # ---------- cyberXposed's own tagged feeds ----------
 
-def own_feeds(rows, v, headline, page_url, limit=50):
-    """feed.json (JSON Feed 1.1) and feed.xml (RSS 2.0), newest disclosure first, verified incidents only, tagged with the shared vocabulary.
+DESC = ("Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. "
+        "Tags use the shared vocabulary in data/tags.json.")
+
+
+def own_feeds(rows, v, headline, page_url, limit=50, title="cyberXposed: latest verified cyber incidents", path="feed",
+              description=DESC, atom=False):
+    """JSON Feed 1.1, RSS 2.0 and (optionally) Atom 1.0, newest disclosure first, verified incidents only, tagged with the shared
+    vocabulary. `path` is the URL path without extension: "feed" writes feed.json/feed.xml, "feeds/au" the Australia feed.
     Dates come from the data, never the clock, so CI can check the files are in sync."""
     rows = sorted((r for r in rows if not r.get("unverified")), key=lambda r: (r["date_disclosed"], r["slug"]), reverse=True)[:limit]
     items = []
@@ -155,10 +161,9 @@ def own_feeds(rows, v, headline, page_url, limit=50):
                              "status": r["status"]},
         })
     jf = {
-        "version": "https://jsonfeed.org/version/1.1", "title": "cyberXposed: latest verified cyber incidents",
-        "home_page_url": SITE_URL + "/", "feed_url": SITE_URL + "/feed.json", "language": "en-AU",
-        "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. "
-                       "Tags use the shared vocabulary in data/tags.json.",
+        "version": "https://jsonfeed.org/version/1.1", "title": title,
+        "home_page_url": SITE_URL + "/", "feed_url": f"{SITE_URL}/{path}.json", "language": "en-AU",
+        "description": description,
         "items": items,
     }
     esc = lambda s: (str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
@@ -172,8 +177,20 @@ def own_feeds(rows, v, headline, page_url, limit=50):
     rss = (f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n'
            f"<title>{esc(jf['title'])}</title>\n<link>{SITE_URL}/</link>\n<description>{esc(jf['description'])}</description>\n"
            f"<language>en-AU</language>\n<lastBuildDate>{last}</lastBuildDate>\n"
-           f'<atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>\n{xi}</channel>\n</rss>\n')
-    return json.dumps(jf, indent=2, ensure_ascii=False) + "\n", rss
+           f'<atom:link href="{SITE_URL}/{path}.xml" rel="self" type="application/rss+xml"/>\n{xi}</channel>\n</rss>\n')
+    out = [json.dumps(jf, indent=2, ensure_ascii=False) + "\n", rss]
+    if atom:
+        iso = lambda d: datetime.fromisoformat(d).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        ai = "".join(
+            f"<entry>\n<title>{esc(i['title'])}</title>\n<link href=\"{i['url']}\"/>\n<id>{i['id']}</id>\n"
+            f"<updated>{iso(i['date_published'])}</updated>\n<summary>{esc(i['summary'])}</summary>\n"
+            + "".join(f'<category term="{t}"/>\n' for t in i["tags"]) + "</entry>\n" for i in items)
+        out.append(f'<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-AU">\n'
+                   f"<title>{esc(title)}</title>\n<subtitle>{esc(description)}</subtitle>\n<id>{SITE_URL}/atom.xml</id>\n"
+                   f'<link href="{SITE_URL}/"/>\n<link rel="self" href="{SITE_URL}/atom.xml" type="application/atom+xml"/>\n'
+                   f"<updated>{iso(items[0]['date_published']) if items else ''}</updated>\n<author><name>cyberXposed</name><uri>{SITE_URL}/</uri></author>\n"
+                   f"{ai}</feed>\n")
+    return tuple(out)
 
 
 if __name__ == "__main__":
