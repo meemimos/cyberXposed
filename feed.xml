@@ -8,6 +8,15 @@
 <lastBuildDate>Sun, 13 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Tasmania Legal Aid (eLodge) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/</guid>
+<pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+<description>Tasmania Legal Aid (eLodge) (Government / legal services): Suspicious activity on online lodgement system. eLodge, the system lawyers use to lodge legal aid grant applications, suspended as a precaution; no evidence so far of compromise or client data breach</description>
+<category>data-breach</category>
+<category>government</category>
+</item>
+<item>
 <title>Australian Finance Group (AFG) – BrokerEngine took 2 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/</guid>
@@ -15,6 +24,14 @@
 <description>Australian Finance Group (AFG) – BrokerEngine (Financial services (mortgage aggregation)): Suspicious activity / unauthorised access to a platform. AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.</description>
 <category>data-breach</category>
 <category>financial</category>
+<category>policy</category>
+</item>
+<item>
+<title>1Bill (Origin Energy) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/</guid>
+<pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+<description>1Bill (Origin Energy) (Energy / utilities): Unauthorised access to customer systems. Unauthorised access to customer systems of 1Bill, Origin's bill management and utility connection subsidiary; systems taken offline; affected data still being determined</description>
 <category>policy</category>
 </item>
 <item>
@@ -433,29 +450,6 @@
 <category>data-breach</category>
 <category>government</category>
 <category>health</category>
-</item>
-<item>
-<title>Shai-Hulud npm worm took 9 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</guid>
-<pubDate>Mon, 22 Sep 2025 14:00:00 +0000</pubDate>
-<description>Shai-Hulud npm worm (Software supply chain): Self-replicating worm in npm packages stealing developer and cloud credentials. A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.</description>
-<category>credentials</category>
-<category>policy</category>
-<category>software</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>npm 'chalk' / 'debug' package hijack told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</guid>
-<pubDate>Sun, 07 Sep 2025 14:00:00 +0000</pubDate>
-<description>npm 'chalk' / 'debug' package hijack (Software supply chain): Maintainer account phishing leading to malicious package versions (crypto-stealer). A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.</description>
-<category>credentials</category>
-<category>crypto-assets</category>
-<category>financial</category>
-<category>software</category>
-<category>supply-chain</category>
 </item>
 </channel>
 </rss>

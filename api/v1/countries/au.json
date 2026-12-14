@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-14",
-  "count": 82,
+  "count": 84,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,49 @@
   "country": "AU"
  },
  "data": [
+  {
+   "slug": "tasmania-legal-aid-2026-12",
+   "organisation": "Tasmania Legal Aid (eLodge)",
+   "aliases": [
+    "Legal Aid Commission of Tasmania",
+    "eLodge"
+   ],
+   "sector": "Government / legal services",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Suspicious activity on online lodgement system",
+   "impact": "eLodge, the system lawyers use to lodge legal aid grant applications, suspended as a precaution; no evidence so far of compromise or client data breach",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-14",
+   "disclosure_time_aedt": "12:42",
+   "unverified": false,
+   "location": {
+    "city": "Hobart",
+    "lat": -42.88,
+    "lon": 147.33
+   },
+   "sources": [
+    {
+     "label": "Tasmanian Minister for Innovation, Science and the Digital Economy statement via National Tribune (14 Dec)",
+     "url": "https://www.nationaltribune.com.au/statement-from-the-minister-for-innovation-science-and-the-digital-economy"
+    },
+    {
+     "label": "ABC News (14 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862"
+    }
+   ],
+   "updates": [],
+   "notes": "Separate from the Tasmanian Government internal ICT incident (12 Dec). Disclosure time from the minister's statement (01:42 UTC). Clients will be contacted if data is found compromised.",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmania-legal-aid-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/tasmania-legal-aid-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "australian-finance-group-brokerengine-2026-12",
    "organisation": "Australian Finance Group (AFG) – BrokerEngine",
@@ -63,6 +106,50 @@
    "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-brokerengine-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/australian-finance-group-brokerengine-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "1bill-origin-energy-2026-12",
+   "organisation": "1Bill (Origin Energy)",
+   "aliases": [
+    "1Bill",
+    "Origin Energy",
+    "Origin"
+   ],
+   "sector": "Energy / utilities",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access to customer systems",
+   "impact": "Unauthorised access to customer systems of 1Bill, Origin's bill management and utility connection subsidiary; systems taken offline; affected data still being determined",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (found in Origin security testing)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-14",
+   "disclosure_time_aedt": "08:58",
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "Origin ASX announcement via Listcorp (14 Dec)",
+     "url": "https://www.listcorp.com/asx/org/origin-energy-limited/news/1bill-investigating-cyber-security-incident-3451254.html"
+    },
+    {
+     "label": "Bloomberg (13 Dec US time)",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"
+    }
+   ],
+   "updates": [],
+   "notes": "Origin says no evidence of a threat to its own systems. ACSC notified; OAIC to be engaged. Customers told to watch for scams.",
+   "sector_slug": "energy",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/1bill-origin-energy-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/1bill-origin-energy-2026-12.png",
    "logo": null
   },
   {

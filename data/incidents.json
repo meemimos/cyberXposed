@@ -4469,5 +4469,76 @@
       "lat": -37.81,
       "lon": 144.96
     }
+  },
+  {
+    "slug": "1bill-origin-energy-2026-12",
+    "organisation": "1Bill (Origin Energy)",
+    "sector": "Energy / utilities",
+    "date_hit_text": "Not disclosed (found in Origin security testing)",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-14",
+    "status": "Investigating",
+    "disclosure_time_aedt": "08:58",
+    "attack_type": "Unauthorised access to customer systems",
+    "impact": "Unauthorised access to customer systems of 1Bill, Origin's bill management and utility connection subsidiary; systems taken offline; affected data still being determined",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Origin ASX announcement via Listcorp (14 Dec)",
+        "url": "https://www.listcorp.com/asx/org/origin-energy-limited/news/1bill-investigating-cyber-security-incident-3451254.html"
+      },
+      {
+        "label": "Bloomberg (13 Dec US time)",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"
+      }
+    ],
+    "notes": "Origin says no evidence of a threat to its own systems. ACSC notified; OAIC to be engaged. Customers told to watch for scams.",
+    "country": "AU",
+    "aliases": [
+      "1Bill",
+      "Origin Energy",
+      "Origin"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    }
+  },
+  {
+    "slug": "tasmania-legal-aid-2026-12",
+    "organisation": "Tasmania Legal Aid (eLodge)",
+    "sector": "Government / legal services",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-14",
+    "status": "Investigating",
+    "disclosure_time_aedt": "12:42",
+    "attack_type": "Suspicious activity on online lodgement system",
+    "impact": "eLodge, the system lawyers use to lodge legal aid grant applications, suspended as a precaution; no evidence so far of compromise or client data breach",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Tasmanian Minister for Innovation, Science and the Digital Economy statement via National Tribune (14 Dec)",
+        "url": "https://www.nationaltribune.com.au/statement-from-the-minister-for-innovation-science-and-the-digital-economy"
+      },
+      {
+        "label": "ABC News (14 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862"
+      }
+    ],
+    "notes": "Separate from the Tasmanian Government internal ICT incident (12 Dec). Disclosure time from the minister's statement (01:42 UTC). Clients will be contacted if data is found compromised.",
+    "country": "AU",
+    "aliases": [
+      "Legal Aid Commission of Tasmania",
+      "eLodge"
+    ],
+    "location": {
+      "city": "Hobart",
+      "lat": -42.88,
+      "lon": 147.33
+    }
   }
 ]
