@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-11",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "queensland-parliament-2026-12",
+  "organisation": "Queensland Parliament",
+  "aliases": [
+   "Queensland Parliament",
+   "Qld Parliament",
+   "Parliament of Queensland"
+  ],
+  "sector": "Government (Queensland legislature)",
+  "country": "AU",
+  "status": "Unknown",
+  "attack_type": "Attempted intrusion followed by DDoS",
+  "impact": "The Clerk of Parliament said Parliament was attacked 'reasonably seriously' on Thursday. The attack seemed to be stopped around the time systems were patched and rebooted. On Friday it turned into a DDoS attack, and the website was taken offline while safety checks were done.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "10 December 2026 (attack), shifting to DDoS on 11 December",
+  "est_hit_date": "2026-12-10",
+  "date_disclosed": "2026-12-11",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.48,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "WiseVoter",
+    "url": "https://wisevoter.com/world/au/qld/2026/12/11/queensland-parliament-website-cyberattack"
+   },
+   {
+    "label": "The Circuitry",
+    "url": "https://thecircuitry.to/brief/c6289db1-a190-4e2b-ac35-3a5606e3ac9d"
+   },
+   {
+    "label": "Matrix News (citing SMH)",
+    "url": "https://web.matrixnews.in/news/lor2j7tboebgs/queensland-parliament-takes-website-offline-after-cyberattack"
+   },
+   {
+    "label": "Feedzop",
+    "url": "https://www.feedzop.com/en-in/news/technology/queensland-parliament-website-down-amid-cyber-attack"
+   }
+  ],
+  "updates": [],
+  "notes": "Reports say the attackers tried to access data and systems but failed. Confirmed by Clerk of Parliament Neil Laurie. [auto-added by weekly incident search]",
+  "sector_slug": "government",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-parliament-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/queensland-parliament-2026-12.png",
+  "logo": null
+ }
+}

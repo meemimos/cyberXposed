@@ -15,11 +15,13 @@
       },
       {
         "label": "ABC News",
-        "url": "https://www.abc.net.au/news/2026-11-13/microsoft-outlook-outage-cost-to-businesses/107381570"
+        "url": "https://www.abc.net.au/news/2026-11-13/microsoft-outlook-outage-cost-to-businesses/107381570",
+        "archive": "https://web.archive.org/web/20261122022904/https://www.abc.net.au/news/2026-11-13/microsoft-outlook-outage-cost-to-businesses/107381570"
       },
       {
         "label": "24/7 Wall St (duration)",
-        "url": "https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/"
+        "url": "https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/",
+        "archive": "https://web.archive.org/web/20261208044442/https://247wallst.com/investing/2026/12/02/we-let-the-world-down-microsofts-outlook-outage-could-cost-nearly-500-million/"
       }
     ],
     "notes": "Started 12 Nov ~17:54 UTC. End time approximate: reported as 'nearly 24 hours' largely down."
@@ -57,11 +59,13 @@
     "sources": [
       {
         "label": "Cloudflare – Cloudflare outage on November 18, 2025",
-        "url": "https://blog.cloudflare.com/18-november-2025-outage/"
+        "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+        "archive": "https://web.archive.org/web/20261208200518/https://blog.cloudflare.com/18-november-2025-outage"
       },
       {
         "label": "SecurityBrief Australia – Cloudflare outage spotlights systemic risks in cloud resilience",
-        "url": "https://securitybrief.com.au/story/cloudflare-outage-spotlights-systemic-risks-in-cloud-resilience"
+        "url": "https://securitybrief.com.au/story/cloudflare-outage-spotlights-systemic-risks-in-cloud-resilience",
+        "archive": "https://web.archive.org/web/20260412193658/https://securitybrief.com.au/story/cloudflare-outage-spotlights-systemic-risks-in-cloud-resilience"
       }
     ],
     "notes": "Times converted from 11:20–17:06 UTC (customer-facing errors from 11:28 UTC)."
@@ -78,11 +82,13 @@
     "sources": [
       {
         "label": "AWS – Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region",
-        "url": "https://aws.amazon.com/message/101925"
+        "url": "https://aws.amazon.com/message/101925",
+        "archive": "https://web.archive.org/web/20261213085631/https://aws.amazon.com/message/101925/"
       },
       {
         "label": "ACS Information Age – AWS outage knocks out Netflix, YouTube, Roblox",
-        "url": "https://ia.acs.org.au/article/2025/aws-outage-knocks-out-netflix--youtube--roblox.html"
+        "url": "https://ia.acs.org.au/article/2025/aws-outage-knocks-out-netflix--youtube--roblox.html",
+        "archive": "https://web.archive.org/web/20260715035250/https://ia.acs.org.au/article/2025/aws-outage-knocks-out-netflix--youtube--roblox.html"
       }
     ],
     "notes": "Times converted from AWS's PDT timeline (11:48 PM 19 Oct to 2:20 PM 20 Oct PDT)."
@@ -99,7 +105,8 @@
     "sources": [
       {
         "label": "ACMA – ACMA takes Optus Mobile to court over September 2025 Triple Zero outage",
-        "url": "https://www.acma.gov.au/articles/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage"
+        "url": "https://www.acma.gov.au/articles/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage",
+        "archive": "https://web.archive.org/web/20261021110248/https://www.acma.gov.au/articles/2026-07/acma-takes-optus-mobile-court-over-september-2025-triple-zero-outage"
       },
       {
         "label": "iTnews – Optus firewall upgrade behind 13-hour Triple Zero outage",
@@ -124,7 +131,8 @@
       },
       {
         "label": "Al Jazeera – CrowdStrike IT outage causes chaos, disrupting airlines, banks, media",
-        "url": "https://www.aljazeera.com/economy/2024/7/19/australia-struck-by-major-it-outage-hitting-banks-media-telecoms"
+        "url": "https://www.aljazeera.com/economy/2024/7/19/australia-struck-by-major-it-outage-hitting-banks-media-telecoms",
+        "archive": "https://web.archive.org/web/20261118043708/https://www.aljazeera.com/economy/2024/7/19/australia-struck-by-major-it-outage-hitting-banks-media-telecoms"
       }
     ],
     "notes": "Times (AEST) converted from 04:09–05:27 UTC. end_aedt is when the bad update was reverted, not when all systems were repaired. Australia's National Cyber Security Coordinator said there was no indication of a cyber security incident."
@@ -141,7 +149,8 @@
     "sources": [
       {
         "label": "Senate Environment and Communications Committee – Optus network outage report, Chapter 2",
-        "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/OptusNetworkOutage/Report/Chapter_2_-_The_Optus_network_outage"
+        "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/OptusNetworkOutage/Report/Chapter_2_-_The_Optus_network_outage",
+        "archive": "https://web.archive.org/web/20251206052224/https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Environment_and_Communications/OptusNetworkOutage/Report/Chapter_2_-_The_Optus_network_outage"
       },
       {
         "label": "iTnews – Optus attributes outage to bad router data from peer",
@@ -162,7 +171,8 @@
     "sources": [
       {
         "label": "Meta Engineering – More details about the Oct. 4 Facebook outage",
-        "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
+        "url": "https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/",
+        "archive": "https://web.archive.org/web/20261209213324/https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/"
       },
       {
         "label": "SBS News – Facebook, WhatsApp and Instagram hit by six-hour global outage",
@@ -183,11 +193,13 @@
     "sources": [
       {
         "label": "Fastly: Summary of June 8 outage",
-        "url": "https://fastly.com/blog/summary-of-june-8-outage"
+        "url": "https://fastly.com/blog/summary-of-june-8-outage",
+        "archive": "https://web.archive.org/web/20261122041741/https://www.fastly.com/blog/summary-of-june-8-outage"
       },
       {
         "label": "Information Age (ACS, 9 Jun 2021)",
-        "url": "https://ia.acs.org.au/article/2021/fastly-cdn-mishap-knocks-out-internet.html"
+        "url": "https://ia.acs.org.au/article/2021/fastly-cdn-mishap-knocks-out-internet.html",
+        "archive": "https://web.archive.org/web/20260607053850/https://ia.acs.org.au/article/2021/fastly-cdn-mishap-knocks-out-internet.html"
       }
     ],
     "notes": "Times converted from UTC (09:47 to 10:36) to AEST (UTC+10, no daylight saving in June)."
@@ -229,7 +241,8 @@
       },
       {
         "label": "The Register (29 Oct 2025)",
-        "url": "https://theregister.com/2025/10/29/microsoft_azure_outage/"
+        "url": "https://theregister.com/2025/10/29/microsoft_azure_outage/",
+        "archive": "https://web.archive.org/web/20260311151532/https://www.theregister.com/2025/10/29/microsoft_azure_outage/"
       }
     ],
     "notes": "Times converted from UTC (15:45 on 29 Oct to 00:05 on 30 Oct) to AEDT (UTC+11)."
@@ -246,7 +259,8 @@
     "sources": [
       {
         "label": "ABC News (12 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
+        "url": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094",
+        "archive": "https://web.archive.org/web/20261213081613/https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
       },
       {
         "label": "Yahoo News Australia (12 Dec)",

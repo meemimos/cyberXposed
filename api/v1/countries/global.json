@@ -135,7 +135,8 @@
     },
     {
      "label": "DevOps Daily",
-     "url": "https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026"
+     "url": "https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026",
+     "archive": "https://web.archive.org/web/20260617192721/https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026"
     }
    ],
    "updates": [],
@@ -224,7 +225,8 @@
     },
     {
      "label": "The Record – CISA urges orgs to review software after 'Shai-Hulud' supply chain compromise",
-     "url": "https://therecord.media/cisa-urges-software-reviews-malicious-packages"
+     "url": "https://therecord.media/cisa-urges-software-reviews-malicious-packages",
+     "archive": "https://web.archive.org/web/20260712012157/https://therecord.media/cisa-urges-software-reviews-malicious-packages"
     }
    ],
    "updates": [],
@@ -266,7 +268,8 @@
    "sources": [
     {
      "label": "Semgrep – chalk, debug and color on npm compromised in new supply chain attack",
-     "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack"
+     "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack",
+     "archive": "https://web.archive.org/web/20261204100152/https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack/"
     },
     {
      "label": "The Register – npm developer phished; popular packages hijacked (8 Sep 2025)",
@@ -311,7 +314,8 @@
    "sources": [
     {
      "label": "Google Cloud / GTIG – Widespread Data Theft Targets Salesforce Instances via Salesloft Drift",
-     "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en",
+     "archive": "https://web.archive.org/web/20261211164037/https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
     },
     {
      "label": "SecurityWeek – Hundreds of Salesforce customers hit by widespread data theft campaign",
@@ -352,7 +356,8 @@
    "sources": [
     {
      "label": "Sansec – Polyfill supply chain attack hits 100K+ sites",
-     "url": "https://sansec.io/research/polyfill-supply-chain-attack"
+     "url": "https://sansec.io/research/polyfill-supply-chain-attack",
+     "archive": "https://web.archive.org/web/20261127100458/https://sansec.io/research/polyfill-supply-chain-attack"
     },
     {
      "label": "BleepingComputer – Polyfill.io JavaScript supply chain attack impacts over 100K sites",
@@ -397,7 +402,8 @@
    "sources": [
     {
      "label": "Google Cloud / Mandiant – UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
-     "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion",
+     "archive": "https://web.archive.org/web/20261210232549/https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
     },
     {
      "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",
@@ -485,7 +491,8 @@
    "sources": [
     {
      "label": "CISA/FBI – #StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability (AA23-158A)",
-     "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+     "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+     "archive": "https://web.archive.org/web/20261210115244/https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
     },
     {
      "label": "BleepingComputer – New MOVEit Transfer zero-day mass-exploited in data theft attacks",
@@ -531,7 +538,8 @@
    "sources": [
     {
      "label": "3CX – Initial Results from Mandiant Incident Response",
-     "url": "https://www.3cx.com/blog/news/mandiant-initial-results/"
+     "url": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+     "archive": "https://web.archive.org/web/20260622190451/https://www.3cx.com/blog/news/mandiant-initial-results/"
     },
     {
      "label": "BleepingComputer – Hackers compromise 3CX desktop app in a supply chain attack",

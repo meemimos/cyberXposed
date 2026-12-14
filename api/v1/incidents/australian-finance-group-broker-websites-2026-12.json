@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-11",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "australian-finance-group-broker-websites-2026-12",
+  "organisation": "Australian Finance Group (AFG) – broker websites",
+  "aliases": [
+   "AFG",
+   "Australian Finance Group",
+   "Australian Finance Group Ltd"
+  ],
+  "sector": "Financial services (mortgage aggregation)",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access to web forms on two ancillary websites",
+  "impact": "An intruder accessed data that 13 brokers had submitted through online forms on two ancillary AFG websites. AFG took both sites offline and is contacting the brokers directly. AFG says no customer information was taken and its other platforms were not accessed.",
+  "records_impacted": 13,
+  "data_exposed": null,
+  "date_hit_text": "Shortly before 11 December 2026 (unauthorised access was brief and detected the same day)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-11",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Perth",
+   "lat": -31.95,
+   "lon": 115.86
+  },
+  "sources": [
+   {
+    "label": "The Adviser",
+    "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach"
+   },
+   {
+    "label": "Insurance Business Australia",
+    "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/mortgage-aggregator-confirms-cyber-breach-600921.aspx"
+   },
+   {
+    "label": "Trusted Mortgage Capital (citing Broker Daily)",
+    "url": "https://www.trustedmortgagecapital.com/afg-confirms-broker-data-accessed-in-cyber-breach/"
+   },
+   {
+    "label": "WiseVoter",
+    "url": "https://wisevoter.com/world/au/2026/12/11/australian-finance-group-broker-sites-breach"
+   }
+  ],
+  "updates": [],
+  "notes": "This is a separate incident from AFG's 14 Dec BrokerEngine disclosure. AFG has not said what kinds of broker data were accessed, and has not named the websites or explained how the breach happened. The 13 records belong to brokers, not customers. [auto-added by weekly incident search]",
+  "sector_slug": "financial-services",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-broker-websites-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/australian-finance-group-broker-websites-2026-12.png",
+  "logo": null
+ }
+}

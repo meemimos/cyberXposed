@@ -5,8 +5,34 @@
 <id>https://cyberxposed.vercel.app/atom.xml</id>
 <link href="https://cyberxposed.vercel.app/"/>
 <link rel="self" href="https://cyberxposed.vercel.app/atom.xml" type="application/atom+xml"/>
-<updated>2026-12-11T13:00:00Z</updated>
+<updated>2026-12-13T13:00:00Z</updated>
 <author><name>cyberXposed</name><uri>https://cyberxposed.vercel.app/</uri></author>
+<entry>
+<title>Australian Finance Group (AFG) – BrokerEngine took 2 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/</id>
+<updated>2026-12-13T13:00:00Z</updated>
+<summary>Australian Finance Group (AFG) – BrokerEngine (Financial services (mortgage aggregation)): Suspicious activity / unauthorised access to a platform. AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.</summary>
+<category term="data-breach"/>
+<category term="financial"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>TAFE Queensland took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/tafe-queensland-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/tafe-queensland-2026-12/</id>
+<updated>2026-12-12T13:00:00Z</updated>
+<summary>TAFE Queensland (Education (vocational)): Suspected intrusion / cyber incident. The Queensland Government announced a new cyber incident affecting TAFE Queensland. Early investigation found no data loss.</summary>
+<category term="government"/>
+</entry>
+<entry>
+<title>Queensland Department of Transport and Main Roads (Maritime Safety Queensland) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/</id>
+<updated>2026-12-12T13:00:00Z</updated>
+<summary>Queensland Department of Transport and Main Roads (Maritime Safety Queensland) (Government (Queensland)): Suspected intrusion into geographical information systems. A suspected cyber incident targeted geographical information systems at Maritime Services Queensland, part of the Department of Transport and Main Roads. The minister said there had been no compromise of that data.</summary>
+<category term="government"/>
+</entry>
 <entry>
 <title>Tasmanian Government took 1 day to tell the public</title>
 <link href="https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/"/>
@@ -14,6 +40,26 @@
 <updated>2026-12-11T13:00:00Z</updated>
 <summary>Tasmanian Government (Government): Unauthorised access to internal ICT system. Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services</summary>
 <category term="government"/>
+</entry>
+<entry>
+<title>Queensland Rural and Industry Development Authority (QRIDA) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/</id>
+<updated>2026-12-11T13:00:00Z</updated>
+<summary>Queensland Rural and Industry Development Authority (QRIDA) (Government (Queensland)): Unauthorised access to online grants portal. Twelve individual profiles in QRIDA's Apply Online grants portal were accessed without authorisation. The portal was taken offline within an hour and the people affected were contacted.</summary>
+<category term="credentials"/>
+<category term="data-breach"/>
+<category term="government"/>
+</entry>
+<entry>
+<title>Energy Queensland (Yurika metering platform) told the public the same day</title>
+<link href="https://cyberxposed.vercel.app/incident/energy-queensland-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/energy-queensland-2026-12/</id>
+<updated>2026-12-11T13:00:00Z</updated>
+<summary>Energy Queensland (Yurika metering platform) (Energy / utilities): Unauthorised access to a third-party platform. A third party gained unauthorised access to a platform that Queenslanders use to check their household energy meters. Yurika, an Energy Queensland subsidiary, uses the platform. It was taken offline.</summary>
+<category term="credentials"/>
+<category term="government"/>
+<category term="supply-chain"/>
 </entry>
 <entry>
 <title>Deloitte (US) took 82 days to tell the public</title>
@@ -41,12 +87,29 @@
 <category term="financial"/>
 </entry>
 <entry>
+<title>Queensland Parliament took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Queensland Parliament (Government (Queensland legislature)): Attempted intrusion followed by DDoS. The Clerk of Parliament said Parliament was attacked 'reasonably seriously' on Thursday. The attack seemed to be stopped around the time systems were patched and rebooted. On Friday it turned into a DDoS attack, and the website was taken offline while safety checks were done.</summary>
+<category term="government"/>
+</entry>
+<entry>
 <title>David Jones cyber incident: hit date not disclosed</title>
 <link href="https://cyberxposed.vercel.app/incident/david-jones-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/david-jones-2026-12/</id>
 <updated>2026-12-10T13:00:00Z</updated>
 <summary>David Jones (Retail): Unauthorised access to customer information system. Names, emails, postal addresses, phones, dates of birth and historical purchase details; Rewards voucher details stored in the system; no credit card details. In-store redemption of emailed vouchers paused; password resets required.</summary>
 <category term="credentials"/>
+</entry>
+<entry>
+<title>Australian Finance Group (AFG) – broker websites cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Australian Finance Group (AFG) – broker websites (Financial services (mortgage aggregation)): Unauthorised access to web forms on two ancillary websites. An intruder accessed data that 13 brokers had submitted through online forms on two ancillary AFG websites. AFG took both sites offline and is contacting the brokers directly. AFG says no customer information was taken and its other platforms were not accessed.</summary>
+<category term="data-breach"/>
+<category term="financial"/>
 </entry>
 <entry>
 <title>Attorney-General's Department (Family Dispute Resolution Register) cyber incident: hit date not disclosed</title>
@@ -131,6 +194,16 @@
 <summary>Boost Juice (Retail Zoo) (Food &amp; beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords</summary>
 <category term="credentials"/>
 <category term="financial"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Black Dog Institute (Funraisin) took 20 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/</id>
+<updated>2026-12-09T13:00:00Z</updated>
+<summary>Black Dog Institute (Funraisin) (Not-for-profit / health research): Third-party / supply-chain breach (fundraising platform). Donors who gave in the affected windows were told to cancel their bank cards. Funraisin, the third-party fundraising platform, said card details and contact details may have been exposed.</summary>
+<category term="financial"/>
+<category term="health"/>
 <category term="supply-chain"/>
 </entry>
 <entry>
@@ -382,84 +455,6 @@
 <category term="crypto-assets"/>
 <category term="financial"/>
 <category term="software"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Jaguar Land Rover took 2 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/"/>
-<id>https://cyberxposed.vercel.app/incident/jaguar-land-rover-2025-09/</id>
-<updated>2025-09-01T14:00:00Z</updated>
-<summary>Jaguar Land Rover (Automotive / manufacturing): Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'. JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.</summary>
-<category term="data-breach"/>
-<category term="government"/>
-</entry>
-<entry>
-<title>Salesloft Drift / Salesforce (UNC6395) took 19 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/"/>
-<id>https://cyberxposed.vercel.app/incident/salesloft-drift-salesforce-2025-08/</id>
-<updated>2025-08-26T14:00:00Z</updated>
-<summary>Salesloft Drift / Salesforce (UNC6395) (Cloud / SaaS supply chain): Stolen OAuth tokens from third-party chatbot integration used for mass data theft from Salesforce instances. Hackers used stolen tokens from the Drift chat app to pull data out of hundreds of companies' Salesforce systems, hunting for passwords and cloud keys.</summary>
-<category term="credentials"/>
-<category term="data-breach"/>
-<category term="software"/>
-<category term="supply-chain"/>
-<category term="vulnerability"/>
-</entry>
-<entry>
-<title>iiNet took 3 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/iinet-2025-08/"/>
-<id>https://cyberxposed.vercel.app/incident/iinet-2025-08/</id>
-<updated>2025-08-18T14:00:00Z</updated>
-<summary>iiNet (Telecommunications): Unauthorised access (stolen employee credentials). Order management system accessed with an employee's stolen login; ~280,000 email addresses, ~20,000 landline numbers and ~1,700 modem passwords taken</summary>
-<category term="credentials"/>
-<category term="data-breach"/>
-</entry>
-<entry>
-<title>Qantas took 2 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/qantas-2025-07/"/>
-<id>https://cyberxposed.vercel.app/incident/qantas-2025-07/</id>
-<updated>2025-07-01T14:00:00Z</updated>
-<summary>Qantas (Aviation): Social engineering / third-party platform breach. Attackers targeted an airline contact centre and stole customer records (names, emails, phones, DOB, frequent flyer numbers) from a third-party customer service platform</summary>
-<category term="data-breach"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>WestJet told the public the same day</title>
-<link href="https://cyberxposed.vercel.app/incident/westjet-2025-06/"/>
-<id>https://cyberxposed.vercel.app/incident/westjet-2025-06/</id>
-<updated>2025-06-12T14:00:00Z</updated>
-<summary>WestJet (Aviation): Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider. About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.</summary>
-<category term="credentials"/>
-<category term="data-breach"/>
-</entry>
-<entry>
-<title>Co-op (Co-operative Group) cyber incident: hit date not disclosed</title>
-<link href="https://cyberxposed.vercel.app/incident/co-op-2025-04/"/>
-<id>https://cyberxposed.vercel.app/incident/co-op-2025-04/</id>
-<updated>2025-04-29T14:00:00Z</updated>
-<summary>Co-op (Co-operative Group) (Retail): Network intrusion and data theft; attributed by experts to Scattered Spider. Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.</summary>
-<category term="data-breach"/>
-<category term="financial"/>
-</entry>
-<entry>
-<title>Nova Scotia Power took 40 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/"/>
-<id>https://cyberxposed.vercel.app/incident/nova-scotia-power-2025-04/</id>
-<updated>2025-04-27T14:00:00Z</updated>
-<summary>Nova Scotia Power (Energy): Ransomware and data theft. About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.</summary>
-<category term="data-breach"/>
-<category term="financial"/>
-<category term="ransomware"/>
-</entry>
-<entry>
-<title>Marks &amp; Spencer took 1 day to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/"/>
-<id>https://cyberxposed.vercel.app/incident/marks-and-spencer-2025-04/</id>
-<updated>2025-04-21T14:00:00Z</updated>
-<summary>Marks &amp; Spencer (Retail): Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider. Contactless payments and Click &amp; Collect failed, then online orders were paused for about seven weeks. M&amp;S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.</summary>
-<category term="credentials"/>
-<category term="financial"/>
-<category term="ransomware"/>
 <category term="supply-chain"/>
 </entry>
 </feed>

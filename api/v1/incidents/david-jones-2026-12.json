@@ -43,11 +43,13 @@
   "sources": [
    {
     "label": "David Jones press release (11 Dec)",
-    "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
+    "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf",
+    "archive": "https://web.archive.org/web/20261212122200/https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
    },
    {
     "label": "iTWire",
-    "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
+    "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration",
+    "archive": "https://web.archive.org/web/20261211151705/https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
    }
   ],
   "updates": [],

@@ -1,5 +1,230 @@
 [
   {
+    "slug": "australian-finance-group-brokerengine-2026-12",
+    "organisation": "Australian Finance Group (AFG) – BrokerEngine",
+    "sector": "Financial services (mortgage aggregation)",
+    "date_hit_text": "12 December 2026 (suspicious activity identified)",
+    "est_hit_date": "2026-12-12",
+    "date_disclosed": "2026-12-14",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Suspicious activity / unauthorised access to a platform",
+    "impact": "AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "AFG ASX announcement (via Kalkine Media)",
+        "url": "https://kalkinemedia.com/au/news/announcements/australian-finance-group-reports-cybersecurity-breach-impacting-brokerengine-platform"
+      },
+      {
+        "label": "SmartCompany",
+        "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+      },
+      {
+        "label": "Grafa",
+        "url": "https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident",
+        "archive": "https://web.archive.org/web/20261214034628/https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident"
+      },
+      {
+        "label": "StockWire X",
+        "url": "https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/"
+      }
+    ],
+    "notes": "AFG says it has found no evidence so far that broker or customer personal information was accessed or taken, but warned this could change as the investigation continues. This is separate from the 11 Dec broker-website incident. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "AFG",
+      "BrokerEngine",
+      "Australian Finance Group"
+    ],
+    "location": {
+      "city": "Perth",
+      "lat": -31.95,
+      "lon": 115.86
+    }
+  },
+  {
+    "slug": "tafe-queensland-2026-12",
+    "organisation": "TAFE Queensland",
+    "sector": "Education (vocational)",
+    "date_hit_text": "Weekend of 12–13 December 2026",
+    "est_hit_date": "2026-12-12",
+    "date_disclosed": "2026-12-13",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Suspected intrusion / cyber incident",
+    "impact": "The Queensland Government announced a new cyber incident affecting TAFE Queensland. Early investigation found no data loss.",
+    "records_impacted": null,
+    "unverified": false,
+    "data_exposed": [],
+    "sources": [
+      {
+        "label": "ByteWire News",
+        "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+      },
+      {
+        "label": "Archyde",
+        "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+      },
+      {
+        "label": "News USA Today",
+        "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+      },
+      {
+        "label": "McGoo Magazine (13 Dec)",
+        "url": "https://www.mcgoo.com.au/hackers-took-11300-files-queensland-was-warned-9-months-ago/"
+      }
+    ],
+    "notes": "Hit date approximate. Disclosed on Sunday morning by Minister Minnikin, who said there was no data loss 'at this stage'. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "TAFE Queensland",
+      "TAFE Qld"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "slug": "queensland-department-of-transport-and-2026-12",
+    "organisation": "Queensland Department of Transport and Main Roads (Maritime Safety Queensland)",
+    "sector": "Government (Queensland)",
+    "date_hit_text": "13 December 2026",
+    "est_hit_date": "2026-12-13",
+    "date_disclosed": "2026-12-13",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Suspected intrusion into geographical information systems",
+    "impact": "A suspected cyber incident targeted geographical information systems at Maritime Services Queensland, part of the Department of Transport and Main Roads. The minister said there had been no compromise of that data.",
+    "records_impacted": null,
+    "unverified": false,
+    "data_exposed": [],
+    "sources": [
+      {
+        "label": "ByteWire News",
+        "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+      },
+      {
+        "label": "News USA Today",
+        "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+      },
+      {
+        "label": "Archyde",
+        "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+      },
+      {
+        "label": "McGoo Magazine (13 Dec)",
+        "url": "https://www.mcgoo.com.au/hackers-took-11300-files-queensland-was-warned-9-months-ago/"
+      }
+    ],
+    "notes": "Disclosed on Sunday by Minister Minnikin. This is separate from the Qld Department of Justice incident already tracked. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "TMR",
+      "Department of Transport and Main Roads",
+      "Maritime Safety Queensland",
+      "Maritime Services Queensland"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "slug": "queensland-rural-and-industry-development-2026-12",
+    "organisation": "Queensland Rural and Industry Development Authority (QRIDA)",
+    "sector": "Government (Queensland)",
+    "date_hit_text": "12 December 2026",
+    "est_hit_date": "2026-12-12",
+    "date_disclosed": "2026-12-12",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to online grants portal",
+    "impact": "Twelve individual profiles in QRIDA's Apply Online grants portal were accessed without authorisation. The portal was taken offline within an hour and the people affected were contacted.",
+    "records_impacted": 12,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+        "archive": "https://web.archive.org/web/20261213124109/https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+      },
+      {
+        "label": "News USA Today",
+        "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+      },
+      {
+        "label": "Particle",
+        "url": "https://particle.news/story/queensland-justice-files-stolen-in-microsoft-teams-phishing-attack"
+      },
+      {
+        "label": "Matrix News",
+        "url": "https://web.matrixnews.in/news/ksdexcxptdqpw/queensland-cyberattack-exposes-confidential-details-in-court-files"
+      }
+    ],
+    "notes": "Announced by Minister Steve Minnikin at a Saturday media conference. The government says this is unrelated to the Qld Department of Justice phishing incident (already tracked) and found no evidence of wider compromise of QRIDA systems. The kinds of personal information involved were not specified. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "QRIDA",
+      "Queensland Rural and Industry Development Authority"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
+    "slug": "energy-queensland-2026-12",
+    "organisation": "Energy Queensland (Yurika metering platform)",
+    "sector": "Energy / utilities",
+    "date_hit_text": "On or about 12 December 2026",
+    "est_hit_date": "2026-12-12",
+    "date_disclosed": "2026-12-12",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to a third-party platform",
+    "impact": "A third party gained unauthorised access to a platform that Queenslanders use to check their household energy meters. Yurika, an Energy Queensland subsidiary, uses the platform. It was taken offline.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+        "archive": "https://web.archive.org/web/20261213124109/https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+      },
+      {
+        "label": "ByteWire News",
+        "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+      },
+      {
+        "label": "The420",
+        "url": "https://the420.in/hackers-access-11300-queensland-government-documents-expose-crime-victims-details/"
+      },
+      {
+        "label": "Archyde",
+        "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+      }
+    ],
+    "notes": "Hit date approximate. Officials have not said how big the incident is or whether customer data was exposed. Minister Minnikin said it is unrelated to the Justice Department phishing attack. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "Energy Queensland",
+      "Yurika",
+      "Energex",
+      "Ergon Energy"
+    ],
+    "location": {
+      "city": "Townsville",
+      "lat": -19.26,
+      "lon": 146.82
+    }
+  },
+  {
     "slug": "deloitte-2026-12",
     "organisation": "Deloitte (US)",
     "sector": "Professional services",
@@ -36,6 +261,131 @@
     }
   },
   {
+    "slug": "tasmanian-government-2026-12",
+    "organisation": "Tasmanian Government",
+    "sector": "Government",
+    "date_hit_text": "Overnight 11–12 Dec 2026",
+    "est_hit_date": "2026-12-11",
+    "date_disclosed": "2026-12-12",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to internal ICT system",
+    "impact": "Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Tasmanian Government release via National Tribune (12 Dec)",
+        "url": "https://www.nationaltribune.com.au/cybersecurity-incident-confirmed-overnight"
+      },
+      {
+        "label": "ABC News (12 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+        "archive": "https://web.archive.org/web/20261212073545/https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+      }
+    ],
+    "notes": "Hit date approximate (identified overnight). Department not named; confirmed by Science Minister Felix Ellis. Investigations continuing with the Australian Government.",
+    "country": "AU",
+    "aliases": [
+      "Tasmania",
+      "Tas Government"
+    ],
+    "location": {
+      "city": "Hobart",
+      "lat": -42.88,
+      "lon": 147.33
+    }
+  },
+  {
+    "slug": "australian-finance-group-broker-websites-2026-12",
+    "organisation": "Australian Finance Group (AFG) – broker websites",
+    "sector": "Financial services (mortgage aggregation)",
+    "date_hit_text": "Shortly before 11 December 2026 (unauthorised access was brief and detected the same day)",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-11",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to web forms on two ancillary websites",
+    "impact": "An intruder accessed data that 13 brokers had submitted through online forms on two ancillary AFG websites. AFG took both sites offline and is contacting the brokers directly. AFG says no customer information was taken and its other platforms were not accessed.",
+    "records_impacted": 13,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "The Adviser",
+        "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach"
+      },
+      {
+        "label": "Insurance Business Australia",
+        "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/mortgage-aggregator-confirms-cyber-breach-600921.aspx"
+      },
+      {
+        "label": "Trusted Mortgage Capital (citing Broker Daily)",
+        "url": "https://www.trustedmortgagecapital.com/afg-confirms-broker-data-accessed-in-cyber-breach/"
+      },
+      {
+        "label": "WiseVoter",
+        "url": "https://wisevoter.com/world/au/2026/12/11/australian-finance-group-broker-sites-breach"
+      }
+    ],
+    "notes": "This is a separate incident from AFG's 14 Dec BrokerEngine disclosure. AFG has not said what kinds of broker data were accessed, and has not named the websites or explained how the breach happened. The 13 records belong to brokers, not customers. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "AFG",
+      "Australian Finance Group",
+      "Australian Finance Group Ltd"
+    ],
+    "location": {
+      "city": "Perth",
+      "lat": -31.95,
+      "lon": 115.86
+    }
+  },
+  {
+    "slug": "queensland-parliament-2026-12",
+    "organisation": "Queensland Parliament",
+    "sector": "Government (Queensland legislature)",
+    "date_hit_text": "10 December 2026 (attack), shifting to DDoS on 11 December",
+    "est_hit_date": "2026-12-10",
+    "date_disclosed": "2026-12-11",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Attempted intrusion followed by DDoS",
+    "impact": "The Clerk of Parliament said Parliament was attacked 'reasonably seriously' on Thursday. The attack seemed to be stopped around the time systems were patched and rebooted. On Friday it turned into a DDoS attack, and the website was taken offline while safety checks were done.",
+    "records_impacted": null,
+    "unverified": false,
+    "data_exposed": [],
+    "sources": [
+      {
+        "label": "WiseVoter",
+        "url": "https://wisevoter.com/world/au/qld/2026/12/11/queensland-parliament-website-cyberattack"
+      },
+      {
+        "label": "The Circuitry",
+        "url": "https://thecircuitry.to/brief/c6289db1-a190-4e2b-ac35-3a5606e3ac9d"
+      },
+      {
+        "label": "Matrix News (citing SMH)",
+        "url": "https://web.matrixnews.in/news/lor2j7tboebgs/queensland-parliament-takes-website-offline-after-cyberattack"
+      },
+      {
+        "label": "Feedzop",
+        "url": "https://www.feedzop.com/en-in/news/technology/queensland-parliament-website-down-amid-cyber-attack"
+      }
+    ],
+    "notes": "Reports say the attackers tried to access data and systems but failed. Confirmed by Clerk of Parliament Neil Laurie. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "Queensland Parliament",
+      "Qld Parliament",
+      "Parliament of Queensland"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.48,
+      "lon": 153.03
+    }
+  },
+  {
     "slug": "david-jones-2026-12",
     "organisation": "David Jones",
     "sector": "Retail",
@@ -58,11 +408,13 @@
     "sources": [
       {
         "label": "David Jones press release (11 Dec)",
-        "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
+        "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf",
+        "archive": "https://web.archive.org/web/20261212122200/https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
       },
       {
         "label": "iTWire",
-        "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
+        "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration",
+        "archive": "https://web.archive.org/web/20261211151705/https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
       }
     ],
     "notes": "Hit date not disclosed; number of customers not stated. David Jones is in administration.",
@@ -105,7 +457,8 @@
       },
       {
         "label": "The Nightly (hacks list)",
-        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+        "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
       }
     ],
     "notes": "No standalone official notice found; both outlets quote the department's statement of 11 Dec. The Nightly lists the incident under 10 Dec.",
@@ -138,7 +491,8 @@
     "sources": [
       {
         "label": "ABC News live blog (11 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+        "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+        "archive": "https://web.archive.org/web/20261212013222/https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
       },
       {
         "label": "Northern Rivers / NE Times (11 Dec)",
@@ -146,7 +500,8 @@
       },
       {
         "label": "The Nightly (hacks list)",
-        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+        "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
       }
     ],
     "notes": "No standalone official notice found; outlets quote CEO David Heine. Customers were texted on Friday afternoon, 11 Dec.",
@@ -161,6 +516,92 @@
       "lon": 151.67
     },
     "logo": "assets/logos/regional-australia-bank.webp"
+  },
+  {
+    "slug": "virgin-australia-2026-12",
+    "organisation": "Virgin Australia",
+    "sector": "Aviation",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-11",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party provider access",
+    "impact": "Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Reuters factbox via StreetInsider (11 Dec)",
+        "url": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
+      },
+      {
+        "label": "SBS News (12 Dec)",
+        "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
+      }
+    ],
+    "notes": "No official notice found; both outlets report Virgin's statement. Staff data only, no customer data reported. Provider not named.",
+    "country": "AU",
+    "aliases": [
+      "Virgin"
+    ],
+    "data_exposed": [
+      "name",
+      "email"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.4,
+      "lon": 153.12
+    }
+  },
+  {
+    "slug": "black-dog-institute-2026-12",
+    "organisation": "Black Dog Institute (Funraisin)",
+    "sector": "Not-for-profit / health research",
+    "date_hit_text": "20–29 November and 3–5 December 2026 (donations made in these windows)",
+    "est_hit_date": "2026-11-20",
+    "date_disclosed": "2026-12-10",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party / supply-chain breach (fundraising platform)",
+    "impact": "Donors who gave in the affected windows were told to cancel their bank cards. Funraisin, the third-party fundraising platform, said card details and contact details may have been exposed.",
+    "records_impacted": null,
+    "unverified": false,
+    "data_exposed": [
+      "name",
+      "phone",
+      "email",
+      "financial"
+    ],
+    "sources": [
+      {
+        "label": "techAU",
+        "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+        "archive": "https://web.archive.org/web/20261211185439/https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/"
+      },
+      {
+        "label": "Finance Intelligence",
+        "url": "https://www.financeintelligence.com.au/2026/12/ai-news-wrap-up-three-ai-agents-start.html"
+      },
+      {
+        "label": "Assured breach tracker (citing 7NEWS)",
+        "url": "https://assured.au/insights/australian-breach-tracker/",
+        "archive": "https://web.archive.org/web/20261214040530/https://assured.au/insights/australian-breach-tracker/"
+      }
+    ],
+    "notes": "Hit date approximate (two windows of exposure). The number of affected donors has not been disclosed. It is not yet known whether other charities using Funraisin were affected. Sources are secondary outlets quoting the donor email. [auto-added by weekly incident search]",
+    "country": "AU",
+    "aliases": [
+      "Black Dog Institute",
+      "Black Dog",
+      "Funraisin"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.92,
+      "lon": 151.24
+    }
   },
   {
     "slug": "latrobe-community-health-service-2026-12",
@@ -182,7 +623,8 @@
       },
       {
         "label": "The Nightly (hacks list)",
-        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+        "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+        "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
       }
     ],
     "notes": "LCHS confirmed the incident and that data was published; the specific data types are the attacker's claim. No disruption to client care.",
@@ -217,7 +659,8 @@
       },
       {
         "label": "ABC News live blog, 10 Dec (Bunnings post 6:28 PM)",
-        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+        "archive": "https://web.archive.org/web/20261212060635/https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
       },
       {
         "label": "Yahoo Finance AU",
@@ -258,7 +701,8 @@
     "sources": [
       {
         "label": "ABC News live blog (10 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+        "archive": "https://web.archive.org/web/20261212060635/https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
       },
       {
         "label": "The New Daily (10 Dec)",
@@ -294,11 +738,13 @@
     "sources": [
       {
         "label": "ABC News (11 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
+        "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414",
+        "archive": "https://web.archive.org/web/20261212024902/https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
       },
       {
         "label": "ABC News live blog (10 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+        "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+        "archive": "https://web.archive.org/web/20261212060635/https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
       }
     ],
     "notes": "Both sources are ABC, quoting the Qld Government and Minister Steve Minnikin; no standalone official notice found. Not linked to the .NET vulnerability.",
@@ -329,11 +775,13 @@
     "sources": [
       {
         "label": "AsiaOne",
-        "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
+        "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students",
+        "archive": "https://web.archive.org/web/20261210104756/https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
       },
       {
         "label": "The Straits Times (via Yahoo News SG)",
-        "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
+        "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html",
+        "archive": "https://web.archive.org/web/20261211222144/https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
       }
     ],
     "notes": "No official JCU notice found; both outlets quote JCU's statement. CyberCX engaged; activity consistent with an AI agent. No evidence data was downloaded.",
@@ -373,7 +821,8 @@
       },
       {
         "label": "ABC News markets blog (10 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+        "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+        "archive": "https://web.archive.org/web/20261211162810/https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
       }
     ],
     "notes": "ASX announcement 'Cyber Security Incident' 10 Dec 2026; sources quote it (no direct ASX link). External forensic specialists engaged; restoring systems.",
@@ -409,7 +858,8 @@
     "sources": [
       {
         "label": "ABC News markets blog (10 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+        "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+        "archive": "https://web.archive.org/web/20261211162810/https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
       },
       {
         "label": "The New Daily (10 Dec)",
@@ -421,6 +871,51 @@
     "aliases": [
       "Adina Apartment Hotels",
       "TFE Hotels Australia"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    }
+  },
+  {
+    "slug": "forhealth-group-australia-2026-12",
+    "organisation": "ForHealth Group Australia",
+    "sector": "Healthcare / Primary care (medical & dental centres)",
+    "date_hit_text": "Aware 8 Dec 2026 (leak-site listing 06:20 AEDT 8 Dec)",
+    "est_hit_date": "2026-12-08",
+    "date_disclosed": "2026-12-10",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Data theft / extortion",
+    "impact": "ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ForHealth notification of cyber incident (10 Dec)",
+        "url": "https://www.forhealth.com.au/notification-of-cyber-incident/"
+      },
+      {
+        "label": "Ransomware.live – Victim: ForHealth Group Australia",
+        "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw"
+      },
+      {
+        "label": "ThreatIntel NZ – Multiple Australian healthcare companies listed as victims",
+        "url": "https://www.threatintel.co.nz/multiple-australian-healthcare-companies-listed-as-victims/"
+      },
+      {
+        "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
+        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+        "archive": "https://web.archive.org/web/20261211122010/https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+      }
+    ],
+    "notes": "Now confirmed by ForHealth's own notice (10 Dec), so no longer unverified; date_disclosed moved from the 8 Dec leak listing to the 10 Dec notice. Data types are not confirmed by ForHealth. Head-office location approximate.",
+    "country": "AU",
+    "aliases": [
+      "ForHealth",
+      "For Health",
+      "ForHealth Group"
     ],
     "location": {
       "city": "Sydney",
@@ -445,7 +940,8 @@
     "sources": [
       {
         "label": "ABC News",
-        "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+        "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+        "archive": "https://web.archive.org/web/20261211115807/https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
       },
       {
         "label": "BreachNews",
@@ -488,11 +984,13 @@
     "sources": [
       {
         "label": "Yahoo News AU",
-        "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
+        "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html",
+        "archive": "https://web.archive.org/web/20261211193846/https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
       },
       {
         "label": "4X4 Australia",
-        "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
+        "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details",
+        "archive": "https://web.archive.org/web/20261210220626/https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
       }
     ],
     "notes": "Website taken offline; in-store trading continues",
@@ -568,7 +1066,8 @@
       },
       {
         "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
-        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+        "archive": "https://web.archive.org/web/20261211122010/https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
       },
       {
         "label": "HookPhish – Mind Australia 2027 Dataleaks ransomware claim",
@@ -586,50 +1085,6 @@
       "city": "Melbourne",
       "lat": -37.75,
       "lon": 145.05
-    }
-  },
-  {
-    "slug": "forhealth-group-australia-2026-12",
-    "organisation": "ForHealth Group Australia",
-    "sector": "Healthcare / Primary care (medical & dental centres)",
-    "date_hit_text": "Aware 8 Dec 2026 (leak-site listing 06:20 AEDT 8 Dec)",
-    "est_hit_date": "2026-12-08",
-    "date_disclosed": "2026-12-10",
-    "status": "Contained",
-    "disclosure_time_aedt": null,
-    "attack_type": "Data theft / extortion",
-    "impact": "ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "ForHealth notification of cyber incident (10 Dec)",
-        "url": "https://www.forhealth.com.au/notification-of-cyber-incident/"
-      },
-      {
-        "label": "Ransomware.live – Victim: ForHealth Group Australia",
-        "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw"
-      },
-      {
-        "label": "ThreatIntel NZ – Multiple Australian healthcare companies listed as victims",
-        "url": "https://www.threatintel.co.nz/multiple-australian-healthcare-companies-listed-as-victims/"
-      },
-      {
-        "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
-        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
-      }
-    ],
-    "notes": "Now confirmed by ForHealth's own notice (10 Dec), so no longer unverified; date_disclosed moved from the 8 Dec leak listing to the 10 Dec notice. Data types are not confirmed by ForHealth. Head-office location approximate.",
-    "country": "AU",
-    "aliases": [
-      "ForHealth",
-      "For Health",
-      "ForHealth Group"
-    ],
-    "location": {
-      "city": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21
     }
   },
   {
@@ -682,11 +1137,13 @@
     "sources": [
       {
         "label": "Australia Post",
-        "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+        "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+        "archive": "https://web.archive.org/web/20261212080821/https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
       },
       {
         "label": "ABC News",
-        "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+        "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+        "archive": "https://web.archive.org/web/20261211234401/https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
       }
     ],
     "notes": "No banking, card or ID document data",
@@ -761,11 +1218,13 @@
     "sources": [
       {
         "label": "PetSure",
-        "url": "https://petsure.com.au/"
+        "url": "https://petsure.com.au/",
+        "archive": "https://web.archive.org/web/20260809171759/https://petsure.com.au/"
       },
       {
         "label": "Alias News",
-        "url": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
+        "url": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/",
+        "archive": "https://web.archive.org/web/20261210215607/https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
       }
     ],
     "notes": "Customer portal briefly offline; ABC also reported",
@@ -796,7 +1255,8 @@
     "sources": [
       {
         "label": "Woolworths Group",
-        "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+        "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+        "archive": "https://web.archive.org/web/20261211005415/https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
       },
       {
         "label": "Cyber Daily",
@@ -841,7 +1301,8 @@
     "sources": [
       {
         "label": "BleepingComputer",
-        "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+        "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+        "archive": "https://web.archive.org/web/20261208111936/https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
       },
       {
         "label": "Insurance Business",
@@ -881,11 +1342,13 @@
     "sources": [
       {
         "label": "BleepingComputer",
-        "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+        "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+        "archive": "https://web.archive.org/web/20261209020658/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
       },
       {
         "label": "DoorDash AU notice",
-        "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
+        "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident",
+        "archive": "https://web.archive.org/web/20261212034157/https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
       }
     ],
     "notes": "Disclosed 3 Dec US time = 4 Dec AEDT. Global email count excluded from AU records KPI.",
@@ -1009,11 +1472,13 @@
     "sources": [
       {
         "label": "Village Roadshow notice",
-        "url": "https://themeparks.com.au/update"
+        "url": "https://themeparks.com.au/update",
+        "archive": "https://web.archive.org/web/20250425075051/https://themeparks.com.au/update"
       },
       {
         "label": "Australasian Leisure Mgmt",
-        "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+        "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident",
+        "archive": "https://web.archive.org/web/20261212060315/https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
       }
     ],
     "notes": "Disclosure ~4 Dec ('late yesterday' per 5 Dec report)",
@@ -1092,7 +1557,8 @@
       },
       {
         "label": "BreachNews",
-        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+        "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+        "archive": "https://web.archive.org/web/20261211122010/https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
       }
     ],
     "notes": "UNVERIFIED: 2027 Dataleaks claims patient records (leak site)",
@@ -1106,6 +1572,83 @@
       "city": "Albury",
       "lat": -36.08,
       "lon": 146.92
+    }
+  },
+  {
+    "slug": "crown-resorts-2026-12",
+    "organisation": "Crown Resorts",
+    "sector": "Entertainment",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-03",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party provider access",
+    "impact": "About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
+    "records_impacted": 10000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Crown Resorts: Security Incident Update (3 Dec)",
+        "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+      },
+      {
+        "label": "SmartCompany (11 Dec)",
+        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"
+      }
+    ],
+    "notes": "Provider not named; Crown says customers of several organisations worldwide were affected. Referred to AFP and ACSC; 12 months ID protection and IDCARE support. ~10,000 figure from SmartCompany, not Crown.",
+    "country": "AU",
+    "aliases": [
+      "Crown Rewards",
+      "Crown Melbourne",
+      "Crown Sydney",
+      "Crown Perth"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.82,
+      "lon": 144.96
+    },
+    "logo": "assets/logos/crown-resorts.webp"
+  },
+  {
+    "slug": "bazaarvoice-2026-12",
+    "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
+    "sector": "Technology / retail services",
+    "date_hit_text": "15–22 Oct 2026",
+    "est_hit_date": "2026-10-15",
+    "date_disclosed": "2026-12-02",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party platform breach",
+    "impact": "Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "ChannelNews (10 Dec)",
+        "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
+      },
+      {
+        "label": "Cyber Daily (1 Dec)",
+        "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+      }
+    ],
+    "notes": "Hit date approximate (access window 15–22 Oct). Retailers notified from 28 Nov; public notice 2 Dec (US time). Number of Australian customers not disclosed; JB Hi-Fi and Officeworks have made no public statement.",
+    "country": "GLOBAL",
+    "aliases": [
+      "JB Hi-Fi",
+      "Officeworks"
+    ],
+    "data_exposed": [
+      "name",
+      "email"
+    ],
+    "location": {
+      "city": "Austin",
+      "lat": 30.27,
+      "lon": -97.74
     }
   },
   {
@@ -1128,7 +1671,8 @@
     "sources": [
       {
         "label": "Cyber Daily",
-        "url": "https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted"
+        "url": "https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted",
+        "archive": "https://web.archive.org/web/20261213073822/https://www.cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted"
       },
       {
         "label": "Security Affairs",
@@ -1207,7 +1751,8 @@
       },
       {
         "label": "ABC News (9 Dec blog)",
-        "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+        "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880",
+        "archive": "https://web.archive.org/web/20261209070801/https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
       }
     ],
     "notes": "Hit date approximate; supplier-managed content management system",
@@ -1243,7 +1788,8 @@
       },
       {
         "label": "BleepingComputer",
-        "url": "https://bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident"
+        "url": "https://bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident",
+        "archive": "https://web.archive.org/web/20261213093750/https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/"
       }
     ],
     "notes": "Hit date approximate; Liquorland click-and-collect issues",
@@ -1284,7 +1830,8 @@
     "sources": [
       {
         "label": "Airtasker notice",
-        "url": "https://support.airtasker.com/hc/en-au/articles/64280722804505-November-2026-Third-Party-Security-Incident"
+        "url": "https://support.airtasker.com/hc/en-au/articles/64280722804505-November-2026-Third-Party-Security-Incident",
+        "archive": "https://web.archive.org/web/20261115090657/https://support.airtasker.com/hc/en-au/articles/64280722804505-November-2026-Third-Party-Security-Incident"
       },
       {
         "label": "Privacy Affairs",
@@ -1324,7 +1871,8 @@
       },
       {
         "label": "Information Age (ACS)",
-        "url": "https://ia.acs.org.au/article/2026/hacked-vce-exams-allegedly-sold-to-students.html"
+        "url": "https://ia.acs.org.au/article/2026/hacked-vce-exams-allegedly-sold-to-students.html",
+        "archive": "https://web.archive.org/web/20261117044544/https://ia.acs.org.au/article/2026/hacked-vce-exams-allegedly-sold-to-students.html"
       }
     ],
     "notes": "UNVERIFIED: hacker's claim of selling exams; VCAA calls it fabricated",
@@ -1358,7 +1906,8 @@
     "sources": [
       {
         "label": "ABC News",
-        "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
+        "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174",
+        "archive": "https://web.archive.org/web/20261121060923/https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
       },
       {
         "label": "SBS News",
@@ -1398,7 +1947,8 @@
       },
       {
         "label": "Airways",
-        "url": "https://airwaysmag.com/new-post/qantas-amadeus-potential-booking-data-exposure"
+        "url": "https://airwaysmag.com/new-post/qantas-amadeus-potential-booking-data-exposure",
+        "archive": "https://web.archive.org/web/20261116181625/https://www.airwaysmag.com/new-post/qantas-amadeus-potential-booking-data-exposure"
       }
     ],
     "notes": "Hit date approximate",
@@ -1514,7 +2064,8 @@
       },
       {
         "label": "DevOps Daily",
-        "url": "https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026"
+        "url": "https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026",
+        "archive": "https://web.archive.org/web/20260617192721/https://devops-daily.com/posts/postinstall-hidden-in-package-json-php-supply-chain-may-2026"
       }
     ],
     "notes": "Hit date approximate. Discovered by Socket; packages removed from Packagist. No attribution",
@@ -1567,6 +2118,81 @@
     }
   },
   {
+    "slug": "manage-my-health-2025-12",
+    "organisation": "Manage My Health",
+    "sector": "Healthcare (patient portal)",
+    "date_hit_text": "End of December 2025 (attacker's claim posted 30 December)",
+    "est_hit_date": null,
+    "date_disclosed": "2025-12-31",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'",
+    "impact": "Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "NCSC New Zealand – ManageMyHealth cyber security breach involving patient information",
+        "url": "https://www.ncsc.govt.nz/news/managemyhealth-mmh-cyber-security-breach-involving-patient-information/"
+      },
+      {
+        "label": "RNZ – Manage My Health data breach: a timeline of what happened",
+        "url": "https://www.rnz.co.nz/news/top/584053/manage-my-health-data-breach-a-timeline-of-what-happened-and-everything-we-know-so-far"
+      }
+    ],
+    "notes": "Company confirmed the breach on 31 December 2025 (NZ time). Start of access not disclosed.",
+    "country": "NZ",
+    "aliases": [
+      "MMH",
+      "ManageMyHealth",
+      "Kazu"
+    ],
+    "location": {
+      "city": "Auckland",
+      "lat": -36.85,
+      "lon": 174.76
+    },
+    "data_exposed": [
+      "name",
+      "health"
+    ]
+  },
+  {
+    "slug": "nsw-reconstruction-authority-2025-10",
+    "organisation": "NSW Reconstruction Authority",
+    "sector": "Government",
+    "date_hit_text": "12–15 March 2025",
+    "est_hit_date": "2025-03-12",
+    "date_disclosed": "2025-10-06",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised disclosure (contractor uploaded data to ChatGPT)",
+    "impact": "A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.",
+    "records_impacted": 3000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "NSW Government media release (6 Oct 2025)",
+        "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach"
+      },
+      {
+        "label": "Cyber Daily (8 Oct 2025)",
+        "url": "https://www.cyberdaily.au/security/12735-former-nsw-government-contractor-posted-flood-victim-data-to-chatgpt"
+      }
+    ],
+    "notes": "Hit date approximate (range). records_impacted is the official 'up to 3,000' estimate. No evidence the data was made public.",
+    "country": "AU",
+    "aliases": [
+      "NSW RA",
+      "Resilient Homes Program"
+    ],
+    "location": {
+      "city": "Parramatta",
+      "lat": -33.81,
+      "lon": 151.0
+    }
+  },
+  {
     "slug": "shai-hulud-npm-worm-2025-09",
     "organisation": "Shai-Hulud npm worm",
     "sector": "Software supply chain",
@@ -1587,7 +2213,8 @@
       },
       {
         "label": "The Record – CISA urges orgs to review software after 'Shai-Hulud' supply chain compromise",
-        "url": "https://therecord.media/cisa-urges-software-reviews-malicious-packages"
+        "url": "https://therecord.media/cisa-urges-software-reviews-malicious-packages",
+        "archive": "https://web.archive.org/web/20260712012157/https://therecord.media/cisa-urges-software-reviews-malicious-packages"
       }
     ],
     "notes": "Hit date approximate. Disclosure date is CISA's alert; researcher reports cited by CISA date from 15–17 Sep 2025. GitHub removed 500+ packages (GitHub blog, 22 Sep 2025: https://github.blog/security/supply-chain-security/our-plan-for-a-more-secure-npm-supply-chain/). A later 'Shai-Hulud 2.0' wave is not covered here.",
@@ -1619,7 +2246,8 @@
     "sources": [
       {
         "label": "Semgrep – chalk, debug and color on npm compromised in new supply chain attack",
-        "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack"
+        "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack",
+        "archive": "https://web.archive.org/web/20261204100152/https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack/"
       },
       {
         "label": "The Register – npm developer phished; popular packages hijacked (8 Sep 2025)",
@@ -1642,6 +2270,45 @@
     }
   },
   {
+    "slug": "jaguar-land-rover-2025-09",
+    "organisation": "Jaguar Land Rover",
+    "sector": "Automotive / manufacturing",
+    "date_hit_text": "Weekend of 30–31 August 2025",
+    "est_hit_date": "2025-08-31",
+    "date_disclosed": "2025-09-02",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'",
+    "impact": "JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "JLR – Statement on Cyber Incident",
+        "url": "https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident",
+        "archive": "https://web.archive.org/web/20261208164205/https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident"
+      },
+      {
+        "label": "Infosecurity Magazine – Jaguar Land Rover cyber incident disrupts production",
+        "url": "https://www.infosecurity-magazine.com/news/jaguar-cyber-incident-disrupts/"
+      }
+    ],
+    "notes": "Statement issued 2 September 2025 (UK time). Production restarted in phases from early October 2025. Hit date approximate.",
+    "country": "UK",
+    "aliases": [
+      "JLR",
+      "Jaguar",
+      "Land Rover",
+      "Tata Motors"
+    ],
+    "location": {
+      "city": "Coventry",
+      "lat": 52.41,
+      "lon": -1.51
+    },
+    "logo": "assets/logos/jaguar-land-rover.webp"
+  },
+  {
     "slug": "salesloft-drift-salesforce-2025-08",
     "organisation": "Salesloft Drift / Salesforce (UNC6395)",
     "sector": "Cloud / SaaS supply chain",
@@ -1657,7 +2324,8 @@
     "sources": [
       {
         "label": "Google Cloud / GTIG – Widespread Data Theft Targets Salesforce Instances via Salesloft Drift",
-        "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en",
+        "archive": "https://web.archive.org/web/20261211164037/https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
       },
       {
         "label": "SecurityWeek – Hundreds of Salesforce customers hit by widespread data theft campaign",
@@ -1742,7 +2410,8 @@
     "sources": [
       {
         "label": "Qantas ASX announcement (2 Jul 2025)",
-        "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+        "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf",
+        "archive": "https://web.archive.org/web/20250702010801/https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
       },
       {
         "label": "Cyber Daily",
@@ -1768,7 +2437,8 @@
         "summary": "Reported a cyber attack on a third-party platform used by a contact centre; said the attack was contained.",
         "source": {
           "label": "Qantas ASX announcement (2 Jul 2025)",
-          "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+          "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf",
+          "archive": "https://web.archive.org/web/20250702010801/https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
         }
       },
       {
@@ -1791,6 +2461,185 @@
     "logo": "assets/logos/qantas.webp"
   },
   {
+    "slug": "westjet-2025-06",
+    "organisation": "WestJet",
+    "sector": "Aviation",
+    "date_hit_text": "Friday 13 June 2025",
+    "est_hit_date": "2025-06-13",
+    "date_disclosed": "2025-06-13",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider",
+    "impact": "About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "WestJet – Update on June 13, 2025 cybersecurity incident",
+        "url": "https://www.westjet.com/en-ca/news/2025/westjet-provides-update-on-june-13-2025-cybersecurity-incident"
+      },
+      {
+        "label": "BleepingComputer – WestJet confirms recent breach exposed customers' passports",
+        "url": "https://www.bleepingcomputer.com/news/security/westjet-confirms-recent-breach-exposed-customers-passports/"
+      }
+    ],
+    "notes": null,
+    "country": "CA",
+    "aliases": [
+      "WestJet",
+      "Scattered Spider"
+    ],
+    "location": {
+      "city": "Calgary",
+      "lat": 51.05,
+      "lon": -114.07
+    },
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address",
+      "dob",
+      "passport"
+    ],
+    "logo": "assets/logos/westjet.webp"
+  },
+  {
+    "slug": "co-op-2025-04",
+    "organisation": "Co-op (Co-operative Group)",
+    "sector": "Retail",
+    "date_hit_text": "Late April 2025 (systems pulled offline before 30 April)",
+    "est_hit_date": null,
+    "date_disclosed": "2025-04-30",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Network intrusion and data theft; attributed by experts to Scattered Spider",
+    "impact": "Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "TechCrunch – Co-op confirms hackers stole all 6.5 million customer records",
+        "url": "https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records",
+        "archive": "https://web.archive.org/web/20260915141627/https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records/"
+      },
+      {
+        "label": "Computer Weekly – Co-op chief 'incredibly sorry' for theft of 6.5m members' data",
+        "url": "https://www.computerweekly.com/news/366627833/Co-op-chief-incredibly-sorry-for-theft-of-65m-members-data"
+      }
+    ],
+    "notes": "Co-op first said on 30 April 2025 that it had taken systems offline after attempted access. Start of access not disclosed.",
+    "country": "UK",
+    "aliases": [
+      "Co-op",
+      "Cooperative Group",
+      "Co-operative"
+    ],
+    "location": {
+      "city": "Manchester",
+      "lat": 53.49,
+      "lon": -2.24
+    },
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address"
+    ],
+    "logo": "assets/logos/co-op.webp"
+  },
+  {
+    "slug": "nova-scotia-power-2025-04",
+    "organisation": "Nova Scotia Power",
+    "sector": "Energy",
+    "date_hit_text": "19 March – 25 April 2025",
+    "est_hit_date": "2025-03-19",
+    "date_disclosed": "2025-04-28",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware and data theft",
+    "impact": "About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Nova Scotia Power – Cyber incident updates",
+        "url": "https://www.nspower.ca/home---cyber"
+      },
+      {
+        "label": "The Record – Nearly 300,000 people were impacted by cyberattack on Nova Scotia Power",
+        "url": "https://therecord.media/thousands-impacted-cyber-nova-scotia",
+        "archive": "https://web.archive.org/web/20261021211822/https://therecord.media/thousands-impacted-cyber-nova-scotia"
+      }
+    ],
+    "notes": "Detected 25 April; first public statement 28 April 2025 (Canada time). Ransomware confirmed 23 May.",
+    "country": "CA",
+    "aliases": [
+      "NS Power",
+      "Emera"
+    ],
+    "location": {
+      "city": "Halifax",
+      "lat": 44.65,
+      "lon": -63.58
+    },
+    "data_exposed": [
+      "name",
+      "address",
+      "phone",
+      "email",
+      "drivers_licence",
+      "financial"
+    ],
+    "logo": "assets/logos/nova-scotia-power.webp"
+  },
+  {
+    "slug": "marks-and-spencer-2025-04",
+    "organisation": "Marks & Spencer",
+    "sector": "Retail",
+    "date_hit_text": "Disruption surfaced around 21 April 2025 (attackers may have been inside since February)",
+    "est_hit_date": "2025-04-21",
+    "date_disclosed": "2025-04-22",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider",
+    "impact": "Contactless payments and Click & Collect failed, then online orders were paused for about seven weeks. M&S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "London Stock Exchange – M&S RNS: Cyber Incident Update",
+        "url": "https://www.londonstockexchange.com/news-article/MKS/cyber-incident-update/16999905"
+      },
+      {
+        "label": "The Register – M&S confirms customer data stolen",
+        "url": "https://theregister.com/2025/05/13/ms_confirms_customer_data_stolen/",
+        "archive": "https://web.archive.org/web/20260320130628/https://www.theregister.com/2025/05/13/ms_confirms_customer_data_stolen/"
+      }
+    ],
+    "notes": "First disclosed to the London Stock Exchange on 22 April 2025 (UK time). Hit date approximate. Attribution to Scattered Spider is from experts and media, not M&S.",
+    "country": "UK",
+    "aliases": [
+      "M&S",
+      "Marks and Spencer",
+      "Scattered Spider",
+      "DragonForce"
+    ],
+    "location": {
+      "city": "London",
+      "lat": 51.52,
+      "lon": -0.18
+    },
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address",
+      "dob"
+    ],
+    "logo": "assets/logos/marks-spencer.webp"
+  },
+  {
     "slug": "australian-superannuation-funds-2025-04",
     "organisation": "Australian superannuation funds (AustralianSuper, Rest and others)",
     "sector": "Financial services / Superannuation",
@@ -1810,7 +2659,8 @@
     "sources": [
       {
         "label": "Rest account security update",
-        "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update"
+        "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update",
+        "archive": "https://web.archive.org/web/20250405194856/https://rest.com.au/why-rest/about-rest/news/account-security-update"
       },
       {
         "label": "iTnews",
@@ -1853,7 +2703,8 @@
     "sources": [
       {
         "label": "NSW DCJ media release",
-        "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
+        "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html",
+        "archive": "https://web.archive.org/web/20260311220657/https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
       },
       {
         "label": "iTnews",
@@ -1916,6 +2767,85 @@
     }
   },
   {
+    "slug": "university-of-notre-dame-australia-2025-01",
+    "organisation": "University of Notre Dame Australia",
+    "sector": "Education",
+    "date_hit_text": "Week before 28 Jan 2025 (MFA service incident)",
+    "est_hit_date": "2025-01-20",
+    "date_disclosed": "2025-01-28",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Cyber attack (Fog ransomware group claimed)",
+    "impact": "Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Notre Dame: Cyber incident update (27 Mar 2025)",
+        "url": "https://www.notredame.edu.au/news-items/statement-from-the-university-of-notre-dame-australia-cyber-incident-update"
+      },
+      {
+        "label": "Cyber Daily (4 Feb 2025)",
+        "url": "https://www.cyberdaily.au/security/11665-the-university-of-notre-dame-australia-confirms-cyber-incident"
+      }
+    ],
+    "notes": "Hit date approximate. First reported 28 Jan 2025. Fog ransomware group later claimed the attack (claim only).",
+    "country": "AU",
+    "aliases": [
+      "Notre Dame",
+      "UNDA"
+    ],
+    "location": {
+      "city": "Fremantle",
+      "lat": -32.06,
+      "lon": 115.75
+    },
+    "logo": "assets/logos/university-of-notre-dame-australia.webp"
+  },
+  {
+    "slug": "powerschool-2025-01",
+    "organisation": "PowerSchool",
+    "sector": "Education technology",
+    "date_hit_text": "22–28 December 2024 (stolen support-portal credential)",
+    "est_hit_date": "2024-12-22",
+    "date_disclosed": "2025-01-07",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Data theft using a compromised credential on the PowerSource support portal; extortion",
+    "impact": "Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "The Register – Database tables of student, teacher info stolen from PowerSchool",
+        "url": "https://www.theregister.com/2025/01/09/powerschool_school_data/"
+      },
+      {
+        "label": "CBC News – Alberta schools among hundreds across North America hit by cyberattack",
+        "url": "https://www.cbc.ca/lite/story/1.7426747"
+      }
+    ],
+    "notes": "Breach window per the Toronto District School Board's notice. PowerSchool told customers on 7 January 2025 (US time). Also hit Canadian school boards.",
+    "country": "US",
+    "aliases": [
+      "PowerSchool",
+      "PowerSource"
+    ],
+    "location": {
+      "city": "Folsom",
+      "lat": 38.68,
+      "lon": -121.18
+    },
+    "data_exposed": [
+      "name",
+      "address",
+      "phone",
+      "email",
+      "dob",
+      "health"
+    ]
+  },
+  {
     "slug": "polyfill-io-cdn-2024-06",
     "organisation": "Polyfill.io CDN",
     "sector": "Software supply chain",
@@ -1932,7 +2862,8 @@
     "sources": [
       {
         "label": "Sansec – Polyfill supply chain attack hits 100K+ sites",
-        "url": "https://sansec.io/research/polyfill-supply-chain-attack"
+        "url": "https://sansec.io/research/polyfill-supply-chain-attack",
+        "archive": "https://web.archive.org/web/20261127100458/https://sansec.io/research/polyfill-supply-chain-attack"
       },
       {
         "label": "BleepingComputer – Polyfill.io JavaScript supply chain attack impacts over 100K sites",
@@ -1965,7 +2896,8 @@
     "sources": [
       {
         "label": "Google Cloud / Mandiant – UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
-        "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion",
+        "archive": "https://web.archive.org/web/20261210232549/https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
       },
       {
         "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",
@@ -1986,6 +2918,49 @@
       "lon": -111.04
     },
     "logo": "assets/logos/snowflake.webp"
+  },
+  {
+    "slug": "synnovis-2024-06",
+    "organisation": "Synnovis (NHS pathology, London)",
+    "sector": "Healthcare / pathology",
+    "date_hit_text": "Monday 3 June 2024",
+    "est_hit_date": "2024-06-03",
+    "date_disclosed": "2024-06-04",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (Qilin)",
+    "impact": "Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "NHS England (London) – Statement on Synnovis ransomware cyber attack",
+        "url": "https://www.england.nhs.uk/london/2024/06/04/nhs-london-statement-on-synnovis-ransomware-cyber-attack/"
+      },
+      {
+        "label": "BleepingComputer – Synnovis notifies of data breach after 2024 ransomware attack",
+        "url": "https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/"
+      }
+    ],
+    "notes": "Around 900,000 patients' records were reportedly in the leaked data.",
+    "country": "UK",
+    "aliases": [
+      "Synnovis",
+      "Qilin",
+      "NHS London",
+      "Guy's and St Thomas'",
+      "King's College Hospital"
+    ],
+    "location": {
+      "city": "London",
+      "lat": 51.5,
+      "lon": -0.09
+    },
+    "data_exposed": [
+      "name",
+      "dob",
+      "health"
+    ]
   },
   {
     "slug": "ticketek-2024-05",
@@ -2238,6 +3213,92 @@
     }
   },
   {
+    "slug": "change-healthcare-2024-02",
+    "organisation": "Change Healthcare (UnitedHealth Group)",
+    "sector": "Healthcare / payments",
+    "date_hit_text": "Intruders in from about 12 February 2024; detected 21 February",
+    "est_hit_date": "2024-02-12",
+    "date_disclosed": "2024-02-21",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (ALPHV/BlackCat) via stolen credentials on a remote-access portal without MFA",
+    "impact": "The largest US health data breach: about 190 million people. Prescription and claims processing across the US stalled for weeks. UnitedHealth paid a reported US$22m ransom.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "TechCrunch – How the ransomware attack at Change Healthcare went down: a timeline",
+        "url": "https://techcrunch.com/2025/01/27/how-the-ransomware-attack-at-Change-Healthcare-went-down-a-timeline/",
+        "archive": "https://web.archive.org/web/20261208153347/https://techcrunch.com/2025/01/27/how-the-ransomware-attack-at-change-healthcare-went-down-a-timeline/"
+      },
+      {
+        "label": "CTV News – UnitedHealth says hack at tech unit impacted 190 million people",
+        "url": "https://ctvnews.ca/business/article/unitedhealth-says-hack-at-tech-unit-impacted-190-million-people",
+        "archive": "https://web.archive.org/web/20250725055039/https://www.ctvnews.ca/business/article/unitedhealth-says-hack-at-tech-unit-impacted-190-million-people/"
+      }
+    ],
+    "notes": "Disclosed 21 February 2024 (US time; 22 February in Australia). 190 million figure confirmed 24 January 2025.",
+    "country": "US",
+    "aliases": [
+      "Change Healthcare",
+      "UnitedHealth",
+      "Optum",
+      "ALPHV",
+      "BlackCat"
+    ],
+    "location": {
+      "city": "Nashville",
+      "lat": 36.16,
+      "lon": -86.78
+    },
+    "data_exposed": [
+      "name",
+      "address",
+      "phone",
+      "email",
+      "dob",
+      "health",
+      "financial"
+    ]
+  },
+  {
+    "slug": "the-iconic-2024-01",
+    "organisation": "THE ICONIC",
+    "sector": "Retail / e-commerce",
+    "date_hit_text": "From Nov 2023 (fraudulent orders reported as far back as November)",
+    "est_hit_date": "2023-11-01",
+    "date_disclosed": "2024-01-10",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Credential stuffing",
+    "impact": "Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Cyber Daily (10 Jan 2024)",
+        "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks",
+        "archive": "https://web.archive.org/web/20260607021040/https://www.cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
+      },
+      {
+        "label": "SBS News (10 Jan 2024)",
+        "url": "https://www.sbs.com.au/news/article/the-iconic-has-been-hit-by-credential-stuffing-what-is-it-and-how-can-you-stay-safe/ssmjcwvwd"
+      }
+    ],
+    "notes": "Hit date approximate. No official web statement found; both outlets quote The Iconic. Number of affected accounts not published.",
+    "country": "AU",
+    "aliases": [
+      "The Iconic",
+      "Iconic"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.89,
+      "lon": 151.21
+    },
+    "logo": "assets/logos/the-iconic.webp"
+  },
+  {
     "slug": "court-services-victoria-2024-01",
     "organisation": "Court Services Victoria",
     "sector": "Government / Justice",
@@ -2253,7 +3314,8 @@
     "sources": [
       {
         "label": "Court Services Victoria statement (2 Jan 2024)",
-        "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
+        "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf",
+        "archive": "https://web.archive.org/web/20250910234800/https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
       },
       {
         "label": "RNZ",
@@ -2335,7 +3397,8 @@
     "sources": [
       {
         "label": "Nissan Australia - Cyber incident website update",
-        "url": "https://www.Nissan.com.au/website-update.html"
+        "url": "https://www.Nissan.com.au/website-update.html",
+        "archive": "https://web.archive.org/web/20250227172540/https://www.nissan.com.au/website-update.html"
       },
       {
         "label": "The Register - Nissan Oceania says 100k affected",
@@ -2396,6 +3459,42 @@
       "lon": 151.21
     },
     "logo": "assets/logos/dp-world-australia.webp"
+  },
+  {
+    "slug": "pizza-hut-australia-2023-09",
+    "organisation": "Pizza Hut Australia",
+    "sector": "Retail / food delivery",
+    "date_hit_text": "Early Sep 2023 (when Pizza Hut became aware)",
+    "est_hit_date": "2023-09-01",
+    "date_disclosed": "2023-09-20",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access to customer data",
+    "impact": "Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
+    "records_impacted": 193000,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Yahoo Finance AU (20 Sep 2023)",
+        "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html",
+        "archive": "https://web.archive.org/web/20250723194155/https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
+      },
+      {
+        "label": "Cyber Daily (20 Sep 2023)",
+        "url": "https://www.cyberdaily.au/security/9587-pizza-hut-warns-customers-of-possible-data-breach"
+      }
+    ],
+    "notes": "Hit date approximate. Disclosed by email to customers on 20 Sep 2023; no official web statement found, so two outlets quoting the email are used. ShinyHunters claimed 30M+ order records and 1M+ customers (unverified claim; not counted).",
+    "country": "AU",
+    "aliases": [
+      "Pizza Hut"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21
+    },
+    "logo": "assets/logos/pizza-hut-australia.webp"
   },
   {
     "slug": "dymocks-2023-09",
@@ -2494,7 +3593,8 @@
     "sources": [
       {
         "label": "CISA/FBI – #StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability (AA23-158A)",
-        "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+        "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+        "archive": "https://web.archive.org/web/20261210115244/https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
       },
       {
         "label": "BleepingComputer – New MOVEit Transfer zero-day mass-exploited in data theft attacks",
@@ -2533,7 +3633,8 @@
     "sources": [
       {
         "label": "HWL Ebsworth - Cyber incident statement",
-        "url": "https://hwlebsworth.com.au/cyber-incident/"
+        "url": "https://hwlebsworth.com.au/cyber-incident/",
+        "archive": "https://web.archive.org/web/20261020201552/https://hwlebsworth.com.au/cyber-incident/"
       },
       {
         "label": "The Register - HWL Ebsworth cyber incident",
@@ -2577,7 +3678,8 @@
       },
       {
         "label": "The Record - Tasmania data breach: Clop, 150,000 affected",
-        "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected"
+        "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected",
+        "archive": "https://web.archive.org/web/20261208070058/https://therecord.media/tasmania-data-breach-clop-150000-affected"
       }
     ],
     "notes": "Exact hit date not disclosed. date_disclosed approximate: iTnews (3 Apr 2023) references an ABC report of 31 Mar 2023 on the government's initial statement about a third-party file transfer service; the government named GoAnywhere around 2 Apr. records_impacted = ~150,000 'individuals and businesses' per the government (reported by The Record, 14 Apr 2023); a separate ~14,000 additional individuals were also mentioned and the relationship between figures was unclear.",
@@ -2611,7 +3713,8 @@
     "sources": [
       {
         "label": "3CX – Initial Results from Mandiant Incident Response",
-        "url": "https://www.3cx.com/blog/news/mandiant-initial-results/"
+        "url": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+        "archive": "https://web.archive.org/web/20260622190451/https://www.3cx.com/blog/news/mandiant-initial-results/"
       },
       {
         "label": "BleepingComputer – Hackers compromise 3CX desktop app in a supply chain attack",
@@ -2633,6 +3736,42 @@
       "lon": 33.04
     },
     "logo": "assets/logos/3cx-desktop-app.webp"
+  },
+  {
+    "slug": "crown-resorts-2023-03",
+    "organisation": "Crown Resorts",
+    "sector": "Entertainment",
+    "date_hit_text": "Not disclosed; linked to the GoAnywhere MFT zero-day exploited from late Jan 2023",
+    "est_hit_date": null,
+    "date_disclosed": "2023-03-28",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party file transfer exploitation (GoAnywhere MFT, Clop)",
+    "impact": "Ransomware group claimed to hold a limited number of Crown files; Crown said no customer data was compromised and operations were unaffected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Cyber Daily (28 Mar 2023)",
+        "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
+      },
+      {
+        "label": "Cybersecurity Dive (30 Mar 2023)",
+        "url": "https://www.cybersecuritydive.com/news/crown-resorts-clop-ransomware/646419/"
+      }
+    ],
+    "notes": "Crown confirmed the incident to media; no official web statement found. Hit date not disclosed.",
+    "country": "AU",
+    "aliases": [
+      "Crown",
+      "Crown Casino"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.82,
+      "lon": 144.96
+    },
+    "logo": "assets/logos/crown-resorts.webp"
   },
   {
     "slug": "latitude-financial-services-2023-03",
@@ -2720,7 +3859,8 @@
     "sources": [
       {
         "label": "Australian Clinical Labs ASX announcement: Medlab cyber incident (27 Oct 2022)",
-        "url": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf"
+        "url": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf",
+        "archive": "https://web.archive.org/web/20261214040518/https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf"
       },
       {
         "label": "iTnews: Medlab Pathology discloses February data breach",
@@ -2848,7 +3988,8 @@
     "sources": [
       {
         "label": "Medibank ASX announcement: cyber incident (13 Oct 2022)",
-        "url": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7lqbb1dgs5g.pdf"
+        "url": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7lqbb1dgs5g.pdf",
+        "archive": "https://web.archive.org/web/20261125164733/https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7lqbb1dgs5g.pdf"
       },
       {
         "label": "SecurityWeek: Medibank confirms data breach impacts 9.7 million customers",
@@ -2889,6 +4030,41 @@
     "logo": "assets/logos/medibank.webp"
   },
   {
+    "slug": "telstra-2022-10",
+    "organisation": "Telstra (third-party rewards supplier)",
+    "sector": "Telecommunications",
+    "date_hit_text": "Not disclosed (dataset dates from 2017; Telstra learned of it the week before disclosure)",
+    "est_hit_date": null,
+    "date_disclosed": "2022-10-04",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party supplier data breach",
+    "impact": "Names and email addresses of about 30,000 current and former Telstra employees, from a 2017 rewards program dataset, posted online; no Telstra systems or customer data affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Telstra Exchange: Employee data breach, what you need to know (4 Oct 2022)",
+        "url": "https://www.telstra.com.au/exchange/employee-data-breach--what-you-need-to-know"
+      },
+      {
+        "label": "Cyber Daily (4 Oct 2022)",
+        "url": "https://www.cyberdaily.au/critical-infrastructure/8319-new-data-breach-targets-telstra-employees"
+      }
+    ],
+    "notes": "The ~30,000 figure is from Cyber Daily; Telstra's own post gives no count, so records_impacted is null. Supplier not named. Hit date not disclosed.",
+    "country": "AU",
+    "aliases": [
+      "Telstra employee breach"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    },
+    "logo": "assets/logos/telstra.webp"
+  },
+  {
     "slug": "optus-2022-09",
     "organisation": "Optus",
     "sector": "Telecommunications",
@@ -2917,7 +4093,8 @@
       },
       {
         "label": "Al Jazeera: Nearly 10 million Australians' data possibly compromised in hack",
-        "url": "https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack"
+        "url": "https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack",
+        "archive": "https://web.archive.org/web/20260218002022/https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack"
       }
     ],
     "notes": "records_impacted is Optus's 'up to 9.8 million' worst-case figure as reported on 23 Sep 2022 (includes current and former customers); later revisions not verified here. Hit date not stated in the cited sources, so est_hit_date is null. Status reflects the incident itself; regulatory and legal proceedings continued for years afterwards.",
@@ -2997,6 +4174,76 @@
     "logo": "assets/logos/log4j-log4shell.webp"
   },
   {
+    "slug": "frontier-software-2021-12",
+    "organisation": "Frontier Software (SA Government payroll)",
+    "sector": "Government / Payroll software",
+    "date_hit_text": "Nov 2021",
+    "est_hit_date": "2021-11-01",
+    "date_disclosed": "2021-12-10",
+    "status": "Unknown",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware / data theft at payroll provider",
+    "impact": "Payroll data of at least 38,000 and up to 80,000 SA Government employees stolen: names, DOB, tax file numbers, addresses, bank details and pay information.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "iTnews (10 Dec 2021)",
+        "url": "https://www.itnews.com.au/news/sa-gov-employee-data-stolen-in-frontier-software-ransomware-attack-573880"
+      },
+      {
+        "label": "InDaily (10 Dec 2021)",
+        "url": "https://www.indailysa.com.au/news/archive/2021/12/10/cyber-attack-steals-personal-data-of-up-to-80000-sa-public-servants"
+      }
+    ],
+    "notes": "Hit date approximate (attack reported as 'last month'). Disclosed by the SA Government on 10 Dec 2021; no official page found, so two outlets are used. Count was still being refined at disclosure, so records_impacted is null.",
+    "country": "AU",
+    "aliases": [
+      "Frontier Software",
+      "SA Government payroll"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
+    }
+  },
+  {
+    "slug": "cs-energy-2021-11",
+    "organisation": "CS Energy",
+    "sector": "Energy",
+    "date_hit_text": "Saturday 27 November 2021",
+    "est_hit_date": "2021-11-27",
+    "date_disclosed": "2021-11-30",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware",
+    "impact": "Corporate IT network infected; Callide and Kogan Creek power stations kept generating and customers' supply was not affected.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "CS Energy: responds to cyber security incident (30 Nov 2021)",
+        "url": "https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident"
+      },
+      {
+        "label": "iTnews (30 Nov 2021)",
+        "url": "https://www.itnews.com.au/news/queenslands-cs-energy-has-its-corporate-systems-infected-by-ransomware-573352"
+      }
+    ],
+    "notes": "Queensland government-owned generator. Contained by segregating the corporate network. Conti was reported to have claimed the attack (not confirmed by CS Energy).",
+    "country": "AU",
+    "aliases": [
+      "CS Energy Queensland"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    },
+    "logo": "assets/logos/cs-energy.webp"
+  },
+  {
     "slug": "kaseya-vsa-2021-07",
     "organisation": "Kaseya VSA (REvil ransomware via MSPs)",
     "sector": "Software supply chain",
@@ -3036,6 +4283,116 @@
     "logo": "assets/logos/kaseya-vsa.webp"
   },
   {
+    "slug": "waikato-dhb-2021-05",
+    "organisation": "Waikato District Health Board",
+    "sector": "Healthcare / public hospitals",
+    "date_hit_text": "Overnight 17–18 May 2021",
+    "est_hit_date": "2021-05-18",
+    "date_disclosed": "2021-05-18",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware",
+    "impact": "A full IT outage across Waikato's five hospitals: surgeries were cancelled and patients diverted for weeks. Stolen patient and staff data was later leaked.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "RNZ – Waikato hospitals hit by major technical outage",
+        "url": "https://www.rnz.co.nz/news/national/442795/waikato-hospitals-hit-by-major-technical-outage"
+      },
+      {
+        "label": "NZ Herald – Major cyber attack at Waikato District Health Board",
+        "url": "https://www.nzherald.co.nz/waikato-news/news/major-cyber-attack-at-waikato-district-health-board-all-clinical-services-affected/Y4W3S3LOQECJLU5Q6KCACS7DSE"
+      }
+    ],
+    "notes": null,
+    "country": "NZ",
+    "aliases": [
+      "Waikato DHB",
+      "Te Whatu Ora Waikato",
+      "Waikato Hospital"
+    ],
+    "location": {
+      "city": "Hamilton",
+      "lat": -37.79,
+      "lon": 175.28
+    },
+    "data_exposed": [
+      "name",
+      "health"
+    ]
+  },
+  {
+    "slug": "colonial-pipeline-2021-05",
+    "organisation": "Colonial Pipeline",
+    "sector": "Energy",
+    "date_hit_text": "Friday 7 May 2021",
+    "est_hit_date": "2021-05-07",
+    "date_disclosed": "2021-05-08",
+    "status": "Resolved",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (DarkSide) via a leaked VPN password",
+    "impact": "The largest US fuel pipeline shut down for six days, causing fuel shortages and panic buying on the US East Coast. Colonial paid about US$4.4m in ransom; the FBI later recovered part of it.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "US Department of Energy – Colonial Pipeline cyber incident",
+        "url": "https://www.energy.gov/ceser/colonial-pipeline-cyber-incident"
+      },
+      {
+        "label": "BleepingComputer – Largest U.S. pipeline shuts down operations after ransomware attack",
+        "url": "https://www.bleepingcomputer.com/news/security/largest-us-pipeline-shuts-down-operations-after-ransomware-attack/"
+      }
+    ],
+    "notes": "Public statement 8 May 2021 (US time).",
+    "country": "US",
+    "aliases": [
+      "Colonial",
+      "DarkSide"
+    ],
+    "location": {
+      "city": "Alpharetta",
+      "lat": 34.08,
+      "lon": -84.29
+    }
+  },
+  {
+    "slug": "unitingcare-queensland-2021-04",
+    "organisation": "UnitingCare Queensland",
+    "sector": "Healthcare / Aged care",
+    "date_hit_text": "Sunday 25 April 2021",
+    "est_hit_date": "2021-04-25",
+    "date_disclosed": "2021-04-26",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Ransomware (REvil/Sodinokibi)",
+    "impact": "IT systems at hospitals (including The Wesley and St Andrew's War Memorial) and aged care homes taken offline; staff switched to paper; some services rescheduled.",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "iTnews (26 Apr 2021)",
+        "url": "https://www.itnews.com.au/news/unitingcare-queensland-hit-by-cyber-attack-563812"
+      },
+      {
+        "label": "Computer Weekly (27 Apr 2021)",
+        "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
+      }
+    ],
+    "notes": "UnitingCare confirmed REvil on 6 May 2021 (iTnews). Status Contained: key systems were restored over following weeks; data theft was not confirmed in the cited sources.",
+    "country": "AU",
+    "aliases": [
+      "UCQ",
+      "UnitingCare"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
+    }
+  },
+  {
     "slug": "nine-entertainment-2021-03",
     "organisation": "Nine Entertainment",
     "sector": "Media / broadcasting",
@@ -3056,7 +4413,8 @@
       },
       {
         "label": "The Record: Australian TV station Channel 9 misses broadcasts after cyber-attack",
-        "url": "https://therecord.media/australian-tv-station-channel-9-misses-broadcasts-after-cyber-attack/"
+        "url": "https://therecord.media/australian-tv-station-channel-9-misses-broadcasts-after-cyber-attack/",
+        "archive": "https://web.archive.org/web/20260808191732/https://therecord.media/australian-tv-station-channel-9-misses-broadcasts-after-cyber-attack"
       }
     ],
     "notes": "Hit date approximate (range start). No official Nine media release located; disclosure was by Nine statements to media on 28 Mar 2021. The ransomware attribution rests on anonymous sources quoted by the SMH and was never formally confirmed.",
@@ -3110,936 +4468,6 @@
       "city": "Melbourne",
       "lat": -37.81,
       "lon": 144.96
-    }
-  },
-  {
-    "slug": "telstra-2022-10",
-    "organisation": "Telstra (third-party rewards supplier)",
-    "sector": "Telecommunications",
-    "date_hit_text": "Not disclosed (dataset dates from 2017; Telstra learned of it the week before disclosure)",
-    "est_hit_date": null,
-    "date_disclosed": "2022-10-04",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Third-party supplier data breach",
-    "impact": "Names and email addresses of about 30,000 current and former Telstra employees, from a 2017 rewards program dataset, posted online; no Telstra systems or customer data affected.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Telstra Exchange: Employee data breach, what you need to know (4 Oct 2022)",
-        "url": "https://www.telstra.com.au/exchange/employee-data-breach--what-you-need-to-know"
-      },
-      {
-        "label": "Cyber Daily (4 Oct 2022)",
-        "url": "https://www.cyberdaily.au/critical-infrastructure/8319-new-data-breach-targets-telstra-employees"
-      }
-    ],
-    "notes": "The ~30,000 figure is from Cyber Daily; Telstra's own post gives no count, so records_impacted is null. Supplier not named. Hit date not disclosed.",
-    "country": "AU",
-    "aliases": [
-      "Telstra employee breach"
-    ],
-    "location": {
-      "city": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96
-    },
-    "logo": "assets/logos/telstra.webp"
-  },
-  {
-    "slug": "pizza-hut-australia-2023-09",
-    "organisation": "Pizza Hut Australia",
-    "sector": "Retail / food delivery",
-    "date_hit_text": "Early Sep 2023 (when Pizza Hut became aware)",
-    "est_hit_date": "2023-09-01",
-    "date_disclosed": "2023-09-20",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Unauthorised access to customer data",
-    "impact": "Customer records and online orders exposed for about 193,000 customers: names, delivery addresses and instructions, emails and phone numbers; encrypted card numbers and passwords for account holders.",
-    "records_impacted": 193000,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Yahoo Finance AU (20 Sep 2023)",
-        "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
-      },
-      {
-        "label": "Cyber Daily (20 Sep 2023)",
-        "url": "https://www.cyberdaily.au/security/9587-pizza-hut-warns-customers-of-possible-data-breach"
-      }
-    ],
-    "notes": "Hit date approximate. Disclosed by email to customers on 20 Sep 2023; no official web statement found, so two outlets quoting the email are used. ShinyHunters claimed 30M+ order records and 1M+ customers (unverified claim; not counted).",
-    "country": "AU",
-    "aliases": [
-      "Pizza Hut"
-    ],
-    "location": {
-      "city": "Sydney",
-      "lat": -33.87,
-      "lon": 151.21
-    },
-    "logo": "assets/logos/pizza-hut-australia.webp"
-  },
-  {
-    "slug": "unitingcare-queensland-2021-04",
-    "organisation": "UnitingCare Queensland",
-    "sector": "Healthcare / Aged care",
-    "date_hit_text": "Sunday 25 April 2021",
-    "est_hit_date": "2021-04-25",
-    "date_disclosed": "2021-04-26",
-    "status": "Contained",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware (REvil/Sodinokibi)",
-    "impact": "IT systems at hospitals (including The Wesley and St Andrew's War Memorial) and aged care homes taken offline; staff switched to paper; some services rescheduled.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "iTnews (26 Apr 2021)",
-        "url": "https://www.itnews.com.au/news/unitingcare-queensland-hit-by-cyber-attack-563812"
-      },
-      {
-        "label": "Computer Weekly (27 Apr 2021)",
-        "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
-      }
-    ],
-    "notes": "UnitingCare confirmed REvil on 6 May 2021 (iTnews). Status Contained: key systems were restored over following weeks; data theft was not confirmed in the cited sources.",
-    "country": "AU",
-    "aliases": [
-      "UCQ",
-      "UnitingCare"
-    ],
-    "location": {
-      "city": "Brisbane",
-      "lat": -27.47,
-      "lon": 153.03
-    }
-  },
-  {
-    "slug": "cs-energy-2021-11",
-    "organisation": "CS Energy",
-    "sector": "Energy",
-    "date_hit_text": "Saturday 27 November 2021",
-    "est_hit_date": "2021-11-27",
-    "date_disclosed": "2021-11-30",
-    "status": "Contained",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware",
-    "impact": "Corporate IT network infected; Callide and Kogan Creek power stations kept generating and customers' supply was not affected.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "CS Energy: responds to cyber security incident (30 Nov 2021)",
-        "url": "https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident"
-      },
-      {
-        "label": "iTnews (30 Nov 2021)",
-        "url": "https://www.itnews.com.au/news/queenslands-cs-energy-has-its-corporate-systems-infected-by-ransomware-573352"
-      }
-    ],
-    "notes": "Queensland government-owned generator. Contained by segregating the corporate network. Conti was reported to have claimed the attack (not confirmed by CS Energy).",
-    "country": "AU",
-    "aliases": [
-      "CS Energy Queensland"
-    ],
-    "location": {
-      "city": "Brisbane",
-      "lat": -27.47,
-      "lon": 153.03
-    },
-    "logo": "assets/logos/cs-energy.webp"
-  },
-  {
-    "slug": "frontier-software-2021-12",
-    "organisation": "Frontier Software (SA Government payroll)",
-    "sector": "Government / Payroll software",
-    "date_hit_text": "Nov 2021",
-    "est_hit_date": "2021-11-01",
-    "date_disclosed": "2021-12-10",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware / data theft at payroll provider",
-    "impact": "Payroll data of at least 38,000 and up to 80,000 SA Government employees stolen: names, DOB, tax file numbers, addresses, bank details and pay information.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "iTnews (10 Dec 2021)",
-        "url": "https://www.itnews.com.au/news/sa-gov-employee-data-stolen-in-frontier-software-ransomware-attack-573880"
-      },
-      {
-        "label": "InDaily (10 Dec 2021)",
-        "url": "https://www.indailysa.com.au/news/archive/2021/12/10/cyber-attack-steals-personal-data-of-up-to-80000-sa-public-servants"
-      }
-    ],
-    "notes": "Hit date approximate (attack reported as 'last month'). Disclosed by the SA Government on 10 Dec 2021; no official page found, so two outlets are used. Count was still being refined at disclosure, so records_impacted is null.",
-    "country": "AU",
-    "aliases": [
-      "Frontier Software",
-      "SA Government payroll"
-    ],
-    "location": {
-      "city": "Melbourne",
-      "lat": -37.81,
-      "lon": 144.96
-    }
-  },
-  {
-    "slug": "crown-resorts-2023-03",
-    "organisation": "Crown Resorts",
-    "sector": "Entertainment",
-    "date_hit_text": "Not disclosed; linked to the GoAnywhere MFT zero-day exploited from late Jan 2023",
-    "est_hit_date": null,
-    "date_disclosed": "2023-03-28",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Third-party file transfer exploitation (GoAnywhere MFT, Clop)",
-    "impact": "Ransomware group claimed to hold a limited number of Crown files; Crown said no customer data was compromised and operations were unaffected.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Cyber Daily (28 Mar 2023)",
-        "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
-      },
-      {
-        "label": "Cybersecurity Dive (30 Mar 2023)",
-        "url": "https://www.cybersecuritydive.com/news/crown-resorts-clop-ransomware/646419/"
-      }
-    ],
-    "notes": "Crown confirmed the incident to media; no official web statement found. Hit date not disclosed.",
-    "country": "AU",
-    "aliases": [
-      "Crown",
-      "Crown Casino"
-    ],
-    "location": {
-      "city": "Melbourne",
-      "lat": -37.82,
-      "lon": 144.96
-    },
-    "logo": "assets/logos/crown-resorts.webp"
-  },
-  {
-    "slug": "university-of-notre-dame-australia-2025-01",
-    "organisation": "University of Notre Dame Australia",
-    "sector": "Education",
-    "date_hit_text": "Week before 28 Jan 2025 (MFA service incident)",
-    "est_hit_date": "2025-01-20",
-    "date_disclosed": "2025-01-28",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Cyber attack (Fog ransomware group claimed)",
-    "impact": "Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Notre Dame: Cyber incident update (27 Mar 2025)",
-        "url": "https://www.notredame.edu.au/news-items/statement-from-the-university-of-notre-dame-australia-cyber-incident-update"
-      },
-      {
-        "label": "Cyber Daily (4 Feb 2025)",
-        "url": "https://www.cyberdaily.au/security/11665-the-university-of-notre-dame-australia-confirms-cyber-incident"
-      }
-    ],
-    "notes": "Hit date approximate. First reported 28 Jan 2025. Fog ransomware group later claimed the attack (claim only).",
-    "country": "AU",
-    "aliases": [
-      "Notre Dame",
-      "UNDA"
-    ],
-    "location": {
-      "city": "Fremantle",
-      "lat": -32.06,
-      "lon": 115.75
-    },
-    "logo": "assets/logos/university-of-notre-dame-australia.webp"
-  },
-  {
-    "slug": "the-iconic-2024-01",
-    "organisation": "THE ICONIC",
-    "sector": "Retail / e-commerce",
-    "date_hit_text": "From Nov 2023 (fraudulent orders reported as far back as November)",
-    "est_hit_date": "2023-11-01",
-    "date_disclosed": "2024-01-10",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Credential stuffing",
-    "impact": "Criminals logged into customer accounts with passwords reused from other breaches and placed fraudulent orders; some customers lost over $1,000. The Iconic refunded affected orders and said its own systems were not breached.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Cyber Daily (10 Jan 2024)",
-        "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
-      },
-      {
-        "label": "SBS News (10 Jan 2024)",
-        "url": "https://www.sbs.com.au/news/article/the-iconic-has-been-hit-by-credential-stuffing-what-is-it-and-how-can-you-stay-safe/ssmjcwvwd"
-      }
-    ],
-    "notes": "Hit date approximate. No official web statement found; both outlets quote The Iconic. Number of affected accounts not published.",
-    "country": "AU",
-    "aliases": [
-      "The Iconic",
-      "Iconic"
-    ],
-    "location": {
-      "city": "Sydney",
-      "lat": -33.89,
-      "lon": 151.21
-    },
-    "logo": "assets/logos/the-iconic.webp"
-  },
-  {
-    "slug": "nsw-reconstruction-authority-2025-10",
-    "organisation": "NSW Reconstruction Authority",
-    "sector": "Government",
-    "date_hit_text": "12–15 March 2025",
-    "est_hit_date": "2025-03-12",
-    "date_disclosed": "2025-10-06",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Unauthorised disclosure (contractor uploaded data to ChatGPT)",
-    "impact": "A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.",
-    "records_impacted": 3000,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "NSW Government media release (6 Oct 2025)",
-        "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-reconstruction-authority/media-releases/northern-rivers-resilient-homes-program-data-breach"
-      },
-      {
-        "label": "Cyber Daily (8 Oct 2025)",
-        "url": "https://www.cyberdaily.au/security/12735-former-nsw-government-contractor-posted-flood-victim-data-to-chatgpt"
-      }
-    ],
-    "notes": "Hit date approximate (range). records_impacted is the official 'up to 3,000' estimate. No evidence the data was made public.",
-    "country": "AU",
-    "aliases": [
-      "NSW RA",
-      "Resilient Homes Program"
-    ],
-    "location": {
-      "city": "Parramatta",
-      "lat": -33.81,
-      "lon": 151.0
-    }
-  },
-  {
-    "slug": "marks-and-spencer-2025-04",
-    "organisation": "Marks & Spencer",
-    "sector": "Retail",
-    "date_hit_text": "Disruption surfaced around 21 April 2025 (attackers may have been inside since February)",
-    "est_hit_date": "2025-04-21",
-    "date_disclosed": "2025-04-22",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware (DragonForce) after social engineering via a third-party contractor; attributed by experts to Scattered Spider",
-    "impact": "Contactless payments and Click & Collect failed, then online orders were paused for about seven weeks. M&S confirmed on 13 May 2025 that customer contact details, dates of birth and order histories were taken. No card details or passwords.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "London Stock Exchange – M&S RNS: Cyber Incident Update",
-        "url": "https://www.londonstockexchange.com/news-article/MKS/cyber-incident-update/16999905"
-      },
-      {
-        "label": "The Register – M&S confirms customer data stolen",
-        "url": "https://theregister.com/2025/05/13/ms_confirms_customer_data_stolen/"
-      }
-    ],
-    "notes": "First disclosed to the London Stock Exchange on 22 April 2025 (UK time). Hit date approximate. Attribution to Scattered Spider is from experts and media, not M&S.",
-    "country": "UK",
-    "aliases": [
-      "M&S",
-      "Marks and Spencer",
-      "Scattered Spider",
-      "DragonForce"
-    ],
-    "location": {
-      "city": "London",
-      "lat": 51.52,
-      "lon": -0.18
-    },
-    "data_exposed": [
-      "name",
-      "email",
-      "phone",
-      "address",
-      "dob"
-    ],
-    "logo": "assets/logos/marks-spencer.webp"
-  },
-  {
-    "slug": "co-op-2025-04",
-    "organisation": "Co-op (Co-operative Group)",
-    "sector": "Retail",
-    "date_hit_text": "Late April 2025 (systems pulled offline before 30 April)",
-    "est_hit_date": null,
-    "date_disclosed": "2025-04-30",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Network intrusion and data theft; attributed by experts to Scattered Spider",
-    "impact": "Co-op shut down parts of its IT to stop the attack, causing empty shelves in some stores. In July 2025 its CEO confirmed the data of all 6.5 million members was stolen: names, addresses and contact details. No financial data.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "TechCrunch – Co-op confirms hackers stole all 6.5 million customer records",
-        "url": "https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records"
-      },
-      {
-        "label": "Computer Weekly – Co-op chief 'incredibly sorry' for theft of 6.5m members' data",
-        "url": "https://www.computerweekly.com/news/366627833/Co-op-chief-incredibly-sorry-for-theft-of-65m-members-data"
-      }
-    ],
-    "notes": "Co-op first said on 30 April 2025 that it had taken systems offline after attempted access. Start of access not disclosed.",
-    "country": "UK",
-    "aliases": [
-      "Co-op",
-      "Cooperative Group",
-      "Co-operative"
-    ],
-    "location": {
-      "city": "Manchester",
-      "lat": 53.49,
-      "lon": -2.24
-    },
-    "data_exposed": [
-      "name",
-      "email",
-      "phone",
-      "address"
-    ],
-    "logo": "assets/logos/co-op.webp"
-  },
-  {
-    "slug": "jaguar-land-rover-2025-09",
-    "organisation": "Jaguar Land Rover",
-    "sector": "Automotive / manufacturing",
-    "date_hit_text": "Weekend of 30–31 August 2025",
-    "est_hit_date": "2025-08-31",
-    "date_disclosed": "2025-09-02",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Cyber attack forcing a global IT shutdown; data theft claimed by 'Scattered Lapsus$ Hunters'",
-    "impact": "JLR shut down its systems and halted car production worldwide for about five weeks, hitting thousands of UK suppliers. The UK Government backed a £1.5bn loan guarantee. JLR later confirmed some data was affected.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "JLR – Statement on Cyber Incident",
-        "url": "https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident"
-      },
-      {
-        "label": "Infosecurity Magazine – Jaguar Land Rover cyber incident disrupts production",
-        "url": "https://www.infosecurity-magazine.com/news/jaguar-cyber-incident-disrupts/"
-      }
-    ],
-    "notes": "Statement issued 2 September 2025 (UK time). Production restarted in phases from early October 2025. Hit date approximate.",
-    "country": "UK",
-    "aliases": [
-      "JLR",
-      "Jaguar",
-      "Land Rover",
-      "Tata Motors"
-    ],
-    "location": {
-      "city": "Coventry",
-      "lat": 52.41,
-      "lon": -1.51
-    },
-    "logo": "assets/logos/jaguar-land-rover.webp"
-  },
-  {
-    "slug": "synnovis-2024-06",
-    "organisation": "Synnovis (NHS pathology, London)",
-    "sector": "Healthcare / pathology",
-    "date_hit_text": "Monday 3 June 2024",
-    "est_hit_date": "2024-06-03",
-    "date_disclosed": "2024-06-04",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware (Qilin)",
-    "impact": "Blood testing for King's College and Guy's and St Thomas' hospitals and GP practices in south-east London was crippled. More than 10,000 appointments and 1,700 operations were postponed, and stolen patient data was published.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "NHS England (London) – Statement on Synnovis ransomware cyber attack",
-        "url": "https://www.england.nhs.uk/london/2024/06/04/nhs-london-statement-on-synnovis-ransomware-cyber-attack/"
-      },
-      {
-        "label": "BleepingComputer – Synnovis notifies of data breach after 2024 ransomware attack",
-        "url": "https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/"
-      }
-    ],
-    "notes": "Around 900,000 patients' records were reportedly in the leaked data.",
-    "country": "UK",
-    "aliases": [
-      "Synnovis",
-      "Qilin",
-      "NHS London",
-      "Guy's and St Thomas'",
-      "King's College Hospital"
-    ],
-    "location": {
-      "city": "London",
-      "lat": 51.5,
-      "lon": -0.09
-    },
-    "data_exposed": [
-      "name",
-      "dob",
-      "health"
-    ]
-  },
-  {
-    "slug": "change-healthcare-2024-02",
-    "organisation": "Change Healthcare (UnitedHealth Group)",
-    "sector": "Healthcare / payments",
-    "date_hit_text": "Intruders in from about 12 February 2024; detected 21 February",
-    "est_hit_date": "2024-02-12",
-    "date_disclosed": "2024-02-21",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware (ALPHV/BlackCat) via stolen credentials on a remote-access portal without MFA",
-    "impact": "The largest US health data breach: about 190 million people. Prescription and claims processing across the US stalled for weeks. UnitedHealth paid a reported US$22m ransom.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "TechCrunch – How the ransomware attack at Change Healthcare went down: a timeline",
-        "url": "https://techcrunch.com/2025/01/27/how-the-ransomware-attack-at-Change-Healthcare-went-down-a-timeline/"
-      },
-      {
-        "label": "CTV News – UnitedHealth says hack at tech unit impacted 190 million people",
-        "url": "https://ctvnews.ca/business/article/unitedhealth-says-hack-at-tech-unit-impacted-190-million-people"
-      }
-    ],
-    "notes": "Disclosed 21 February 2024 (US time; 22 February in Australia). 190 million figure confirmed 24 January 2025.",
-    "country": "US",
-    "aliases": [
-      "Change Healthcare",
-      "UnitedHealth",
-      "Optum",
-      "ALPHV",
-      "BlackCat"
-    ],
-    "location": {
-      "city": "Nashville",
-      "lat": 36.16,
-      "lon": -86.78
-    },
-    "data_exposed": [
-      "name",
-      "address",
-      "phone",
-      "email",
-      "dob",
-      "health",
-      "financial"
-    ]
-  },
-  {
-    "slug": "colonial-pipeline-2021-05",
-    "organisation": "Colonial Pipeline",
-    "sector": "Energy",
-    "date_hit_text": "Friday 7 May 2021",
-    "est_hit_date": "2021-05-07",
-    "date_disclosed": "2021-05-08",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware (DarkSide) via a leaked VPN password",
-    "impact": "The largest US fuel pipeline shut down for six days, causing fuel shortages and panic buying on the US East Coast. Colonial paid about US$4.4m in ransom; the FBI later recovered part of it.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "US Department of Energy – Colonial Pipeline cyber incident",
-        "url": "https://www.energy.gov/ceser/colonial-pipeline-cyber-incident"
-      },
-      {
-        "label": "BleepingComputer – Largest U.S. pipeline shuts down operations after ransomware attack",
-        "url": "https://www.bleepingcomputer.com/news/security/largest-us-pipeline-shuts-down-operations-after-ransomware-attack/"
-      }
-    ],
-    "notes": "Public statement 8 May 2021 (US time).",
-    "country": "US",
-    "aliases": [
-      "Colonial",
-      "DarkSide"
-    ],
-    "location": {
-      "city": "Alpharetta",
-      "lat": 34.08,
-      "lon": -84.29
-    }
-  },
-  {
-    "slug": "powerschool-2025-01",
-    "organisation": "PowerSchool",
-    "sector": "Education technology",
-    "date_hit_text": "22–28 December 2024 (stolen support-portal credential)",
-    "est_hit_date": "2024-12-22",
-    "date_disclosed": "2025-01-07",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Data theft using a compromised credential on the PowerSource support portal; extortion",
-    "impact": "Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "The Register – Database tables of student, teacher info stolen from PowerSchool",
-        "url": "https://www.theregister.com/2025/01/09/powerschool_school_data/"
-      },
-      {
-        "label": "CBC News – Alberta schools among hundreds across North America hit by cyberattack",
-        "url": "https://www.cbc.ca/lite/story/1.7426747"
-      }
-    ],
-    "notes": "Breach window per the Toronto District School Board's notice. PowerSchool told customers on 7 January 2025 (US time). Also hit Canadian school boards.",
-    "country": "US",
-    "aliases": [
-      "PowerSchool",
-      "PowerSource"
-    ],
-    "location": {
-      "city": "Folsom",
-      "lat": 38.68,
-      "lon": -121.18
-    },
-    "data_exposed": [
-      "name",
-      "address",
-      "phone",
-      "email",
-      "dob",
-      "health"
-    ]
-  },
-  {
-    "slug": "manage-my-health-2025-12",
-    "organisation": "Manage My Health",
-    "sector": "Healthcare (patient portal)",
-    "date_hit_text": "End of December 2025 (attacker's claim posted 30 December)",
-    "est_hit_date": null,
-    "date_disclosed": "2025-12-31",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'",
-    "impact": "Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "NCSC New Zealand – ManageMyHealth cyber security breach involving patient information",
-        "url": "https://www.ncsc.govt.nz/news/managemyhealth-mmh-cyber-security-breach-involving-patient-information/"
-      },
-      {
-        "label": "RNZ – Manage My Health data breach: a timeline of what happened",
-        "url": "https://www.rnz.co.nz/news/top/584053/manage-my-health-data-breach-a-timeline-of-what-happened-and-everything-we-know-so-far"
-      }
-    ],
-    "notes": "Company confirmed the breach on 31 December 2025 (NZ time). Start of access not disclosed.",
-    "country": "NZ",
-    "aliases": [
-      "MMH",
-      "ManageMyHealth",
-      "Kazu"
-    ],
-    "location": {
-      "city": "Auckland",
-      "lat": -36.85,
-      "lon": 174.76
-    },
-    "data_exposed": [
-      "name",
-      "health"
-    ]
-  },
-  {
-    "slug": "waikato-dhb-2021-05",
-    "organisation": "Waikato District Health Board",
-    "sector": "Healthcare / public hospitals",
-    "date_hit_text": "Overnight 17–18 May 2021",
-    "est_hit_date": "2021-05-18",
-    "date_disclosed": "2021-05-18",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware",
-    "impact": "A full IT outage across Waikato's five hospitals: surgeries were cancelled and patients diverted for weeks. Stolen patient and staff data was later leaked.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "RNZ – Waikato hospitals hit by major technical outage",
-        "url": "https://www.rnz.co.nz/news/national/442795/waikato-hospitals-hit-by-major-technical-outage"
-      },
-      {
-        "label": "NZ Herald – Major cyber attack at Waikato District Health Board",
-        "url": "https://www.nzherald.co.nz/waikato-news/news/major-cyber-attack-at-waikato-district-health-board-all-clinical-services-affected/Y4W3S3LOQECJLU5Q6KCACS7DSE"
-      }
-    ],
-    "notes": null,
-    "country": "NZ",
-    "aliases": [
-      "Waikato DHB",
-      "Te Whatu Ora Waikato",
-      "Waikato Hospital"
-    ],
-    "location": {
-      "city": "Hamilton",
-      "lat": -37.79,
-      "lon": 175.28
-    },
-    "data_exposed": [
-      "name",
-      "health"
-    ]
-  },
-  {
-    "slug": "nova-scotia-power-2025-04",
-    "organisation": "Nova Scotia Power",
-    "sector": "Energy",
-    "date_hit_text": "19 March – 25 April 2025",
-    "est_hit_date": "2025-03-19",
-    "date_disclosed": "2025-04-28",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Ransomware and data theft",
-    "impact": "About 280,000 customers were notified that data was stolen, including bank account details, driver's licence and Social Insurance numbers. Smart-meter readings were disrupted for months.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Nova Scotia Power – Cyber incident updates",
-        "url": "https://www.nspower.ca/home---cyber"
-      },
-      {
-        "label": "The Record – Nearly 300,000 people were impacted by cyberattack on Nova Scotia Power",
-        "url": "https://therecord.media/thousands-impacted-cyber-nova-scotia"
-      }
-    ],
-    "notes": "Detected 25 April; first public statement 28 April 2025 (Canada time). Ransomware confirmed 23 May.",
-    "country": "CA",
-    "aliases": [
-      "NS Power",
-      "Emera"
-    ],
-    "location": {
-      "city": "Halifax",
-      "lat": 44.65,
-      "lon": -63.58
-    },
-    "data_exposed": [
-      "name",
-      "address",
-      "phone",
-      "email",
-      "drivers_licence",
-      "financial"
-    ],
-    "logo": "assets/logos/nova-scotia-power.webp"
-  },
-  {
-    "slug": "westjet-2025-06",
-    "organisation": "WestJet",
-    "sector": "Aviation",
-    "date_hit_text": "Friday 13 June 2025",
-    "est_hit_date": "2025-06-13",
-    "date_disclosed": "2025-06-13",
-    "status": "Resolved",
-    "disclosure_time_aedt": null,
-    "attack_type": "Network intrusion and data theft; attributed by the FBI and experts to Scattered Spider",
-    "impact": "About 1.2 million guests' personal and travel data was taken, including passport and ID details for some. No card numbers or passwords. The app and website were disrupted.",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "WestJet – Update on June 13, 2025 cybersecurity incident",
-        "url": "https://www.westjet.com/en-ca/news/2025/westjet-provides-update-on-june-13-2025-cybersecurity-incident"
-      },
-      {
-        "label": "BleepingComputer – WestJet confirms recent breach exposed customers' passports",
-        "url": "https://www.bleepingcomputer.com/news/security/westjet-confirms-recent-breach-exposed-customers-passports/"
-      }
-    ],
-    "notes": null,
-    "country": "CA",
-    "aliases": [
-      "WestJet",
-      "Scattered Spider"
-    ],
-    "location": {
-      "city": "Calgary",
-      "lat": 51.05,
-      "lon": -114.07
-    },
-    "data_exposed": [
-      "name",
-      "email",
-      "phone",
-      "address",
-      "dob",
-      "passport"
-    ],
-    "logo": "assets/logos/westjet.webp"
-  },
-  {
-    "slug": "crown-resorts-2026-12",
-    "organisation": "Crown Resorts",
-    "sector": "Entertainment",
-    "date_hit_text": "Not disclosed",
-    "est_hit_date": null,
-    "date_disclosed": "2026-12-03",
-    "status": "Investigating",
-    "disclosure_time_aedt": null,
-    "attack_type": "Third-party provider access",
-    "impact": "About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
-    "records_impacted": 10000,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Crown Resorts: Security Incident Update (3 Dec)",
-        "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
-      },
-      {
-        "label": "SmartCompany (11 Dec)",
-        "url": "https://www.smartcompany.com.au/information-technology/one-week-18-businesses-customer-records-list-of-australia-cyber-breach-attack/"
-      }
-    ],
-    "notes": "Provider not named; Crown says customers of several organisations worldwide were affected. Referred to AFP and ACSC; 12 months ID protection and IDCARE support. ~10,000 figure from SmartCompany, not Crown.",
-    "country": "AU",
-    "aliases": [
-      "Crown Rewards",
-      "Crown Melbourne",
-      "Crown Sydney",
-      "Crown Perth"
-    ],
-    "location": {
-      "city": "Melbourne",
-      "lat": -37.82,
-      "lon": 144.96
-    },
-    "logo": "assets/logos/crown-resorts.webp"
-  },
-  {
-    "slug": "virgin-australia-2026-12",
-    "organisation": "Virgin Australia",
-    "sector": "Aviation",
-    "date_hit_text": "Not disclosed",
-    "est_hit_date": null,
-    "date_disclosed": "2026-12-11",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Third-party provider access",
-    "impact": "Current and former employees and contractors: names, work email addresses and job titles; airline's own systems and operations unaffected",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Reuters factbox via StreetInsider (11 Dec)",
-        "url": "https://www.streetinsider.com/Reuters/Factbox-Australian+cyber+breaches+mount+in+2026/27436273.html"
-      },
-      {
-        "label": "SBS News (12 Dec)",
-        "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
-      }
-    ],
-    "notes": "No official notice found; both outlets report Virgin's statement. Staff data only, no customer data reported. Provider not named.",
-    "country": "AU",
-    "aliases": [
-      "Virgin"
-    ],
-    "data_exposed": [
-      "name",
-      "email"
-    ],
-    "location": {
-      "city": "Brisbane",
-      "lat": -27.4,
-      "lon": 153.12
-    }
-  },
-  {
-    "slug": "bazaarvoice-2026-12",
-    "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
-    "sector": "Technology / retail services",
-    "date_hit_text": "15–22 Oct 2026",
-    "est_hit_date": "2026-10-15",
-    "date_disclosed": "2026-12-02",
-    "status": "Unknown",
-    "disclosure_time_aedt": null,
-    "attack_type": "Third-party platform breach",
-    "impact": "Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "ChannelNews (10 Dec)",
-        "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
-      },
-      {
-        "label": "Cyber Daily (1 Dec)",
-        "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
-      }
-    ],
-    "notes": "Hit date approximate (access window 15–22 Oct). Retailers notified from 28 Nov; public notice 2 Dec (US time). Number of Australian customers not disclosed; JB Hi-Fi and Officeworks have made no public statement.",
-    "country": "GLOBAL",
-    "aliases": [
-      "JB Hi-Fi",
-      "Officeworks"
-    ],
-    "data_exposed": [
-      "name",
-      "email"
-    ],
-    "location": {
-      "city": "Austin",
-      "lat": 30.27,
-      "lon": -97.74
-    }
-  },
-  {
-    "slug": "tasmanian-government-2026-12",
-    "organisation": "Tasmanian Government",
-    "sector": "Government",
-    "date_hit_text": "Overnight 11–12 Dec 2026",
-    "est_hit_date": "2026-12-11",
-    "date_disclosed": "2026-12-12",
-    "status": "Contained",
-    "disclosure_time_aedt": null,
-    "attack_type": "Unauthorised access to internal ICT system",
-    "impact": "Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services",
-    "records_impacted": null,
-    "unverified": false,
-    "sources": [
-      {
-        "label": "Tasmanian Government release via National Tribune (12 Dec)",
-        "url": "https://www.nationaltribune.com.au/cybersecurity-incident-confirmed-overnight"
-      },
-      {
-        "label": "ABC News (12 Dec)",
-        "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
-      }
-    ],
-    "notes": "Hit date approximate (identified overnight). Department not named; confirmed by Science Minister Felix Ellis. Investigations continuing with the Australian Government.",
-    "country": "AU",
-    "aliases": [
-      "Tasmania",
-      "Tas Government"
-    ],
-    "location": {
-      "city": "Hobart",
-      "lat": -42.88,
-      "lon": 147.33
     }
   }
 ]

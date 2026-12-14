@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-14",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "australian-finance-group-brokerengine-2026-12",
+  "organisation": "Australian Finance Group (AFG) – BrokerEngine",
+  "aliases": [
+   "AFG",
+   "BrokerEngine",
+   "Australian Finance Group"
+  ],
+  "sector": "Financial services (mortgage aggregation)",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Suspicious activity / unauthorised access to a platform",
+  "impact": "AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "12 December 2026 (suspicious activity identified)",
+  "est_hit_date": "2026-12-12",
+  "date_disclosed": "2026-12-14",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Perth",
+   "lat": -31.95,
+   "lon": 115.86
+  },
+  "sources": [
+   {
+    "label": "AFG ASX announcement (via Kalkine Media)",
+    "url": "https://kalkinemedia.com/au/news/announcements/australian-finance-group-reports-cybersecurity-breach-impacting-brokerengine-platform"
+   },
+   {
+    "label": "SmartCompany",
+    "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+   },
+   {
+    "label": "Grafa",
+    "url": "https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident",
+    "archive": "https://web.archive.org/web/20261214034628/https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident"
+   },
+   {
+    "label": "StockWire X",
+    "url": "https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/"
+   }
+  ],
+  "updates": [],
+  "notes": "AFG says it has found no evidence so far that broker or customer personal information was accessed or taken, but warned this could change as the investigation continues. This is separate from the 11 Dec broker-website incident. [auto-added by weekly incident search]",
+  "sector_slug": "financial-services",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-brokerengine-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/australian-finance-group-brokerengine-2026-12.png",
+  "logo": null
+ }
+}

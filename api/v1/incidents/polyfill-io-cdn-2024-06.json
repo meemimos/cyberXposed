@@ -35,7 +35,8 @@
   "sources": [
    {
     "label": "Sansec – Polyfill supply chain attack hits 100K+ sites",
-    "url": "https://sansec.io/research/polyfill-supply-chain-attack"
+    "url": "https://sansec.io/research/polyfill-supply-chain-attack",
+    "archive": "https://web.archive.org/web/20261127100458/https://sansec.io/research/polyfill-supply-chain-attack"
    },
    {
     "label": "BleepingComputer – Polyfill.io JavaScript supply chain attack impacts over 100K sites",

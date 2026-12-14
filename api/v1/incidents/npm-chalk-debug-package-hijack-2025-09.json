@@ -40,7 +40,8 @@
   "sources": [
    {
     "label": "Semgrep – chalk, debug and color on npm compromised in new supply chain attack",
-    "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack"
+    "url": "https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack",
+    "archive": "https://web.archive.org/web/20261204100152/https://semgrep.dev/blog/2025/chalk-debug-and-color-on-npm-compromised-in-new-supply-chain-attack/"
    },
    {
     "label": "The Register – npm developer phished; popular packages hijacked (8 Sep 2025)",

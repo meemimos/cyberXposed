@@ -5,8 +5,27 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the financial services sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 19 Nov 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/financial-services.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Australian Finance Group (AFG) – BrokerEngine took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/</guid>
+<pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+<description>Australian Finance Group (AFG) – BrokerEngine (Financial services (mortgage aggregation)): Suspicious activity / unauthorised access to a platform. AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>policy</category>
+</item>
+<item>
+<title>Australian Finance Group (AFG) – broker websites cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Australian Finance Group (AFG) – broker websites (Financial services (mortgage aggregation)): Unauthorised access to web forms on two ancillary websites. An intruder accessed data that 13 brokers had submitted through online forms on two ancillary AFG websites. AFG took both sites offline and is contacting the brokers directly. AFG says no customer information was taken and its other platforms were not accessed.</description>
+<category>data-breach</category>
+<category>financial</category>
+</item>
 <item>
 <title>Bell Financial Group cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</link>

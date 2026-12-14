@@ -5,14 +5,40 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the government sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Fri, 11 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/government.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Queensland Department of Transport and Main Roads (Maritime Safety Queensland) told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/</guid>
+<pubDate>Sat, 12 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Department of Transport and Main Roads (Maritime Safety Queensland) (Government (Queensland)): Suspected intrusion into geographical information systems. A suspected cyber incident targeted geographical information systems at Maritime Services Queensland, part of the Department of Transport and Main Roads. The minister said there had been no compromise of that data.</description>
+<category>government</category>
+</item>
 <item>
 <title>Tasmanian Government took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/</guid>
 <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
 <description>Tasmanian Government (Government): Unauthorised access to internal ICT system. Internal ICT system supporting routine technology functions isolated; government says no personal data compromised and no disruption to services</description>
+<category>government</category>
+</item>
+<item>
+<title>Queensland Rural and Industry Development Authority (QRIDA) told the public the same day</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/</guid>
+<pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Rural and Industry Development Authority (QRIDA) (Government (Queensland)): Unauthorised access to online grants portal. Twelve individual profiles in QRIDA's Apply Online grants portal were accessed without authorisation. The portal was taken offline within an hour and the people affected were contacted.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>government</category>
+</item>
+<item>
+<title>Queensland Parliament took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Parliament (Government (Queensland legislature)): Attempted intrusion followed by DDoS. The Clerk of Parliament said Parliament was attacked 'reasonably seriously' on Thursday. The attack seemed to be stopped around the time systems were patched and rebooted. On Friday it turned into a DDoS attack, and the website was taken offline while safety checks were done.</description>
 <category>government</category>
 </item>
 <item>

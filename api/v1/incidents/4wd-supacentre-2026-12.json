@@ -44,11 +44,13 @@
   "sources": [
    {
     "label": "Yahoo News AU",
-    "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
+    "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html",
+    "archive": "https://web.archive.org/web/20261211193846/https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
    },
    {
     "label": "4X4 Australia",
-    "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
+    "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details",
+    "archive": "https://web.archive.org/web/20261210220626/https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
    }
   ],
   "updates": [],

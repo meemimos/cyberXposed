@@ -41,11 +41,13 @@
   "sources": [
    {
     "label": "PetSure",
-    "url": "https://petsure.com.au/"
+    "url": "https://petsure.com.au/",
+    "archive": "https://web.archive.org/web/20260809171759/https://petsure.com.au/"
    },
    {
     "label": "Alias News",
-    "url": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
+    "url": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/",
+    "archive": "https://web.archive.org/web/20261210215607/https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
    }
   ],
   "updates": [],

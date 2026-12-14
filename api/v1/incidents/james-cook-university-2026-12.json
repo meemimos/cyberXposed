@@ -41,11 +41,13 @@
   "sources": [
    {
     "label": "AsiaOne",
-    "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
+    "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students",
+    "archive": "https://web.archive.org/web/20261210104756/https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
    },
    {
     "label": "The Straits Times (via Yahoo News SG)",
-    "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
+    "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html",
+    "archive": "https://web.archive.org/web/20261211222144/https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
    }
   ],
   "updates": [],

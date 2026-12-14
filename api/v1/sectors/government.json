@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-12",
-  "count": 9,
+  "updated": "2026-12-13",
+  "count": 12,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,59 @@
   "sector": "government"
  },
  "data": [
+  {
+   "slug": "queensland-department-of-transport-and-2026-12",
+   "organisation": "Queensland Department of Transport and Main Roads (Maritime Safety Queensland)",
+   "aliases": [
+    "TMR",
+    "Department of Transport and Main Roads",
+    "Maritime Safety Queensland",
+    "Maritime Services Queensland"
+   ],
+   "sector": "Government (Queensland)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Suspected intrusion into geographical information systems",
+   "impact": "A suspected cyber incident targeted geographical information systems at Maritime Services Queensland, part of the Department of Transport and Main Roads. The minister said there had been no compromise of that data.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "13 December 2026",
+   "est_hit_date": "2026-12-13",
+   "date_disclosed": "2026-12-13",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "ByteWire News",
+     "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+    },
+    {
+     "label": "News USA Today",
+     "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+    },
+    {
+     "label": "Archyde",
+     "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+    },
+    {
+     "label": "McGoo Magazine (13 Dec)",
+     "url": "https://www.mcgoo.com.au/hackers-took-11300-files-queensland-was-warned-9-months-ago/"
+    }
+   ],
+   "updates": [],
+   "notes": "Disclosed on Sunday by Minister Minnikin. This is separate from the Qld Department of Justice incident already tracked. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
+   "sector_slug": "government",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-department-of-transport-and-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-department-of-transport-and-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "tasmanian-government-2026-12",
    "organisation": "Tasmanian Government",
@@ -43,7 +96,8 @@
     },
     {
      "label": "ABC News (12 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+     "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+     "archive": "https://web.archive.org/web/20261212073545/https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
     }
    ],
    "updates": [],
@@ -53,6 +107,110 @@
    "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmanian-government-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/tasmanian-government-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "queensland-rural-and-industry-development-2026-12",
+   "organisation": "Queensland Rural and Industry Development Authority (QRIDA)",
+   "aliases": [
+    "QRIDA",
+    "Queensland Rural and Industry Development Authority"
+   ],
+   "sector": "Government (Queensland)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to online grants portal",
+   "impact": "Twelve individual profiles in QRIDA's Apply Online grants portal were accessed without authorisation. The portal was taken offline within an hour and the people affected were contacted.",
+   "records_impacted": 12,
+   "data_exposed": null,
+   "date_hit_text": "12 December 2026",
+   "est_hit_date": "2026-12-12",
+   "date_disclosed": "2026-12-12",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+     "archive": "https://web.archive.org/web/20261213124109/https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+    },
+    {
+     "label": "News USA Today",
+     "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+    },
+    {
+     "label": "Particle",
+     "url": "https://particle.news/story/queensland-justice-files-stolen-in-microsoft-teams-phishing-attack"
+    },
+    {
+     "label": "Matrix News",
+     "url": "https://web.matrixnews.in/news/ksdexcxptdqpw/queensland-cyberattack-exposes-confidential-details-in-court-files"
+    }
+   ],
+   "updates": [],
+   "notes": "Announced by Minister Steve Minnikin at a Saturday media conference. The government says this is unrelated to the Qld Department of Justice phishing incident (already tracked) and found no evidence of wider compromise of QRIDA systems. The kinds of personal information involved were not specified. [auto-added by weekly incident search]",
+   "sector_slug": "government",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-rural-and-industry-development-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-rural-and-industry-development-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "queensland-parliament-2026-12",
+   "organisation": "Queensland Parliament",
+   "aliases": [
+    "Queensland Parliament",
+    "Qld Parliament",
+    "Parliament of Queensland"
+   ],
+   "sector": "Government (Queensland legislature)",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Attempted intrusion followed by DDoS",
+   "impact": "The Clerk of Parliament said Parliament was attacked 'reasonably seriously' on Thursday. The attack seemed to be stopped around the time systems were patched and rebooted. On Friday it turned into a DDoS attack, and the website was taken offline while safety checks were done.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "10 December 2026 (attack), shifting to DDoS on 11 December",
+   "est_hit_date": "2026-12-10",
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.48,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "WiseVoter",
+     "url": "https://wisevoter.com/world/au/qld/2026/12/11/queensland-parliament-website-cyberattack"
+    },
+    {
+     "label": "The Circuitry",
+     "url": "https://thecircuitry.to/brief/c6289db1-a190-4e2b-ac35-3a5606e3ac9d"
+    },
+    {
+     "label": "Matrix News (citing SMH)",
+     "url": "https://web.matrixnews.in/news/lor2j7tboebgs/queensland-parliament-takes-website-offline-after-cyberattack"
+    },
+    {
+     "label": "Feedzop",
+     "url": "https://www.feedzop.com/en-in/news/technology/queensland-parliament-website-down-amid-cyber-attack"
+    }
+   ],
+   "updates": [],
+   "notes": "Reports say the attackers tried to access data and systems but failed. Confirmed by Clerk of Parliament Neil Laurie. [auto-added by weekly incident search]",
+   "sector_slug": "government",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-parliament-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-parliament-2026-12.png",
    "logo": null
   },
   {
@@ -93,7 +251,8 @@
     },
     {
      "label": "The Nightly (hacks list)",
-     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+     "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
     }
    ],
    "updates": [],
@@ -132,11 +291,13 @@
    "sources": [
     {
      "label": "ABC News (11 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
+     "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414",
+     "archive": "https://web.archive.org/web/20261212024902/https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
     },
     {
      "label": "ABC News live blog (10 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "archive": "https://web.archive.org/web/20261212060635/https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
     }
    ],
    "updates": [],
@@ -178,7 +339,8 @@
    "sources": [
     {
      "label": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
+     "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174",
+     "archive": "https://web.archive.org/web/20261121060923/https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
     },
     {
      "label": "SBS News",
@@ -268,7 +430,8 @@
    "sources": [
     {
      "label": "NSW DCJ media release",
-     "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
+     "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html",
+     "archive": "https://web.archive.org/web/20260311220657/https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
     },
     {
      "label": "iTnews",
@@ -313,7 +476,8 @@
    "sources": [
     {
      "label": "Court Services Victoria statement (2 Jan 2024)",
-     "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
+     "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf",
+     "archive": "https://web.archive.org/web/20250910234800/https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
     },
     {
      "label": "RNZ",
@@ -365,7 +529,8 @@
     },
     {
      "label": "The Record - Tasmania data breach: Clop, 150,000 affected",
-     "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected"
+     "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected",
+     "archive": "https://web.archive.org/web/20261208070058/https://therecord.media/tasmania-data-breach-clop-150000-affected"
     }
    ],
    "updates": [],

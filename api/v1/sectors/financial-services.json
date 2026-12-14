@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-11-20",
-  "count": 3,
+  "updated": "2026-12-14",
+  "count": 5,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,111 @@
   "sector": "financial-services"
  },
  "data": [
+  {
+   "slug": "australian-finance-group-brokerengine-2026-12",
+   "organisation": "Australian Finance Group (AFG) – BrokerEngine",
+   "aliases": [
+    "AFG",
+    "BrokerEngine",
+    "Australian Finance Group"
+   ],
+   "sector": "Financial services (mortgage aggregation)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Suspicious activity / unauthorised access to a platform",
+   "impact": "AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "12 December 2026 (suspicious activity identified)",
+   "est_hit_date": "2026-12-12",
+   "date_disclosed": "2026-12-14",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Perth",
+    "lat": -31.95,
+    "lon": 115.86
+   },
+   "sources": [
+    {
+     "label": "AFG ASX announcement (via Kalkine Media)",
+     "url": "https://kalkinemedia.com/au/news/announcements/australian-finance-group-reports-cybersecurity-breach-impacting-brokerengine-platform"
+    },
+    {
+     "label": "SmartCompany",
+     "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+    },
+    {
+     "label": "Grafa",
+     "url": "https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident",
+     "archive": "https://web.archive.org/web/20261214034628/https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident"
+    },
+    {
+     "label": "StockWire X",
+     "url": "https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/"
+    }
+   ],
+   "updates": [],
+   "notes": "AFG says it has found no evidence so far that broker or customer personal information was accessed or taken, but warned this could change as the investigation continues. This is separate from the 11 Dec broker-website incident. [auto-added by weekly incident search]",
+   "sector_slug": "financial-services",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-brokerengine-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/australian-finance-group-brokerengine-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "australian-finance-group-broker-websites-2026-12",
+   "organisation": "Australian Finance Group (AFG) – broker websites",
+   "aliases": [
+    "AFG",
+    "Australian Finance Group",
+    "Australian Finance Group Ltd"
+   ],
+   "sector": "Financial services (mortgage aggregation)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to web forms on two ancillary websites",
+   "impact": "An intruder accessed data that 13 brokers had submitted through online forms on two ancillary AFG websites. AFG took both sites offline and is contacting the brokers directly. AFG says no customer information was taken and its other platforms were not accessed.",
+   "records_impacted": 13,
+   "data_exposed": null,
+   "date_hit_text": "Shortly before 11 December 2026 (unauthorised access was brief and detected the same day)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Perth",
+    "lat": -31.95,
+    "lon": 115.86
+   },
+   "sources": [
+    {
+     "label": "The Adviser",
+     "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach"
+    },
+    {
+     "label": "Insurance Business Australia",
+     "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/mortgage-aggregator-confirms-cyber-breach-600921.aspx"
+    },
+    {
+     "label": "Trusted Mortgage Capital (citing Broker Daily)",
+     "url": "https://www.trustedmortgagecapital.com/afg-confirms-broker-data-accessed-in-cyber-breach/"
+    },
+    {
+     "label": "WiseVoter",
+     "url": "https://wisevoter.com/world/au/2026/12/11/australian-finance-group-broker-sites-breach"
+    }
+   ],
+   "updates": [],
+   "notes": "This is a separate incident from AFG's 14 Dec BrokerEngine disclosure. AFG has not said what kinds of broker data were accessed, and has not named the websites or explained how the breach happened. The 13 records belong to brokers, not customers. [auto-added by weekly incident search]",
+   "sector_slug": "financial-services",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-broker-websites-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/australian-finance-group-broker-websites-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "bell-financial-group-2026-11",
    "organisation": "Bell Financial Group",
@@ -90,7 +195,8 @@
    "sources": [
     {
      "label": "Rest account security update",
-     "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update"
+     "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update",
+     "archive": "https://web.archive.org/web/20250405194856/https://rest.com.au/why-rest/about-rest/news/account-security-update"
     },
     {
      "label": "iTnews",

@@ -43,7 +43,8 @@
   "sources": [
    {
     "label": "Qantas ASX announcement (2 Jul 2025)",
-    "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+    "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf",
+    "archive": "https://web.archive.org/web/20250702010801/https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
    },
    {
     "label": "Cyber Daily",
@@ -57,7 +58,8 @@
     "summary": "Reported a cyber attack on a third-party platform used by a contact centre; said the attack was contained.",
     "source": {
      "label": "Qantas ASX announcement (2 Jul 2025)",
-     "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+     "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf",
+     "archive": "https://web.archive.org/web/20250702010801/https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
     }
    },
    {

@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-13",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "tafe-queensland-2026-12",
+  "organisation": "TAFE Queensland",
+  "aliases": [
+   "TAFE Queensland",
+   "TAFE Qld"
+  ],
+  "sector": "Education (vocational)",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Suspected intrusion / cyber incident",
+  "impact": "The Queensland Government announced a new cyber incident affecting TAFE Queensland. Early investigation found no data loss.",
+  "records_impacted": null,
+  "data_exposed": [],
+  "date_hit_text": "Weekend of 12–13 December 2026",
+  "est_hit_date": "2026-12-12",
+  "date_disclosed": "2026-12-13",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "ByteWire News",
+    "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+   },
+   {
+    "label": "Archyde",
+    "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+   },
+   {
+    "label": "News USA Today",
+    "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+   },
+   {
+    "label": "McGoo Magazine (13 Dec)",
+    "url": "https://www.mcgoo.com.au/hackers-took-11300-files-queensland-was-warned-9-months-ago/"
+   }
+  ],
+  "updates": [],
+  "notes": "Hit date approximate. Disclosed on Sunday morning by Minister Minnikin, who said there was no data loss 'at this stage'. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
+  "sector_slug": "education",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/tafe-queensland-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tafe-queensland-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/tafe-queensland-2026-12.png",
+  "logo": null
+ }
+}

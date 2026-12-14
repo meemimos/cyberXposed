@@ -36,7 +36,8 @@
   "sources": [
    {
     "label": "Yahoo Finance AU (20 Sep 2023)",
-    "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
+    "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html",
+    "archive": "https://web.archive.org/web/20250723194155/https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
    },
    {
     "label": "Cyber Daily (20 Sep 2023)",
