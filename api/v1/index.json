@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-12",
-  "count": 100,
+  "updated": "2026-12-14",
+  "count": 108,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -50,6 +50,7 @@
   "legal-services",
   "logistics",
   "media",
+  "not-for-profit",
   "online-marketplace",
   "professional-services",
   "retail",

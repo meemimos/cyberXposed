@@ -41,7 +41,8 @@
    "sources": [
     {
      "label": "JLR – Statement on Cyber Incident",
-     "url": "https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident"
+     "url": "https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident",
+     "archive": "https://web.archive.org/web/20261208164205/https://media.jlr.com/corporate/news/2025/09/statement-cyber-incident"
     },
     {
      "label": "Infosecurity Magazine – Jaguar Land Rover cyber incident disrupts production",
@@ -90,7 +91,8 @@
    "sources": [
     {
      "label": "TechCrunch – Co-op confirms hackers stole all 6.5 million customer records",
-     "url": "https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records"
+     "url": "https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records",
+     "archive": "https://web.archive.org/web/20260915141627/https://techcrunch.com/2025/07/16/uk-retail-giant-co-op-confirms-hackers-stole-all-6-5-million-customer-records/"
     },
     {
      "label": "Computer Weekly – Co-op chief 'incredibly sorry' for theft of 6.5m members' data",
@@ -145,7 +147,8 @@
     },
     {
      "label": "The Register – M&S confirms customer data stolen",
-     "url": "https://theregister.com/2025/05/13/ms_confirms_customer_data_stolen/"
+     "url": "https://theregister.com/2025/05/13/ms_confirms_customer_data_stolen/",
+     "archive": "https://web.archive.org/web/20260320130628/https://www.theregister.com/2025/05/13/ms_confirms_customer_data_stolen/"
     }
    ],
    "updates": [],

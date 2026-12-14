@@ -44,11 +44,13 @@
    "sources": [
     {
      "label": "BleepingComputer",
-     "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+     "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+     "archive": "https://web.archive.org/web/20261209020658/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     },
     {
      "label": "DoorDash AU notice",
-     "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
+     "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident",
+     "archive": "https://web.archive.org/web/20261212034157/https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
     }
    ],
    "updates": [],

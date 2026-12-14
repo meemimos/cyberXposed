@@ -39,7 +39,8 @@
   "sources": [
    {
     "label": "Google Cloud / GTIG – Widespread Data Theft Targets Salesforce Instances via Salesloft Drift",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en",
+    "archive": "https://web.archive.org/web/20261211164037/https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
    },
    {
     "label": "SecurityWeek – Hundreds of Salesforce customers hit by widespread data theft campaign",

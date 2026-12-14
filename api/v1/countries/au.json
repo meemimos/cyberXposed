@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-12",
-  "count": 74,
+  "updated": "2026-12-14",
+  "count": 82,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,155 @@
   "country": "AU"
  },
  "data": [
+  {
+   "slug": "australian-finance-group-brokerengine-2026-12",
+   "organisation": "Australian Finance Group (AFG) – BrokerEngine",
+   "aliases": [
+    "AFG",
+    "BrokerEngine",
+    "Australian Finance Group"
+   ],
+   "sector": "Financial services (mortgage aggregation)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Suspicious activity / unauthorised access to a platform",
+   "impact": "AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "12 December 2026 (suspicious activity identified)",
+   "est_hit_date": "2026-12-12",
+   "date_disclosed": "2026-12-14",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Perth",
+    "lat": -31.95,
+    "lon": 115.86
+   },
+   "sources": [
+    {
+     "label": "AFG ASX announcement (via Kalkine Media)",
+     "url": "https://kalkinemedia.com/au/news/announcements/australian-finance-group-reports-cybersecurity-breach-impacting-brokerengine-platform"
+    },
+    {
+     "label": "SmartCompany",
+     "url": "https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/"
+    },
+    {
+     "label": "Grafa",
+     "url": "https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident",
+     "archive": "https://web.archive.org/web/20261214034628/https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident"
+    },
+    {
+     "label": "StockWire X",
+     "url": "https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/"
+    }
+   ],
+   "updates": [],
+   "notes": "AFG says it has found no evidence so far that broker or customer personal information was accessed or taken, but warned this could change as the investigation continues. This is separate from the 11 Dec broker-website incident. [auto-added by weekly incident search]",
+   "sector_slug": "financial-services",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-brokerengine-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/australian-finance-group-brokerengine-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "tafe-queensland-2026-12",
+   "organisation": "TAFE Queensland",
+   "aliases": [
+    "TAFE Queensland",
+    "TAFE Qld"
+   ],
+   "sector": "Education (vocational)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Suspected intrusion / cyber incident",
+   "impact": "The Queensland Government announced a new cyber incident affecting TAFE Queensland. Early investigation found no data loss.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "Weekend of 12–13 December 2026",
+   "est_hit_date": "2026-12-12",
+   "date_disclosed": "2026-12-13",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "ByteWire News",
+     "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+    },
+    {
+     "label": "Archyde",
+     "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+    },
+    {
+     "label": "News USA Today",
+     "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Disclosed on Sunday morning by Minister Minnikin, who said there was no data loss 'at this stage'. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
+   "sector_slug": "education",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/tafe-queensland-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tafe-queensland-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/tafe-queensland-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "queensland-department-of-transport-and-2026-12",
+   "organisation": "Queensland Department of Transport and Main Roads (Maritime Safety Queensland)",
+   "aliases": [
+    "TMR",
+    "Department of Transport and Main Roads",
+    "Maritime Safety Queensland",
+    "Maritime Services Queensland"
+   ],
+   "sector": "Government (Queensland)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Suspected intrusion into geographical information systems",
+   "impact": "A suspected cyber incident targeted geographical information systems at Maritime Services Queensland, part of the Department of Transport and Main Roads. The minister said there had been no compromise of that data.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "13 December 2026",
+   "est_hit_date": "2026-12-13",
+   "date_disclosed": "2026-12-13",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "ByteWire News",
+     "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+    },
+    {
+     "label": "News USA Today",
+     "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+    },
+    {
+     "label": "Archyde",
+     "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+    }
+   ],
+   "updates": [],
+   "notes": "Disclosed on Sunday by Minister Minnikin. This is separate from the Qld Department of Justice incident already tracked. Only secondary outlets were found, reporting ABC coverage. [auto-added by weekly incident search]",
+   "sector_slug": "government",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-department-of-transport-and-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-department-of-transport-and-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "tasmanian-government-2026-12",
    "organisation": "Tasmanian Government",
@@ -43,7 +192,8 @@
     },
     {
      "label": "ABC News (12 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+     "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074",
+     "archive": "https://web.archive.org/web/20261212073545/https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
     }
    ],
    "updates": [],
@@ -53,6 +203,112 @@
    "url": "https://cyberxposed.vercel.app/incident/tasmanian-government-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmanian-government-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/tasmanian-government-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "queensland-rural-and-industry-development-2026-12",
+   "organisation": "Queensland Rural and Industry Development Authority (QRIDA)",
+   "aliases": [
+    "QRIDA",
+    "Queensland Rural and Industry Development Authority"
+   ],
+   "sector": "Government (Queensland)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to online grants portal",
+   "impact": "Twelve individual profiles in QRIDA's Apply Online grants portal were accessed without authorisation. The portal was taken offline within an hour and the people affected were contacted.",
+   "records_impacted": 12,
+   "data_exposed": null,
+   "date_hit_text": "12 December 2026",
+   "est_hit_date": "2026-12-12",
+   "date_disclosed": "2026-12-12",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+     "archive": "https://web.archive.org/web/20261213124109/https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+    },
+    {
+     "label": "News USA Today",
+     "url": "https://news-usa.today/queensland-justice-department-breach-exposes-12-victims-as-four-agencies-report-cyber-attacks/"
+    },
+    {
+     "label": "Particle",
+     "url": "https://particle.news/story/queensland-justice-files-stolen-in-microsoft-teams-phishing-attack"
+    },
+    {
+     "label": "Matrix News",
+     "url": "https://web.matrixnews.in/news/ksdexcxptdqpw/queensland-cyberattack-exposes-confidential-details-in-court-files"
+    }
+   ],
+   "updates": [],
+   "notes": "Announced by Minister Steve Minnikin at a Saturday media conference. The government says this is unrelated to the Qld Department of Justice phishing incident (already tracked) and found no evidence of wider compromise of QRIDA systems. The kinds of personal information involved were not specified. [auto-added by weekly incident search]",
+   "sector_slug": "government",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-rural-and-industry-development-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-rural-and-industry-development-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-rural-and-industry-development-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "energy-queensland-2026-12",
+   "organisation": "Energy Queensland (Yurika metering platform)",
+   "aliases": [
+    "Energy Queensland",
+    "Yurika",
+    "Energex",
+    "Ergon Energy"
+   ],
+   "sector": "Energy / utilities",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access to a third-party platform",
+   "impact": "A third party gained unauthorised access to a platform that Queenslanders use to check their household energy meters. Yurika, an Energy Queensland subsidiary, uses the platform. It was taken offline.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "On or about 12 December 2026",
+   "est_hit_date": "2026-12-12",
+   "date_disclosed": "2026-12-12",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Townsville",
+    "lat": -19.26,
+    "lon": 146.82
+   },
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478",
+     "archive": "https://web.archive.org/web/20261213124109/https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+    },
+    {
+     "label": "ByteWire News",
+     "url": "https://bytewire.news/hackers-access-11300-queensland-justice-documents-in-phishing-attack/"
+    },
+    {
+     "label": "The420",
+     "url": "https://the420.in/hackers-access-11300-queensland-government-documents-expose-crime-victims-details/"
+    },
+    {
+     "label": "Archyde",
+     "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate. Officials have not said how big the incident is or whether customer data was exposed. Minister Minnikin said it is unrelated to the Justice Department phishing attack. [auto-added by weekly incident search]",
+   "sector_slug": "energy",
+   "days_to_disclose": 0,
+   "url": "https://cyberxposed.vercel.app/incident/energy-queensland-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/energy-queensland-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/energy-queensland-2026-12.png",
    "logo": null
   },
   {
@@ -127,7 +383,8 @@
    "sources": [
     {
      "label": "ABC News live blog (11 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+     "archive": "https://web.archive.org/web/20261212013222/https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
     },
     {
      "label": "Northern Rivers / NE Times (11 Dec)",
@@ -135,7 +392,8 @@
     },
     {
      "label": "The Nightly (hacks list)",
-     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+     "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
     }
    ],
    "updates": [],
@@ -146,6 +404,58 @@
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/regional-australia-bank-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/regional-australia-bank-2026-12.png",
    "logo": "https://cyberxposed.vercel.app/assets/logos/regional-australia-bank.webp"
+  },
+  {
+   "slug": "queensland-parliament-2026-12",
+   "organisation": "Queensland Parliament",
+   "aliases": [
+    "Queensland Parliament",
+    "Qld Parliament",
+    "Parliament of Queensland"
+   ],
+   "sector": "Government (Queensland legislature)",
+   "country": "AU",
+   "status": "Unknown",
+   "attack_type": "Attempted intrusion followed by DDoS",
+   "impact": "The Clerk of Parliament said Parliament was attacked 'reasonably seriously' on Thursday. The attack seemed to be stopped around the time systems were patched and rebooted. On Friday it turned into a DDoS attack, and the website was taken offline while safety checks were done.",
+   "records_impacted": null,
+   "data_exposed": [],
+   "date_hit_text": "10 December 2026 (attack), shifting to DDoS on 11 December",
+   "est_hit_date": "2026-12-10",
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.48,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "WiseVoter",
+     "url": "https://wisevoter.com/world/au/qld/2026/12/11/queensland-parliament-website-cyberattack"
+    },
+    {
+     "label": "The Circuitry",
+     "url": "https://thecircuitry.to/brief/c6289db1-a190-4e2b-ac35-3a5606e3ac9d"
+    },
+    {
+     "label": "Matrix News (citing SMH)",
+     "url": "https://web.matrixnews.in/news/lor2j7tboebgs/queensland-parliament-takes-website-offline-after-cyberattack"
+    },
+    {
+     "label": "Feedzop",
+     "url": "https://www.feedzop.com/en-in/news/technology/queensland-parliament-website-down-amid-cyber-attack"
+    }
+   ],
+   "updates": [],
+   "notes": "Reports say the attackers tried to access data and systems but failed. Confirmed by Clerk of Parliament Neil Laurie. [auto-added by weekly incident search]",
+   "sector_slug": "government",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-parliament-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-parliament-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-parliament-2026-12.png",
+   "logo": null
   },
   {
    "slug": "david-jones-2026-12",
@@ -180,11 +490,13 @@
    "sources": [
     {
      "label": "David Jones press release (11 Dec)",
-     "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
+     "url": "https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf",
+     "archive": "https://web.archive.org/web/20261212122200/https://res.cloudinary.com/david-jones/image/upload/v1796973621/Contentful/SS26/Media/David_Jones_Press_Release_Cyber_Incident.pdf"
     },
     {
      "label": "iTWire",
-     "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
+     "url": "https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration",
+     "archive": "https://web.archive.org/web/20261211151705/https://itwire.com/business-it-news/security/david-jones-hacked-the-188-year-old-department-store-joins-australias-cyber-hit-list-five-weeks-after-entering-administration"
     }
    ],
    "updates": [],
@@ -195,6 +507,58 @@
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/david-jones-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/david-jones-2026-12.png",
    "logo": "https://cyberxposed.vercel.app/assets/logos/david-jones.webp"
+  },
+  {
+   "slug": "australian-finance-group-broker-websites-2026-12",
+   "organisation": "Australian Finance Group (AFG) – broker websites",
+   "aliases": [
+    "AFG",
+    "Australian Finance Group",
+    "Australian Finance Group Ltd"
+   ],
+   "sector": "Financial services (mortgage aggregation)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to web forms on two ancillary websites",
+   "impact": "An intruder accessed data that 13 brokers had submitted through online forms on two ancillary AFG websites. AFG took both sites offline and is contacting the brokers directly. AFG says no customer information was taken and its other platforms were not accessed.",
+   "records_impacted": 13,
+   "data_exposed": null,
+   "date_hit_text": "Shortly before 11 December 2026 (unauthorised access was brief and detected the same day)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Perth",
+    "lat": -31.95,
+    "lon": 115.86
+   },
+   "sources": [
+    {
+     "label": "The Adviser",
+     "url": "https://www.theadviser.com.au/aggregator/49398-afg-takes-two-websites-offline-after-broker-data-breach"
+    },
+    {
+     "label": "Insurance Business Australia",
+     "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/mortgage-aggregator-confirms-cyber-breach-600921.aspx"
+    },
+    {
+     "label": "Trusted Mortgage Capital (citing Broker Daily)",
+     "url": "https://www.trustedmortgagecapital.com/afg-confirms-broker-data-accessed-in-cyber-breach/"
+    },
+    {
+     "label": "WiseVoter",
+     "url": "https://wisevoter.com/world/au/2026/12/11/australian-finance-group-broker-sites-breach"
+    }
+   ],
+   "updates": [],
+   "notes": "This is a separate incident from AFG's 14 Dec BrokerEngine disclosure. AFG has not said what kinds of broker data were accessed, and has not named the websites or explained how the breach happened. The 13 records belong to brokers, not customers. [auto-added by weekly incident search]",
+   "sector_slug": "financial-services",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-broker-websites-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-broker-websites-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/australian-finance-group-broker-websites-2026-12.png",
+   "logo": null
   },
   {
    "slug": "attorney-generals-department-2026-12",
@@ -234,7 +598,8 @@
     },
     {
      "label": "The Nightly (hacks list)",
-     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+     "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
     }
    ],
    "updates": [],
@@ -277,7 +642,8 @@
    "sources": [
     {
      "label": "ABC News markets blog (10 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+     "archive": "https://web.archive.org/web/20261211162810/https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
     },
     {
      "label": "The New Daily (10 Dec)",
@@ -320,11 +686,13 @@
    "sources": [
     {
      "label": "ABC News (11 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
+     "url": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414",
+     "archive": "https://web.archive.org/web/20261212024902/https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414"
     },
     {
      "label": "ABC News live blog (10 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "archive": "https://web.archive.org/web/20261212060635/https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
     }
    ],
    "updates": [],
@@ -367,7 +735,8 @@
     },
     {
      "label": "ABC News markets blog (10 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+     "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+     "archive": "https://web.archive.org/web/20261211162810/https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
     }
    ],
    "updates": [],
@@ -410,7 +779,8 @@
     },
     {
      "label": "The Nightly (hacks list)",
-     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+     "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
     }
    ],
    "updates": [],
@@ -453,11 +823,13 @@
    "sources": [
     {
      "label": "AsiaOne",
-     "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
+     "url": "https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students",
+     "archive": "https://web.archive.org/web/20261210104756/https://www.asiaone.com/singapore/jcu-singapore-cyber-incident-data-breach-students"
     },
     {
      "label": "The Straits Times (via Yahoo News SG)",
-     "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
+     "url": "https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html",
+     "archive": "https://web.archive.org/web/20261211222144/https://sg.news.yahoo.com/students-data-exposed-unauthorised-access-052413204.html"
     }
    ],
    "updates": [],
@@ -509,7 +881,8 @@
     },
     {
      "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
-     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+     "archive": "https://web.archive.org/web/20261211122010/https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
     }
    ],
    "updates": [],
@@ -556,7 +929,8 @@
     },
     {
      "label": "ABC News live blog, 10 Dec (Bunnings post 6:28 PM)",
-     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "archive": "https://web.archive.org/web/20261212060635/https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
     },
     {
      "label": "Yahoo Finance AU",
@@ -599,7 +973,8 @@
    "sources": [
     {
      "label": "ABC News live blog (10 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
+     "url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+     "archive": "https://web.archive.org/web/20261212060635/https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302"
     },
     {
      "label": "The New Daily (10 Dec)",
@@ -614,6 +989,61 @@
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/boost-juice-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/boost-juice-2026-12.png",
    "logo": "https://cyberxposed.vercel.app/assets/logos/boost-juice.webp"
+  },
+  {
+   "slug": "black-dog-institute-2026-12",
+   "organisation": "Black Dog Institute (Funraisin)",
+   "aliases": [
+    "Black Dog Institute",
+    "Black Dog",
+    "Funraisin"
+   ],
+   "sector": "Not-for-profit / health research",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party / supply-chain breach (fundraising platform)",
+   "impact": "Donors who gave in the affected windows were told to cancel their bank cards. Funraisin, the third-party fundraising platform, said card details and contact details may have been exposed.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "phone",
+    "email",
+    "financial"
+   ],
+   "date_hit_text": "20–29 November and 3–5 December 2026 (donations made in these windows)",
+   "est_hit_date": "2026-11-20",
+   "date_disclosed": "2026-12-10",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.92,
+    "lon": 151.24
+   },
+   "sources": [
+    {
+     "label": "techAU",
+     "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+     "archive": "https://web.archive.org/web/20261211185439/https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/"
+    },
+    {
+     "label": "Finance Intelligence",
+     "url": "https://www.financeintelligence.com.au/2026/12/ai-news-wrap-up-three-ai-agents-start.html"
+    },
+    {
+     "label": "Assured breach tracker (citing 7NEWS)",
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "archive": "https://web.archive.org/web/20261214040530/https://assured.au/insights/australian-breach-tracker/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (two windows of exposure). The number of affected donors has not been disclosed. It is not yet known whether other charities using Funraisin were affected. Sources are secondary outlets quoting the donor email. [auto-added by weekly incident search]",
+   "sector_slug": "not-for-profit",
+   "days_to_disclose": 20,
+   "url": "https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/black-dog-institute-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/black-dog-institute-2026-12.png",
+   "logo": null
   },
   {
    "slug": "nab-2026-12",
@@ -642,7 +1072,8 @@
    "sources": [
     {
      "label": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+     "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+     "archive": "https://web.archive.org/web/20261211115807/https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
     },
     {
      "label": "BreachNews",
@@ -692,11 +1123,13 @@
    "sources": [
     {
      "label": "Yahoo News AU",
-     "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
+     "url": "https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html",
+     "archive": "https://web.archive.org/web/20261211193846/https://au.news.yahoo.com/popular-camping-store-4wd-supacentre-hit-by-cyber-attack-as-credit-card-details-stolen-213423464.html"
     },
     {
      "label": "4X4 Australia",
-     "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
+     "url": "https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details",
+     "archive": "https://web.archive.org/web/20261210220626/https://www.4x4australia.com.au/news/4wd-supacentre-cyber-attack-credit-card-details"
     }
    ],
    "updates": [],
@@ -787,7 +1220,8 @@
     },
     {
      "label": "BreachNews – 2027 Dataleaks claims data from Australian healthcare providers",
-     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+     "archive": "https://web.archive.org/web/20261211122010/https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
     },
     {
      "label": "HookPhish – Mind Australia 2027 Dataleaks ransomware claim",
@@ -918,11 +1352,13 @@
    "sources": [
     {
      "label": "Australia Post",
-     "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+     "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+     "archive": "https://web.archive.org/web/20261212080821/https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
     },
     {
      "label": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+     "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+     "archive": "https://web.archive.org/web/20261211234401/https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
     }
    ],
    "updates": [],
@@ -965,11 +1401,13 @@
    "sources": [
     {
      "label": "PetSure",
-     "url": "https://petsure.com.au/"
+     "url": "https://petsure.com.au/",
+     "archive": "https://web.archive.org/web/20260809171759/https://petsure.com.au/"
     },
     {
      "label": "Alias News",
-     "url": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
+     "url": "https://aliasnews.com/petsure-veterinary-claim-documents-breach/",
+     "archive": "https://web.archive.org/web/20261210215607/https://aliasnews.com/petsure-veterinary-claim-documents-breach/"
     }
    ],
    "updates": [],
@@ -1011,7 +1449,8 @@
    "sources": [
     {
      "label": "Woolworths Group",
-     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+     "archive": "https://web.archive.org/web/20261211005415/https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
     },
     {
      "label": "Cyber Daily",
@@ -1065,11 +1504,13 @@
    "sources": [
     {
      "label": "Village Roadshow notice",
-     "url": "https://themeparks.com.au/update"
+     "url": "https://themeparks.com.au/update",
+     "archive": "https://web.archive.org/web/20250425075051/https://themeparks.com.au/update"
     },
     {
      "label": "Australasian Leisure Mgmt",
-     "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+     "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident",
+     "archive": "https://web.archive.org/web/20261212060315/https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
     }
    ],
    "updates": [],
@@ -1157,7 +1598,8 @@
    "sources": [
     {
      "label": "BleepingComputer",
-     "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+     "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+     "archive": "https://web.archive.org/web/20261208111936/https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
     },
     {
      "label": "Insurance Business",
@@ -1205,11 +1647,13 @@
    "sources": [
     {
      "label": "BleepingComputer",
-     "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack"
+     "url": "https://bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+     "archive": "https://web.archive.org/web/20261209020658/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     },
     {
      "label": "DoorDash AU notice",
-     "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
+     "url": "https://help.doordash.com/en-au/consumers/article/november-2026-security-incident",
+     "archive": "https://web.archive.org/web/20261212034157/https://help.doordash.com/en-au/consumers/article/november-2026-security-incident"
     }
    ],
    "updates": [],
@@ -1396,7 +1840,8 @@
     },
     {
      "label": "BreachNews",
-     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
+     "url": "https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/",
+     "archive": "https://web.archive.org/web/20261211122010/https://breachnews.com/breaches/2027-dataleaks-australian-healthcare-leak-claims/"
     }
    ],
    "updates": [],
@@ -1439,7 +1884,8 @@
    "sources": [
     {
      "label": "Cyber Daily",
-     "url": "https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted"
+     "url": "https://cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted",
+     "archive": "https://web.archive.org/web/20261213073822/https://www.cyberdaily.au/security/14501-hacked-flight-centre-travel-group-discloses-data-breach-significant-number-of-customers-impacted"
     },
     {
      "label": "Security Affairs",
@@ -1531,7 +1977,8 @@
     },
     {
      "label": "ABC News (9 Dec blog)",
-     "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
+     "url": "https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880",
+     "archive": "https://web.archive.org/web/20261209070801/https://www.abc.net.au/news/2026-12-09/federal-politics-live-blog-dec-9/107476880"
     }
    ],
    "updates": [],
@@ -1576,7 +2023,8 @@
     },
     {
      "label": "BleepingComputer",
-     "url": "https://bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident"
+     "url": "https://bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident",
+     "archive": "https://web.archive.org/web/20261213093750/https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/"
     }
    ],
    "updates": [],
@@ -1620,7 +2068,8 @@
    "sources": [
     {
      "label": "Airtasker notice",
-     "url": "https://support.airtasker.com/hc/en-au/articles/64280722804505-November-2026-Third-Party-Security-Incident"
+     "url": "https://support.airtasker.com/hc/en-au/articles/64280722804505-November-2026-Third-Party-Security-Incident",
+     "archive": "https://web.archive.org/web/20261115090657/https://support.airtasker.com/hc/en-au/articles/64280722804505-November-2026-Third-Party-Security-Incident"
     },
     {
      "label": "Privacy Affairs",
@@ -1667,7 +2116,8 @@
     },
     {
      "label": "Information Age (ACS)",
-     "url": "https://ia.acs.org.au/article/2026/hacked-vce-exams-allegedly-sold-to-students.html"
+     "url": "https://ia.acs.org.au/article/2026/hacked-vce-exams-allegedly-sold-to-students.html",
+     "archive": "https://web.archive.org/web/20261117044544/https://ia.acs.org.au/article/2026/hacked-vce-exams-allegedly-sold-to-students.html"
     }
    ],
    "updates": [],
@@ -1709,7 +2159,8 @@
    "sources": [
     {
      "label": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
+     "url": "https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174",
+     "archive": "https://web.archive.org/web/20261121060923/https://www.abc.net.au/news/2026-11-04/cyber-security-nsw-police-investigate-cyber-breach-at-nsw-health/107344174"
     },
     {
      "label": "SBS News",
@@ -1757,7 +2208,8 @@
     },
     {
      "label": "Airways",
-     "url": "https://airwaysmag.com/new-post/qantas-amadeus-potential-booking-data-exposure"
+     "url": "https://airwaysmag.com/new-post/qantas-amadeus-potential-booking-data-exposure",
+     "archive": "https://web.archive.org/web/20261116181625/https://www.airwaysmag.com/new-post/qantas-amadeus-potential-booking-data-exposure"
     }
    ],
    "updates": [],
@@ -1934,7 +2386,8 @@
    "sources": [
     {
      "label": "Qantas ASX announcement (2 Jul 2025)",
-     "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+     "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf",
+     "archive": "https://web.archive.org/web/20250702010801/https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
     },
     {
      "label": "Cyber Daily",
@@ -1948,7 +2401,8 @@
      "summary": "Reported a cyber attack on a third-party platform used by a contact centre; said the attack was contained.",
      "source": {
       "label": "Qantas ASX announcement (2 Jul 2025)",
-      "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
+      "url": "https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf",
+      "archive": "https://web.archive.org/web/20250702010801/https://announcements.asx.com.au/asxpdf/20250702/pdf/06lcfkpts06gj3.pdf"
      }
     },
     {
@@ -2011,7 +2465,8 @@
    "sources": [
     {
      "label": "Rest account security update",
-     "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update"
+     "url": "https://rest.com.au/why-rest/about-rest/news/account-security-update",
+     "archive": "https://web.archive.org/web/20250405194856/https://rest.com.au/why-rest/about-rest/news/account-security-update"
     },
     {
      "label": "iTnews",
@@ -2058,7 +2513,8 @@
    "sources": [
     {
      "label": "NSW DCJ media release",
-     "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
+     "url": "https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html",
+     "archive": "https://web.archive.org/web/20260311220657/https://dcj.nsw.gov.au/news-and-media/media-releases/2025/nsw-online-registry-website-data-breach.html"
     },
     {
      "label": "iTnews",
@@ -2438,7 +2894,8 @@
    "sources": [
     {
      "label": "Cyber Daily (10 Jan 2024)",
-     "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
+     "url": "https://cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks",
+     "archive": "https://web.archive.org/web/20260607021040/https://www.cyberdaily.au/security/10003-the-iconic-promises-refunds-following-credential-stuffing-hacks"
     },
     {
      "label": "SBS News (10 Jan 2024)",
@@ -2483,7 +2940,8 @@
    "sources": [
     {
      "label": "Court Services Victoria statement (2 Jan 2024)",
-     "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
+     "url": "https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf",
+     "archive": "https://web.archive.org/web/20250910234800/https://courts.vic.gov.au/sites/default/files/statement-csv-cyber-incident-2-january-2024.pdf"
     },
     {
      "label": "RNZ",
@@ -2579,7 +3037,8 @@
    "sources": [
     {
      "label": "Nissan Australia - Cyber incident website update",
-     "url": "https://www.Nissan.com.au/website-update.html"
+     "url": "https://www.Nissan.com.au/website-update.html",
+     "archive": "https://web.archive.org/web/20250227172540/https://www.nissan.com.au/website-update.html"
     },
     {
      "label": "The Register - Nissan Oceania says 100k affected",
@@ -2667,7 +3126,8 @@
    "sources": [
     {
      "label": "Yahoo Finance AU (20 Sep 2023)",
-     "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
+     "url": "https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html",
+     "archive": "https://web.archive.org/web/20250723194155/https://au.finance.yahoo.com/news/pizza-hut-hack-193000-aussies-have-data-stolen-031331482.html"
     },
     {
      "label": "Cyber Daily (20 Sep 2023)",
@@ -2804,7 +3264,8 @@
    "sources": [
     {
      "label": "HWL Ebsworth - Cyber incident statement",
-     "url": "https://hwlebsworth.com.au/cyber-incident/"
+     "url": "https://hwlebsworth.com.au/cyber-incident/",
+     "archive": "https://web.archive.org/web/20261020201552/https://hwlebsworth.com.au/cyber-incident/"
     },
     {
      "label": "The Register - HWL Ebsworth cyber incident",
@@ -2856,7 +3317,8 @@
     },
     {
      "label": "The Record - Tasmania data breach: Clop, 150,000 affected",
-     "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected"
+     "url": "https://therecord.media/tasmania-data-breach-clop-150000-affected",
+     "archive": "https://web.archive.org/web/20261208070058/https://therecord.media/tasmania-data-breach-clop-150000-affected"
     }
    ],
    "updates": [],
@@ -3014,7 +3476,8 @@
    "sources": [
     {
      "label": "Australian Clinical Labs ASX announcement: Medlab cyber incident (27 Oct 2022)",
-     "url": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf"
+     "url": "https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf",
+     "archive": "https://web.archive.org/web/20261214040518/https://announcements.asx.com.au/asxpdf/20221027/pdf/45gtg7rkphmcrj.pdf"
     },
     {
      "label": "iTnews: Medlab Pathology discloses February data breach",
@@ -3162,7 +3625,8 @@
    "sources": [
     {
      "label": "Medibank ASX announcement: cyber incident (13 Oct 2022)",
-     "url": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7lqbb1dgs5g.pdf"
+     "url": "https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7lqbb1dgs5g.pdf",
+     "archive": "https://web.archive.org/web/20261125164733/https://announcements.asx.com.au/asxpdf/20221013/pdf/45g7lqbb1dgs5g.pdf"
     },
     {
      "label": "SecurityWeek: Medibank confirms data breach impacts 9.7 million customers",
@@ -3278,7 +3742,8 @@
     },
     {
      "label": "Al Jazeera: Nearly 10 million Australians' data possibly compromised in hack",
-     "url": "https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack"
+     "url": "https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack",
+     "archive": "https://web.archive.org/web/20260218002022/https://www.aljazeera.com/economy/2022/9/23/nearly-10-million-australians-data-possibly-compromised-in-hack"
     }
    ],
    "updates": [
@@ -3476,7 +3941,8 @@
     },
     {
      "label": "The Record: Australian TV station Channel 9 misses broadcasts after cyber-attack",
-     "url": "https://therecord.media/australian-tv-station-channel-9-misses-broadcasts-after-cyber-attack/"
+     "url": "https://therecord.media/australian-tv-station-channel-9-misses-broadcasts-after-cyber-attack/",
+     "archive": "https://web.archive.org/web/20260808191732/https://therecord.media/australian-tv-station-channel-9-misses-broadcasts-after-cyber-attack"
     }
    ],
    "updates": [],

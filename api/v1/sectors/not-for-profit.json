@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-10",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "not-for-profit"
+ },
+ "data": [
+  {
+   "slug": "black-dog-institute-2026-12",
+   "organisation": "Black Dog Institute (Funraisin)",
+   "aliases": [
+    "Black Dog Institute",
+    "Black Dog",
+    "Funraisin"
+   ],
+   "sector": "Not-for-profit / health research",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party / supply-chain breach (fundraising platform)",
+   "impact": "Donors who gave in the affected windows were told to cancel their bank cards. Funraisin, the third-party fundraising platform, said card details and contact details may have been exposed.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "phone",
+    "email",
+    "financial"
+   ],
+   "date_hit_text": "20–29 November and 3–5 December 2026 (donations made in these windows)",
+   "est_hit_date": "2026-11-20",
+   "date_disclosed": "2026-12-10",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.92,
+    "lon": 151.24
+   },
+   "sources": [
+    {
+     "label": "techAU",
+     "url": "https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/",
+     "archive": "https://web.archive.org/web/20261211185439/https://techau.com.au/australias-worst-cyber-month-on-record-more-than-25-organisations-hit-in-just-10-days/"
+    },
+    {
+     "label": "Finance Intelligence",
+     "url": "https://www.financeintelligence.com.au/2026/12/ai-news-wrap-up-three-ai-agents-start.html"
+    },
+    {
+     "label": "Assured breach tracker (citing 7NEWS)",
+     "url": "https://assured.au/insights/australian-breach-tracker/",
+     "archive": "https://web.archive.org/web/20261214040530/https://assured.au/insights/australian-breach-tracker/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (two windows of exposure). The number of affected donors has not been disclosed. It is not yet known whether other charities using Funraisin were affected. Sources are secondary outlets quoting the donor email. [auto-added by weekly incident search]",
+   "sector_slug": "not-for-profit",
+   "days_to_disclose": 20,
+   "url": "https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/black-dog-institute-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/black-dog-institute-2026-12.png",
+   "logo": null
+  }
+ ]
+}

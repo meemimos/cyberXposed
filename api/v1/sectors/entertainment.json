@@ -50,11 +50,13 @@
    "sources": [
     {
      "label": "Village Roadshow notice",
-     "url": "https://themeparks.com.au/update"
+     "url": "https://themeparks.com.au/update",
+     "archive": "https://web.archive.org/web/20250425075051/https://themeparks.com.au/update"
     },
     {
      "label": "Australasian Leisure Mgmt",
-     "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
+     "url": "https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident",
+     "archive": "https://web.archive.org/web/20261212060315/https://www.ausleisure.com.au/news/village-roadshow-theme-parks-confirms-customer-data-exposure-in-accesso-cyber-security-incident"
     }
    ],
    "updates": [],

@@ -39,7 +39,8 @@
    "sources": [
     {
      "label": "ABC News live blog (11 Dec)",
-     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
+     "url": "https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496",
+     "archive": "https://web.archive.org/web/20261212013222/https://www.abc.net.au/news/2026-12-11/cyber-attacks-woolworths-bunnings-latest/107487496"
     },
     {
      "label": "Northern Rivers / NE Times (11 Dec)",
@@ -47,7 +48,8 @@
     },
     {
      "label": "The Nightly (hacks list)",
-     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
+     "url": "https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109",
+     "archive": "https://web.archive.org/web/20261211030322/https://thenightly.com.au/australia/listed-every-aussie-company-targeted-by-hacks-c-23282109"
     }
    ],
    "updates": [],
@@ -86,7 +88,8 @@
    "sources": [
     {
      "label": "ABC News",
-     "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
+     "url": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
+     "archive": "https://web.archive.org/web/20261211115807/https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196"
     },
     {
      "label": "BreachNews",

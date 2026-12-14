@@ -85,7 +85,8 @@
    "sources": [
     {
      "label": "Google Cloud / GTIG – Widespread Data Theft Targets Salesforce Instances via Salesloft Drift",
-     "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en",
+     "archive": "https://web.archive.org/web/20261211164037/https://cloud.google.com/blog/topics/threat-intelligence/data-theft-salesforce-instances-via-salesloft-drift?hl=en"
     },
     {
      "label": "SecurityWeek – Hundreds of Salesforce customers hit by widespread data theft campaign",
@@ -130,7 +131,8 @@
    "sources": [
     {
      "label": "Google Cloud / Mandiant – UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
-     "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+     "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion",
+     "archive": "https://web.archive.org/web/20261210232549/https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
     },
     {
      "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",

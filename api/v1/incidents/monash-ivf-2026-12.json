@@ -41,7 +41,8 @@
   "sources": [
    {
     "label": "BleepingComputer",
-    "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data"
+    "url": "https://bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data",
+    "archive": "https://web.archive.org/web/20261208111936/https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
    },
    {
     "label": "Insurance Business",

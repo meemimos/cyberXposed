@@ -40,7 +40,8 @@
   "sources": [
    {
     "label": "CISA/FBI – #StopRansomware: CL0P Ransomware Gang Exploits CVE-2023-34362 MOVEit Vulnerability (AA23-158A)",
-    "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
+    "url": "https://cisa.gov/news-events/cybersecurity-advisories/aa23-158a",
+    "archive": "https://web.archive.org/web/20261210115244/https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-158a"
    },
    {
     "label": "BleepingComputer – New MOVEit Transfer zero-day mass-exploited in data theft attacks",

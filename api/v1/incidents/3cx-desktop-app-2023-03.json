@@ -40,7 +40,8 @@
   "sources": [
    {
     "label": "3CX – Initial Results from Mandiant Incident Response",
-    "url": "https://www.3cx.com/blog/news/mandiant-initial-results/"
+    "url": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+    "archive": "https://web.archive.org/web/20260622190451/https://www.3cx.com/blog/news/mandiant-initial-results/"
    },
    {
     "label": "BleepingComputer – Hackers compromise 3CX desktop app in a supply chain attack",

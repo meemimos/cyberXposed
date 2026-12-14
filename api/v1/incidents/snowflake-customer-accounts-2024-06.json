@@ -39,7 +39,8 @@
   "sources": [
    {
     "label": "Google Cloud / Mandiant – UNC5537 Targets Snowflake Customer Instances for Data Theft and Extortion",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion",
+    "archive": "https://web.archive.org/web/20261210232549/https://cloud.google.com/blog/topics/threat-intelligence/unc5537-snowflake-data-theft-extortion"
    },
    {
     "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",
