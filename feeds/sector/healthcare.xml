@@ -29,6 +29,17 @@
 <category>ransomware</category>
 </item>
 <item>
+<title>Mind Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</guid>
+<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+<description>Mind Australia (Healthcare / Community mental health &amp; NDIS services): Data theft / extortion (ransomware leak-site claim). Mind confirmed it is responding to a cyber security incident after 2027 Dataleaks claimed theft of client, billing, NDIS and payroll data; services operating normally; extent not yet confirmed</description>
+<category>data-breach</category>
+<category>health</category>
+<category>policy</category>
+<category>ransomware</category>
+</item>
+<item>
 <title>Monash IVF took 3 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/</guid>

@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-14",
-  "count": 13,
+  "count": 14,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -53,6 +53,52 @@
    "url": "https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tasmania-legal-aid-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/tasmania-legal-aid-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "acnc-2026-12",
+   "organisation": "Australian Charities and Not-for-profits Commission (ACNC)",
+   "aliases": [
+    "ACNC",
+    "Charity Portal"
+   ],
+   "sector": "Government (federal regulator)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party provider access",
+   "impact": "Names and email addresses used to log in, tied to 352 Charity Portal records; no other information accessed and no evidence of copying or alteration",
+   "records_impacted": 352,
+   "data_exposed": [
+    "name",
+    "email"
+   ],
+   "date_hit_text": "2–5 Dec 2026 (logins affected)",
+   "est_hit_date": "2026-12-02",
+   "date_disclosed": "2026-12-14",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "ACNC statement (14 Dec)",
+     "url": "https://www.acnc.gov.au/media/news/unauthorised-access-names-and-email-addresses-352-acnc-charity-portal-records"
+    },
+    {
+     "label": "SmartCompany live update (15 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+    }
+   ],
+   "updates": [],
+   "notes": "Provider not named. Affected people contacted; OAIC notified. Hit date is the start of the affected login window.",
+   "sector_slug": "government",
+   "days_to_disclose": 12,
+   "url": "https://cyberxposed.vercel.app/incident/acnc-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/acnc-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/acnc-2026-12.png",
    "logo": null
   },
   {

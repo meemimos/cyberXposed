@@ -27,6 +27,17 @@
 <category>policy</category>
 </item>
 <item>
+<title>Australian Charities and Not-for-profits Commission (ACNC) took 12 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/acnc-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/acnc-2026-12/</guid>
+<pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+<description>Australian Charities and Not-for-profits Commission (ACNC) (Government (federal regulator)): Third-party provider access. Names and email addresses used to log in, tied to 352 Charity Portal records; no other information accessed and no evidence of copying or alteration</description>
+<category>data-breach</category>
+<category>government</category>
+<category>policy</category>
+<category>supply-chain</category>
+</item>
+<item>
 <title>1Bill (Origin Energy) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/</guid>
@@ -239,6 +250,17 @@
 <description>4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones</description>
 </item>
 <item>
+<title>Mind Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</guid>
+<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+<description>Mind Australia (Healthcare / Community mental health &amp; NDIS services): Data theft / extortion (ransomware leak-site claim). Mind confirmed it is responding to a cyber security incident after 2027 Dataleaks claimed theft of client, billing, NDIS and payroll data; services operating normally; extent not yet confirmed</description>
+<category>data-breach</category>
+<category>health</category>
+<category>policy</category>
+<category>ransomware</category>
+</item>
+<item>
 <title>Megaport (Latitude.sh) took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/megaport-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/megaport-2026-12/</guid>
@@ -298,6 +320,15 @@
 <category>financial</category>
 <category>health</category>
 <category>vulnerability</category>
+</item>
+<item>
+<title>Maytronics Australia (Dolphin pool robots) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+<description>Maytronics Australia (Dolphin pool robots) (Retail / consumer products): Unauthorised access to customer and dealer data. Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details</description>
+<category>credentials</category>
+<category>financial</category>
 </item>
 <item>
 <title>DoorDash (Global / AU) took 43 days to tell the public</title>
@@ -419,37 +450,6 @@
 <description>Packagist (PHP / Composer packages) (Software supply chain): Supply chain: malicious install hook. 8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure</description>
 <category>software</category>
 <category>supply-chain</category>
-</item>
-<item>
-<title>Axios (npm package) told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/axios-2026-03/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/axios-2026-03/</guid>
-<pubDate>Mon, 30 Mar 2026 13:00:00 +0000</pubDate>
-<description>Axios (npm package) (Software supply chain): Supply chain: hijacked maintainer account. Backdoored axios 1.14.1 and 0.30.4 installed a cross-platform remote access trojan; ~100M weekly downloads, live ~3 hours</description>
-<category>software</category>
-<category>supply-chain</category>
-<category>vulnerability</category>
-</item>
-<item>
-<title>Manage My Health cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</guid>
-<pubDate>Tue, 30 Dec 2025 13:00:00 +0000</pubDate>
-<description>Manage My Health (Healthcare (patient portal)): Account takeover with a valid password; data theft and US$60,000 extortion demand by 'Kazu'. Health documents of about 125,000 patients were stolen from New Zealand's largest patient portal, about 86,000 of them in Northland. The Privacy Commissioner later found Manage My Health and Health NZ breached the Privacy Act.</description>
-<category>credentials</category>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>NSW Reconstruction Authority took 208 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-reconstruction-authority-2025-10/</guid>
-<pubDate>Sun, 05 Oct 2025 13:00:00 +0000</pubDate>
-<description>NSW Reconstruction Authority (Government): Unauthorised disclosure (contractor uploaded data to ChatGPT). A former contractor uploaded a spreadsheet of Northern Rivers Resilient Homes Program applicants to ChatGPT: names, addresses, emails, phone numbers and some personal and health information of up to 3,000 people.</description>
-<category>data-breach</category>
-<category>government</category>
-<category>health</category>
 </item>
 </channel>
 </rss>

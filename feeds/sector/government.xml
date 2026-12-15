@@ -17,6 +17,17 @@
 <category>government</category>
 </item>
 <item>
+<title>Australian Charities and Not-for-profits Commission (ACNC) took 12 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/acnc-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/acnc-2026-12/</guid>
+<pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+<description>Australian Charities and Not-for-profits Commission (ACNC) (Government (federal regulator)): Third-party provider access. Names and email addresses used to log in, tied to 352 Charity Portal records; no other information accessed and no evidence of copying or alteration</description>
+<category>data-breach</category>
+<category>government</category>
+<category>policy</category>
+<category>supply-chain</category>
+</item>
+<item>
 <title>Queensland Department of Transport and Main Roads (Maritime Safety Queensland) told the public the same day</title>
 <link>https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-department-of-transport-and-2026-12/</guid>

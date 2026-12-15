@@ -27,6 +27,17 @@
 <category>policy</category>
 </item>
 <item>
+<title>Australian Charities and Not-for-profits Commission (ACNC) took 12 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/acnc-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/acnc-2026-12/</guid>
+<pubDate>Sun, 13 Dec 2026 13:00:00 +0000</pubDate>
+<description>Australian Charities and Not-for-profits Commission (ACNC) (Government (federal regulator)): Third-party provider access. Names and email addresses used to log in, tied to 352 Charity Portal records; no other information accessed and no evidence of copying or alteration</description>
+<category>data-breach</category>
+<category>government</category>
+<category>policy</category>
+<category>supply-chain</category>
+</item>
+<item>
 <title>1Bill (Origin Energy) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/</guid>
@@ -231,6 +242,17 @@
 <description>4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones</description>
 </item>
 <item>
+<title>Mind Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</guid>
+<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
+<description>Mind Australia (Healthcare / Community mental health &amp; NDIS services): Data theft / extortion (ransomware leak-site claim). Mind confirmed it is responding to a cyber security incident after 2027 Dataleaks claimed theft of client, billing, NDIS and payroll data; services operating normally; extent not yet confirmed</description>
+<category>data-breach</category>
+<category>health</category>
+<category>policy</category>
+<category>ransomware</category>
+</item>
+<item>
 <title>Megaport (Latitude.sh) took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/megaport-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/megaport-2026-12/</guid>
@@ -290,6 +312,15 @@
 <category>financial</category>
 <category>health</category>
 <category>vulnerability</category>
+</item>
+<item>
+<title>Maytronics Australia (Dolphin pool robots) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+<description>Maytronics Australia (Dolphin pool robots) (Retail / consumer products): Unauthorised access to customer and dealer data. Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details</description>
+<category>credentials</category>
+<category>financial</category>
 </item>
 <item>
 <title>DoorDash (Global / AU) took 43 days to tell the public</title>
@@ -420,33 +451,6 @@
 <category>credentials</category>
 <category>data-breach</category>
 <category>financial</category>
-</item>
-<item>
-<title>NSW Online Registry (Department of Communities and Justice) took 56 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-online-registry-2025-03/</guid>
-<pubDate>Tue, 25 Mar 2025 13:00:00 +0000</pubDate>
-<description>NSW Online Registry (Department of Communities and Justice) (Government / Justice): Unauthorised access (compromised registered-user account). About 9,000 sensitive court documents, including AVOs and affidavits, downloaded from the NSW Online Registry website</description>
-<category>data-breach</category>
-<category>government</category>
-</item>
-<item>
-<title>Genea took 5 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/genea-2025-02/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/genea-2025-02/</guid>
-<pubDate>Tue, 18 Feb 2025 13:00:00 +0000</pubDate>
-<description>Genea (Healthcare (fertility)): Ransomware / data theft. IVF provider's patient management data (names, Medicare numbers, diagnoses, clinical notes) stolen and published on the dark web</description>
-<category>data-breach</category>
-<category>health</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>University of Notre Dame Australia took 8 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/university-of-notre-dame-australia-2025-01/</guid>
-<pubDate>Mon, 27 Jan 2025 13:00:00 +0000</pubDate>
-<description>University of Notre Dame Australia (Education): Cyber attack (Fog ransomware group claimed). Payroll and IT systems disrupted at the start of the academic year; tax file numbers of a limited number of people confirmed affected.</description>
-<category>ransomware</category>
 </item>
 </channel>
 </rss>
