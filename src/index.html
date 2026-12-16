@@ -278,7 +278,7 @@ html.calm .card::before,html.calm .card::after{display:none}
 .c-tr{display:inline-flex;align-items:center;gap:8px}
 .c-share{display:inline-grid;place-items:center;width:32px;height:32px;margin:-6px -8px -6px 0;border:0;border-radius:99px;background:transparent;color:#8a8a93;cursor:pointer}
 .c-share:hover,.c-share:focus-visible{color:#f5f5f7;background:#1a1a1e}.c-share.ok{color:var(--green)}
-.c-link{color:inherit;text-decoration:none}.c-link:hover,.c-link:focus-visible{color:var(--red)}
+.c-link{color:inherit;text-decoration:none;display:block;min-height:24px;line-height:24px;overflow:hidden;text-overflow:ellipsis}.c-link:hover,.c-link:focus-visible{color:var(--red)}
 .t-link{color:inherit;text-decoration:none}.t-link:hover b{color:var(--red)}
 .v-more{margin:10px 0 0;font-size:14px}.v-more a{text-decoration:none}
 .card .sep{margin:0 7px;color:#4a4a50}
@@ -334,7 +334,7 @@ html.calm #srcPop[open]{animation:none}
 .meta{font:500 12px var(--mono);color:var(--mute)}
 .card p{margin:0;font-size:15px}
 .srcs{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:auto}
-.srcs a{text-decoration:none}.srcs a:hover{text-decoration:underline}
+.srcs a{text-decoration:none;display:inline-flex;align-items:center;min-height:24px}.srcs a:hover{text-decoration:underline}
 .srcs .arc{margin-left:8px;font-size:11px;color:#6a6a72}.srcs .arc:hover,.srcs .arc:focus-visible{color:var(--ink)}
 .vcard .srcs a{color:#8a8a93}.vcard .srcs a:hover{color:var(--ink)}
 .ago{color:var(--red)}
