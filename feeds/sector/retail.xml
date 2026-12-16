@@ -40,6 +40,15 @@
 <category>data-breach</category>
 </item>
 <item>
+<title>Maytronics Australia (Dolphin pool robots) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+<description>Maytronics Australia (Dolphin pool robots) (Retail / consumer products): Unauthorised access to customer and dealer data. Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details</description>
+<category>credentials</category>
+<category>financial</category>
+</item>
+<item>
 <title>Dan Murphy's (Endeavour Group) took 2 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</guid>

@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-11",
-  "count": 13,
+  "count": 14,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -213,6 +213,55 @@
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/woolworths-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/woolworths-2026-12.png",
    "logo": "https://cyberxposed.vercel.app/assets/logos/woolworths.webp"
+  },
+  {
+   "slug": "maytronics-australia-2026-12",
+   "organisation": "Maytronics Australia (Dolphin pool robots)",
+   "aliases": [
+    "Maytronics",
+    "Dolphin"
+   ],
+   "sector": "Retail / consumer products",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to customer and dealer data",
+   "impact": "Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "password"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Gold Coast",
+    "lat": -28.0,
+    "lon": 153.43
+   },
+   "sources": [
+    {
+     "label": "Maytronics Australia public notice (updated 4 Dec)",
+     "url": "https://www.maytronics.com.au/public-notice-dec-2026/"
+    },
+    {
+     "label": "SmartCompany live update (15 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+    }
+   ],
+   "updates": [],
+   "notes": "Notice dated 4 Dec 12:00 PM AEDT; first widely reported 15 Dec (Courier-Mail via SmartCompany). Some digital services temporarily offline; Dolphin units unaffected.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/maytronics-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/maytronics-australia-2026-12.png",
+   "logo": null
   },
   {
    "slug": "dan-murphys-2026-12",

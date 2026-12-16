@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-14",
-  "count": 110,
+  "count": 112,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -105,6 +105,52 @@
    "url": "https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-brokerengine-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/australian-finance-group-brokerengine-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "acnc-2026-12",
+   "organisation": "Australian Charities and Not-for-profits Commission (ACNC)",
+   "aliases": [
+    "ACNC",
+    "Charity Portal"
+   ],
+   "sector": "Government (federal regulator)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party provider access",
+   "impact": "Names and email addresses used to log in, tied to 352 Charity Portal records; no other information accessed and no evidence of copying or alteration",
+   "records_impacted": 352,
+   "data_exposed": [
+    "name",
+    "email"
+   ],
+   "date_hit_text": "2–5 Dec 2026 (logins affected)",
+   "est_hit_date": "2026-12-02",
+   "date_disclosed": "2026-12-14",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "ACNC statement (14 Dec)",
+     "url": "https://www.acnc.gov.au/media/news/unauthorised-access-names-and-email-addresses-352-acnc-charity-portal-records"
+    },
+    {
+     "label": "SmartCompany live update (15 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+    }
+   ],
+   "updates": [],
+   "notes": "Provider not named. Affected people contacted; OAIC notified. Hit date is the start of the affected login window.",
+   "sector_slug": "government",
+   "days_to_disclose": 12,
+   "url": "https://cyberxposed.vercel.app/incident/acnc-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/acnc-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/acnc-2026-12.png",
    "logo": null
   },
   {
@@ -1332,9 +1378,9 @@
    ],
    "sector": "Healthcare / Community mental health & NDIS services",
    "country": "AU",
-   "status": "Unknown",
+   "status": "Investigating",
    "attack_type": "Data theft / extortion (ransomware leak-site claim)",
-   "impact": "The 2027 Dataleaks group says it stole and published client, billing, NDIS and payroll data. It claims this includes a client workbook with 9,522 contact IDs, about 127,821 Mindlink billing and service entries, 1,685 NDIS IDs, 42,075 claim references and payroll line items linked to 593 staff IDs.",
+   "impact": "Mind confirmed it is responding to a cyber security incident after 2027 Dataleaks claimed theft of client, billing, NDIS and payroll data; services operating normally; extent not yet confirmed",
    "records_impacted": null,
    "data_exposed": [
     "name",
@@ -1345,13 +1391,25 @@
    "est_hit_date": null,
    "date_disclosed": "2026-12-08",
    "disclosure_time_aedt": "08:53",
-   "unverified": true,
+   "unverified": false,
    "location": {
     "city": "Melbourne",
     "lat": -37.75,
     "lon": 145.05
    },
    "sources": [
+    {
+     "label": "Cyber Daily (11 Dec)",
+     "url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"
+    },
+    {
+     "label": "Mind Australia notice to service users",
+     "url": "https://www.mindaustralia.org.au/news/notice-service-users-cyber-security-incident"
+    },
+    {
+     "label": "SmartCompany live update (15 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+    },
     {
      "label": "Ransomware.live – Victim: Mind Australia",
      "url": "https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M"
@@ -1367,7 +1425,7 @@
     }
    ],
    "updates": [],
-   "notes": "Unverified: this claim comes only from the 2027 Dataleaks leak site. Mind Australia had not posted a notice in its media centre when BreachNews checked. I found no official statement and no coverage from a major outlet, so the sources are leak-site trackers. The listing was first seen at 2026-12-07 21:53 UTC (08:53 AEDT on 8 Dec). It was part of a batch of eight Australian healthcare listings from the same group, including tracked victims Albury Wodonga Health, Cabrini, Regis and 4Cyte. The 9,522 contact-ID figure is the attacker's claim, so records_impacted is left null. [auto-added by weekly incident search]",
+   "notes": "Incident confirmed by Mind (ACSC notified, OAIC notified as a precaution). UNVERIFIED: 2027 Dataleaks' claimed figures (9,522 contact IDs, 1,685 NDIS IDs, 593 staff IDs, clinical files); records_impacted left null. Leak listing first seen 8 Dec 08:53 AEDT.",
    "sector_slug": "healthcare",
    "days_to_disclose": null,
    "url": "https://cyberxposed.vercel.app/incident/mind-australia-2026-12/",
@@ -1751,6 +1809,55 @@
    "url": "https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/monash-ivf-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/monash-ivf-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "maytronics-australia-2026-12",
+   "organisation": "Maytronics Australia (Dolphin pool robots)",
+   "aliases": [
+    "Maytronics",
+    "Dolphin"
+   ],
+   "sector": "Retail / consumer products",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to customer and dealer data",
+   "impact": "Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "password"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-04",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Gold Coast",
+    "lat": -28.0,
+    "lon": 153.43
+   },
+   "sources": [
+    {
+     "label": "Maytronics Australia public notice (updated 4 Dec)",
+     "url": "https://www.maytronics.com.au/public-notice-dec-2026/"
+    },
+    {
+     "label": "SmartCompany live update (15 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-15/"
+    }
+   ],
+   "updates": [],
+   "notes": "Notice dated 4 Dec 12:00 PM AEDT; first widely reported 15 Dec (Courier-Mail via SmartCompany). Some digital services temporarily offline; Dolphin units unaffected.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/maytronics-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/maytronics-australia-2026-12.png",
    "logo": null
   },
   {
