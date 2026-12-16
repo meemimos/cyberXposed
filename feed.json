@@ -7,6 +7,74 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
+      "title": "NSW Police Force (third-party website provider) took 3 days to tell the public",
+      "summary": "NSW Police Force (third-party website provider) (Government (law enforcement)): Third-party provider breach. Small number of documents, relating to insurance matters, exported via a third-party provider linked to the police website; Community Portal and GunSafe Portal taken offline; no evidence of COPS database access",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "financial",
+        "government",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "NSW Police Force (third-party website provider)",
+        "sector": "Government (law enforcement)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/",
+      "title": "Corrective Services NSW (Just Connect) cyber incident: hit date not disclosed",
+      "summary": "Corrective Services NSW (Just Connect) (Government (justice)): Unauthorised access to online visits system. About 550,000 unique records about current and former offenders may be compromised (not equal to number of people); no visitor, victim or staff information compromised",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "data-breach",
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "Corrective Services NSW (Just Connect)",
+        "sector": "Government (justice)",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/",
+      "title": "TAFE NSW cyber incident: hit date not disclosed",
+      "summary": "TAFE NSW (Education (vocational)): Unauthorised access to student and staff information. About 1,600 students and staff: email addresses and TAFE user IDs visible to an external party; no evidence data was taken; passwords reset",
+      "date_published": "2026-12-15T00:00:00+11:00",
+      "tags": [
+        "credentials"
+      ],
+      "_cyberxposed": {
+        "organisation": "TAFE NSW",
+        "sector": "Education (vocational)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
+      "title": "Legal Aid NSW cyber incident: hit date not disclosed",
+      "summary": "Legal Aid NSW (Government / legal services): Voice phishing (fake IT helpdesk) / remote access. Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known",
+      "date_published": "2026-12-15T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "Legal Aid NSW",
+        "sector": "Government / legal services",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/",
       "title": "Tasmania Legal Aid (eLodge) cyber incident: hit date not disclosed",
@@ -777,73 +845,6 @@
         "organisation": "Airtasker",
         "sector": "Online marketplace",
         "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/",
-      "title": "Qantas / Amadeus took 62 days to tell the public",
-      "summary": "Qantas / Amadeus (Aviation): Third-party (Amadeus). Bookings possibly exposed; Qantas systems unaffected",
-      "date_published": "2026-11-02T00:00:00+11:00",
-      "tags": [
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Qantas / Amadeus",
-        "sector": "Aviation",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/",
-      "url": "https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/",
-      "title": "ChainDrop npm worm (Keyv, cache-manager & others) cyber incident: hit date not disclosed",
-      "summary": "ChainDrop npm worm (Keyv, cache-manager & others) (Software supply chain): Supply chain: self-spreading credential-stealing worm (Shai-Hulud family). 400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself",
-      "date_published": "2026-08-05T00:00:00+10:00",
-      "tags": [
-        "credentials",
-        "software",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "ChainDrop npm worm (Keyv, cache-manager & others)",
-        "sector": "Software supply chain",
-        "country": "GLOBAL",
-        "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/origin-energy-2026-07/",
-      "url": "https://cyberxposed.vercel.app/incident/origin-energy-2026-07/",
-      "title": "Origin Energy took 21 days to tell the public",
-      "summary": "Origin Energy (Energy): Unauthorised access. ~900k current & former customers; partial card/bank details",
-      "date_published": "2026-07-22T00:00:00+10:00",
-      "tags": [
-        "financial"
-      ],
-      "_cyberxposed": {
-        "organisation": "Origin Energy",
-        "sector": "Energy",
-        "country": "AU",
-        "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/packagist-2026-05/",
-      "url": "https://cyberxposed.vercel.app/incident/packagist-2026-05/",
-      "title": "Packagist (PHP / Composer packages) told the public the same day",
-      "summary": "Packagist (PHP / Composer packages) (Software supply chain): Supply chain: malicious install hook. 8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure",
-      "date_published": "2026-05-22T00:00:00+10:00",
-      "tags": [
-        "software",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Packagist (PHP / Composer packages)",
-        "sector": "Software supply chain",
-        "country": "GLOBAL",
         "status": "Contained"
       }
     }

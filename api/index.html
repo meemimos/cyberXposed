@@ -56,7 +56,7 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 112 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 116 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
   <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (32), e.g. <code>aged-care</code></td></tr>
@@ -81,56 +81,51 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
 
   <h2>One record</h2>
   <pre class="tall"><code>{
-  &quot;slug&quot;: &quot;australian-finance-group-brokerengine-2026-12&quot;,
-  &quot;organisation&quot;: &quot;Australian Finance Group (AFG) – BrokerEngine&quot;,
+  &quot;slug&quot;: &quot;nsw-police-third-party-2026-12&quot;,
+  &quot;organisation&quot;: &quot;NSW Police Force (third-party website provider)&quot;,
   &quot;aliases&quot;: [
-    &quot;AFG&quot;,
-    &quot;BrokerEngine&quot;,
-    &quot;Australian Finance Group&quot;
+    &quot;NSW Police&quot;,
+    &quot;NSWPF&quot;,
+    &quot;GunSafe&quot;
   ],
-  &quot;sector&quot;: &quot;Financial services (mortgage aggregation)&quot;,
+  &quot;sector&quot;: &quot;Government (law enforcement)&quot;,
   &quot;country&quot;: &quot;AU&quot;,
   &quot;status&quot;: &quot;Investigating&quot;,
-  &quot;attack_type&quot;: &quot;Suspicious activity / unauthorised access to a platform&quot;,
-  &quot;impact&quot;: &quot;AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.&quot;,
+  &quot;attack_type&quot;: &quot;Third-party provider breach&quot;,
+  &quot;impact&quot;: &quot;Small number of documents, relating to insurance matters, exported via a third-party provider linked to the police website; Community Portal and GunSafe Portal taken offline; no evidence of COPS database access&quot;,
   &quot;records_impacted&quot;: null,
   &quot;data_exposed&quot;: null,
-  &quot;date_hit_text&quot;: &quot;12 December 2026 (suspicious activity identified)&quot;,
-  &quot;est_hit_date&quot;: &quot;2026-12-12&quot;,
-  &quot;date_disclosed&quot;: &quot;2026-12-14&quot;,
+  &quot;date_hit_text&quot;: &quot;Detected Sun 13 Dec 2026&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-12-13&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-16&quot;,
   &quot;disclosure_time_aedt&quot;: null,
   &quot;unverified&quot;: false,
   &quot;location&quot;: {
-    &quot;city&quot;: &quot;Perth&quot;,
-    &quot;lat&quot;: -31.95,
-    &quot;lon&quot;: 115.86
+    &quot;city&quot;: &quot;Parramatta&quot;,
+    &quot;lat&quot;: -33.82,
+    &quot;lon&quot;: 151.0
   },
   &quot;sources&quot;: [
     {
-      &quot;label&quot;: &quot;AFG ASX announcement (via Kalkine Media)&quot;,
-      &quot;url&quot;: &quot;https://kalkinemedia.com/au/news/announcements/australian-finance-group-reports-cybersecurity-breach-impacting-brokerengine-platform&quot;
+      &quot;label&quot;: &quot;Cyber Daily (16 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters&quot;
     },
     {
-      &quot;label&quot;: &quot;SmartCompany&quot;,
-      &quot;url&quot;: &quot;https://www.smartcompany.com.au/economy/live-update-cybersecurity-incidents-breaches-december-14/&quot;
+      &quot;label&quot;: &quot;iTnews (17 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172&quot;
     },
     {
-      &quot;label&quot;: &quot;Grafa&quot;,
-      &quot;url&quot;: &quot;https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident&quot;,
-      &quot;archive&quot;: &quot;https://web.archive.org/web/20261214034628/https://grafa.com/en/news/australia/australian-finance-group-contains-brokerengine-cyber-incident&quot;
-    },
-    {
-      &quot;label&quot;: &quot;StockWire X&quot;,
-      &quot;url&quot;: &quot;https://stockwirex.com/asx-stock-news/financials-fintech/afg-australian-finance-group-brokerengine-cyber-incident-december-2026/&quot;
+      &quot;label&quot;: &quot;ABC News (16 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080&quot;
     }
   ],
   &quot;updates&quot;: [],
-  &quot;notes&quot;: &quot;AFG says it has found no evidence so far that broker or customer personal information was accessed or taken, but warned this could change as the investigation continues. This is separate from the 11 Dec broker-website incident. [auto-added by weekly incident search]&quot;,
-  &quot;sector_slug&quot;: &quot;financial-services&quot;,
-  &quot;days_to_disclose&quot;: 2,
-  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/&quot;,
-  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/australian-finance-group-brokerengine-2026-12.json&quot;,
-  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/australian-finance-group-brokerengine-2026-12.png&quot;,
+  &quot;notes&quot;: &quot;Provider not named. Investigated by State Crime Command Cybercrime Squad (Strike Force Civic). Online crime reporting, police checks and firearms applications unavailable while offline.&quot;,
+  &quot;sector_slug&quot;: &quot;government&quot;,
+  &quot;days_to_disclose&quot;: 3,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/nsw-police-third-party-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/nsw-police-third-party-2026-12.png&quot;,
   &quot;logo&quot;: null
 }</code></pre>
 
@@ -198,7 +193,7 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 14 Dec 2026 · 112 incidents</span>
+      <span class="upd">Latest disclosure: 16 Dec 2026 · 116 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">
