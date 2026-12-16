@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-16",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "nsw-police-third-party-2026-12",
+  "organisation": "NSW Police Force (third-party website provider)",
+  "aliases": [
+   "NSW Police",
+   "NSWPF",
+   "GunSafe"
+  ],
+  "sector": "Government (law enforcement)",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Third-party provider breach",
+  "impact": "Small number of documents, relating to insurance matters, exported via a third-party provider linked to the police website; Community Portal and GunSafe Portal taken offline; no evidence of COPS database access",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Detected Sun 13 Dec 2026",
+  "est_hit_date": "2026-12-13",
+  "date_disclosed": "2026-12-16",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Parramatta",
+   "lat": -33.82,
+   "lon": 151.0
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily (16 Dec)",
+    "url": "https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters"
+   },
+   {
+    "label": "iTnews (17 Dec)",
+    "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+   },
+   {
+    "label": "ABC News (16 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+   }
+  ],
+  "updates": [],
+  "notes": "Provider not named. Investigated by State Crime Command Cybercrime Squad (Strike Force Civic). Online crime reporting, police checks and firearms applications unavailable while offline.",
+  "sector_slug": "government",
+  "days_to_disclose": 3,
+  "url": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-police-third-party-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/nsw-police-third-party-2026-12.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-15",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "tafe-nsw-2026-12",
+  "organisation": "TAFE NSW",
+  "aliases": [
+   "TAFE"
+  ],
+  "sector": "Education (vocational)",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised access to student and staff information",
+  "impact": "About 1,600 students and staff: email addresses and TAFE user IDs visible to an external party; no evidence data was taken; passwords reset",
+  "records_impacted": 1600,
+  "data_exposed": [
+   "email"
+  ],
+  "date_hit_text": "Not disclosed (detected in the days before 15 Dec)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-15",
+  "disclosure_time_aedt": "15:09",
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "NSW Government statement via National Tribune (15 Dec)",
+    "url": "https://www.nationaltribune.com.au/tafe-nsw-cyber-security-update"
+   },
+   {
+    "label": "ABC News (15 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+   }
+  ],
+  "updates": [],
+  "notes": "Confirmed by Minister Steve Whan. NSW Privacy Commissioner and affected people notified; working with Cyber Security NSW. Disclosure time from the statement (04:09 UTC).",
+  "sector_slug": "education",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tafe-nsw-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/tafe-nsw-2026-12.png",
+  "logo": null
+ }
+}

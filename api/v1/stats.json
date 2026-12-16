@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-14",
-  "count": 112,
+  "updated": "2026-12-16",
+  "count": 116,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,14 +11,14 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": {
-  "incidents": 112,
-  "verified": 107,
+  "incidents": 116,
+  "verified": 111,
   "unverified": 5,
-  "median_days_to_disclose": 3,
-  "with_known_hit_date": 79,
-  "records_impacted_au": 63147637,
+  "median_days_to_disclose": 3.0,
+  "with_known_hit_date": 80,
+  "records_impacted_au": 63149237,
   "by_country": {
-   "AU": 81,
+   "AU": 85,
    "GLOBAL": 14,
    "UK": 4,
    "US": 4,
@@ -26,14 +26,14 @@
    "NZ": 2
   },
   "by_sector": {
+   "government": 16,
    "healthcare": 15,
    "retail": 14,
-   "government": 13,
    "software-supply-chain": 11,
    "energy": 6,
+   "education": 5,
    "financial-services": 5,
    "aviation": 4,
-   "education": 4,
    "entertainment": 4,
    "telecommunications": 4,
    "cloud": 3,
@@ -60,13 +60,13 @@
    "travel": 1
   },
   "by_status": {
-   "Contained": 39,
+   "Contained": 41,
    "Resolved": 34,
-   "Investigating": 20,
+   "Investigating": 22,
    "Unknown": 14
   },
   "by_year": {
-   "2026": 51,
+   "2026": 55,
    "2025": 17,
    "2023": 12,
    "2024": 12,

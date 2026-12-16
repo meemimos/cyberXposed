@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-14",
-  "count": 14,
+  "updated": "2026-12-16",
+  "count": 17,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,139 @@
   "sector": "government"
  },
  "data": [
+  {
+   "slug": "nsw-police-third-party-2026-12",
+   "organisation": "NSW Police Force (third-party website provider)",
+   "aliases": [
+    "NSW Police",
+    "NSWPF",
+    "GunSafe"
+   ],
+   "sector": "Government (law enforcement)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party provider breach",
+   "impact": "Small number of documents, relating to insurance matters, exported via a third-party provider linked to the police website; Community Portal and GunSafe Portal taken offline; no evidence of COPS database access",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Detected Sun 13 Dec 2026",
+   "est_hit_date": "2026-12-13",
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Parramatta",
+    "lat": -33.82,
+    "lon": 151.0
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily (16 Dec)",
+     "url": "https://www.cyberdaily.au/security/14597-nsw-police-confirms-third-party-data-breach-impacting-insurance-matters"
+    },
+    {
+     "label": "iTnews (17 Dec)",
+     "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+    },
+    {
+     "label": "ABC News (16 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+    }
+   ],
+   "updates": [],
+   "notes": "Provider not named. Investigated by State Crime Command Cybercrime Squad (Strike Force Civic). Online crime reporting, police checks and firearms applications unavailable while offline.",
+   "sector_slug": "government",
+   "days_to_disclose": 3,
+   "url": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-police-third-party-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nsw-police-third-party-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "corrective-services-nsw-2026-12",
+   "organisation": "Corrective Services NSW (Just Connect)",
+   "aliases": [
+    "Just Connect",
+    "CSNSW"
+   ],
+   "sector": "Government (justice)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to online visits system",
+   "impact": "About 550,000 unique records about current and former offenders may be compromised (not equal to number of people); no visitor, victim or staff information compromised",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": "23:03",
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "NSW Government statement via National Tribune (16 Dec)",
+     "url": "https://www.nationaltribune.com.au/corrective-services-nsw-cyber-security-update"
+    },
+    {
+     "label": "iTnews (17 Dec)",
+     "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+    }
+   ],
+   "updates": [],
+   "notes": "Cyber Security NSW declared a major cyber incident. System taken offline, now back with affected elements disabled. 550,000 is records, not individuals, so records_impacted left null. Disclosure time from the statement (12:03 UTC).",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/corrective-services-nsw-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/corrective-services-nsw-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "legal-aid-nsw-2026-12",
+   "organisation": "Legal Aid NSW",
+   "aliases": [
+    "Legal Aid"
+   ],
+   "sector": "Government / legal services",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Voice phishing (fake IT helpdesk) / remote access",
+   "impact": "Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-15",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "ABC News (16 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+    },
+    {
+     "label": "iTnews (17 Dec)",
+     "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+    }
+   ],
+   "updates": [],
+   "notes": "CEO Monique Hitter called it a 'major cyber security incident' caused by human error. Access shut down once identified; affected people to be contacted. Similar to the Qld Justice Teams-call phishing.",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/legal-aid-nsw-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/legal-aid-nsw-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "tasmania-legal-aid-2026-12",
    "organisation": "Tasmania Legal Aid (eLodge)",
