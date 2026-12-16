@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-14",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "1bill-origin-energy-2026-12",
+  "organisation": "1Bill (Origin Energy)",
+  "aliases": [
+   "1Bill",
+   "Origin Energy",
+   "Origin"
+  ],
+  "sector": "Energy / utilities",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised access to customer systems",
+  "impact": "Unauthorised access to customer systems of 1Bill, Origin's bill management and utility connection subsidiary; systems taken offline; affected data still being determined",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed (found in Origin security testing)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-14",
+  "disclosure_time_aedt": "08:58",
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "Origin ASX announcement via Listcorp (14 Dec)",
+    "url": "https://www.listcorp.com/asx/org/origin-energy-limited/news/1bill-investigating-cyber-security-incident-3451254.html"
+   },
+   {
+    "label": "Bloomberg (13 Dec US time)",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/origin-energy-investigates-cyber-breach-at-1bill-subsidiary"
+   }
+  ],
+  "updates": [],
+  "notes": "Origin says no evidence of a threat to its own systems. ACSC notified; OAIC to be engaged. Customers told to watch for scams.",
+  "sector_slug": "energy",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/1bill-origin-energy-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/1bill-origin-energy-2026-12.png",
+  "logo": null
+ }
+}

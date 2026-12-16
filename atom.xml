@@ -8,6 +8,15 @@
 <updated>2026-12-13T13:00:00Z</updated>
 <author><name>cyberXposed</name><uri>https://cyberxposed.vercel.app/</uri></author>
 <entry>
+<title>Tasmania Legal Aid (eLodge) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/</id>
+<updated>2026-12-13T13:00:00Z</updated>
+<summary>Tasmania Legal Aid (eLodge) (Government / legal services): Suspicious activity on online lodgement system. eLodge, the system lawyers use to lodge legal aid grant applications, suspended as a precaution; no evidence so far of compromise or client data breach</summary>
+<category term="data-breach"/>
+<category term="government"/>
+</entry>
+<entry>
 <title>Australian Finance Group (AFG) – BrokerEngine took 2 days to tell the public</title>
 <link href="https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/australian-finance-group-brokerengine-2026-12/</id>
@@ -15,6 +24,14 @@
 <summary>Australian Finance Group (AFG) – BrokerEngine (Financial services (mortgage aggregation)): Suspicious activity / unauthorised access to a platform. AFG took its BrokerEngine loan-application platform offline and expects it to stay down all week. Brokers are using other ways to lodge loan applications in the meantime. AFG has told the ACSC and regulators and does not expect a material financial impact.</summary>
 <category term="data-breach"/>
 <category term="financial"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>1Bill (Origin Energy) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/1bill-origin-energy-2026-12/</id>
+<updated>2026-12-13T13:00:00Z</updated>
+<summary>1Bill (Origin Energy) (Energy / utilities): Unauthorised access to customer systems. Unauthorised access to customer systems of 1Bill, Origin's bill management and utility connection subsidiary; systems taken offline; affected data still being determined</summary>
 <category term="policy"/>
 </entry>
 <entry>
@@ -433,28 +450,5 @@
 <category term="data-breach"/>
 <category term="government"/>
 <category term="health"/>
-</entry>
-<entry>
-<title>Shai-Hulud npm worm took 9 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/"/>
-<id>https://cyberxposed.vercel.app/incident/shai-hulud-npm-worm-2025-09/</id>
-<updated>2025-09-22T14:00:00Z</updated>
-<summary>Shai-Hulud npm worm (Software supply chain): Self-replicating worm in npm packages stealing developer and cloud credentials. A self-spreading worm infected 500+ npm packages, stealing developers' GitHub tokens and cloud keys and republishing itself into more packages.</summary>
-<category term="credentials"/>
-<category term="policy"/>
-<category term="software"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>npm 'chalk' / 'debug' package hijack told the public the same day</title>
-<link href="https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/"/>
-<id>https://cyberxposed.vercel.app/incident/npm-chalk-debug-package-hijack-2025-09/</id>
-<updated>2025-09-07T14:00:00Z</updated>
-<summary>npm 'chalk' / 'debug' package hijack (Software supply chain): Maintainer account phishing leading to malicious package versions (crypto-stealer). A phished developer's npm account was used to push crypto-stealing code into 18 hugely popular JavaScript packages (~2 billion weekly downloads) for about two hours.</summary>
-<category term="credentials"/>
-<category term="crypto-assets"/>
-<category term="financial"/>
-<category term="software"/>
-<category term="supply-chain"/>
 </entry>
 </feed>
