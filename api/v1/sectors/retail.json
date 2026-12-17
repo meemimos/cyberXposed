@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 14,
+  "updated": "2026-12-16",
+  "count": 15,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,59 @@
   "sector": "retail"
  },
  "data": [
+  {
+   "slug": "universal-store-2026-12",
+   "organisation": "Universal Store",
+   "aliases": [
+    "Universal Store Holdings",
+    "UNI",
+    "Perfect Stranger",
+    "CTC"
+   ],
+   "sector": "Retail (fashion)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access to customer and staff database",
+   "impact": "Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "address",
+    "phone"
+   ],
+   "date_hit_text": "Not disclosed (aware 11 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "Universal Store ASX announcement (via StockWire X)",
+     "url": "https://stockwirex.com/asx-stock-news/consumer-discretionary/uni-universal-store-holdings-data-breach-december-2026/"
+    },
+    {
+     "label": "Inside Retail (16 Dec)",
+     "url": "https://insideretail.com.au/digital/security/universal-store-among-the-growing-list-of-retailers-hit-by-data-breaches-202612"
+    },
+    {
+     "label": "SmartCompany (16 Dec)",
+     "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
+    }
+   ],
+   "updates": [],
+   "notes": "OAIC and ACSC notified. Unclear whether linked to the Yotpo breach. Staff data types not detailed in the ASX release.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/universal-store-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/universal-store-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "david-jones-2026-12",
    "organisation": "David Jones",

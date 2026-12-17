@@ -8,6 +8,15 @@
 <lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/au.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Universal Store cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/universal-store-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/universal-store-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Universal Store (Retail (fashion)): Unauthorised access to customer and staff database. Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally</description>
+<category>data-breach</category>
+<category>policy</category>
+</item>
+<item>
 <title>NSW Police Force (third-party website provider) took 3 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</guid>
@@ -27,6 +36,15 @@
 <category>government</category>
 </item>
 <item>
+<title>Alliance Aviation Services (Alliance Airlines) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Alliance Aviation Services (Alliance Airlines) (Aviation): Unauthorised access / data theft. Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected</description>
+<category>data-breach</category>
+<category>policy</category>
+</item>
+<item>
 <title>TAFE NSW cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/</guid>
@@ -35,12 +53,13 @@
 <category>credentials</category>
 </item>
 <item>
-<title>Legal Aid NSW cyber incident: hit date not disclosed</title>
+<title>Legal Aid NSW took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</guid>
 <pubDate>Mon, 14 Dec 2026 13:00:00 +0000</pubDate>
 <description>Legal Aid NSW (Government / legal services): Voice phishing (fake IT helpdesk) / remote access. Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known</description>
 <category>credentials</category>
+<category>financial</category>
 <category>government</category>
 </item>
 <item>
@@ -433,22 +452,6 @@
 <pubDate>Fri, 13 Nov 2026 13:00:00 +0000</pubDate>
 <description>Airtasker (Online marketplace): Third-party support system access. Support tickets: contact details, some ID documents, small number of card numbers typed into messages</description>
 <category>supply-chain</category>
-</item>
-<item>
-<title>Qantas / Amadeus took 62 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/</guid>
-<pubDate>Sun, 01 Nov 2026 13:00:00 +0000</pubDate>
-<description>Qantas / Amadeus (Aviation): Third-party (Amadeus). Bookings possibly exposed; Qantas systems unaffected</description>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Origin Energy took 21 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</guid>
-<pubDate>Tue, 21 Jul 2026 14:00:00 +0000</pubDate>
-<description>Origin Energy (Energy): Unauthorised access. ~900k current &amp; former customers; partial card/bank details</description>
-<category>financial</category>
 </item>
 </channel>
 </rss>

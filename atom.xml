@@ -8,6 +8,15 @@
 <updated>2026-12-15T13:00:00Z</updated>
 <author><name>cyberXposed</name><uri>https://cyberxposed.vercel.app/</uri></author>
 <entry>
+<title>Universal Store cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/universal-store-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/universal-store-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>Universal Store (Retail (fashion)): Unauthorised access to customer and staff database. Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally</summary>
+<category term="data-breach"/>
+<category term="policy"/>
+</entry>
+<entry>
 <title>NSW Police Force (third-party website provider) took 3 days to tell the public</title>
 <link href="https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</id>
@@ -27,6 +36,15 @@
 <category term="government"/>
 </entry>
 <entry>
+<title>Alliance Aviation Services (Alliance Airlines) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>Alliance Aviation Services (Alliance Airlines) (Aviation): Unauthorised access / data theft. Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected</summary>
+<category term="data-breach"/>
+<category term="policy"/>
+</entry>
+<entry>
 <title>TAFE NSW cyber incident: hit date not disclosed</title>
 <link href="https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/</id>
@@ -35,12 +53,13 @@
 <category term="credentials"/>
 </entry>
 <entry>
-<title>Legal Aid NSW cyber incident: hit date not disclosed</title>
+<title>Legal Aid NSW took 1 day to tell the public</title>
 <link href="https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</id>
 <updated>2026-12-14T13:00:00Z</updated>
 <summary>Legal Aid NSW (Government / legal services): Voice phishing (fake IT helpdesk) / remote access. Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known</summary>
 <category term="credentials"/>
+<category term="financial"/>
 <category term="government"/>
 </entry>
 <entry>
@@ -132,6 +151,16 @@
 <updated>2026-12-11T13:00:00Z</updated>
 <summary>Deloitte (US) (Professional services): Unauthorised access to payroll records. Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.</summary>
 <category term="data-breach"/>
+</entry>
+<entry>
+<title>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/yotpo-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="supply-chain"/>
 </entry>
 <entry>
 <title>Virgin Australia cyber incident: hit date not disclosed</title>
@@ -427,29 +456,5 @@
 <summary>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</summary>
 <category term="financial"/>
 <category term="policy"/>
-</entry>
-<entry>
-<title>Cabcharge took 17 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/cabcharge-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</id>
-<updated>2026-11-17T13:00:00Z</updated>
-<summary>Cabcharge (Transport / Payments): Third-party CMS compromise. Some account applicants' and cardholders' personal info; no payment info reported</summary>
-<category term="financial"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Coles took 1 day to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/coles-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/coles-2026-11/</id>
-<updated>2026-11-15T13:00:00Z</updated>
-<summary>Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken</summary>
-</entry>
-<entry>
-<title>Airtasker took 4 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/airtasker-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/airtasker-2026-11/</id>
-<updated>2026-11-13T13:00:00Z</updated>
-<summary>Airtasker (Online marketplace): Third-party support system access. Support tickets: contact details, some ID documents, small number of card numbers typed into messages</summary>
-<category term="supply-chain"/>
 </entry>
 </feed>
