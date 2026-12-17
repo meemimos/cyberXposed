@@ -3,10 +3,11 @@
   "3cx-desktop-app-2023-03": "de8cdafbccbd0842",
   "4cyte-pathology-2026-12": "b15eebf05b5a2619",
   "4wd-supacentre-2026-12": "33cd80e5a9584975",
-  "_scorecard": "4a41591e8a83331c",
+  "_scorecard": "c706a986a2c2facd",
   "acnc-2026-12": "e459d9a7ba80d880",
   "airtasker-2026-11": "53520c69fe8932a5",
   "albury-wodonga-health-2026-12": "af9fb217a900b67b",
+  "alliance-aviation-2026-12": "7ba4072a91b0b3d3",
   "attorney-generals-department-2026-12": "55e6d272aad7b0cd",
   "australia-post-2026-12": "b5b23d5cbffb64d7",
   "australian-clinical-labs-2022-10": "b386ec2a7194d80d",
@@ -51,7 +52,7 @@
   "kaseya-vsa-2021-07": "9d7ebfb281397b85",
   "latitude-financial-services-2023-03": "fa598a565639c7e1",
   "latrobe-community-health-service-2026-12": "f780abb3df2043ba",
-  "legal-aid-nsw-2026-12": "82fd8c7656c6c09f",
+  "legal-aid-nsw-2026-12": "14a602265fbd76da",
   "log4j-log4shell-2021-12": "7f458e04b35ba68f",
   "manage-my-health-2025-12": "d4fd80d4293c8b0f",
   "marks-and-spencer-2025-04": "03cc72eb79b1aa17",
@@ -106,6 +107,7 @@
   "the-iconic-2024-01": "60ec9f613e311597",
   "ticketek-2024-05": "65ad1e8cb7369777",
   "unitingcare-queensland-2021-04": "97bccb0e045bd233",
+  "universal-store-2026-12": "9aa5ad1005f013d0",
   "university-of-notre-dame-australia-2025-01": "f5f13def5e7d4aa2",
   "vcaa-2026-11": "79073267fbb3075e",
   "village-roadshow-theme-parks-2026-12": "1bfac4aecc4499d0",
@@ -115,5 +117,6 @@
   "western-sydney-university-2024-05": "fb57a683b894bc11",
   "westjet-2025-06": "9af6a6c0134028fc",
   "woolworths-2026-12": "f517f00075451a75",
-  "xz-utils-backdoor-2024-03": "1db93d6a523c7ec5"
+  "xz-utils-backdoor-2024-03": "1db93d6a523c7ec5",
+  "yotpo-2026-12": "4f4152dbb22618f4"
 }

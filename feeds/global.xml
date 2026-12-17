@@ -5,8 +5,18 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Global attacks, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Tue, 01 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/global.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/yotpo-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</link>

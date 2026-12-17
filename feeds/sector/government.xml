@@ -27,12 +27,13 @@
 <category>government</category>
 </item>
 <item>
-<title>Legal Aid NSW cyber incident: hit date not disclosed</title>
+<title>Legal Aid NSW took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</guid>
 <pubDate>Mon, 14 Dec 2026 13:00:00 +0000</pubDate>
 <description>Legal Aid NSW (Government / legal services): Voice phishing (fake IT helpdesk) / remote access. Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known</description>
 <category>credentials</category>
+<category>financial</category>
 <category>government</category>
 </item>
 <item>

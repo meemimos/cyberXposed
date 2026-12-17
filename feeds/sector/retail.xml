@@ -5,8 +5,17 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the retail sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/retail.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Universal Store cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/universal-store-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/universal-store-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Universal Store (Retail (fashion)): Unauthorised access to customer and staff database. Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally</description>
+<category>data-breach</category>
+<category>policy</category>
+</item>
 <item>
 <title>David Jones cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/david-jones-2026-12/</link>

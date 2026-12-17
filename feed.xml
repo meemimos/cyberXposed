@@ -8,6 +8,15 @@
 <lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Universal Store cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/universal-store-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/universal-store-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Universal Store (Retail (fashion)): Unauthorised access to customer and staff database. Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally</description>
+<category>data-breach</category>
+<category>policy</category>
+</item>
+<item>
 <title>NSW Police Force (third-party website provider) took 3 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</guid>
@@ -27,6 +36,15 @@
 <category>government</category>
 </item>
 <item>
+<title>Alliance Aviation Services (Alliance Airlines) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Alliance Aviation Services (Alliance Airlines) (Aviation): Unauthorised access / data theft. Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected</description>
+<category>data-breach</category>
+<category>policy</category>
+</item>
+<item>
 <title>TAFE NSW cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/</guid>
@@ -35,12 +53,13 @@
 <category>credentials</category>
 </item>
 <item>
-<title>Legal Aid NSW cyber incident: hit date not disclosed</title>
+<title>Legal Aid NSW took 1 day to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</guid>
 <pubDate>Mon, 14 Dec 2026 13:00:00 +0000</pubDate>
 <description>Legal Aid NSW (Government / legal services): Voice phishing (fake IT helpdesk) / remote access. Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known</description>
 <category>credentials</category>
+<category>financial</category>
 <category>government</category>
 </item>
 <item>
@@ -132,6 +151,16 @@
 <pubDate>Fri, 11 Dec 2026 13:00:00 +0000</pubDate>
 <description>Deloitte (US) (Professional services): Unauthorised access to payroll records. Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.</description>
 <category>data-breach</category>
+</item>
+<item>
+<title>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/yotpo-2026-12/</guid>
+<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
+<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
 </item>
 <item>
 <title>Virgin Australia cyber incident: hit date not disclosed</title>
@@ -427,30 +456,6 @@
 <description>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</description>
 <category>financial</category>
 <category>policy</category>
-</item>
-<item>
-<title>Cabcharge took 17 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</guid>
-<pubDate>Tue, 17 Nov 2026 13:00:00 +0000</pubDate>
-<description>Cabcharge (Transport / Payments): Third-party CMS compromise. Some account applicants' and cardholders' personal info; no payment info reported</description>
-<category>financial</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Coles took 1 day to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/coles-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/coles-2026-11/</guid>
-<pubDate>Sun, 15 Nov 2026 13:00:00 +0000</pubDate>
-<description>Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken</description>
-</item>
-<item>
-<title>Airtasker took 4 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/airtasker-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/airtasker-2026-11/</guid>
-<pubDate>Fri, 13 Nov 2026 13:00:00 +0000</pubDate>
-<description>Airtasker (Online marketplace): Third-party support system access. Support tickets: contact details, some ID documents, small number of card numbers typed into messages</description>
-<category>supply-chain</category>
 </item>
 </channel>
 </rss>

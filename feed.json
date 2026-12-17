@@ -7,6 +7,23 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
+      "title": "Universal Store cyber incident: hit date not disclosed",
+      "summary": "Universal Store (Retail (fashion)): Unauthorised access to customer and staff database. Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "data-breach",
+        "policy"
+      ],
+      "_cyberxposed": {
+        "organisation": "Universal Store",
+        "sector": "Retail (fashion)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
       "title": "NSW Police Force (third-party website provider) took 3 days to tell the public",
@@ -42,6 +59,23 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/",
+      "title": "Alliance Aviation Services (Alliance Airlines) cyber incident: hit date not disclosed",
+      "summary": "Alliance Aviation Services (Alliance Airlines) (Aviation): Unauthorised access / data theft. Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "data-breach",
+        "policy"
+      ],
+      "_cyberxposed": {
+        "organisation": "Alliance Aviation Services (Alliance Airlines)",
+        "sector": "Aviation",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/",
       "title": "TAFE NSW cyber incident: hit date not disclosed",
@@ -60,11 +94,12 @@
     {
       "id": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
-      "title": "Legal Aid NSW cyber incident: hit date not disclosed",
+      "title": "Legal Aid NSW took 1 day to tell the public",
       "summary": "Legal Aid NSW (Government / legal services): Voice phishing (fake IT helpdesk) / remote access. Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known",
       "date_published": "2026-12-15T00:00:00+11:00",
       "tags": [
         "credentials",
+        "financial",
         "government"
       ],
       "_cyberxposed": {
@@ -241,6 +276,24 @@
         "organisation": "Deloitte (US)",
         "sector": "Professional services",
         "country": "US",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/yotpo-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/yotpo-2026-12/",
+      "title": "Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) cyber incident: hit date not disclosed",
+      "summary": "Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store",
+      "date_published": "2026-12-11T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers)",
+        "sector": "Technology / retail services",
+        "country": "GLOBAL",
         "status": "Contained"
       }
     },
@@ -797,53 +850,6 @@
       "_cyberxposed": {
         "organisation": "Bell Financial Group",
         "sector": "Financial services",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/cabcharge-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/cabcharge-2026-11/",
-      "title": "Cabcharge took 17 days to tell the public",
-      "summary": "Cabcharge (Transport / Payments): Third-party CMS compromise. Some account applicants' and cardholders' personal info; no payment info reported",
-      "date_published": "2026-11-18T00:00:00+11:00",
-      "tags": [
-        "financial",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Cabcharge",
-        "sector": "Transport / Payments",
-        "country": "AU",
-        "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/coles-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/coles-2026-11/",
-      "title": "Coles took 1 day to tell the public",
-      "summary": "Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken",
-      "date_published": "2026-11-16T00:00:00+11:00",
-      "tags": [],
-      "_cyberxposed": {
-        "organisation": "Coles",
-        "sector": "Retail",
-        "country": "AU",
-        "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/airtasker-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/airtasker-2026-11/",
-      "title": "Airtasker took 4 days to tell the public",
-      "summary": "Airtasker (Online marketplace): Third-party support system access. Support tickets: contact details, some ID documents, small number of card numbers typed into messages",
-      "date_published": "2026-11-14T00:00:00+11:00",
-      "tags": [
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Airtasker",
-        "sector": "Online marketplace",
         "country": "AU",
         "status": "Contained"
       }

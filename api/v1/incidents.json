@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-16",
-  "count": 116,
+  "count": 119,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,6 +11,59 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": [
+  {
+   "slug": "universal-store-2026-12",
+   "organisation": "Universal Store",
+   "aliases": [
+    "Universal Store Holdings",
+    "UNI",
+    "Perfect Stranger",
+    "CTC"
+   ],
+   "sector": "Retail (fashion)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access to customer and staff database",
+   "impact": "Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "address",
+    "phone"
+   ],
+   "date_hit_text": "Not disclosed (aware 11 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "Universal Store ASX announcement (via StockWire X)",
+     "url": "https://stockwirex.com/asx-stock-news/consumer-discretionary/uni-universal-store-holdings-data-breach-december-2026/"
+    },
+    {
+     "label": "Inside Retail (16 Dec)",
+     "url": "https://insideretail.com.au/digital/security/universal-store-among-the-growing-list-of-retailers-hit-by-data-breaches-202612"
+    },
+    {
+     "label": "SmartCompany (16 Dec)",
+     "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
+    }
+   ],
+   "updates": [],
+   "notes": "OAIC and ACSC notified. Unclear whether linked to the Yotpo breach. Staff data types not detailed in the ASX release.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/universal-store-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/universal-store-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "nsw-police-third-party-2026-12",
    "organisation": "NSW Police Force (third-party website provider)",
@@ -103,6 +156,49 @@
    "logo": null
   },
   {
+   "slug": "alliance-aviation-2026-12",
+   "organisation": "Alliance Aviation Services (Alliance Airlines)",
+   "aliases": [
+    "Alliance Airlines",
+    "AQZ"
+   ],
+   "sector": "Aviation",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access / data theft",
+   "impact": "Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (aware 14 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": "12:59",
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.4,
+    "lon": 153.12
+   },
+   "sources": [
+    {
+     "label": "Alliance ASX announcement (via TipRanks)",
+     "url": "https://www.tipranks.com/news/company-announcements/alliance-aviation-services-investigates-cyber-security-incident"
+    },
+    {
+     "label": "Australian Aviation (17 Dec)",
+     "url": "https://australianaviation.com.au/2026/12/alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack/"
+    }
+   ],
+   "updates": [],
+   "notes": "ACSC notified; forensic experts engaged. Disclosure time from the ASX filing (15 Dec 8:59 PM EST = 16 Dec 12:59 PM AEDT).",
+   "sector_slug": "aviation",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/alliance-aviation-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/alliance-aviation-2026-12.png",
+   "logo": null
+  },
+  {
    "slug": "tafe-nsw-2026-12",
    "organisation": "TAFE NSW",
    "aliases": [
@@ -159,8 +255,8 @@
    "impact": "Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known",
    "records_impacted": null,
    "data_exposed": null,
-   "date_hit_text": "Not disclosed",
-   "est_hit_date": null,
+   "date_hit_text": "14 Dec 2026",
+   "est_hit_date": "2026-12-14",
    "date_disclosed": "2026-12-15",
    "disclosure_time_aedt": null,
    "unverified": false,
@@ -177,12 +273,16 @@
     {
      "label": "iTnews (17 Dec)",
      "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+    },
+    {
+     "label": "Cyber Daily: 2027 Dataleaks claims Legal Aid NSW hack (17 Dec)",
+     "url": "https://www.cyberdaily.au/security/14609-exclusive-2027-dataleaks-claims-legal-aid-nsw-hack-family-law-case-data-allegedly-compromised"
     }
    ],
    "updates": [],
-   "notes": "CEO Monique Hitter called it a 'major cyber security incident' caused by human error. Access shut down once identified; affected people to be contacted. Similar to the Qld Justice Teams-call phishing.",
+   "notes": "CEO Monique Hitter called it a 'major cyber security incident' caused by human error. Access shut down once identified; affected people to be contacted. Similar to the Qld Justice Teams-call phishing. Hit on 14 Dec per CEO. Declared a major incident; IPC NSW notified. UNVERIFIED: 2027 Dataleaks claims a 6,763-file archive incl. trust-payment emails and family law case files (17 Dec).",
    "sector_slug": "government",
-   "days_to_disclose": null,
+   "days_to_disclose": 1,
    "url": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/legal-aid-nsw-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/legal-aid-nsw-2026-12.png",
@@ -670,6 +770,67 @@
    "url": "https://cyberxposed.vercel.app/incident/deloitte-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/deloitte-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/deloitte-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "yotpo-2026-12",
+   "organisation": "Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers)",
+   "aliases": [
+    "Kathmandu",
+    "Rip Curl",
+    "KMD Brands",
+    "LSKD",
+    "Sportscraft",
+    "SABA",
+    "Jag",
+    "Decjuba",
+    "Alpha-H",
+    "Purebaby",
+    "Antler",
+    "MX Store"
+   ],
+   "sector": "Technology / retail services",
+   "country": "GLOBAL",
+   "status": "Contained",
+   "attack_type": "Third-party platform breach",
+   "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone"
+   ],
+   "date_hit_text": "Not disclosed (Yotpo learned of access claims 10 Dec)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "New York",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "sources": [
+    {
+     "label": "Yotpo: Notice of security incident (11 Dec, updated 14 Dec)",
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+    },
+    {
+     "label": "ABC News (17 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"
+    },
+    {
+     "label": "SmartCompany (16 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+    }
+   ],
+   "updates": [],
+   "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, not exhaustive (also NZ/UK retailers). No AU customer count disclosed; Australian brands told customers 13–16 Dec.",
+   "sector_slug": "technology",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/yotpo-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/yotpo-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/yotpo-2026-12.png",
    "logo": null
   },
   {

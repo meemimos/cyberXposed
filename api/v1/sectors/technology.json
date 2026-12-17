@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-02",
-  "count": 1,
+  "updated": "2026-12-11",
+  "count": 2,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,67 @@
   "sector": "technology"
  },
  "data": [
+  {
+   "slug": "yotpo-2026-12",
+   "organisation": "Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers)",
+   "aliases": [
+    "Kathmandu",
+    "Rip Curl",
+    "KMD Brands",
+    "LSKD",
+    "Sportscraft",
+    "SABA",
+    "Jag",
+    "Decjuba",
+    "Alpha-H",
+    "Purebaby",
+    "Antler",
+    "MX Store"
+   ],
+   "sector": "Technology / retail services",
+   "country": "GLOBAL",
+   "status": "Contained",
+   "attack_type": "Third-party platform breach",
+   "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone"
+   ],
+   "date_hit_text": "Not disclosed (Yotpo learned of access claims 10 Dec)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-11",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "New York",
+    "lat": 40.71,
+    "lon": -74.01
+   },
+   "sources": [
+    {
+     "label": "Yotpo: Notice of security incident (11 Dec, updated 14 Dec)",
+     "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+    },
+    {
+     "label": "ABC News (17 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"
+    },
+    {
+     "label": "SmartCompany (16 Dec)",
+     "url": "https://www.smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+    }
+   ],
+   "updates": [],
+   "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, not exhaustive (also NZ/UK retailers). No AU customer count disclosed; Australian brands told customers 13–16 Dec.",
+   "sector_slug": "technology",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/yotpo-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/yotpo-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/yotpo-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "bazaarvoice-2026-12",
    "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
