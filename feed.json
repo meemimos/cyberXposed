@@ -7,6 +7,43 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/",
+      "title": "Jumbo Interactive (Gatherwell, UK) took 9 days to tell the public",
+      "summary": "Jumbo Interactive (Gatherwell, UK) (Gaming / lotteries): Unauthorised access (suspected Microsoft .NET Framework vulnerability). Admin functions of several UK lottery websites run by Gatherwell accessed; sites offline about 5 hours, restored 10 Dec; no passwords, bank or card details accessed; Jumbo's Australian operations unaffected",
+      "date_published": "2026-12-18T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "policy",
+        "vulnerability"
+      ],
+      "_cyberxposed": {
+        "organisation": "Jumbo Interactive (Gatherwell, UK)",
+        "sector": "Gaming / lotteries",
+        "country": "UK",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/",
+      "title": "AMP Bank (Simpology Loanapp) cyber incident: hit date not disclosed",
+      "summary": "AMP Bank (Simpology Loanapp) (Financial services (banking / mortgage technology)): Third-party platform breach. About 4,950 people's ID documents (driver's licences, passports, Medicare), names, contact details and mortgage application records accessed via Simpology's Loanapp; only a small share were AMP Bank customers; Granite and other lenders also affected; Loanapp suspended for all users; AMP savings and transaction accounts unaffected",
+      "date_published": "2026-12-18T00:00:00+11:00",
+      "tags": [
+        "data-breach",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "AMP Bank (Simpology Loanapp)",
+        "sector": "Financial services (banking / mortgage technology)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
       "title": "Universal Store cyber incident: hit date not disclosed",
@@ -819,39 +856,6 @@
         "sector": "Technology / retail services",
         "country": "GLOBAL",
         "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/",
-      "title": "Flight Centre Travel Group told the public the same day",
-      "summary": "Flight Centre Travel Group (Travel): Third-party booking system. ~500k customer names reported; some passport details",
-      "date_published": "2026-11-26T00:00:00+11:00",
-      "tags": [
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Flight Centre Travel Group",
-        "sector": "Travel",
-        "country": "AU",
-        "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/",
-      "title": "Bell Financial Group cyber incident: hit date not disclosed",
-      "summary": "Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe",
-      "date_published": "2026-11-20T00:00:00+11:00",
-      "tags": [
-        "financial",
-        "policy"
-      ],
-      "_cyberxposed": {
-        "organisation": "Bell Financial Group",
-        "sector": "Financial services",
-        "country": "AU",
-        "status": "Contained"
       }
     }
   ]
