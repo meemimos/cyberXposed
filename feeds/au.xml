@@ -5,8 +5,18 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Australia, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/au.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AMP Bank (Simpology Loanapp) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/</guid>
+<pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+<description>AMP Bank (Simpology Loanapp) (Financial services (banking / mortgage technology)): Third-party platform breach. About 4,950 people's ID documents (driver's licences, passports, Medicare), names, contact details and mortgage application records accessed via Simpology's Loanapp; only a small share were AMP Bank customers; Granite and other lenders also affected; Loanapp suspended for all users; AMP savings and transaction accounts unaffected</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Universal Store cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/universal-store-2026-12/</link>
@@ -444,14 +454,6 @@
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/coles-2026-11/</guid>
 <pubDate>Sun, 15 Nov 2026 13:00:00 +0000</pubDate>
 <description>Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken</description>
-</item>
-<item>
-<title>Airtasker took 4 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/airtasker-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/airtasker-2026-11/</guid>
-<pubDate>Fri, 13 Nov 2026 13:00:00 +0000</pubDate>
-<description>Airtasker (Online marketplace): Third-party support system access. Support tickets: contact details, some ID documents, small number of card numbers typed into messages</description>
-<category>supply-chain</category>
 </item>
 </channel>
 </rss>
