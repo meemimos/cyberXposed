@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-19",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "aldi-australia-2026-12",
+  "organisation": "Aldi Australia",
+  "aliases": [
+   "Aldi",
+   "ALDI Stores"
+  ],
+  "sector": "Retail (supermarket)",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Security incident (internal and supplier systems)",
+  "impact": "Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-19",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "SBS News (19 Dec)",
+    "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8"
+   },
+   {
+    "label": "The Standard / ACM (19 Dec)",
+    "url": "https://www.standard.net.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/"
+   }
+  ],
+  "updates": [],
+  "notes": "Two outlets; Aldi spokesman declined further detail. No vendor named and no link to Yotpo stated.",
+  "sector_slug": "retail",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/aldi-australia-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/aldi-australia-2026-12.png",
+  "logo": null
+ }
+}

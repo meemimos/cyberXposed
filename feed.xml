@@ -5,8 +5,27 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Kmart Australia (via Yotpo) (Retail (department store)): Third-party platform breach. Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data</description>
+<category>credentials</category>
+<category>financial</category>
+<category>government</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Aldi Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Aldi Australia (Retail (supermarket)): Security incident (internal and supplier systems). Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access</description>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Jumbo Interactive (Gatherwell, UK) took 9 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/</link>
@@ -441,24 +460,6 @@
 <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
 <description>Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents</description>
 <category>policy</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Cabrini Health told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-<description>Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info</description>
-<category>health</category>
-</item>
-<item>
-<title>Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</guid>
-<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
-<description>Bazaarvoice (JB Hi-Fi, Officeworks review platform) (Technology / retail services): Third-party platform breach. Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details</description>
-<category>credentials</category>
-<category>financial</category>
 <category>supply-chain</category>
 </item>
 </channel>

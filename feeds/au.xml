@@ -5,8 +5,27 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Australia, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/au.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Kmart Australia (via Yotpo) (Retail (department store)): Third-party platform breach. Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data</description>
+<category>credentials</category>
+<category>financial</category>
+<category>government</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Aldi Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Aldi Australia (Retail (supermarket)): Security incident (internal and supplier systems). Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access</description>
+<category>supply-chain</category>
+</item>
 <item>
 <title>AMP Bank (Simpology Loanapp) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/</link>
@@ -438,22 +457,6 @@
 <description>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</description>
 <category>financial</category>
 <category>policy</category>
-</item>
-<item>
-<title>Cabcharge took 17 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</guid>
-<pubDate>Tue, 17 Nov 2026 13:00:00 +0000</pubDate>
-<description>Cabcharge (Transport / Payments): Third-party CMS compromise. Some account applicants' and cardholders' personal info; no payment info reported</description>
-<category>financial</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Coles took 1 day to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/coles-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/coles-2026-11/</guid>
-<pubDate>Sun, 15 Nov 2026 13:00:00 +0000</pubDate>
-<description>Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken</description>
 </item>
 </channel>
 </rss>

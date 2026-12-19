@@ -7,6 +7,41 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
+      "title": "Kmart Australia (via Yotpo) cyber incident: hit date not disclosed",
+      "summary": "Kmart Australia (via Yotpo) (Retail (department store)): Third-party platform breach. Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "government",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Kmart Australia (via Yotpo)",
+        "sector": "Retail (department store)",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/",
+      "title": "Aldi Australia cyber incident: hit date not disclosed",
+      "summary": "Aldi Australia (Retail (supermarket)): Security incident (internal and supplier systems). Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Aldi Australia",
+        "sector": "Retail (supermarket)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/",
       "title": "Jumbo Interactive (Gatherwell, UK) took 9 days to tell the public",
@@ -822,40 +857,6 @@
         "sector": "Entertainment",
         "country": "AU",
         "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
-      "title": "Cabrini Health told the public the same day",
-      "summary": "Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info",
-      "date_published": "2026-12-03T00:00:00+11:00",
-      "tags": [
-        "health"
-      ],
-      "_cyberxposed": {
-        "organisation": "Cabrini Health",
-        "sector": "Healthcare",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
-      "title": "Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public",
-      "summary": "Bazaarvoice (JB Hi-Fi, Officeworks review platform) (Technology / retail services): Third-party platform breach. Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
-      "date_published": "2026-12-02T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "financial",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
-        "sector": "Technology / retail services",
-        "country": "GLOBAL",
-        "status": "Unknown"
       }
     }
   ]
