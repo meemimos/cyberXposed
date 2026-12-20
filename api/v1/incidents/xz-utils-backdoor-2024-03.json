@@ -36,7 +36,8 @@
   "sources": [
    {
     "label": "CISA – Reported Supply Chain Compromise Affecting XZ Utils (CVE-2024-3094)",
-    "url": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
+    "url": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094",
+    "archive": "https://web.archive.org/web/20261130231455/https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
    },
    {
     "label": "iTnews – Curious engineer catches backdoor in Linux compression package",

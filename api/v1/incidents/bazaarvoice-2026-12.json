@@ -40,11 +40,13 @@
   "sources": [
    {
     "label": "ChannelNews (10 Dec)",
-    "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
+    "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/",
+    "archive": "https://web.archive.org/web/20261216125646/https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
    },
    {
     "label": "Cyber Daily (1 Dec)",
-    "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+    "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach",
+    "archive": "https://web.archive.org/web/20261217050959/https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
    }
   ],
   "updates": [],

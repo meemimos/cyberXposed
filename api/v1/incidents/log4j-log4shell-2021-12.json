@@ -35,7 +35,8 @@
   "sources": [
    {
     "label": "ACSC – Australians urged to act on cyber alert (15 Dec 2021)",
-    "url": "https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert"
+    "url": "https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert",
+    "archive": "https://web.archive.org/web/20250408211619/https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert"
    },
    {
     "label": "The Register – Log4j RCE latest (13 Dec 2021)",

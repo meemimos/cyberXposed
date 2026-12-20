@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-15",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "tafe-nsw-2026-12",
+  "organisation": "TAFE NSW",
+  "aliases": [
+   "TAFE NSW",
+   "TAFE New South Wales"
+  ],
+  "sector": "Education",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised access to an internal IT system",
+  "impact": "An outside party accessed some student and staff information, including email addresses and TAFE NSW user IDs. TAFE says no passwords, phone numbers, addresses, academic records or financial information were accessed. The affected system was isolated, and the NSW Privacy Commissioner and affected people have been told.",
+  "records_impacted": 1600,
+  "data_exposed": [
+   "email"
+  ],
+  "date_hit_text": "Detected in 'the past couple of days' before 15 December 2026",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-15",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.8832,
+   "lon": 151.2005
+  },
+  "sources": [
+   {
+    "label": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112",
+    "archive": "https://web.archive.org/web/20261218124346/https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+   },
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident",
+    "archive": "https://web.archive.org/web/20261216033923/https://www.cyberdaily.au/security/14598-tafe-nsw-says-student-and-staff-data-breached-in-cyber-security-incident"
+   },
+   {
+    "label": "Information Age (ACS)",
+    "url": "https://ia.acs.org.au/article/2026/latest-breaches--nsw-police--legal-aid--tafe--origin-energy.html",
+    "archive": "https://web.archive.org/web/20261217214648/https://ia.acs.org.au/article/2026/latest-breaches--nsw-police--legal-aid--tafe--origin-energy.html"
+   },
+   {
+    "label": "Insurance Business",
+    "url": "https://www.insurancebusinessmag.com/au/news/cyber/australia-hack-wave-widens-as-tafe-nsw-confirms-breach-601172.aspx"
+   },
+   {
+    "label": "Cryptika",
+    "url": "https://www.cryptika.com/cyberattacks-hit-australian-police-legal-aid-and-tafe-exposing-details-of-1600-students-and-staff/"
+   }
+  ],
+  "updates": [],
+  "notes": "This is a separate incident from the TAFE Queensland one already in the tracker. The figure of about 1,600 students and staff comes only from the Cryptika headline. TAFE NSW is working with Cyber Security NSW. [auto-added by weekly incident search]",
+  "sector_slug": "education",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tafe-nsw-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/tafe-nsw-2026-12.png",
+  "logo": null
+ }
+}

@@ -39,7 +39,8 @@
    "sources": [
     {
      "label": "Stockwire (ASX announcement summary)",
-     "url": "https://stockwirex.com/asx-stock-news/consumer-staples/mcp-mcphersons-cyber-security-incident-december-2026/"
+     "url": "https://stockwirex.com/asx-stock-news/consumer-staples/mcp-mcphersons-cyber-security-incident-december-2026/",
+     "archive": "https://web.archive.org/web/20261218112630/https://stockwirex.com/asx-stock-news/consumer-staples/mcp-mcphersons-cyber-security-incident-december-2026/"
     },
     {
      "label": "ABC News markets blog (10 Dec)",

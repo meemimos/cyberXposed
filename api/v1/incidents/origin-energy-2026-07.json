@@ -36,11 +36,13 @@
   "sources": [
    {
     "label": "Cyber Daily (22 Jul)",
-    "url": "https://www.cyberdaily.au/security/13942-breached-origin-energy-discloses-data-breach-to-asx"
+    "url": "https://www.cyberdaily.au/security/13942-breached-origin-energy-discloses-data-breach-to-asx",
+    "archive": "https://web.archive.org/web/20260727012947/https://www.cyberdaily.au/security/13942-breached-origin-energy-discloses-data-breach-to-asx"
    },
    {
     "label": "Cyber Daily (28 Jul)",
-    "url": "https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach"
+    "url": "https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach",
+    "archive": "https://web.archive.org/web/20260816103904/https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach"
    }
   ],
   "updates": [],

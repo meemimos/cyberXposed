@@ -127,7 +127,8 @@
     "sources": [
       {
         "label": "CrowdStrike – Falcon Content Update Preliminary Post Incident Report",
-        "url": "https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/"
+        "url": "https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/",
+        "archive": "https://web.archive.org/web/20261207200023/https://www.crowdstrike.com/en-us/blog/falcon-content-update-preliminary-post-incident-report/"
       },
       {
         "label": "Al Jazeera – CrowdStrike IT outage causes chaos, disrupting airlines, banks, media",
@@ -281,11 +282,13 @@
     "sources": [
       {
         "label": "ABC News – Telstra outage: 'Largely returned to business as usual' after nationwide crash (8 Jul)",
-        "url": "https://www.abc.net.au/news/2026-07-08/telstra-mobile-network-outage-wednesday-morning-july-8/106891176"
+        "url": "https://www.abc.net.au/news/2026-07-08/telstra-mobile-network-outage-wednesday-morning-july-8/106891176",
+        "archive": "https://web.archive.org/web/20261219043844/https://www.abc.net.au/news/2026-07-08/telstra-mobile-network-outage-wednesday-morning-july-8/106891176"
       },
       {
         "label": "ABC News – Questions asked about telco regulation after Telstra suffers outage (9 Jul)",
-        "url": "https://www.abc.net.au/news/2026-07-09/questions-about-telco-regulation-after-telstra-outage/106891984"
+        "url": "https://www.abc.net.au/news/2026-07-09/questions-about-telco-regulation-after-telstra-outage/106891984",
+        "archive": "https://web.archive.org/web/20261114183741/https://www.abc.net.au/news/2026-07-09/questions-about-telco-regulation-after-telstra-outage/106891984"
       }
     ],
     "notes": "Times are AEST (July). Start approximate: Downdetector reports rose from about 5am with a large spike before 6am. End is when the minister said services had largely returned, not full restoration. Reports conflict on how many Triple Zero calls failed."
@@ -348,7 +351,8 @@
     "sources": [
       {
         "label": "ABC News – Meta investigates after global outage takes down Facebook and Instagram",
-        "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
+        "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944",
+        "archive": "https://web.archive.org/web/20261216215739/https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944"
       },
       {
         "label": "AAP via Michael West Media – Meta outage reports fall after thousands disrupted",

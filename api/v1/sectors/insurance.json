@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-05",
-  "count": 1,
+  "updated": "2026-12-15",
+  "count": 2,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,57 @@
   "sector": "insurance"
  },
  "data": [
+  {
+   "slug": "nib-2026-12",
+   "organisation": "nib (World Nomads travel insurance web service)",
+   "aliases": [
+    "nib",
+    "nib Travel",
+    "World Nomads",
+    "nib holdings"
+   ],
+   "sector": "Insurance",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to a web service",
+   "impact": "Someone accessed a web service that nib Travel runs for World Nomads travel insurance plans. The service was secured, taken offline and contained. Exposed data includes names, dates of birth and email addresses. nib says its health insurance, NDIS and other brands are not affected.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "dob",
+    "email"
+   ],
+   "date_hit_text": "8 December 2026",
+   "est_hit_date": "2026-12-08",
+   "date_disclosed": "2026-12-15",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Newcastle",
+    "lat": -32.9283,
+    "lon": 151.7817
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily",
+     "url": "https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline",
+     "archive": "https://web.archive.org/web/20261216065612/https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline"
+    },
+    {
+     "label": "Australian Cyber Security Magazine",
+     "url": "https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/",
+     "archive": "https://web.archive.org/web/20261217070421/https://australiancybersecuritymagazine.com.au/nib-hit-by-cyber-breach-as-burke-warns-of-accelerating-attacks/"
+    }
+   ],
+   "updates": [],
+   "notes": "nib sold World Nomads to IMG (part of SiriusPoint) on 30 September 2026 but still provides its technology services. [auto-added by weekly incident search]",
+   "sector_slug": "insurance",
+   "days_to_disclose": 7,
+   "url": "https://cyberxposed.vercel.app/incident/nib-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nib-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nib-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "petsure-2026-12",
    "organisation": "PetSure",

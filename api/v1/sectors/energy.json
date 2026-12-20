@@ -98,7 +98,8 @@
     },
     {
      "label": "Archyde",
-     "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
+     "url": "https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/",
+     "archive": "https://web.archive.org/web/20261217050948/https://www.archyde.com/hackers-access-11300-queensland-justice-files-fresh-cyber-incidents-hit-multiple-agencies/"
     }
    ],
    "updates": [],
@@ -136,11 +137,13 @@
    "sources": [
     {
      "label": "Cyber Daily (22 Jul)",
-     "url": "https://www.cyberdaily.au/security/13942-breached-origin-energy-discloses-data-breach-to-asx"
+     "url": "https://www.cyberdaily.au/security/13942-breached-origin-energy-discloses-data-breach-to-asx",
+     "archive": "https://web.archive.org/web/20260727012947/https://www.cyberdaily.au/security/13942-breached-origin-energy-discloses-data-breach-to-asx"
     },
     {
      "label": "Cyber Daily (28 Jul)",
-     "url": "https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach"
+     "url": "https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach",
+     "archive": "https://web.archive.org/web/20260816103904/https://www.cyberdaily.au/security/13964-origin-energy-boss-confirms-almost-a-million-australians-compromised-by-data-breach"
     }
    ],
    "updates": [],
@@ -229,7 +232,8 @@
    "sources": [
     {
      "label": "CS Energy: responds to cyber security incident (30 Nov 2021)",
-     "url": "https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident"
+     "url": "https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident",
+     "archive": "https://web.archive.org/web/20261118091925/https://www.csenergy.com.au/news/cs-energy-responds-to-cyber-security-incident"
     },
     {
      "label": "iTnews (30 Nov 2021)",
@@ -276,7 +280,8 @@
     },
     {
      "label": "BleepingComputer – Largest U.S. pipeline shuts down operations after ransomware attack",
-     "url": "https://www.bleepingcomputer.com/news/security/largest-us-pipeline-shuts-down-operations-after-ransomware-attack/"
+     "url": "https://www.bleepingcomputer.com/news/security/largest-us-pipeline-shuts-down-operations-after-ransomware-attack/",
+     "archive": "https://web.archive.org/web/20260831122613/https://www.bleepingcomputer.com/news/security/largest-us-pipeline-shuts-down-operations-after-ransomware-attack/"
     }
    ],
    "updates": [],

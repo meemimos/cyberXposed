@@ -39,11 +39,13 @@
   "sources": [
    {
     "label": "CISA – Kaseya VSA Supply-Chain Ransomware Attack",
-    "url": "https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack"
+    "url": "https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack",
+    "archive": "https://web.archive.org/web/20261021025915/https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack"
    },
    {
     "label": "BleepingComputer – REvil ransomware hits 1,000+ companies in MSP supply-chain attack",
-    "url": "https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/"
+    "url": "https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/",
+    "archive": "https://web.archive.org/web/20261128192737/https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/"
    }
   ],
   "updates": [],

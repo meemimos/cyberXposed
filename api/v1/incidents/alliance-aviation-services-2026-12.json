@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-16",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "alliance-aviation-services-2026-12",
+  "organisation": "Alliance Aviation Services (Alliance Airlines)",
+  "aliases": [
+   "Alliance Airlines",
+   "Alliance Aviation",
+   "AQZ"
+  ],
+  "sector": "Aviation / Transport",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Cyber security incident / data theft",
+  "impact": "A small amount of personal information about employees, former employees and contractors was affected, along with commercial data. No impact on customers has been found yet.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Company became aware on 14 December 2026",
+  "est_hit_date": "2026-12-14",
+  "date_disclosed": "2026-12-16",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.4698,
+   "lon": 153.0251
+  },
+  "sources": [
+   {
+    "label": "Cyber Daily",
+    "url": "https://www.cyberdaily.au/security/14616-alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack"
+   },
+   {
+    "label": "Ironsights tracker (ASX announcement summary)",
+    "url": "https://ironsights.com.au/australian-data-breach-tracker/2026"
+   }
+  ],
+  "updates": [],
+  "notes": "ASX-listed (AQZ). The 16 December disclosure date comes from the Ironsights tracker. Cyber Daily reported it on 18 December. The types of personal data have not been specified. [auto-added by weekly incident search]",
+  "sector_slug": "aviation",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/alliance-aviation-services-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/alliance-aviation-services-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/alliance-aviation-services-2026-12.png",
+  "logo": null
+ }
+}

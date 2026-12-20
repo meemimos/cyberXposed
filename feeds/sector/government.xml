@@ -5,8 +5,25 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the government sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Sun, 13 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/government.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Sunshine Coast Council cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/sunshine-coast-council-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/sunshine-coast-council-2026-12/</guid>
+<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+<description>Sunshine Coast Council (Government (Local)): Social engineering (vishing: a caller pretended to be from the council's IT help desk). A scammer got into about 3,000 internal files. The council says these were internal process instructions and that no sensitive or personal information was affected. Police have been contacted.</description>
+<category>data-breach</category>
+<category>government</category>
+</item>
+<item>
+<title>Department of Home Affairs cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/department-of-home-affairs-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/department-of-home-affairs-2026-12/</guid>
+<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+<description>Department of Home Affairs (Government (Federal)): Cyber attack on online services. A cyber incident affected 'a limited number of non-core online services'. Some online forms and portals were taken offline as a precaution, with other ways to access services set up where possible.</description>
+<category>government</category>
+</item>
 <item>
 <title>Tasmania Legal Aid (eLodge) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/</link>

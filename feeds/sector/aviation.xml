@@ -5,8 +5,16 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the aviation sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/aviation.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Alliance Aviation Services (Alliance Airlines) took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/alliance-aviation-services-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/alliance-aviation-services-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Alliance Aviation Services (Alliance Airlines) (Aviation / Transport): Cyber security incident / data theft. A small amount of personal information about employees, former employees and contractors was affected, along with commercial data. No impact on customers has been found yet.</description>
+<category>data-breach</category>
+</item>
 <item>
 <title>Virgin Australia cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/virgin-australia-2026-12/</link>

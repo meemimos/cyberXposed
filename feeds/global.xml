@@ -5,8 +5,17 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Global attacks, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Tue, 01 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/global.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Yotpo (e-commerce platform; Australian retailers incl. Kathmandu, Rip Curl, LSKD, Antler, Purebaby) took 6 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/yotpo-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Yotpo (e-commerce platform; Australian retailers incl. Kathmandu, Rip Curl, LSKD, Antler, Purebaby) (Technology / Retail supply chain): Third-party / supply chain data breach. Data on orders placed with retailers that use Yotpo was accessed. Customers of several Australian retailers were affected, as well as shoppers in NZ and the UK. The data exposed differs from retailer to retailer.</description>
+<category>data-breach</category>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</link>

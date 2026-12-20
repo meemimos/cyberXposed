@@ -97,7 +97,8 @@
    "sources": [
     {
      "label": "Crown Resorts: Security Incident Update (3 Dec)",
-     "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
+     "url": "https://www.crownresorts.com.au/media-centre/announcements/security-incident-update",
+     "archive": "https://web.archive.org/web/20261214191613/https://www.crownresorts.com.au/media-centre/announcements/security-incident-update"
     },
     {
      "label": "SmartCompany (11 Dec)",
@@ -149,7 +150,8 @@
     },
     {
      "label": "Cyber Daily",
-     "url": "https://www.cyberdaily.au/culture/10651-ticketek-customer-information-exposed-in-third-party-cyber-incident"
+     "url": "https://www.cyberdaily.au/culture/10651-ticketek-customer-information-exposed-in-third-party-cyber-incident",
+     "archive": "https://web.archive.org/web/20260818022029/https://www.cyberdaily.au/culture/10651-ticketek-customer-information-exposed-in-third-party-cyber-incident"
     }
    ],
    "updates": [],
@@ -188,7 +190,8 @@
    "sources": [
     {
      "label": "Cyber Daily (28 Mar 2023)",
-     "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
+     "url": "https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group",
+     "archive": "https://web.archive.org/web/20260422180138/https://www.cyberdaily.au/security/8853-crown-resorts-has-files-allegedly-accessed-by-ransomware-group"
     },
     {
      "label": "Cybersecurity Dive (30 Mar 2023)",

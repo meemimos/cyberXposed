@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-02",
-  "count": 14,
+  "updated": "2026-12-16",
+  "count": 15,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,60 @@
   "country": "GLOBAL"
  },
  "data": [
+  {
+   "slug": "yotpo-2026-12",
+   "organisation": "Yotpo (e-commerce platform; Australian retailers incl. Kathmandu, Rip Curl, LSKD, Antler, Purebaby)",
+   "aliases": [
+    "Yotpo",
+    "Kathmandu",
+    "Rip Curl",
+    "LSKD",
+    "Antler",
+    "Purebaby",
+    "SABA",
+    "Sportscraft"
+   ],
+   "sector": "Technology / Retail supply chain",
+   "country": "GLOBAL",
+   "status": "Contained",
+   "attack_type": "Third-party / supply chain data breach",
+   "impact": "Data on orders placed with retailers that use Yotpo was accessed. Customers of several Australian retailers were affected, as well as shoppers in NZ and the UK. The data exposed differs from retailer to retailer.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Yotpo became aware on 10 December 2026; contained 14 December 2026",
+   "est_hit_date": "2026-12-10",
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "New York",
+    "lat": 40.7128,
+    "lon": -74.006
+   },
+   "sources": [
+    {
+     "label": "ABC News",
+     "url": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+     "archive": "https://web.archive.org/web/20261218232136/https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614"
+    },
+    {
+     "label": "SBS News",
+     "url": "https://www.sbs.com.au/news/article/what-is-yotpo-australia-data-breaches/l9n34vacd"
+    },
+    {
+     "label": "SmartCompany",
+     "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
+    }
+   ],
+   "updates": [],
+   "notes": "Yotpo says it learned on 10 December of third-party claims that they had accessed its data. Retailer notifications were reported by 16 December. SBS also names David Jones as a Yotpo user. The David Jones incident already tracked (11 December) may be connected, so check for overlap. [auto-added by weekly incident search]",
+   "sector_slug": "technology",
+   "days_to_disclose": 6,
+   "url": "https://cyberxposed.vercel.app/incident/yotpo-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/yotpo-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/yotpo-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "bazaarvoice-2026-12",
    "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
@@ -42,11 +96,13 @@
    "sources": [
     {
      "label": "ChannelNews (10 Dec)",
-     "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
+     "url": "https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/",
+     "archive": "https://web.archive.org/web/20261216125646/https://www.channelnews.com.au/five-weeks-of-silence-jb-hi-fi-officeworks-review-partner-sat-on-customer-data-hack/"
     },
     {
      "label": "Cyber Daily (1 Dec)",
-     "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
+     "url": "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach",
+     "archive": "https://web.archive.org/web/20261217050959/https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
     }
    ],
    "updates": [],
@@ -94,7 +150,8 @@
     },
     {
      "label": "CSA Singapore advisory",
-     "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-009/"
+     "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-009/",
+     "archive": "https://web.archive.org/web/20261103213008/https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-009/"
     }
    ],
    "updates": [],
@@ -221,7 +278,8 @@
    "sources": [
     {
      "label": "CISA – Widespread Supply Chain Compromise Impacting npm Ecosystem",
-     "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
+     "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem",
+     "archive": "https://web.archive.org/web/20261202062926/https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem"
     },
     {
      "label": "The Record – CISA urges orgs to review software after 'Shai-Hulud' supply chain compromise",
@@ -361,7 +419,8 @@
     },
     {
      "label": "BleepingComputer – Polyfill.io JavaScript supply chain attack impacts over 100K sites",
-     "url": "https://www.bleepingcomputer.com/news/security/polyfillio-javascript-supply-chain-attack-impacts-over-100K-sites/"
+     "url": "https://www.bleepingcomputer.com/news/security/polyfillio-javascript-supply-chain-attack-impacts-over-100K-sites/",
+     "archive": "https://web.archive.org/web/20261208173348/https://www.bleepingcomputer.com/news/security/polyfillio-javascript-supply-chain-attack-impacts-over-100k-sites/"
     }
    ],
    "updates": [],
@@ -407,7 +466,8 @@
     },
     {
      "label": "Computer Weekly – More than 160 Snowflake customers hit in targeted data theft spree",
-     "url": "https://www.computerweekly.com/news/366588696/More-than-160-Snowflake-customers-hit-in-targeted-data-theft-spree"
+     "url": "https://www.computerweekly.com/news/366588696/More-than-160-Snowflake-customers-hit-in-targeted-data-theft-spree",
+     "archive": "https://web.archive.org/web/20260606104250/https://www.computerweekly.com/news/366588696/More-than-160-Snowflake-customers-hit-in-targeted-data-theft-spree"
     }
    ],
    "updates": [],
@@ -445,7 +505,8 @@
    "sources": [
     {
      "label": "CISA – Reported Supply Chain Compromise Affecting XZ Utils (CVE-2024-3094)",
-     "url": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
+     "url": "https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094",
+     "archive": "https://web.archive.org/web/20261130231455/https://www.cisa.gov/news-events/alerts/2024/03/29/reported-supply-chain-compromise-affecting-xz-utils-data-compression-library-cve-2024-3094"
     },
     {
      "label": "iTnews – Curious engineer catches backdoor in Linux compression package",
@@ -496,7 +557,8 @@
     },
     {
      "label": "BleepingComputer – New MOVEit Transfer zero-day mass-exploited in data theft attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/new-moveit-transfer-zero-day-mass-exploited-in-data-theft-attacks/amp/"
+     "url": "https://www.bleepingcomputer.com/news/security/new-moveit-transfer-zero-day-mass-exploited-in-data-theft-attacks/amp/",
+     "archive": "https://web.archive.org/web/20261023230731/https://www.bleepingcomputer.com/news/security/new-moveit-transfer-zero-day-mass-exploited-in-data-theft-attacks/amp/"
     }
    ],
    "updates": [],
@@ -580,7 +642,8 @@
    "sources": [
     {
      "label": "ACSC – Australians urged to act on cyber alert (15 Dec 2021)",
-     "url": "https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert"
+     "url": "https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert",
+     "archive": "https://web.archive.org/web/20250408211619/https://www.cyber.gov.au/about-us/news/australians-urged-act-cyber-alert"
     },
     {
      "label": "The Register – Log4j RCE latest (13 Dec 2021)",
@@ -625,11 +688,13 @@
    "sources": [
     {
      "label": "CISA – Kaseya VSA Supply-Chain Ransomware Attack",
-     "url": "https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack"
+     "url": "https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack",
+     "archive": "https://web.archive.org/web/20261021025915/https://www.cisa.gov/news-events/alerts/2021/07/02/kaseya-vsa-supply-chain-ransomware-attack"
     },
     {
      "label": "BleepingComputer – REvil ransomware hits 1,000+ companies in MSP supply-chain attack",
-     "url": "https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/"
+     "url": "https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/",
+     "archive": "https://web.archive.org/web/20261128192737/https://www.bleepingcomputer.com/news/security/revil-ransomware-hits-1-000-plus-companies-in-msp-supply-chain-attack/"
     }
    ],
    "updates": [],

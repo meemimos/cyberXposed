@@ -136,7 +136,8 @@
    "sources": [
     {
      "label": "Cyber Daily",
-     "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
+     "url": "https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed",
+     "archive": "https://web.archive.org/web/20261213225747/https://www.cyberdaily.au/security/14556-exclusive-4cyte-pathology-investigating-data-breach-hacker-claims-lab-data-exposed"
     },
     {
      "label": "ransomware.live",
@@ -184,7 +185,8 @@
    "sources": [
     {
      "label": "Cyber Daily (11 Dec)",
-     "url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"
+     "url": "https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims",
+     "archive": "https://web.archive.org/web/20261217050947/https://www.cyberdaily.au/security/14565-mind-australia-confirms-cyber-investigation-underway-in-wake-of-ransomware-claims"
     },
     {
      "label": "Mind Australia notice to service users",
@@ -294,11 +296,13 @@
    "sources": [
     {
      "label": "Cabrini (9 Dec update)",
-     "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
+     "url": "https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/",
+     "archive": "https://web.archive.org/web/20261210044543/https://www.cabrini.com.au/update-on-cyber-security-incident-9-december/"
     },
     {
      "label": "Cabrini (3 Dec)",
-     "url": "https://www.cabrini.com.au/cyber-incident-detected-and-under-investigation/"
+     "url": "https://www.cabrini.com.au/cyber-incident-detected-and-under-investigation/",
+     "archive": "https://web.archive.org/web/20261210183056/https://www.cabrini.com.au/cyber-incident-detected-and-under-investigation/"
     }
    ],
    "updates": [],
@@ -338,7 +342,8 @@
    "sources": [
     {
      "label": "Albury Wodonga Health",
-     "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/"
+     "url": "https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/",
+     "archive": "https://web.archive.org/web/20261213130150/https://www.awh.org.au/news/cyber-security-incident-at-albury-wodonga-health/"
     },
     {
      "label": "BreachNews",
@@ -437,7 +442,8 @@
     },
     {
      "label": "Cyber Daily",
-     "url": "https://www.cyberdaily.au/security/12418-genea-ivf-notifies-customers-of-data-stolen-during-february-cyber-attack"
+     "url": "https://www.cyberdaily.au/security/12418-genea-ivf-notifies-customers-of-data-stolen-during-february-cyber-attack",
+     "archive": "https://web.archive.org/web/20260208052931/https://www.cyberdaily.au/security/12418-genea-ivf-notifies-customers-of-data-stolen-during-february-cyber-attack"
     }
    ],
    "updates": [],
@@ -487,7 +493,8 @@
     },
     {
      "label": "BleepingComputer – Synnovis notifies of data breach after 2024 ransomware attack",
-     "url": "https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/"
+     "url": "https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/",
+     "archive": "https://web.archive.org/web/20260305062606/https://www.bleepingcomputer.com/news/security/synnovis-notifies-of-data-breach-after-2024-ransomware-attack/amp/"
     }
    ],
    "updates": [],
@@ -535,7 +542,8 @@
     },
     {
      "label": "Cyber Daily",
-     "url": "https://www.cyberdaily.au/security/10574-breaking-ncsc-warns-of-large-scale-ransomware-data-breach-incident-at-australian-healthcare-org"
+     "url": "https://www.cyberdaily.au/security/10574-breaking-ncsc-warns-of-large-scale-ransomware-data-breach-incident-at-australian-healthcare-org",
+     "archive": "https://web.archive.org/web/20260809035444/https://www.cyberdaily.au/security/10574-breaking-ncsc-warns-of-large-scale-ransomware-data-breach-incident-at-australian-healthcare-org"
     }
    ],
    "updates": [
@@ -786,7 +794,8 @@
     },
     {
      "label": "Computer Weekly (27 Apr 2021)",
-     "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
+     "url": "https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack",
+     "archive": "https://web.archive.org/web/20260312174121/https://www.computerweekly.com/news/252499835/UnitingCare-Queensland-hit-by-cyber-attack"
     }
    ],
    "updates": [],
