@@ -7,6 +7,22 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+      "title": "Department of Home Affairs cyber incident: hit date not disclosed",
+      "summary": "Department of Home Affairs (Government (federal)): Cyber incident (public-facing system). Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated",
+      "date_published": "2026-12-20T00:00:00+11:00",
+      "tags": [
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "Department of Home Affairs",
+        "sector": "Government (federal)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
       "title": "Kmart Australia (via Yotpo) cyber incident: hit date not disclosed",
@@ -840,23 +856,6 @@
         "sector": "Retail",
         "country": "AU",
         "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
-      "title": "Crown Resorts cyber incident: hit date not disclosed",
-      "summary": "Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
-      "date_published": "2026-12-03T00:00:00+11:00",
-      "tags": [
-        "policy",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Crown Resorts",
-        "sector": "Entertainment",
-        "country": "AU",
-        "status": "Investigating"
       }
     }
   ]

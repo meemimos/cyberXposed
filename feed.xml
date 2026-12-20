@@ -5,8 +5,16 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</description>
 <language>en-AU</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Department of Home Affairs cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</guid>
+<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+<description>Department of Home Affairs (Government (federal)): Cyber incident (public-facing system). Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated</description>
+<category>government</category>
+</item>
 <item>
 <title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</link>
@@ -452,15 +460,6 @@
 <category>credentials</category>
 <category>financial</category>
 <category>policy</category>
-</item>
-<item>
-<title>Crown Resorts cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-<description>Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents</description>
-<category>policy</category>
-<category>supply-chain</category>
 </item>
 </channel>
 </rss>

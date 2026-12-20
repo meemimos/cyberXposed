@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-16",
-  "count": 17,
+  "updated": "2026-12-20",
+  "count": 18,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,49 @@
   "sector": "government"
  },
  "data": [
+  {
+   "slug": "home-affairs-2026-12",
+   "organisation": "Department of Home Affairs",
+   "aliases": [
+    "Home Affairs",
+    "DHA"
+   ],
+   "sector": "Government (federal)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Cyber incident (public-facing system)",
+   "impact": "Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (found by internal monitoring)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-20",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Canberra",
+    "lat": -35.28,
+    "lon": 149.13
+   },
+   "sources": [
+    {
+     "label": "Home Affairs website statement",
+     "url": "https://www.homeaffairs.gov.au/"
+    },
+    {
+     "label": "ABC News (20 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+    }
+   ],
+   "updates": [],
+   "notes": "Statement posted on the department's home page (as reported by ABC); no permanent statement URL. Exact disclosure time not published (ABC story 3:59 PM AEDT 20 Dec).",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/home-affairs-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/home-affairs-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "nsw-police-third-party-2026-12",
    "organisation": "NSW Police Force (third-party website provider)",

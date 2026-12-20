@@ -5,8 +5,16 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Australia, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/au.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Department of Home Affairs cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</guid>
+<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+<description>Department of Home Affairs (Government (federal)): Cyber incident (public-facing system). Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated</description>
+<category>government</category>
+</item>
 <item>
 <title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</link>
@@ -448,15 +456,6 @@
 <pubDate>Wed, 25 Nov 2026 13:00:00 +0000</pubDate>
 <description>Flight Centre Travel Group (Travel): Third-party booking system. ~500k customer names reported; some passport details</description>
 <category>supply-chain</category>
-</item>
-<item>
-<title>Bell Financial Group cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</guid>
-<pubDate>Thu, 19 Nov 2026 13:00:00 +0000</pubDate>
-<description>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</description>
-<category>financial</category>
-<category>policy</category>
 </item>
 </channel>
 </rss>
