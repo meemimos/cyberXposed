@@ -75,6 +75,15 @@
 <category term="supply-chain"/>
 </entry>
 <entry>
+<title>nib (World Nomads travel insurance web service) took 8 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>nib (World Nomads travel insurance web service) (Insurance): Unauthorised access to a web service. Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected</summary>
+<category term="financial"/>
+<category term="health"/>
+</entry>
+<entry>
 <title>Corrective Services NSW (Just Connect) cyber incident: hit date not disclosed</title>
 <link href="https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/</id>
@@ -450,15 +459,5 @@
 <updated>2026-12-03T13:00:00Z</updated>
 <summary>DoorDash (Global / AU) (Food delivery): AI-assisted intrusion. Contact &amp; delivery data; HIBP loaded ~273.9M emails (global)</summary>
 <category term="data-breach"/>
-</entry>
-<entry>
-<title>Dan Murphy's (Endeavour Group) took 2 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</id>
-<updated>2026-12-03T13:00:00Z</updated>
-<summary>Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). &lt;0.5% of My Dan's members (Cyber Daily: &lt;20k); names, emails, phones, DOB; no payment details or passwords</summary>
-<category term="credentials"/>
-<category term="financial"/>
-<category term="policy"/>
 </entry>
 </feed>

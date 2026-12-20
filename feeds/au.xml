@@ -64,6 +64,15 @@
 <category>supply-chain</category>
 </item>
 <item>
+<title>nib (World Nomads travel insurance web service) took 8 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>nib (World Nomads travel insurance web service) (Insurance): Unauthorised access to a web service. Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected</description>
+<category>financial</category>
+<category>health</category>
+</item>
+<item>
 <title>Corrective Services NSW (Just Connect) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/</guid>
@@ -448,14 +457,6 @@
 <pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
 <description>Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info</description>
 <category>health</category>
-</item>
-<item>
-<title>Flight Centre Travel Group told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</guid>
-<pubDate>Wed, 25 Nov 2026 13:00:00 +0000</pubDate>
-<description>Flight Centre Travel Group (Travel): Third-party booking system. ~500k customer names reported; some passport details</description>
-<category>supply-chain</category>
 </item>
 </channel>
 </rss>
