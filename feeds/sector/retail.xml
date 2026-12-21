@@ -8,6 +8,16 @@
 <lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/retail.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Officeworks (via Bazaarvoice) (Retail (office supplies)): Third-party platform breach. Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
+</item>
+<item>
 <title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</guid>
