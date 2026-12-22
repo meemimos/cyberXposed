@@ -37,13 +37,16 @@
     "Muscle Nation",
     "Kikki.K",
     "Volcom",
-    "Pushys"
+    "Pushys",
+    "IKEA Australia",
+    "GUESS Australia",
+    "Early Settler"
    ],
    "sector": "Technology / retail services",
    "country": "GLOBAL",
    "status": "Contained",
    "attack_type": "Third-party platform breach",
-   "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom and Pushys (historic data only); Kmart has its own record",
+   "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom Pushys (historic data only), IKEA Australia (2024-and-earlier product reviewers), GUESS Australia and Early Settler; Kmart has its own record",
    "records_impacted": null,
    "data_exposed": [
     "name",
@@ -80,10 +83,18 @@
     {
      "label": "NCA NewsWire via Yahoo News (18 Dec)",
      "url": "https://au.news.yahoo.com/aussie-undies-brand-swept-hacking-011404463.html"
+    },
+    {
+     "label": "IKEA Australia notice (21 Dec)",
+     "url": "https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/"
+    },
+    {
+     "label": "Early Settler cyber security notice",
+     "url": "https://earlysettler.com.au/pages/cyber-security"
     }
    ],
    "updates": [],
-   "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, SBS and NCA NewsWire, not exhaustive (also NZ/UK/US retailers). No AU customer count disclosed; Australian brands told customers 13–19 Dec. Bonds has switched off product reviews.",
+   "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, SBS and NCA NewsWire, not exhaustive (also NZ/UK/US retailers). No AU customer count disclosed; Australian brands told customers 13–19 Dec. Bonds has switched off product reviews. IKEA Australia, GUESS Australia (per Courier-Mail) and Early Settler notified customers ~21 Dec.",
    "sector_slug": "technology",
    "days_to_disclose": null,
    "url": "https://cyberxposed.vercel.app/incident/yotpo-2026-12/",

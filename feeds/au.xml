@@ -5,8 +5,38 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Australia, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/au.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Queensland Health (MAPLE licensing platform) took 15 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Health (MAPLE licensing platform) (Government (health)): Third-party platform breach. Unauthorised access to a third-party licensing platform (MAPLE); 28,965 individuals and 6,841 businesses notified</description>
+<category>government</category>
+<category>health</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>nib Group (document storage; GU Health ticketing) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/nib-group-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nib-group-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>nib Group (document storage; GU Health ticketing) (Insurance (health)): Unauthorised access (two unrelated incidents). Internal document storage: 2020–21 data of about 60,000 policyholders (names, DOB, customer numbers, contact details) plus limited corporate records. Third-party legacy ticketing system: fewer than 50 GU Health policyholders (2017–22), some claims or banking info. Core health insurance and NDIS systems unaffected</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>health</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Dicker Data (Microsoft CSP management) took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</guid>
+<pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+<description>Dicker Data (Microsoft CSP management) (Technology (IT distribution)): Stolen credentials / MFA bypass (Temporary Access Passes). Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
 <item>
 <title>Department of Home Affairs cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</link>
@@ -433,33 +463,6 @@
 <category>financial</category>
 <category>health</category>
 <category>vulnerability</category>
-</item>
-<item>
-<title>Maytronics Australia (Dolphin pool robots) cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>Maytronics Australia (Dolphin pool robots) (Retail / consumer products): Unauthorised access to customer and dealer data. Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details</description>
-<category>credentials</category>
-<category>financial</category>
-</item>
-<item>
-<title>DoorDash (Global / AU) took 43 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/doordash-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/doordash-2026-12/</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>DoorDash (Global / AU) (Food delivery): AI-assisted intrusion. Contact &amp; delivery data; HIBP loaded ~273.9M emails (global)</description>
-<category>data-breach</category>
-</item>
-<item>
-<title>Dan Murphy's (Endeavour Group) took 2 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). &lt;0.5% of My Dan's members (Cyber Daily: &lt;20k); names, emails, phones, DOB; no payment details or passwords</description>
-<category>credentials</category>
-<category>financial</category>
-<category>policy</category>
 </item>
 </channel>
 </rss>

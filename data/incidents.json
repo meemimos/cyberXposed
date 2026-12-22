@@ -4794,7 +4794,7 @@
     "status": "Contained",
     "disclosure_time_aedt": null,
     "attack_type": "Third-party platform breach",
-    "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom and Pushys (historic data only); Kmart has its own record",
+    "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom Pushys (historic data only), IKEA Australia (2024-and-earlier product reviewers), GUESS Australia and Early Settler; Kmart has its own record",
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -4817,9 +4817,17 @@
       {
         "label": "NCA NewsWire via Yahoo News (18 Dec)",
         "url": "https://au.news.yahoo.com/aussie-undies-brand-swept-hacking-011404463.html"
+      },
+      {
+        "label": "IKEA Australia notice (21 Dec)",
+        "url": "https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/"
+      },
+      {
+        "label": "Early Settler cyber security notice",
+        "url": "https://earlysettler.com.au/pages/cyber-security"
       }
     ],
-    "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, SBS and NCA NewsWire, not exhaustive (also NZ/UK/US retailers). No AU customer count disclosed; Australian brands told customers 13–19 Dec. Bonds has switched off product reviews.",
+    "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, SBS and NCA NewsWire, not exhaustive (also NZ/UK/US retailers). No AU customer count disclosed; Australian brands told customers 13–19 Dec. Bonds has switched off product reviews. IKEA Australia, GUESS Australia (per Courier-Mail) and Early Settler notified customers ~21 Dec.",
     "country": "GLOBAL",
     "aliases": [
       "Kathmandu",
@@ -4843,7 +4851,10 @@
       "Muscle Nation",
       "Kikki.K",
       "Volcom",
-      "Pushys"
+      "Pushys",
+      "IKEA Australia",
+      "GUESS Australia",
+      "Early Settler"
     ],
     "data_exposed": [
       "name",
@@ -5230,6 +5241,157 @@
       "city": "Melbourne",
       "lat": -37.82,
       "lon": 144.98
+    }
+  },
+  {
+    "slug": "nib-group-2026-12",
+    "organisation": "nib Group (document storage; GU Health ticketing)",
+    "sector": "Insurance (health)",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-22",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access (two unrelated incidents)",
+    "impact": "Internal document storage: 2020–21 data of about 60,000 policyholders (names, DOB, customer numbers, contact details) plus limited corporate records. Third-party legacy ticketing system: fewer than 50 GU Health policyholders (2017–22), some claims or banking info. Core health insurance and NDIS systems unaffected",
+    "records_impacted": 60000,
+    "unverified": false,
+    "data_exposed": [
+      "name",
+      "dob",
+      "email",
+      "phone"
+    ],
+    "sources": [
+      {
+        "label": "nib ASX announcement (via TipRanks)",
+        "url": "https://www.tipranks.com/news/company-announcements/nib-announces-cyber-incidents-involving-2020-2021-data-from-approximately-60000-policyholders-and-2017-2022-data-from-less-than-50-gu-health-policyholders"
+      },
+      {
+        "label": "Reuters (22 Dec, via KFGO)",
+        "url": "https://kfgo.com/2026/12/22/australian-insurer-nib-probes-unauthorised-access-to-member-data/"
+      }
+    ],
+    "notes": "Separate from the World Nomads web service incident (16 Dec). Both incidents contained; nib says they are discrete and isolated.",
+    "country": "AU",
+    "aliases": [
+      "nib",
+      "nib holdings",
+      "GU Health",
+      "NHF"
+    ],
+    "location": {
+      "city": "Newcastle",
+      "lat": -32.93,
+      "lon": 151.78
+    }
+  },
+  {
+    "slug": "dicker-data-2026-12",
+    "organisation": "Dicker Data (Microsoft CSP management)",
+    "sector": "Technology (IT distribution)",
+    "date_hit_text": "19–20 Dec 2026",
+    "est_hit_date": "2026-12-19",
+    "date_disclosed": "2026-12-21",
+    "status": "Contained",
+    "disclosure_time_aedt": "09:42",
+    "attack_type": "Stolen credentials / MFA bypass (Temporary Access Passes)",
+    "impact": "Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Dicker Data incident update (21 Dec)",
+        "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+      },
+      {
+        "label": "ARN",
+        "url": "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
+      }
+    ],
+    "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full.",
+    "country": "AU",
+    "aliases": [
+      "Dicker Data",
+      "DDR"
+    ],
+    "location": {
+      "city": "Sydney",
+      "lat": -33.73,
+      "lon": 150.84
+    }
+  },
+  {
+    "slug": "tradewindow-origin-2026-12",
+    "organisation": "TradeWindow (TW Origin certificate-of-origin platform)",
+    "sector": "Technology (trade documents)",
+    "date_hit_text": "15–17 Dec 2026",
+    "est_hit_date": "2026-12-15",
+    "date_disclosed": "2026-12-22",
+    "status": "Contained",
+    "disclosure_time_aedt": "07:30",
+    "attack_type": "Unauthorised access",
+    "impact": "About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "TradeWindow ASX/NZX notice (via Listcorp)",
+        "url": "https://www.listcorp.com/asx/twl/trade-window-holdings-limited/news/security-incident-affecting-tw-origin-3454941.html"
+      },
+      {
+        "label": "Reuters (21 Dec)",
+        "url": "https://www.reuters.com/legal/litigation/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-2026-12-21/"
+      }
+    ],
+    "notes": "NZ company, dual-listed on ASX and NZX; Origin is used by Australian and NZ exporters. Share of Australian users not stated. Reuters article not read in full (blocked).",
+    "country": "NZ",
+    "aliases": [
+      "TradeWindow",
+      "Trade Window Holdings",
+      "TWL",
+      "TW Origin"
+    ],
+    "location": {
+      "city": "Auckland",
+      "lat": -36.85,
+      "lon": 174.76
+    }
+  },
+  {
+    "slug": "queensland-health-maple-2026-12",
+    "organisation": "Queensland Health (MAPLE licensing platform)",
+    "sector": "Government (health)",
+    "date_hit_text": "7–10 Dec 2026",
+    "est_hit_date": "2026-12-07",
+    "date_disclosed": "2026-12-22",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Third-party platform breach",
+    "impact": "Unauthorised access to a third-party licensing platform (MAPLE); 28,965 individuals and 6,841 businesses notified",
+    "records_impacted": 28965,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Brisbane Times (22 Dec)",
+        "url": "https://www.brisbanetimes.com.au/national/queensland/queensland-health-confirms-data-hack-personal-information-breached-20261222-p61obv.html"
+      },
+      {
+        "label": "The Guardian (22 Dec)",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+      }
+    ],
+    "notes": "Two reputable outlets; figures and dates from coverage summaries (both articles blocked to full reading). Data types not confirmed here.",
+    "country": "AU",
+    "aliases": [
+      "Queensland Health",
+      "Qld Health",
+      "MAPLE"
+    ],
+    "location": {
+      "city": "Brisbane",
+      "lat": -27.47,
+      "lon": 153.03
     }
   }
 ]

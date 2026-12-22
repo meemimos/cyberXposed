@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-20",
-  "count": 18,
+  "updated": "2026-12-22",
+  "count": 19,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,50 @@
   "sector": "government"
  },
  "data": [
+  {
+   "slug": "queensland-health-maple-2026-12",
+   "organisation": "Queensland Health (MAPLE licensing platform)",
+   "aliases": [
+    "Queensland Health",
+    "Qld Health",
+    "MAPLE"
+   ],
+   "sector": "Government (health)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party platform breach",
+   "impact": "Unauthorised access to a third-party licensing platform (MAPLE); 28,965 individuals and 6,841 businesses notified",
+   "records_impacted": 28965,
+   "data_exposed": null,
+   "date_hit_text": "7–10 Dec 2026",
+   "est_hit_date": "2026-12-07",
+   "date_disclosed": "2026-12-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "Brisbane Times (22 Dec)",
+     "url": "https://www.brisbanetimes.com.au/national/queensland/queensland-health-confirms-data-hack-personal-information-breached-20261222-p61obv.html"
+    },
+    {
+     "label": "The Guardian (22 Dec)",
+     "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+    }
+   ],
+   "updates": [],
+   "notes": "Two reputable outlets; figures and dates from coverage summaries (both articles blocked to full reading). Data types not confirmed here.",
+   "sector_slug": "government",
+   "days_to_disclose": 15,
+   "url": "https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-health-maple-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/queensland-health-maple-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "home-affairs-2026-12",
    "organisation": "Department of Home Affairs",

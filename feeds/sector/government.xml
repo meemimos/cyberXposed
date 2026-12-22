@@ -5,8 +5,18 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the government sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/government.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Queensland Health (MAPLE licensing platform) took 15 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Health (MAPLE licensing platform) (Government (health)): Third-party platform breach. Unauthorised access to a third-party licensing platform (MAPLE); 28,965 individuals and 6,841 businesses notified</description>
+<category>government</category>
+<category>health</category>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Department of Home Affairs cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</link>

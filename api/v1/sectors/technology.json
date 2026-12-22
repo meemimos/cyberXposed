@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 2,
+  "updated": "2026-12-22",
+  "count": 4,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,94 @@
   "sector": "technology"
  },
  "data": [
+  {
+   "slug": "tradewindow-origin-2026-12",
+   "organisation": "TradeWindow (TW Origin certificate-of-origin platform)",
+   "aliases": [
+    "TradeWindow",
+    "Trade Window Holdings",
+    "TWL",
+    "TW Origin"
+   ],
+   "sector": "Technology (trade documents)",
+   "country": "NZ",
+   "status": "Contained",
+   "attack_type": "Unauthorised access",
+   "impact": "About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "15–17 Dec 2026",
+   "est_hit_date": "2026-12-15",
+   "date_disclosed": "2026-12-22",
+   "disclosure_time_aedt": "07:30",
+   "unverified": false,
+   "location": {
+    "city": "Auckland",
+    "lat": -36.85,
+    "lon": 174.76
+   },
+   "sources": [
+    {
+     "label": "TradeWindow ASX/NZX notice (via Listcorp)",
+     "url": "https://www.listcorp.com/asx/twl/trade-window-holdings-limited/news/security-incident-affecting-tw-origin-3454941.html"
+    },
+    {
+     "label": "Reuters (21 Dec)",
+     "url": "https://www.reuters.com/legal/litigation/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-2026-12-21/"
+    }
+   ],
+   "updates": [],
+   "notes": "NZ company, dual-listed on ASX and NZX; Origin is used by Australian and NZ exporters. Share of Australian users not stated. Reuters article not read in full (blocked).",
+   "sector_slug": "technology",
+   "days_to_disclose": 7,
+   "url": "https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tradewindow-origin-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/tradewindow-origin-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "dicker-data-2026-12",
+   "organisation": "Dicker Data (Microsoft CSP management)",
+   "aliases": [
+    "Dicker Data",
+    "DDR"
+   ],
+   "sector": "Technology (IT distribution)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Stolen credentials / MFA bypass (Temporary Access Passes)",
+   "impact": "Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "19–20 Dec 2026",
+   "est_hit_date": "2026-12-19",
+   "date_disclosed": "2026-12-21",
+   "disclosure_time_aedt": "09:42",
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.73,
+    "lon": 150.84
+   },
+   "sources": [
+    {
+     "label": "Dicker Data incident update (21 Dec)",
+     "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+    },
+    {
+     "label": "ARN",
+     "url": "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
+    }
+   ],
+   "updates": [],
+   "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full.",
+   "sector_slug": "technology",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/dicker-data-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/dicker-data-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/dicker-data-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "yotpo-2026-12",
    "organisation": "Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers)",
@@ -37,13 +125,16 @@
     "Muscle Nation",
     "Kikki.K",
     "Volcom",
-    "Pushys"
+    "Pushys",
+    "IKEA Australia",
+    "GUESS Australia",
+    "Early Settler"
    ],
    "sector": "Technology / retail services",
    "country": "GLOBAL",
    "status": "Contained",
    "attack_type": "Third-party platform breach",
-   "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom and Pushys (historic data only); Kmart has its own record",
+   "impact": "Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom Pushys (historic data only), IKEA Australia (2024-and-earlier product reviewers), GUESS Australia and Early Settler; Kmart has its own record",
    "records_impacted": null,
    "data_exposed": [
     "name",
@@ -80,10 +171,18 @@
     {
      "label": "NCA NewsWire via Yahoo News (18 Dec)",
      "url": "https://au.news.yahoo.com/aussie-undies-brand-swept-hacking-011404463.html"
+    },
+    {
+     "label": "IKEA Australia notice (21 Dec)",
+     "url": "https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/"
+    },
+    {
+     "label": "Early Settler cyber security notice",
+     "url": "https://earlysettler.com.au/pages/cyber-security"
     }
    ],
    "updates": [],
-   "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, SBS and NCA NewsWire, not exhaustive (also NZ/UK/US retailers). No AU customer count disclosed; Australian brands told customers 13–19 Dec. Bonds has switched off product reviews.",
+   "notes": "Global record. Yotpo notified merchants 10 Dec; containment confirmed 14 Dec. Brand list from ABC, SBS and NCA NewsWire, not exhaustive (also NZ/UK/US retailers). No AU customer count disclosed; Australian brands told customers 13–19 Dec. Bonds has switched off product reviews. IKEA Australia, GUESS Australia (per Courier-Mail) and Early Settler notified customers ~21 Dec.",
    "sector_slug": "technology",
    "days_to_disclose": null,
    "url": "https://cyberxposed.vercel.app/incident/yotpo-2026-12/",

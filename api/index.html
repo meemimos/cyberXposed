@@ -56,7 +56,7 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 127 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 131 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
   <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (34), e.g. <code>aged-care</code></td></tr>
@@ -81,48 +81,48 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
 
   <h2>One record</h2>
   <pre class="tall"><code>{
-  &quot;slug&quot;: &quot;golf-australia-2026-12&quot;,
-  &quot;organisation&quot;: &quot;Golf Australia (GA Connect)&quot;,
+  &quot;slug&quot;: &quot;tradewindow-origin-2026-12&quot;,
+  &quot;organisation&quot;: &quot;TradeWindow (TW Origin certificate-of-origin platform)&quot;,
   &quot;aliases&quot;: [
-    &quot;GA&quot;,
-    &quot;GA Connect&quot;,
-    &quot;Golf Link&quot;,
-    &quot;DotGolf&quot;
+    &quot;TradeWindow&quot;,
+    &quot;Trade Window Holdings&quot;,
+    &quot;TWL&quot;,
+    &quot;TW Origin&quot;
   ],
-  &quot;sector&quot;: &quot;Sport / not-for-profit&quot;,
-  &quot;country&quot;: &quot;AU&quot;,
-  &quot;status&quot;: &quot;Investigating&quot;,
-  &quot;attack_type&quot;: &quot;Unauthorised access via third-party club software&quot;,
-  &quot;impact&quot;: &quot;Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated&quot;,
+  &quot;sector&quot;: &quot;Technology (trade documents)&quot;,
+  &quot;country&quot;: &quot;NZ&quot;,
+  &quot;status&quot;: &quot;Contained&quot;,
+  &quot;attack_type&quot;: &quot;Unauthorised access&quot;,
+  &quot;impact&quot;: &quot;About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords&quot;,
   &quot;records_impacted&quot;: null,
   &quot;data_exposed&quot;: null,
-  &quot;date_hit_text&quot;: &quot;18 Dec 2026 (unauthorised activity found, evening)&quot;,
-  &quot;est_hit_date&quot;: &quot;2026-12-18&quot;,
-  &quot;date_disclosed&quot;: &quot;2026-12-19&quot;,
-  &quot;disclosure_time_aedt&quot;: null,
+  &quot;date_hit_text&quot;: &quot;15–17 Dec 2026&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-12-15&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-22&quot;,
+  &quot;disclosure_time_aedt&quot;: &quot;07:30&quot;,
   &quot;unverified&quot;: false,
   &quot;location&quot;: {
-    &quot;city&quot;: &quot;Melbourne&quot;,
-    &quot;lat&quot;: -37.82,
-    &quot;lon&quot;: 144.98
+    &quot;city&quot;: &quot;Auckland&quot;,
+    &quot;lat&quot;: -36.85,
+    &quot;lon&quot;: 174.76
   },
   &quot;sources&quot;: [
     {
-      &quot;label&quot;: &quot;Golf Australia GA Connect update&quot;,
-      &quot;url&quot;: &quot;https://golf.com.au/ga-connect-update-3rd-party-club-software&quot;
+      &quot;label&quot;: &quot;TradeWindow ASX/NZX notice (via Listcorp)&quot;,
+      &quot;url&quot;: &quot;https://www.listcorp.com/asx/twl/trade-window-holdings-limited/news/security-incident-affecting-tw-origin-3454941.html&quot;
     },
     {
-      &quot;label&quot;: &quot;Golf Australia Magazine (19 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.golfaustralia.com.au/news/golf-australia-connect-update-third-party-connections-remain-offline-631211&quot;
+      &quot;label&quot;: &quot;Reuters (21 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.reuters.com/legal/litigation/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-2026-12-21/&quot;
     }
   ],
   &quot;updates&quot;: [],
-  &quot;notes&quot;: &quot;Official GA notice plus golf trade press; no mainstream outlet coverage found yet. Investigation with the provider and DotGolf continuing. Separate from Cyber Daily&#x27;s earlier forum-sale claim, which GA denied.&quot;,
-  &quot;sector_slug&quot;: &quot;sport&quot;,
-  &quot;days_to_disclose&quot;: 1,
-  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/golf-australia-2026-12/&quot;,
-  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/golf-australia-2026-12.json&quot;,
-  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/golf-australia-2026-12.png&quot;,
+  &quot;notes&quot;: &quot;NZ company, dual-listed on ASX and NZX; Origin is used by Australian and NZ exporters. Share of Australian users not stated. Reuters article not read in full (blocked).&quot;,
+  &quot;sector_slug&quot;: &quot;technology&quot;,
+  &quot;days_to_disclose&quot;: 7,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/tradewindow-origin-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/tradewindow-origin-2026-12.png&quot;,
   &quot;logo&quot;: null
 }</code></pre>
 
@@ -190,7 +190,7 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 20 Dec 2026 · 127 incidents</span>
+      <span class="upd">Latest disclosure: 22 Dec 2026 · 131 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">

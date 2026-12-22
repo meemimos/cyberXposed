@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-22",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "nib-group-2026-12",
+  "organisation": "nib Group (document storage; GU Health ticketing)",
+  "aliases": [
+   "nib",
+   "nib holdings",
+   "GU Health",
+   "NHF"
+  ],
+  "sector": "Insurance (health)",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Unauthorised access (two unrelated incidents)",
+  "impact": "Internal document storage: 2020–21 data of about 60,000 policyholders (names, DOB, customer numbers, contact details) plus limited corporate records. Third-party legacy ticketing system: fewer than 50 GU Health policyholders (2017–22), some claims or banking info. Core health insurance and NDIS systems unaffected",
+  "records_impacted": 60000,
+  "data_exposed": [
+   "name",
+   "dob",
+   "email",
+   "phone"
+  ],
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-22",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Newcastle",
+   "lat": -32.93,
+   "lon": 151.78
+  },
+  "sources": [
+   {
+    "label": "nib ASX announcement (via TipRanks)",
+    "url": "https://www.tipranks.com/news/company-announcements/nib-announces-cyber-incidents-involving-2020-2021-data-from-approximately-60000-policyholders-and-2017-2022-data-from-less-than-50-gu-health-policyholders"
+   },
+   {
+    "label": "Reuters (22 Dec, via KFGO)",
+    "url": "https://kfgo.com/2026/12/22/australian-insurer-nib-probes-unauthorised-access-to-member-data/"
+   }
+  ],
+  "updates": [],
+  "notes": "Separate from the World Nomads web service incident (16 Dec). Both incidents contained; nib says they are discrete and isolated.",
+  "sector_slug": "insurance",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/nib-group-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nib-group-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/nib-group-2026-12.png",
+  "logo": null
+ }
+}
