@@ -7,6 +7,130 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+      "title": "Department of Home Affairs cyber incident: hit date not disclosed",
+      "summary": "Department of Home Affairs (Government (federal)): Cyber incident (public-facing system). Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated",
+      "date_published": "2026-12-20T00:00:00+11:00",
+      "tags": [
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "Department of Home Affairs",
+        "sector": "Government (federal)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/",
+      "title": "Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed",
+      "summary": "Officeworks (via Bazaarvoice) (Retail (office supplies)): Third-party platform breach. Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Officeworks (via Bazaarvoice)",
+        "sector": "Retail (office supplies)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
+      "title": "Kmart Australia (via Yotpo) cyber incident: hit date not disclosed",
+      "summary": "Kmart Australia (via Yotpo) (Retail (department store)): Third-party platform breach. Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "government",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Kmart Australia (via Yotpo)",
+        "sector": "Retail (department store)",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
+      "title": "Golf Australia (GA Connect) took 1 day to tell the public",
+      "summary": "Golf Australia (GA Connect) (Sport / not-for-profit): Unauthorised access via third-party club software. Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "software",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Golf Australia (GA Connect)",
+        "sector": "Sport / not-for-profit",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/",
+      "title": "Aldi Australia cyber incident: hit date not disclosed",
+      "summary": "Aldi Australia (Retail (supermarket)): Security incident (internal and supplier systems). Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Aldi Australia",
+        "sector": "Retail (supermarket)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/",
+      "title": "Jumbo Interactive (Gatherwell, UK) took 9 days to tell the public",
+      "summary": "Jumbo Interactive (Gatherwell, UK) (Gaming / lotteries): Unauthorised access (suspected Microsoft .NET Framework vulnerability). Admin functions of several UK lottery websites run by Gatherwell accessed; sites offline about 5 hours, restored 10 Dec; no passwords, bank or card details accessed; Jumbo's Australian operations unaffected",
+      "date_published": "2026-12-18T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "policy",
+        "vulnerability"
+      ],
+      "_cyberxposed": {
+        "organisation": "Jumbo Interactive (Gatherwell, UK)",
+        "sector": "Gaming / lotteries",
+        "country": "UK",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/",
+      "title": "AMP Bank (Simpology Loanapp) cyber incident: hit date not disclosed",
+      "summary": "AMP Bank (Simpology Loanapp) (Financial services (banking / mortgage technology)): Third-party platform breach. About 4,950 people's ID documents (driver's licences, passports, Medicare), names, contact details and mortgage application records accessed via Simpology's Loanapp; only a small share were AMP Bank customers; Granite and other lenders also affected; Loanapp suspended for all users; AMP savings and transaction accounts unaffected",
+      "date_published": "2026-12-18T00:00:00+11:00",
+      "tags": [
+        "data-breach",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "AMP Bank (Simpology Loanapp)",
+        "sector": "Financial services (banking / mortgage technology)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
       "title": "Universal Store cyber incident: hit date not disclosed",
@@ -39,6 +163,23 @@
         "sector": "Government (law enforcement)",
         "country": "AU",
         "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/",
+      "title": "nib (World Nomads travel insurance web service) took 8 days to tell the public",
+      "summary": "nib (World Nomads travel insurance web service) (Insurance): Unauthorised access to a web service. Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "financial",
+        "health"
+      ],
+      "_cyberxposed": {
+        "organisation": "nib (World Nomads travel insurance web service)",
+        "sector": "Insurance",
+        "country": "AU",
+        "status": "Contained"
       }
     },
     {
@@ -717,141 +858,6 @@
         "sector": "Healthcare",
         "country": "AU",
         "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/",
-      "title": "Maytronics Australia (Dolphin pool robots) cyber incident: hit date not disclosed",
-      "summary": "Maytronics Australia (Dolphin pool robots) (Retail / consumer products): Unauthorised access to customer and dealer data. Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details",
-      "date_published": "2026-12-04T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "financial"
-      ],
-      "_cyberxposed": {
-        "organisation": "Maytronics Australia (Dolphin pool robots)",
-        "sector": "Retail / consumer products",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/doordash-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/doordash-2026-12/",
-      "title": "DoorDash (Global / AU) took 43 days to tell the public",
-      "summary": "DoorDash (Global / AU) (Food delivery): AI-assisted intrusion. Contact & delivery data; HIBP loaded ~273.9M emails (global)",
-      "date_published": "2026-12-04T00:00:00+11:00",
-      "tags": [
-        "data-breach"
-      ],
-      "_cyberxposed": {
-        "organisation": "DoorDash (Global / AU)",
-        "sector": "Food delivery",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
-      "title": "Dan Murphy's (Endeavour Group) took 2 days to tell the public",
-      "summary": "Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). <0.5% of My Dan's members (Cyber Daily: <20k); names, emails, phones, DOB; no payment details or passwords",
-      "date_published": "2026-12-04T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "financial",
-        "policy"
-      ],
-      "_cyberxposed": {
-        "organisation": "Dan Murphy's (Endeavour Group)",
-        "sector": "Retail",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
-      "title": "Crown Resorts cyber incident: hit date not disclosed",
-      "summary": "Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
-      "date_published": "2026-12-03T00:00:00+11:00",
-      "tags": [
-        "policy",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Crown Resorts",
-        "sector": "Entertainment",
-        "country": "AU",
-        "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/",
-      "title": "Cabrini Health told the public the same day",
-      "summary": "Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info",
-      "date_published": "2026-12-03T00:00:00+11:00",
-      "tags": [
-        "health"
-      ],
-      "_cyberxposed": {
-        "organisation": "Cabrini Health",
-        "sector": "Healthcare",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/",
-      "title": "Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public",
-      "summary": "Bazaarvoice (JB Hi-Fi, Officeworks review platform) (Technology / retail services): Third-party platform breach. Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details",
-      "date_published": "2026-12-02T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "financial",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Bazaarvoice (JB Hi-Fi, Officeworks review platform)",
-        "sector": "Technology / retail services",
-        "country": "GLOBAL",
-        "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/",
-      "title": "Flight Centre Travel Group told the public the same day",
-      "summary": "Flight Centre Travel Group (Travel): Third-party booking system. ~500k customer names reported; some passport details",
-      "date_published": "2026-11-26T00:00:00+11:00",
-      "tags": [
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Flight Centre Travel Group",
-        "sector": "Travel",
-        "country": "AU",
-        "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/",
-      "url": "https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/",
-      "title": "Bell Financial Group cyber incident: hit date not disclosed",
-      "summary": "Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe",
-      "date_published": "2026-11-20T00:00:00+11:00",
-      "tags": [
-        "financial",
-        "policy"
-      ],
-      "_cyberxposed": {
-        "organisation": "Bell Financial Group",
-        "sector": "Financial services",
-        "country": "AU",
-        "status": "Contained"
       }
     }
   ]
