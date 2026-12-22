@@ -5,8 +5,26 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in Australia, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/au.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Department of Home Affairs cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</guid>
+<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
+<description>Department of Home Affairs (Government (federal)): Cyber incident (public-facing system). Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated</description>
+<category>government</category>
+</item>
+<item>
+<title>Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Officeworks (via Bazaarvoice) (Retail (office supplies)): Third-party platform breach. Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</link>
@@ -16,6 +34,16 @@
 <category>credentials</category>
 <category>financial</category>
 <category>government</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Golf Australia (GA Connect) took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/golf-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/golf-australia-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Golf Australia (GA Connect) (Sport / not-for-profit): Unauthorised access via third-party club software. Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated</description>
+<category>credentials</category>
+<category>software</category>
 <category>supply-chain</category>
 </item>
 <item>
@@ -54,6 +82,15 @@
 <category>financial</category>
 <category>government</category>
 <category>supply-chain</category>
+</item>
+<item>
+<title>nib (World Nomads travel insurance web service) took 8 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>nib (World Nomads travel insurance web service) (Insurance): Unauthorised access to a web service. Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected</description>
+<category>financial</category>
+<category>health</category>
 </item>
 <item>
 <title>Corrective Services NSW (Just Connect) cyber incident: hit date not disclosed</title>
@@ -421,40 +458,6 @@
 <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
 <description>Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). &lt;0.5% of My Dan's members (Cyber Daily: &lt;20k); names, emails, phones, DOB; no payment details or passwords</description>
 <category>credentials</category>
-<category>financial</category>
-<category>policy</category>
-</item>
-<item>
-<title>Crown Resorts cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-<description>Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents</description>
-<category>policy</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Cabrini Health told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-<description>Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info</description>
-<category>health</category>
-</item>
-<item>
-<title>Flight Centre Travel Group told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</guid>
-<pubDate>Wed, 25 Nov 2026 13:00:00 +0000</pubDate>
-<description>Flight Centre Travel Group (Travel): Third-party booking system. ~500k customer names reported; some passport details</description>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Bell Financial Group cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</guid>
-<pubDate>Thu, 19 Nov 2026 13:00:00 +0000</pubDate>
-<description>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</description>
 <category>financial</category>
 <category>policy</category>
 </item>

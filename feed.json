@@ -7,6 +7,40 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+      "title": "Department of Home Affairs cyber incident: hit date not disclosed",
+      "summary": "Department of Home Affairs (Government (federal)): Cyber incident (public-facing system). Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated",
+      "date_published": "2026-12-20T00:00:00+11:00",
+      "tags": [
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "Department of Home Affairs",
+        "sector": "Government (federal)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/",
+      "title": "Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed",
+      "summary": "Officeworks (via Bazaarvoice) (Retail (office supplies)): Third-party platform breach. Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Officeworks (via Bazaarvoice)",
+        "sector": "Retail (office supplies)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
       "title": "Kmart Australia (via Yotpo) cyber incident: hit date not disclosed",
@@ -23,6 +57,24 @@
         "sector": "Retail (department store)",
         "country": "AU",
         "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
+      "title": "Golf Australia (GA Connect) took 1 day to tell the public",
+      "summary": "Golf Australia (GA Connect) (Sport / not-for-profit): Unauthorised access via third-party club software. Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated",
+      "date_published": "2026-12-19T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "software",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Golf Australia (GA Connect)",
+        "sector": "Sport / not-for-profit",
+        "country": "AU",
+        "status": "Investigating"
       }
     },
     {
@@ -111,6 +163,23 @@
         "sector": "Government (law enforcement)",
         "country": "AU",
         "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/",
+      "title": "nib (World Nomads travel insurance web service) took 8 days to tell the public",
+      "summary": "nib (World Nomads travel insurance web service) (Insurance): Unauthorised access to a web service. Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "financial",
+        "health"
+      ],
+      "_cyberxposed": {
+        "organisation": "nib (World Nomads travel insurance web service)",
+        "sector": "Insurance",
+        "country": "AU",
+        "status": "Contained"
       }
     },
     {
@@ -787,74 +856,6 @@
       "_cyberxposed": {
         "organisation": "Monash IVF",
         "sector": "Healthcare",
-        "country": "AU",
-        "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/",
-      "title": "Maytronics Australia (Dolphin pool robots) cyber incident: hit date not disclosed",
-      "summary": "Maytronics Australia (Dolphin pool robots) (Retail / consumer products): Unauthorised access to customer and dealer data. Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details",
-      "date_published": "2026-12-04T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "financial"
-      ],
-      "_cyberxposed": {
-        "organisation": "Maytronics Australia (Dolphin pool robots)",
-        "sector": "Retail / consumer products",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/doordash-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/doordash-2026-12/",
-      "title": "DoorDash (Global / AU) took 43 days to tell the public",
-      "summary": "DoorDash (Global / AU) (Food delivery): AI-assisted intrusion. Contact & delivery data; HIBP loaded ~273.9M emails (global)",
-      "date_published": "2026-12-04T00:00:00+11:00",
-      "tags": [
-        "data-breach"
-      ],
-      "_cyberxposed": {
-        "organisation": "DoorDash (Global / AU)",
-        "sector": "Food delivery",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/",
-      "title": "Dan Murphy's (Endeavour Group) took 2 days to tell the public",
-      "summary": "Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). <0.5% of My Dan's members (Cyber Daily: <20k); names, emails, phones, DOB; no payment details or passwords",
-      "date_published": "2026-12-04T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "financial",
-        "policy"
-      ],
-      "_cyberxposed": {
-        "organisation": "Dan Murphy's (Endeavour Group)",
-        "sector": "Retail",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/",
-      "title": "Crown Resorts cyber incident: hit date not disclosed",
-      "summary": "Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents",
-      "date_published": "2026-12-03T00:00:00+11:00",
-      "tags": [
-        "policy",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Crown Resorts",
-        "sector": "Entertainment",
         "country": "AU",
         "status": "Investigating"
       }

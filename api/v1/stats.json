@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-19",
-  "count": 123,
+  "updated": "2026-12-20",
+  "count": 127,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,14 +11,14 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": {
-  "incidents": 123,
-  "verified": 118,
+  "incidents": 127,
+  "verified": 122,
   "unverified": 5,
   "median_days_to_disclose": 3.0,
-  "with_known_hit_date": 82,
+  "with_known_hit_date": 84,
   "records_impacted_au": 63154187,
   "by_country": {
-   "AU": 90,
+   "AU": 94,
    "GLOBAL": 15,
    "UK": 5,
    "US": 4,
@@ -26,8 +26,8 @@
    "NZ": 2
   },
   "by_sector": {
-   "retail": 17,
-   "government": 16,
+   "retail": 18,
+   "government": 17,
    "healthcare": 15,
    "software-supply-chain": 11,
    "energy": 6,
@@ -40,6 +40,7 @@
    "automotive": 2,
    "banking": 2,
    "hospitality": 2,
+   "insurance": 2,
    "technology": 2,
    "aged-care": 1,
    "consumer-goods": 1,
@@ -49,25 +50,25 @@
    "fundraising": 1,
    "gaming": 1,
    "health-insurance": 1,
-   "insurance": 1,
    "legal-services": 1,
    "logistics": 1,
    "media": 1,
    "not-for-profit": 1,
    "online-marketplace": 1,
    "professional-services": 1,
+   "sport": 1,
    "transport": 1,
    "transport-and-logistics": 1,
    "travel": 1
   },
   "by_status": {
-   "Contained": 44,
+   "Contained": 45,
    "Resolved": 34,
-   "Investigating": 26,
+   "Investigating": 29,
    "Unknown": 14
   },
   "by_year": {
-   "2026": 62,
+   "2026": 66,
    "2025": 17,
    "2023": 12,
    "2024": 12,
