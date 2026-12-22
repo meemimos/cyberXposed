@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-18",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "amp-bank-simpology-2026-12",
+  "organisation": "AMP Bank (Simpology Loanapp)",
+  "aliases": [
+   "AMP",
+   "Simpology",
+   "Loanapp",
+   "Granite"
+  ],
+  "sector": "Financial services (banking / mortgage technology)",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Third-party platform breach",
+  "impact": "About 4,950 people's ID documents (driver's licences, passports, Medicare), names, contact details and mortgage application records accessed via Simpology's Loanapp; only a small share were AMP Bank customers; Granite and other lenders also affected; Loanapp suspended for all users; AMP savings and transaction accounts unaffected",
+  "records_impacted": 4950,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-18",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "ABC News (18 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+   },
+   {
+    "label": "Broker Daily (18 Dec)",
+    "url": "https://www.brokerdaily.au/technology/22394-cyber-breach-compromises-almost-5-000-peoples-data-as-loan-platform-shut-down"
+   }
+  ],
+  "updates": [],
+  "notes": "Two reputable outlets (no official AMP or Simpology statement found yet). AMP confirmed Friday afternoon 18 Dec; exact time not published. 4,950 is Simpology's preliminary figure across all lenders.",
+  "sector_slug": "financial-services",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/amp-bank-simpology-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/amp-bank-simpology-2026-12.png",
+  "logo": null
+ }
+}

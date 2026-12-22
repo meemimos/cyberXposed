@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-14",
-  "count": 112,
+  "updated": "2026-12-20",
+  "count": 127,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -42,6 +42,7 @@
   "food-beverage-retail",
   "food-delivery",
   "fundraising",
+  "gaming",
   "government",
   "health-insurance",
   "healthcare",
@@ -55,6 +56,7 @@
   "professional-services",
   "retail",
   "software-supply-chain",
+  "sport",
   "technology",
   "telecommunications",
   "transport",

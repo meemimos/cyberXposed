@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-18",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "jumbo-gatherwell-2026-12",
+  "organisation": "Jumbo Interactive (Gatherwell, UK)",
+  "aliases": [
+   "Jumbo",
+   "Gatherwell",
+   "JIN",
+   "Oz Lotteries"
+  ],
+  "sector": "Gaming / lotteries",
+  "country": "UK",
+  "status": "Contained",
+  "attack_type": "Unauthorised access (suspected Microsoft .NET Framework vulnerability)",
+  "impact": "Admin functions of several UK lottery websites run by Gatherwell accessed; sites offline about 5 hours, restored 10 Dec; no passwords, bank or card details accessed; Jumbo's Australian operations unaffected",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "9 Dec 2026 (identified, UK time)",
+  "est_hit_date": "2026-12-09",
+  "date_disclosed": "2026-12-18",
+  "disclosure_time_aedt": "08:56",
+  "unverified": false,
+  "location": {
+   "city": "Brisbane",
+   "lat": -27.47,
+   "lon": 153.03
+  },
+  "sources": [
+   {
+    "label": "Jumbo ASX announcement (via Listcorp)",
+    "url": "https://www.listcorp.com/asx/jin/jumbo-interactive-limited/news/gatherwell-cyber-security-incident-3453611.html"
+   },
+   {
+    "label": "Reuters factbox (18 Dec, via The Daily Guardian)",
+    "url": "https://thedailyguardian.com/world/factbox-australian-companies-grapple-with-cyber-breaches-in-2026-2-784602/"
+   }
+  ],
+  "updates": [],
+  "notes": "ASX-listed Brisbane parent; incident confined to UK subsidiary. UK regulators notified. Gatherwell under 3% of group EBITDA.",
+  "sector_slug": "gaming",
+  "days_to_disclose": 9,
+  "url": "https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/jumbo-gatherwell-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/jumbo-gatherwell-2026-12.png",
+  "logo": null
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-15",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "legal-aid-nsw-2026-12",
+  "organisation": "Legal Aid NSW",
+  "aliases": [
+   "Legal Aid"
+  ],
+  "sector": "Government / legal services",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Voice phishing (fake IT helpdesk) / remote access",
+  "impact": "Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "14 Dec 2026",
+  "est_hit_date": "2026-12-14",
+  "date_disclosed": "2026-12-15",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Sydney",
+   "lat": -33.87,
+   "lon": 151.21
+  },
+  "sources": [
+   {
+    "label": "ABC News (16 Dec)",
+    "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+   },
+   {
+    "label": "iTnews (17 Dec)",
+    "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+   },
+   {
+    "label": "Cyber Daily: 2027 Dataleaks claims Legal Aid NSW hack (17 Dec)",
+    "url": "https://www.cyberdaily.au/security/14609-exclusive-2027-dataleaks-claims-legal-aid-nsw-hack-family-law-case-data-allegedly-compromised"
+   }
+  ],
+  "updates": [],
+  "notes": "CEO Monique Hitter called it a 'major cyber security incident' caused by human error. Access shut down once identified; affected people to be contacted. Similar to the Qld Justice Teams-call phishing. Hit on 14 Dec per CEO. Declared a major incident; IPC NSW notified. UNVERIFIED: 2027 Dataleaks claims a 6,763-file archive incl. trust-payment emails and family law case files (17 Dec).",
+  "sector_slug": "government",
+  "days_to_disclose": 1,
+  "url": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/legal-aid-nsw-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/legal-aid-nsw-2026-12.png",
+  "logo": null
+ }
+}

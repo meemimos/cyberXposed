@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 4,
+  "updated": "2026-12-16",
+  "count": 5,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,49 @@
   "sector": "aviation"
  },
  "data": [
+  {
+   "slug": "alliance-aviation-2026-12",
+   "organisation": "Alliance Aviation Services (Alliance Airlines)",
+   "aliases": [
+    "Alliance Airlines",
+    "AQZ"
+   ],
+   "sector": "Aviation",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access / data theft",
+   "impact": "Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (aware 14 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": "12:59",
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.4,
+    "lon": 153.12
+   },
+   "sources": [
+    {
+     "label": "Alliance ASX announcement (via TipRanks)",
+     "url": "https://www.tipranks.com/news/company-announcements/alliance-aviation-services-investigates-cyber-security-incident"
+    },
+    {
+     "label": "Australian Aviation (17 Dec)",
+     "url": "https://australianaviation.com.au/2026/12/alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack/"
+    }
+   ],
+   "updates": [],
+   "notes": "ACSC notified; forensic experts engaged. Disclosure time from the ASX filing (15 Dec 8:59 PM EST = 16 Dec 12:59 PM AEDT).",
+   "sector_slug": "aviation",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/alliance-aviation-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/alliance-aviation-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "virgin-australia-2026-12",
    "organisation": "Virgin Australia",

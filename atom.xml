@@ -5,8 +5,140 @@
 <id>https://cyberxposed.vercel.app/atom.xml</id>
 <link href="https://cyberxposed.vercel.app/"/>
 <link rel="self" href="https://cyberxposed.vercel.app/atom.xml" type="application/atom+xml"/>
-<updated>2026-12-13T13:00:00Z</updated>
+<updated>2026-12-19T13:00:00Z</updated>
 <author><name>cyberXposed</name><uri>https://cyberxposed.vercel.app/</uri></author>
+<entry>
+<title>Department of Home Affairs cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/home-affairs-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</id>
+<updated>2026-12-19T13:00:00Z</updated>
+<summary>Department of Home Affairs (Government (federal)): Cyber incident (public-facing system). Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated</summary>
+<category term="government"/>
+</entry>
+<entry>
+<title>Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</id>
+<updated>2026-12-18T13:00:00Z</updated>
+<summary>Officeworks (via Bazaarvoice) (Retail (office supplies)): Third-party platform breach. Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</id>
+<updated>2026-12-18T13:00:00Z</updated>
+<summary>Kmart Australia (via Yotpo) (Retail (department store)): Third-party platform breach. Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="government"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Golf Australia (GA Connect) took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/golf-australia-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/golf-australia-2026-12/</id>
+<updated>2026-12-18T13:00:00Z</updated>
+<summary>Golf Australia (GA Connect) (Sport / not-for-profit): Unauthorised access via third-party club software. Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated</summary>
+<category term="credentials"/>
+<category term="software"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Aldi Australia cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/</id>
+<updated>2026-12-18T13:00:00Z</updated>
+<summary>Aldi Australia (Retail (supermarket)): Security incident (internal and supplier systems). Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access</summary>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Jumbo Interactive (Gatherwell, UK) took 9 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/jumbo-gatherwell-2026-12/</id>
+<updated>2026-12-17T13:00:00Z</updated>
+<summary>Jumbo Interactive (Gatherwell, UK) (Gaming / lotteries): Unauthorised access (suspected Microsoft .NET Framework vulnerability). Admin functions of several UK lottery websites run by Gatherwell accessed; sites offline about 5 hours, restored 10 Dec; no passwords, bank or card details accessed; Jumbo's Australian operations unaffected</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="policy"/>
+<category term="vulnerability"/>
+</entry>
+<entry>
+<title>AMP Bank (Simpology Loanapp) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/</id>
+<updated>2026-12-17T13:00:00Z</updated>
+<summary>AMP Bank (Simpology Loanapp) (Financial services (banking / mortgage technology)): Third-party platform breach. About 4,950 people's ID documents (driver's licences, passports, Medicare), names, contact details and mortgage application records accessed via Simpology's Loanapp; only a small share were AMP Bank customers; Granite and other lenders also affected; Loanapp suspended for all users; AMP savings and transaction accounts unaffected</summary>
+<category term="data-breach"/>
+<category term="financial"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>Universal Store cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/universal-store-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/universal-store-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>Universal Store (Retail (fashion)): Unauthorised access to customer and staff database. Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally</summary>
+<category term="data-breach"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>NSW Police Force (third-party website provider) took 3 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>NSW Police Force (third-party website provider) (Government (law enforcement)): Third-party provider breach. Small number of documents, relating to insurance matters, exported via a third-party provider linked to the police website; Community Portal and GunSafe Portal taken offline; no evidence of COPS database access</summary>
+<category term="financial"/>
+<category term="government"/>
+<category term="supply-chain"/>
+</entry>
+<entry>
+<title>nib (World Nomads travel insurance web service) took 8 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>nib (World Nomads travel insurance web service) (Insurance): Unauthorised access to a web service. Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected</summary>
+<category term="financial"/>
+<category term="health"/>
+</entry>
+<entry>
+<title>Corrective Services NSW (Just Connect) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/corrective-services-nsw-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>Corrective Services NSW (Just Connect) (Government (justice)): Unauthorised access to online visits system. About 550,000 unique records about current and former offenders may be compromised (not equal to number of people); no visitor, victim or staff information compromised</summary>
+<category term="data-breach"/>
+<category term="government"/>
+</entry>
+<entry>
+<title>Alliance Aviation Services (Alliance Airlines) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/</id>
+<updated>2026-12-15T13:00:00Z</updated>
+<summary>Alliance Aviation Services (Alliance Airlines) (Aviation): Unauthorised access / data theft. Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected</summary>
+<category term="data-breach"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>TAFE NSW cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/</id>
+<updated>2026-12-14T13:00:00Z</updated>
+<summary>TAFE NSW (Education (vocational)): Unauthorised access to student and staff information. About 1,600 students and staff: email addresses and TAFE user IDs visible to an external party; no evidence data was taken; passwords reset</summary>
+<category term="credentials"/>
+</entry>
+<entry>
+<title>Legal Aid NSW took 1 day to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/</id>
+<updated>2026-12-14T13:00:00Z</updated>
+<summary>Legal Aid NSW (Government / legal services): Voice phishing (fake IT helpdesk) / remote access. Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="government"/>
+</entry>
 <entry>
 <title>Tasmania Legal Aid (eLodge) cyber incident: hit date not disclosed</title>
 <link href="https://cyberxposed.vercel.app/incident/tasmania-legal-aid-2026-12/"/>
@@ -96,6 +228,16 @@
 <updated>2026-12-11T13:00:00Z</updated>
 <summary>Deloitte (US) (Professional services): Unauthorised access to payroll records. Personal information in certain US personnel payroll records; reports say this includes Social Security numbers. Deloitte says no clients or client systems were affected and it has no evidence the data was published. No Australian staff or clients reported affected.</summary>
 <category term="data-breach"/>
+</entry>
+<entry>
+<title>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/yotpo-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</id>
+<updated>2026-12-10T13:00:00Z</updated>
+<summary>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store</summary>
+<category term="credentials"/>
+<category term="financial"/>
+<category term="supply-chain"/>
 </entry>
 <entry>
 <title>Virgin Australia cyber incident: hit date not disclosed</title>
@@ -320,135 +462,5 @@
 <category term="financial"/>
 <category term="health"/>
 <category term="vulnerability"/>
-</entry>
-<entry>
-<title>Maytronics Australia (Dolphin pool robots) cyber incident: hit date not disclosed</title>
-<link href="https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/maytronics-australia-2026-12/</id>
-<updated>2026-12-03T13:00:00Z</updated>
-<summary>Maytronics Australia (Dolphin pool robots) (Retail / consumer products): Unauthorised access to customer and dealer data. Customer and dealer contact details, product registrations (incl. Wi-Fi network name, no passwords), account usernames with salted/hashed passwords and order history; no card or bank details</summary>
-<category term="credentials"/>
-<category term="financial"/>
-</entry>
-<entry>
-<title>DoorDash (Global / AU) took 43 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/doordash-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/doordash-2026-12/</id>
-<updated>2026-12-03T13:00:00Z</updated>
-<summary>DoorDash (Global / AU) (Food delivery): AI-assisted intrusion. Contact &amp; delivery data; HIBP loaded ~273.9M emails (global)</summary>
-<category term="data-breach"/>
-</entry>
-<entry>
-<title>Dan Murphy's (Endeavour Group) took 2 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/dan-murphys-2026-12/</id>
-<updated>2026-12-03T13:00:00Z</updated>
-<summary>Dan Murphy's (Endeavour Group) (Retail): Unauthorised access (My Dan's). &lt;0.5% of My Dan's members (Cyber Daily: &lt;20k); names, emails, phones, DOB; no payment details or passwords</summary>
-<category term="credentials"/>
-<category term="financial"/>
-<category term="policy"/>
-</entry>
-<entry>
-<title>Crown Resorts cyber incident: hit date not disclosed</title>
-<link href="https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/crown-resorts-2026-12/</id>
-<updated>2026-12-02T13:00:00Z</updated>
-<summary>Crown Resorts (Entertainment): Third-party provider access. About 10,000 Crown Rewards members: details collected at Rewards sign-up or card reprint (varies by customer); Crown will replace confirmed ID documents</summary>
-<category term="policy"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Cabrini Health told the public the same day</title>
-<link href="https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/cabrini-health-2026-12/</id>
-<updated>2026-12-02T13:00:00Z</updated>
-<summary>Cabrini Health (Healthcare): Compromised staff account. Mainly admin data; some limited patient info</summary>
-<category term="health"/>
-</entry>
-<entry>
-<title>Bazaarvoice (JB Hi-Fi, Officeworks review platform) took 48 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/bazaarvoice-2026-12/</id>
-<updated>2026-12-01T13:00:00Z</updated>
-<summary>Bazaarvoice (JB Hi-Fi, Officeworks review platform) (Technology / retail services): Third-party platform breach. Review platform customers of retailers incl. JB Hi-Fi and Officeworks: names, emails, town, partial IP, order numbers, dates and amounts; no passwords or payment details</summary>
-<category term="credentials"/>
-<category term="financial"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Flight Centre Travel Group told the public the same day</title>
-<link href="https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/flight-centre-travel-group-2026-11/</id>
-<updated>2026-11-25T13:00:00Z</updated>
-<summary>Flight Centre Travel Group (Travel): Third-party booking system. ~500k customer names reported; some passport details</summary>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Bell Financial Group cyber incident: hit date not disclosed</title>
-<link href="https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/bell-financial-group-2026-11/</id>
-<updated>2026-11-19T13:00:00Z</updated>
-<summary>Bell Financial Group (Financial services): Unauthorised access. Some client data likely accessed across limited IT systems; client assets safe</summary>
-<category term="financial"/>
-<category term="policy"/>
-</entry>
-<entry>
-<title>Cabcharge took 17 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/cabcharge-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/cabcharge-2026-11/</id>
-<updated>2026-11-17T13:00:00Z</updated>
-<summary>Cabcharge (Transport / Payments): Third-party CMS compromise. Some account applicants' and cardholders' personal info; no payment info reported</summary>
-<category term="financial"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Coles took 1 day to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/coles-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/coles-2026-11/</id>
-<updated>2026-11-15T13:00:00Z</updated>
-<summary>Coles (Retail): Undisclosed. No evidence customer, team or supplier data taken</summary>
-</entry>
-<entry>
-<title>Airtasker took 4 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/airtasker-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/airtasker-2026-11/</id>
-<updated>2026-11-13T13:00:00Z</updated>
-<summary>Airtasker (Online marketplace): Third-party support system access. Support tickets: contact details, some ID documents, small number of card numbers typed into messages</summary>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Qantas / Amadeus took 62 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/"/>
-<id>https://cyberxposed.vercel.app/incident/qantas-amadeus-2026-11/</id>
-<updated>2026-11-01T13:00:00Z</updated>
-<summary>Qantas / Amadeus (Aviation): Third-party (Amadeus). Bookings possibly exposed; Qantas systems unaffected</summary>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>ChainDrop npm worm (Keyv, cache-manager &amp; others) cyber incident: hit date not disclosed</title>
-<link href="https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/"/>
-<id>https://cyberxposed.vercel.app/incident/chaindrop-npm-worm-2026-08/</id>
-<updated>2026-08-04T14:00:00Z</updated>
-<summary>ChainDrop npm worm (Keyv, cache-manager &amp; others) (Software supply chain): Supply chain: self-spreading credential-stealing worm (Shai-Hulud family). 400+ npm packages / 1,300+ versions (~2B monthly downloads) stole npm, GitHub, cloud and CI/CD secrets and republished itself</summary>
-<category term="credentials"/>
-<category term="software"/>
-<category term="supply-chain"/>
-</entry>
-<entry>
-<title>Origin Energy took 21 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/origin-energy-2026-07/"/>
-<id>https://cyberxposed.vercel.app/incident/origin-energy-2026-07/</id>
-<updated>2026-07-21T14:00:00Z</updated>
-<summary>Origin Energy (Energy): Unauthorised access. ~900k current &amp; former customers; partial card/bank details</summary>
-<category term="financial"/>
-</entry>
-<entry>
-<title>Packagist (PHP / Composer packages) told the public the same day</title>
-<link href="https://cyberxposed.vercel.app/incident/packagist-2026-05/"/>
-<id>https://cyberxposed.vercel.app/incident/packagist-2026-05/</id>
-<updated>2026-05-21T14:00:00Z</updated>
-<summary>Packagist (PHP / Composer packages) (Software supply chain): Supply chain: malicious install hook. 8 PHP packages (incl. devdojo/wave, devdojo/genesis) dropped a Linux binary via a package.json postinstall hook; 700+ GitHub repos linked to the same infrastructure</summary>
-<category term="software"/>
-<category term="supply-chain"/>
 </entry>
 </feed>

@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 14,
+  "updated": "2026-12-19",
+  "count": 18,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,189 @@
   "sector": "retail"
  },
  "data": [
+  {
+   "slug": "officeworks-bazaarvoice-2026-12",
+   "organisation": "Officeworks (via Bazaarvoice)",
+   "aliases": [
+    "Officeworks"
+   ],
+   "sector": "Retail (office supplies)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party platform breach",
+   "impact": "Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details",
+   "records_impacted": null,
+   "data_exposed": [
+    "email"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.83,
+    "lon": 145.06
+   },
+   "sources": [
+    {
+     "label": "Officeworks media release",
+     "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf"
+    },
+    {
+     "label": "ABC News (19 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+    }
+   ],
+   "updates": [],
+   "notes": "Part of the Bazaarvoice breach (see Bazaarvoice record). Officeworks (Wesfarmers) emailed customers; release undated, ABC reported it 19 Dec (customer emails may have gone out 18 Dec).",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/officeworks-bazaarvoice-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/officeworks-bazaarvoice-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "kmart-yotpo-2026-12",
+   "organisation": "Kmart Australia (via Yotpo)",
+   "aliases": [
+    "Kmart",
+    "Kmart Group"
+   ],
+   "sector": "Retail (department store)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party platform breach",
+   "impact": "Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (Yotpo aware 10 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 145.12
+   },
+   "sources": [
+    {
+     "label": "SBS News (19 Dec)",
+     "url": "https://www.sbs.com.au/news/article/kmart-becomes-latest-retailer-to-be-hit-by-a-cyber-attack/l6viy68w8"
+    },
+    {
+     "label": "Reuters (19 Dec, via SRN News)",
+     "url": "https://srnnews.com/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack/"
+    }
+   ],
+   "updates": [],
+   "notes": "Two reputable outlets. Kmart (Wesfarmers) emailed customers Saturday morning 19 Dec. Part of the Yotpo breach (see Yotpo record); Yotpo says access contained 14 Dec.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/kmart-yotpo-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/kmart-yotpo-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "aldi-australia-2026-12",
+   "organisation": "Aldi Australia",
+   "aliases": [
+    "Aldi",
+    "ALDI Stores"
+   ],
+   "sector": "Retail (supermarket)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Security incident (internal and supplier systems)",
+   "impact": "Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "SBS News (19 Dec)",
+     "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8"
+    },
+    {
+     "label": "The Standard / ACM (19 Dec)",
+     "url": "https://www.standard.net.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/"
+    }
+   ],
+   "updates": [],
+   "notes": "Two outlets; Aldi spokesman declined further detail. No vendor named and no link to Yotpo stated.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/aldi-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/aldi-australia-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "universal-store-2026-12",
+   "organisation": "Universal Store",
+   "aliases": [
+    "Universal Store Holdings",
+    "UNI",
+    "Perfect Stranger",
+    "CTC"
+   ],
+   "sector": "Retail (fashion)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access to customer and staff database",
+   "impact": "Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "address",
+    "phone"
+   ],
+   "date_hit_text": "Not disclosed (aware 11 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.47,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "Universal Store ASX announcement (via StockWire X)",
+     "url": "https://stockwirex.com/asx-stock-news/consumer-discretionary/uni-universal-store-holdings-data-breach-december-2026/"
+    },
+    {
+     "label": "Inside Retail (16 Dec)",
+     "url": "https://insideretail.com.au/digital/security/universal-store-among-the-growing-list-of-retailers-hit-by-data-breaches-202612"
+    },
+    {
+     "label": "SmartCompany (16 Dec)",
+     "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
+    }
+   ],
+   "updates": [],
+   "notes": "OAIC and ACSC notified. Unclear whether linked to the Yotpo breach. Staff data types not detailed in the ASX release.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/universal-store-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/universal-store-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/universal-store-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "david-jones-2026-12",
    "organisation": "David Jones",
