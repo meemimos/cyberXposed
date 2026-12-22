@@ -12,7 +12,7 @@
 <link>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/yotpo-2026-12/</guid>
 <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store</description>
+<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom and Pushys (historic data only); Kmart has its own record</description>
 <category>credentials</category>
 <category>financial</category>
 <category>supply-chain</category>
