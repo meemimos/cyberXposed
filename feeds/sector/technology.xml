@@ -5,14 +5,34 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the technology sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/technology.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>TradeWindow (TW Origin certificate-of-origin platform) (Technology (trade documents)): Unauthorised access. About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>encryption</category>
+<category>financial</category>
+</item>
+<item>
+<title>Dicker Data (Microsoft CSP management) took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</guid>
+<pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+<description>Dicker Data (Microsoft CSP management) (Technology (IT distribution)): Stolen credentials / MFA bypass (Temporary Access Passes). Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
 <item>
 <title>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/yotpo-2026-12/</guid>
 <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store</description>
+<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom Pushys (historic data only), IKEA Australia (2024-and-earlier product reviewers), GUESS Australia and Early Settler; Kmart has its own record</description>
 <category>credentials</category>
 <category>financial</category>
 <category>supply-chain</category>

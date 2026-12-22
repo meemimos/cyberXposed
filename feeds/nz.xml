@@ -5,8 +5,19 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in New Zealand, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Tue, 30 Dec 2025 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/nz.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>TradeWindow (TW Origin certificate-of-origin platform) (Technology (trade documents)): Unauthorised access. About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>encryption</category>
+<category>financial</category>
+</item>
 <item>
 <title>Manage My Health cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/manage-my-health-2025-12/</link>

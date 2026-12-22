@@ -5,8 +5,49 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</description>
 <language>en-AU</language>
-<lastBuildDate>Sat, 19 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>TradeWindow (TW Origin certificate-of-origin platform) (Technology (trade documents)): Unauthorised access. About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>encryption</category>
+<category>financial</category>
+</item>
+<item>
+<title>Queensland Health (MAPLE licensing platform) took 15 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>Queensland Health (MAPLE licensing platform) (Government (health)): Third-party platform breach. Unauthorised access to a third-party licensing platform (MAPLE); 28,965 individuals and 6,841 businesses notified</description>
+<category>government</category>
+<category>health</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>nib Group (document storage; GU Health ticketing) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/nib-group-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nib-group-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>nib Group (document storage; GU Health ticketing) (Insurance (health)): Unauthorised access (two unrelated incidents). Internal document storage: 2020–21 data of about 60,000 policyholders (names, DOB, customer numbers, contact details) plus limited corporate records. Third-party legacy ticketing system: fewer than 50 GU Health policyholders (2017–22), some claims or banking info. Core health insurance and NDIS systems unaffected</description>
+<category>data-breach</category>
+<category>financial</category>
+<category>health</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Dicker Data (Microsoft CSP management) took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</guid>
+<pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
+<description>Dicker Data (Microsoft CSP management) (Technology (IT distribution)): Stolen credentials / MFA bypass (Temporary Access Passes). Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed</description>
+<category>credentials</category>
+<category>data-breach</category>
+</item>
 <item>
 <title>Department of Home Affairs cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</link>
@@ -234,7 +275,7 @@
 <link>https://cyberxposed.vercel.app/incident/yotpo-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/yotpo-2026-12/</guid>
 <pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler and MX Store</description>
+<description>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) (Technology / retail services): Third-party platform breach. Shoppers of merchants using Yotpo's reviews/loyalty platform: names, emails, phone numbers and order/product details (varies by merchant); no card, bank details or passwords. AU brands named include Kathmandu, Rip Curl, LSKD, Sportscraft, SABA, Jag, Decjuba, Alpha-H, Purebaby, Antler, MX Store, Bonds, David Jones, Quad Lock, P.E Nation, Huxbaby, Muscle Nation, Kikki.K, Volcom Pushys (historic data only), IKEA Australia (2024-and-earlier product reviewers), GUESS Australia and Early Settler; Kmart has its own record</description>
 <category>credentials</category>
 <category>financial</category>
 <category>supply-chain</category>
@@ -426,42 +467,6 @@
 <description>PetSure (Insurance): Cloud storage access. Vet claim documents; mainly names &amp; contact details of a limited number of customers</description>
 <category>financial</category>
 <category>software</category>
-</item>
-<item>
-<title>Woolworths took 1 day to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/woolworths-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/woolworths-2026-12/</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>Woolworths (Retail): Unauthorised database access. Customer database of ~14M records; sample posted on dark web</description>
-<category>data-breach</category>
-</item>
-<item>
-<title>Village Roadshow Theme Parks (accesso) took 12 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/village-roadshow-theme-parks-2026-12/</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>Village Roadshow Theme Parks (accesso) (Entertainment): Third-party ticketing (accesso). Names, emails, phones; some DOB, addresses, ticket barcodes; no payment data</description>
-<category>financial</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>Regis Healthcare took 3 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/regis-healthcare-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/regis-healthcare-2026-12/</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>Regis Healthcare (Aged care): Unauthorised access. Limited employee, resident &amp; visitor data; no clinical, ID, govt ID or financial data found</description>
-<category>financial</category>
-<category>health</category>
-</item>
-<item>
-<title>Monash IVF took 3 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/monash-ivf-2026-12/</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>Monash IVF (Healthcare): Social engineering + website vulnerability. Health, treatment, Medicare &amp; bank details copied</description>
-<category>financial</category>
-<category>health</category>
-<category>vulnerability</category>
 </item>
 </channel>
 </rss>

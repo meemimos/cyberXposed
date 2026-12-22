@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2025-12-31",
-  "count": 2,
+  "updated": "2026-12-22",
+  "count": 3,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,51 @@
   "country": "NZ"
  },
  "data": [
+  {
+   "slug": "tradewindow-origin-2026-12",
+   "organisation": "TradeWindow (TW Origin certificate-of-origin platform)",
+   "aliases": [
+    "TradeWindow",
+    "Trade Window Holdings",
+    "TWL",
+    "TW Origin"
+   ],
+   "sector": "Technology (trade documents)",
+   "country": "NZ",
+   "status": "Contained",
+   "attack_type": "Unauthorised access",
+   "impact": "About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "15–17 Dec 2026",
+   "est_hit_date": "2026-12-15",
+   "date_disclosed": "2026-12-22",
+   "disclosure_time_aedt": "07:30",
+   "unverified": false,
+   "location": {
+    "city": "Auckland",
+    "lat": -36.85,
+    "lon": 174.76
+   },
+   "sources": [
+    {
+     "label": "TradeWindow ASX/NZX notice (via Listcorp)",
+     "url": "https://www.listcorp.com/asx/twl/trade-window-holdings-limited/news/security-incident-affecting-tw-origin-3454941.html"
+    },
+    {
+     "label": "Reuters (21 Dec)",
+     "url": "https://www.reuters.com/legal/litigation/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-2026-12-21/"
+    }
+   ],
+   "updates": [],
+   "notes": "NZ company, dual-listed on ASX and NZX; Origin is used by Australian and NZ exporters. Share of Australian users not stated. Reuters article not read in full (blocked).",
+   "sector_slug": "technology",
+   "days_to_disclose": 7,
+   "url": "https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/tradewindow-origin-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/tradewindow-origin-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "manage-my-health-2025-12",
    "organisation": "Manage My Health",
