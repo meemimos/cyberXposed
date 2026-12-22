@@ -5,8 +5,46 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the retail sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 10 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/retail.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Officeworks (via Bazaarvoice) (Retail (office supplies)): Third-party platform breach. Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details</description>
+<category>credentials</category>
+<category>financial</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Kmart Australia (via Yotpo) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Kmart Australia (via Yotpo) (Retail (department store)): Third-party platform breach. Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data</description>
+<category>credentials</category>
+<category>financial</category>
+<category>government</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Aldi Australia cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/</guid>
+<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+<description>Aldi Australia (Retail (supermarket)): Security incident (internal and supplier systems). Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access</description>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Universal Store cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/universal-store-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/universal-store-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>Universal Store (Retail (fashion)): Unauthorised access to customer and staff database. Database of customer and team member personal information accessed; customer data limited to names, addresses, items ordered and delivery phone numbers; stores and online trading normally</description>
+<category>data-breach</category>
+<category>policy</category>
+</item>
 <item>
 <title>David Jones cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/david-jones-2026-12/</link>

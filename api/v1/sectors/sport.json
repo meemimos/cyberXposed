@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-19",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "sport"
+ },
+ "data": [
+  {
+   "slug": "golf-australia-2026-12",
+   "organisation": "Golf Australia (GA Connect)",
+   "aliases": [
+    "GA",
+    "GA Connect",
+    "Golf Link",
+    "DotGolf"
+   ],
+   "sector": "Sport / not-for-profit",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access via third-party club software",
+   "impact": "Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "18 Dec 2026 (unauthorised activity found, evening)",
+   "est_hit_date": "2026-12-18",
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.82,
+    "lon": 144.98
+   },
+   "sources": [
+    {
+     "label": "Golf Australia GA Connect update",
+     "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+    },
+    {
+     "label": "Golf Australia Magazine (19 Dec)",
+     "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-update-third-party-connections-remain-offline-631211"
+    }
+   ],
+   "updates": [],
+   "notes": "Official GA notice plus golf trade press; no mainstream outlet coverage found yet. Investigation with the provider and DotGolf continuing. Separate from Cyber Daily's earlier forum-sale claim, which GA denied.",
+   "sector_slug": "sport",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/golf-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/golf-australia-2026-12.png",
+   "logo": null
+  }
+ ]
+}

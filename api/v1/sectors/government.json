@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-16",
-  "count": 17,
+  "updated": "2026-12-20",
+  "count": 18,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,49 @@
   "sector": "government"
  },
  "data": [
+  {
+   "slug": "home-affairs-2026-12",
+   "organisation": "Department of Home Affairs",
+   "aliases": [
+    "Home Affairs",
+    "DHA"
+   ],
+   "sector": "Government (federal)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Cyber incident (public-facing system)",
+   "impact": "Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (found by internal monitoring)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-20",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Canberra",
+    "lat": -35.28,
+    "lon": 149.13
+   },
+   "sources": [
+    {
+     "label": "Home Affairs website statement",
+     "url": "https://www.homeaffairs.gov.au/"
+    },
+    {
+     "label": "ABC News (20 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+    }
+   ],
+   "updates": [],
+   "notes": "Statement posted on the department's home page (as reported by ABC); no permanent statement URL. Exact disclosure time not published (ABC story 3:59 PM AEDT 20 Dec).",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/home-affairs-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/home-affairs-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "nsw-police-third-party-2026-12",
    "organisation": "NSW Police Force (third-party website provider)",
@@ -116,8 +159,8 @@
    "impact": "Staff member gave remote access to a caller posing as ICT helpdesk; documents on Legal Aid NSW computers accessed; types and numbers not yet known",
    "records_impacted": null,
    "data_exposed": null,
-   "date_hit_text": "Not disclosed",
-   "est_hit_date": null,
+   "date_hit_text": "14 Dec 2026",
+   "est_hit_date": "2026-12-14",
    "date_disclosed": "2026-12-15",
    "disclosure_time_aedt": null,
    "unverified": false,
@@ -134,12 +177,16 @@
     {
      "label": "iTnews (17 Dec)",
      "url": "https://www.itnews.com.au/news/nsw-act-police-take-online-reporting-services-offline-631172"
+    },
+    {
+     "label": "Cyber Daily: 2027 Dataleaks claims Legal Aid NSW hack (17 Dec)",
+     "url": "https://www.cyberdaily.au/security/14609-exclusive-2027-dataleaks-claims-legal-aid-nsw-hack-family-law-case-data-allegedly-compromised"
     }
    ],
    "updates": [],
-   "notes": "CEO Monique Hitter called it a 'major cyber security incident' caused by human error. Access shut down once identified; affected people to be contacted. Similar to the Qld Justice Teams-call phishing.",
+   "notes": "CEO Monique Hitter called it a 'major cyber security incident' caused by human error. Access shut down once identified; affected people to be contacted. Similar to the Qld Justice Teams-call phishing. Hit on 14 Dec per CEO. Declared a major incident; IPC NSW notified. UNVERIFIED: 2027 Dataleaks claims a 6,763-file archive incl. trust-payment emails and family law case files (17 Dec).",
    "sector_slug": "government",
-   "days_to_disclose": null,
+   "days_to_disclose": 1,
    "url": "https://cyberxposed.vercel.app/incident/legal-aid-nsw-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/legal-aid-nsw-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/legal-aid-nsw-2026-12.png",
