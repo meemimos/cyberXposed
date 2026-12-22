@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-20",
-  "count": 125,
+  "count": 127,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -55,6 +55,50 @@
    "logo": null
   },
   {
+   "slug": "officeworks-bazaarvoice-2026-12",
+   "organisation": "Officeworks (via Bazaarvoice)",
+   "aliases": [
+    "Officeworks"
+   ],
+   "sector": "Retail (office supplies)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party platform breach",
+   "impact": "Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details",
+   "records_impacted": null,
+   "data_exposed": [
+    "email"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.83,
+    "lon": 145.06
+   },
+   "sources": [
+    {
+     "label": "Officeworks media release",
+     "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf"
+    },
+    {
+     "label": "ABC News (19 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+    }
+   ],
+   "updates": [],
+   "notes": "Part of the Bazaarvoice breach (see Bazaarvoice record). Officeworks (Wesfarmers) emailed customers; release undated, ABC reported it 19 Dec (customer emails may have gone out 18 Dec).",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/officeworks-bazaarvoice-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/officeworks-bazaarvoice-2026-12.png",
+   "logo": null
+  },
+  {
    "slug": "kmart-yotpo-2026-12",
    "organisation": "Kmart Australia (via Yotpo)",
    "aliases": [
@@ -95,6 +139,51 @@
    "url": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/kmart-yotpo-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/kmart-yotpo-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "golf-australia-2026-12",
+   "organisation": "Golf Australia (GA Connect)",
+   "aliases": [
+    "GA",
+    "GA Connect",
+    "Golf Link",
+    "DotGolf"
+   ],
+   "sector": "Sport / not-for-profit",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access via third-party club software",
+   "impact": "Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "18 Dec 2026 (unauthorised activity found, evening)",
+   "est_hit_date": "2026-12-18",
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.82,
+    "lon": 144.98
+   },
+   "sources": [
+    {
+     "label": "Golf Australia GA Connect update",
+     "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+    },
+    {
+     "label": "Golf Australia Magazine (19 Dec)",
+     "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-update-third-party-connections-remain-offline-631211"
+    }
+   ],
+   "updates": [],
+   "notes": "Official GA notice plus golf trade press; no mainstream outlet coverage found yet. Investigation with the provider and DotGolf continuing. Separate from Cyber Daily's earlier forum-sale claim, which GA denied.",
+   "sector_slug": "sport",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/golf-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/golf-australia-2026-12.png",
    "logo": null
   },
   {
