@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-18",
-  "count": 121,
+  "updated": "2026-12-20",
+  "count": 127,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,6 +11,224 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": [
+  {
+   "slug": "home-affairs-2026-12",
+   "organisation": "Department of Home Affairs",
+   "aliases": [
+    "Home Affairs",
+    "DHA"
+   ],
+   "sector": "Government (federal)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Cyber incident (public-facing system)",
+   "impact": "Some online forms and portals taken offline; department says a limited number of non-core online services and a public-facing system supporting a discrete business function affected; alternative arrangements in place; data impact not stated",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (found by internal monitoring)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-20",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Canberra",
+    "lat": -35.28,
+    "lon": 149.13
+   },
+   "sources": [
+    {
+     "label": "Home Affairs website statement",
+     "url": "https://www.homeaffairs.gov.au/"
+    },
+    {
+     "label": "ABC News (20 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+    }
+   ],
+   "updates": [],
+   "notes": "Statement posted on the department's home page (as reported by ABC); no permanent statement URL. Exact disclosure time not published (ABC story 3:59 PM AEDT 20 Dec).",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/home-affairs-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/home-affairs-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/home-affairs-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "officeworks-bazaarvoice-2026-12",
+   "organisation": "Officeworks (via Bazaarvoice)",
+   "aliases": [
+    "Officeworks"
+   ],
+   "sector": "Retail (office supplies)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party platform breach",
+   "impact": "Some product reviewers' email addresses, nicknames and order IDs may have been accessed via Bazaarvoice (reviews platform); no passwords, card or payment details",
+   "records_impacted": null,
+   "data_exposed": [
+    "email"
+   ],
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.83,
+    "lon": 145.06
+   },
+   "sources": [
+    {
+     "label": "Officeworks media release",
+     "url": "https://www.officeworks.com.au/resources/pdfs/media-centre/2026/bazaarvoice_media_release.pdf"
+    },
+    {
+     "label": "ABC News (19 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+    }
+   ],
+   "updates": [],
+   "notes": "Part of the Bazaarvoice breach (see Bazaarvoice record). Officeworks (Wesfarmers) emailed customers; release undated, ABC reported it 19 Dec (customer emails may have gone out 18 Dec).",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/officeworks-bazaarvoice-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/officeworks-bazaarvoice-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "kmart-yotpo-2026-12",
+   "organisation": "Kmart Australia (via Yotpo)",
+   "aliases": [
+    "Kmart",
+    "Kmart Group"
+   ],
+   "sector": "Retail (department store)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Third-party platform breach",
+   "impact": "Customer names, emails, order numbers and products purchased accessed via Yotpo (ratings and loyalty platform); no phone numbers, addresses, passwords, payment details or Kmart account data",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (Yotpo aware 10 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 145.12
+   },
+   "sources": [
+    {
+     "label": "SBS News (19 Dec)",
+     "url": "https://www.sbs.com.au/news/article/kmart-becomes-latest-retailer-to-be-hit-by-a-cyber-attack/l6viy68w8"
+    },
+    {
+     "label": "Reuters (19 Dec, via SRN News)",
+     "url": "https://srnnews.com/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack/"
+    }
+   ],
+   "updates": [],
+   "notes": "Two reputable outlets. Kmart (Wesfarmers) emailed customers Saturday morning 19 Dec. Part of the Yotpo breach (see Yotpo record); Yotpo says access contained 14 Dec.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/kmart-yotpo-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/kmart-yotpo-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/kmart-yotpo-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "golf-australia-2026-12",
+   "organisation": "Golf Australia (GA Connect)",
+   "aliases": [
+    "GA",
+    "GA Connect",
+    "Golf Link",
+    "DotGolf"
+   ],
+   "sector": "Sport / not-for-profit",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access via third-party club software",
+   "impact": "Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "18 Dec 2026 (unauthorised activity found, evening)",
+   "est_hit_date": "2026-12-18",
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.82,
+    "lon": 144.98
+   },
+   "sources": [
+    {
+     "label": "Golf Australia GA Connect update",
+     "url": "https://golf.com.au/ga-connect-update-3rd-party-club-software"
+    },
+    {
+     "label": "Golf Australia Magazine (19 Dec)",
+     "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-update-third-party-connections-remain-offline-631211"
+    }
+   ],
+   "updates": [],
+   "notes": "Official GA notice plus golf trade press; no mainstream outlet coverage found yet. Investigation with the provider and DotGolf continuing. Separate from Cyber Daily's earlier forum-sale claim, which GA denied.",
+   "sector_slug": "sport",
+   "days_to_disclose": 1,
+   "url": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/golf-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/golf-australia-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "aldi-australia-2026-12",
+   "organisation": "Aldi Australia",
+   "aliases": [
+    "Aldi",
+    "ALDI Stores"
+   ],
+   "sector": "Retail (supermarket)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Security incident (internal and supplier systems)",
+   "impact": "Internal applications and some supplier systems affected; customer data not affected; supply chains not disrupted; teams restoring access",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-19",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Sydney",
+    "lat": -33.87,
+    "lon": 151.21
+   },
+   "sources": [
+    {
+     "label": "SBS News (19 Dec)",
+     "url": "https://www.sbs.com.au/news/article/aldi-confirms-supplier-system-incident-following-kmart-cyberattack/4qaw8u7i8"
+    },
+    {
+     "label": "The Standard / ACM (19 Dec)",
+     "url": "https://www.standard.net.au/story/9412155/aldi-reveals-supplier-system-incident-amid-kmart-hack/"
+    }
+   ],
+   "updates": [],
+   "notes": "Two outlets; Aldi spokesman declined further detail. No vendor named and no link to Yotpo stated.",
+   "sector_slug": "retail",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/aldi-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/aldi-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/aldi-australia-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "jumbo-gatherwell-2026-12",
    "organisation": "Jumbo Interactive (Gatherwell, UK)",
@@ -200,6 +418,55 @@
    "url": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nsw-police-third-party-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/nsw-police-third-party-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "nib-world-nomads-2026-12",
+   "organisation": "nib (World Nomads travel insurance web service)",
+   "aliases": [
+    "nib",
+    "nib Travel",
+    "World Nomads",
+    "nib holdings"
+   ],
+   "sector": "Insurance",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to a web service",
+   "impact": "Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "dob",
+    "email"
+   ],
+   "date_hit_text": "8 Dec 2026 (identified)",
+   "est_hit_date": "2026-12-08",
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Newcastle",
+    "lat": -32.93,
+    "lon": 151.78
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily (16 Dec)",
+     "url": "https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline"
+    },
+    {
+     "label": "Insurance Business (16 Dec)",
+     "url": "https://www.insurancebusinessmag.com/au/news/cyber/nib-data-breach-hits-travel-business-it-sold-in-september-601233.aspx"
+    }
+   ],
+   "updates": [],
+   "notes": "Two reputable outlets quoting nib's statement; no public notice on nib's site, World Nomads or ASX at time of reporting. nib sold World Nomads to IMG (SiriusPoint) on 30 Sep 2026 but still runs its technology.",
+   "sector_slug": "insurance",
+   "days_to_disclose": 8,
+   "url": "https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nib-world-nomads-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nib-world-nomads-2026-12.png",
    "logo": null
   },
   {

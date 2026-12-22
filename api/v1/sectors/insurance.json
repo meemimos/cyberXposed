@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-05",
-  "count": 1,
+  "updated": "2026-12-16",
+  "count": 2,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,55 @@
   "sector": "insurance"
  },
  "data": [
+  {
+   "slug": "nib-world-nomads-2026-12",
+   "organisation": "nib (World Nomads travel insurance web service)",
+   "aliases": [
+    "nib",
+    "nib Travel",
+    "World Nomads",
+    "nib holdings"
+   ],
+   "sector": "Insurance",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Unauthorised access to a web service",
+   "impact": "Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "dob",
+    "email"
+   ],
+   "date_hit_text": "8 Dec 2026 (identified)",
+   "est_hit_date": "2026-12-08",
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Newcastle",
+    "lat": -32.93,
+    "lon": 151.78
+   },
+   "sources": [
+    {
+     "label": "Cyber Daily (16 Dec)",
+     "url": "https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline"
+    },
+    {
+     "label": "Insurance Business (16 Dec)",
+     "url": "https://www.insurancebusinessmag.com/au/news/cyber/nib-data-breach-hits-travel-business-it-sold-in-september-601233.aspx"
+    }
+   ],
+   "updates": [],
+   "notes": "Two reputable outlets quoting nib's statement; no public notice on nib's site, World Nomads or ASX at time of reporting. nib sold World Nomads to IMG (SiriusPoint) on 30 Sep 2026 but still runs its technology.",
+   "sector_slug": "insurance",
+   "days_to_disclose": 8,
+   "url": "https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nib-world-nomads-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nib-world-nomads-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "petsure-2026-12",
    "organisation": "PetSure",

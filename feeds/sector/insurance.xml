@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the insurance sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the insurance sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/insurance.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>nib (World Nomads travel insurance web service) took 8 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nib-world-nomads-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>nib (World Nomads travel insurance web service) (Insurance): Unauthorised access to a web service. Names, dates of birth and email addresses of World Nomads travel insurance customers exposed via a web service run by nib Travel; no banking, card, medical, travel or claims data; nib health insurance and NDIS not affected</description>
+<category>financial</category>
+<category>health</category>
+</item>
+<item>
+<title>PetSure took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/petsure-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/petsure-2026-12/</guid>
+<pubDate>Fri, 04 Dec 2026 13:00:00 +0000</pubDate>
+<description>PetSure (Insurance): Cloud storage access. Vet claim documents; mainly names &amp; contact details of a limited number of customers</description>
+<category>financial</category>
+<category>software</category>
+</item>
+</channel>
+</rss>
