@@ -17,15 +17,21 @@
    "GA",
    "GA Connect",
    "Golf Link",
-   "DotGolf"
+   "DotGolf",
+   "MiClub"
   ],
   "sector": "Sport / not-for-profit",
   "country": "AU",
   "status": "Investigating",
   "attack_type": "Unauthorised access via third-party club software",
-  "impact": "Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated",
-  "records_impacted": null,
-  "data_exposed": null,
+  "impact": "Attackers used club-software provider MiClub's connection credentials to reach GA Connect; 4,405 golfers from 38 clubs had names, emails, dates of birth and, in a very few cases, home addresses accessed; no passwords or financial data. All third-party connections suspended 18 Dec, halting handicap submissions from club software",
+  "records_impacted": 4405,
+  "data_exposed": [
+   "name",
+   "email",
+   "dob",
+   "address"
+  ],
   "date_hit_text": "18 Dec 2026 (unauthorised activity found, evening)",
   "est_hit_date": "2026-12-18",
   "date_disclosed": "2026-12-19",
@@ -44,10 +50,18 @@
    {
     "label": "Golf Australia Magazine (19 Dec)",
     "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-update-third-party-connections-remain-offline-631211"
+   },
+   {
+    "label": "Golf Australia Magazine: preliminary findings (22 Dec)",
+    "url": "https://www.golfaustralia.com.au/news/golf-australia-connect-cyber-incident-preliminary-investigation-findings-631243"
+   },
+   {
+    "label": "Australasian Leisure Management",
+    "url": "https://www.ausleisure.com.au/news/golf-australia-cyber-incident-affects-4405-golfers-across-38-clubs"
    }
   ],
   "updates": [],
-  "notes": "Official GA notice plus golf trade press; no mainstream outlet coverage found yet. Investigation with the provider and DotGolf continuing. Separate from Cyber Daily's earlier forum-sale claim, which GA denied.",
+  "notes": "Preliminary findings 22 Dec: MiClub credentials were the entry point; MiClub says it detected an incident in part of its systems on 17 Dec. Affected golfers being contacted; OAIC notified. MiClub-linked outages also hit member portals at some clubs. Separate from Cyber Daily's earlier forum-sale claim, which GA denied.",
   "sector_slug": "sport",
   "days_to_disclose": 1,
   "url": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",

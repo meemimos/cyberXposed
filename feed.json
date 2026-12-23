@@ -63,6 +63,39 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/marine-and-safety-tasmania-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/marine-and-safety-tasmania-2026-12/",
+      "title": "Marine and Safety Tasmania (MAST) cyber incident: hit date not disclosed",
+      "summary": "Marine and Safety Tasmania (MAST) (Government (state)): Suspicious activity on a server. Public-facing services shut down after suspicious activity on one server; renewals still possible via BPAY, Service Tasmania and Australia Post; minister says no evidence information was accessed; services back online 22 Dec 5 PM",
+      "date_published": "2026-12-22T00:00:00+11:00",
+      "tags": [
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "Marine and Safety Tasmania (MAST)",
+        "sector": "Government (state)",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/act-courts-epiq-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/act-courts-epiq-2026-12/",
+      "title": "ACT Courts and Tribunal (Epiq Australia transcription servers) cyber incident: hit date not disclosed",
+      "summary": "ACT Courts and Tribunal (Epiq Australia transcription servers) (Government (justice)): Third-party breach (file servers). Unauthorised access to Epiq Australia file servers holding ACT court transcripts, which may contain personal or sensitive information; mostly matters from 2001–08, 2011 and 2013, a very small number from 2018–24, none from 2025 on; number of people affected not yet known; ACTCT systems and current proceedings unaffected",
+      "date_published": "2026-12-22T00:00:00+11:00",
+      "tags": [
+        "government",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "ACT Courts and Tribunal (Epiq Australia transcription servers)",
+        "sector": "Government (justice)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/dicker-data-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/dicker-data-2026-12/",
       "title": "Dicker Data (Microsoft CSP management) took 2 days to tell the public",
@@ -136,10 +169,12 @@
       "id": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/golf-australia-2026-12/",
       "title": "Golf Australia (GA Connect) took 1 day to tell the public",
-      "summary": "Golf Australia (GA Connect) (Sport / not-for-profit): Unauthorised access via third-party club software. Unauthorised activity involving one licensed club-software provider; all third-party connections to GA Connect suspended, halting handicap score submissions from club software; clubs told to change GA Connect passwords; data impact not stated",
+      "summary": "Golf Australia (GA Connect) (Sport / not-for-profit): Unauthorised access via third-party club software. Attackers used club-software provider MiClub's connection credentials to reach GA Connect; 4,405 golfers from 38 clubs had names, emails, dates of birth and, in a very few cases, home addresses accessed; no passwords or financial data. All third-party connections suspended 18 Dec, halting handicap submissions from club software",
       "date_published": "2026-12-19T00:00:00+11:00",
       "tags": [
         "credentials",
+        "financial",
+        "policy",
         "software",
         "supply-chain"
       ],
@@ -830,39 +865,6 @@
         "sector": "Cloud / Tech",
         "country": "AU",
         "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/australia-post-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/australia-post-2026-12/",
-      "title": "Australia Post took 4 days to tell the public",
-      "summary": "Australia Post (Logistics): Unauthorised access (test & payroll systems). ~5M customers + 335k current/former staff",
-      "date_published": "2026-12-08T00:00:00+11:00",
-      "tags": [
-        "financial"
-      ],
-      "_cyberxposed": {
-        "organisation": "Australia Post",
-        "sector": "Logistics",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/petsure-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/petsure-2026-12/",
-      "title": "PetSure took 3 days to tell the public",
-      "summary": "PetSure (Insurance): Cloud storage access. Vet claim documents; mainly names & contact details of a limited number of customers",
-      "date_published": "2026-12-05T00:00:00+11:00",
-      "tags": [
-        "financial",
-        "software"
-      ],
-      "_cyberxposed": {
-        "organisation": "PetSure",
-        "sector": "Insurance",
-        "country": "AU",
-        "status": "Contained"
       }
     }
   ]

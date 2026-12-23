@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-22",
-  "count": 19,
+  "count": 21,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -54,6 +54,95 @@
    "url": "https://cyberxposed.vercel.app/incident/queensland-health-maple-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/queensland-health-maple-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/queensland-health-maple-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "marine-and-safety-tasmania-2026-12",
+   "organisation": "Marine and Safety Tasmania (MAST)",
+   "aliases": [
+    "MAST",
+    "Marine and Safety Tasmania"
+   ],
+   "sector": "Government (state)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Suspicious activity on a server",
+   "impact": "Public-facing services shut down after suspicious activity on one server; renewals still possible via BPAY, Service Tasmania and Australia Post; minister says no evidence information was accessed; services back online 22 Dec 5 PM",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (detected before 22 Dec shutdown)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Hobart",
+    "lat": -42.88,
+    "lon": 147.33
+   },
+   "sources": [
+    {
+     "label": "Pulse Tasmania (22 Dec)",
+     "url": "https://pulsetasmania.com.au/news/marine-and-safety-tasmania-offline-in-latest-tasmanian-government-cyber-incident/"
+    },
+    {
+     "label": "Inside State Government",
+     "url": "https://www.insidestategovernment.com.au/marine-and-safety-tasmania-hit-by-cyber-threat/"
+    }
+   ],
+   "updates": [],
+   "notes": "Two outlets quoting Minister Felix Ellis; investigation continuing with federal help. Separate from the 12 Dec Tasmanian Government incident.",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/marine-and-safety-tasmania-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/marine-and-safety-tasmania-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/marine-and-safety-tasmania-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "act-courts-epiq-2026-12",
+   "organisation": "ACT Courts and Tribunal (Epiq Australia transcription servers)",
+   "aliases": [
+    "ACT Courts",
+    "ACTCT",
+    "Epiq",
+    "Epiq Australia",
+    "ACT Supreme Court"
+   ],
+   "sector": "Government (justice)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party breach (file servers)",
+   "impact": "Unauthorised access to Epiq Australia file servers holding ACT court transcripts, which may contain personal or sensitive information; mostly matters from 2001–08, 2011 and 2013, a very small number from 2018–24, none from 2025 on; number of people affected not yet known; ACTCT systems and current proceedings unaffected",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed (ACTCT notified 14 Dec 2026)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-22",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Canberra",
+    "lat": -35.28,
+    "lon": 149.13
+   },
+   "sources": [
+    {
+     "label": "ACT Courts and Tribunal notice (22 Dec)",
+     "url": "https://www.courts.act.gov.au/about-the-courts/news/actct-info-alert"
+    },
+    {
+     "label": "Canberra Times",
+     "url": "https://www.canberratimes.com.au/story/9412922/act-investigates-potential-data-breach-linked-to-transcript-provider/"
+    }
+   ],
+   "updates": [],
+   "notes": "Epiq says the incident is contained and remediation complete; investigation continuing. Epiq's transcription servers support other Australian courts too; other jurisdictions not confirmed. Canberra Times article not read in full.",
+   "sector_slug": "government",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/act-courts-epiq-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/act-courts-epiq-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/act-courts-epiq-2026-12.png",
    "logo": null
   },
   {
