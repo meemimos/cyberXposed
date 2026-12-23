@@ -18,6 +18,23 @@
 <category>supply-chain</category>
 </item>
 <item>
+<title>Marine and Safety Tasmania (MAST) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/marine-and-safety-tasmania-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/marine-and-safety-tasmania-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>Marine and Safety Tasmania (MAST) (Government (state)): Suspicious activity on a server. Public-facing services shut down after suspicious activity on one server; renewals still possible via BPAY, Service Tasmania and Australia Post; minister says no evidence information was accessed; services back online 22 Dec 5 PM</description>
+<category>government</category>
+</item>
+<item>
+<title>ACT Courts and Tribunal (Epiq Australia transcription servers) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/act-courts-epiq-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/act-courts-epiq-2026-12/</guid>
+<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
+<description>ACT Courts and Tribunal (Epiq Australia transcription servers) (Government (justice)): Third-party breach (file servers). Unauthorised access to Epiq Australia file servers holding ACT court transcripts, which may contain personal or sensitive information; mostly matters from 2001–08, 2011 and 2013, a very small number from 2018–24, none from 2025 on; number of people affected not yet known; ACTCT systems and current proceedings unaffected</description>
+<category>government</category>
+<category>supply-chain</category>
+</item>
+<item>
 <title>Department of Home Affairs cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/home-affairs-2026-12/</guid>

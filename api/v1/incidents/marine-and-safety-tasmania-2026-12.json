@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-22",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "marine-and-safety-tasmania-2026-12",
+  "organisation": "Marine and Safety Tasmania (MAST)",
+  "aliases": [
+   "MAST",
+   "Marine and Safety Tasmania"
+  ],
+  "sector": "Government (state)",
+  "country": "AU",
+  "status": "Contained",
+  "attack_type": "Suspicious activity on a server",
+  "impact": "Public-facing services shut down after suspicious activity on one server; renewals still possible via BPAY, Service Tasmania and Australia Post; minister says no evidence information was accessed; services back online 22 Dec 5 PM",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed (detected before 22 Dec shutdown)",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-22",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Hobart",
+   "lat": -42.88,
+   "lon": 147.33
+  },
+  "sources": [
+   {
+    "label": "Pulse Tasmania (22 Dec)",
+    "url": "https://pulsetasmania.com.au/news/marine-and-safety-tasmania-offline-in-latest-tasmanian-government-cyber-incident/"
+   },
+   {
+    "label": "Inside State Government",
+    "url": "https://www.insidestategovernment.com.au/marine-and-safety-tasmania-hit-by-cyber-threat/"
+   }
+  ],
+  "updates": [],
+  "notes": "Two outlets quoting Minister Felix Ellis; investigation continuing with federal help. Separate from the 12 Dec Tasmanian Government incident.",
+  "sector_slug": "government",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/marine-and-safety-tasmania-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/marine-and-safety-tasmania-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/marine-and-safety-tasmania-2026-12.png",
+  "logo": null
+ }
+}
