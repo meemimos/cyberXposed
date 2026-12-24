@@ -23,9 +23,10 @@
 <link>https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</guid>
 <pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
-<description>Dicker Data (Microsoft CSP management) (Technology (IT distribution)): Stolen credentials / MFA bypass (Temporary Access Passes). Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed</description>
+<description>Dicker Data (Microsoft CSP management) (Technology (IT distribution)): Stolen credentials / MFA bypass (Temporary Access Passes). Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed. Downstream: Nous Group (consulting) reported unauthorised access to its own IT environment involving Dicker Data (23 Dec)</description>
 <category>credentials</category>
 <category>data-breach</category>
+<category>health</category>
 </item>
 <item>
 <title>Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers) cyber incident: hit date not disclosed</title>

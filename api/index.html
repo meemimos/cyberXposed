@@ -56,7 +56,7 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 133 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 135 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
   <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (34), e.g. <code>aged-care</code></td></tr>
@@ -81,48 +81,54 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
 
   <h2>One record</h2>
   <pre class="tall"><code>{
-  &quot;slug&quot;: &quot;tradewindow-origin-2026-12&quot;,
-  &quot;organisation&quot;: &quot;TradeWindow (TW Origin certificate-of-origin platform)&quot;,
+  &quot;slug&quot;: &quot;supre-skyglue-2026-12&quot;,
+  &quot;organisation&quot;: &quot;Supré (Cotton On Group)&quot;,
   &quot;aliases&quot;: [
-    &quot;TradeWindow&quot;,
-    &quot;Trade Window Holdings&quot;,
-    &quot;TWL&quot;,
-    &quot;TW Origin&quot;
+    &quot;Supre&quot;,
+    &quot;Supré&quot;,
+    &quot;Cotton On&quot;,
+    &quot;SkyGlue&quot;
   ],
-  &quot;sector&quot;: &quot;Technology (trade documents)&quot;,
-  &quot;country&quot;: &quot;NZ&quot;,
+  &quot;sector&quot;: &quot;Retail (fashion)&quot;,
+  &quot;country&quot;: &quot;AU&quot;,
   &quot;status&quot;: &quot;Contained&quot;,
-  &quot;attack_type&quot;: &quot;Unauthorised access&quot;,
-  &quot;impact&quot;: &quot;About 2,443 user records (emails, password hashes) and about 8,200 certificates accessed; no certificate PDFs, signatures, financial or card data; all users forced to reset passwords&quot;,
+  &quot;attack_type&quot;: &quot;Card skimming (Magecart-style) via third-party script&quot;,
+  &quot;impact&quot;: &quot;Malicious code injected through SkyGlue, a third-party website monitoring tool, stole full card numbers, expiry dates, CVVs, names, emails, phones and postal addresses from online checkout; more than 30,000 customers reportedly affected; Apple Pay, Google Pay and PayPal payments showed no sign of theft&quot;,
   &quot;records_impacted&quot;: null,
-  &quot;data_exposed&quot;: null,
-  &quot;date_hit_text&quot;: &quot;15–17 Dec 2026&quot;,
-  &quot;est_hit_date&quot;: &quot;2026-12-15&quot;,
-  &quot;date_disclosed&quot;: &quot;2026-12-22&quot;,
-  &quot;disclosure_time_aedt&quot;: &quot;07:30&quot;,
+  &quot;data_exposed&quot;: [
+    &quot;name&quot;,
+    &quot;email&quot;,
+    &quot;phone&quot;,
+    &quot;address&quot;,
+    &quot;financial&quot;
+  ],
+  &quot;date_hit_text&quot;: &quot;10 Nov – 24 Dec 2026 (skimmer active; detected 23 Dec)&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-11-10&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-24&quot;,
+  &quot;disclosure_time_aedt&quot;: null,
   &quot;unverified&quot;: false,
   &quot;location&quot;: {
-    &quot;city&quot;: &quot;Auckland&quot;,
-    &quot;lat&quot;: -36.85,
-    &quot;lon&quot;: 174.76
+    &quot;city&quot;: &quot;Geelong&quot;,
+    &quot;lat&quot;: -38.15,
+    &quot;lon&quot;: 144.36
   },
   &quot;sources&quot;: [
     {
-      &quot;label&quot;: &quot;TradeWindow ASX/NZX notice (via Listcorp)&quot;,
-      &quot;url&quot;: &quot;https://www.listcorp.com/asx/twl/trade-window-holdings-limited/news/security-incident-affecting-tw-origin-3454941.html&quot;
+      &quot;label&quot;: &quot;ABC News (24 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746&quot;
     },
     {
-      &quot;label&quot;: &quot;Reuters (21 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.reuters.com/legal/litigation/new-zealands-trade-window-says-cyber-incident-exposed-2443-user-records-2026-12-21/&quot;
+      &quot;label&quot;: &quot;7News (24 Dec)&quot;,
+      &quot;url&quot;: &quot;https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727.amp&quot;
     }
   ],
   &quot;updates&quot;: [],
-  &quot;notes&quot;: &quot;NZ company, dual-listed on ASX and NZX; Origin is used by Australian and NZ exporters. Share of Australian users not stated. Reuters article not read in full (blocked).&quot;,
-  &quot;sector_slug&quot;: &quot;technology&quot;,
-  &quot;days_to_disclose&quot;: 7,
-  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/&quot;,
-  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/tradewindow-origin-2026-12.json&quot;,
-  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/tradewindow-origin-2026-12.png&quot;,
+  &quot;notes&quot;: &quot;Two reputable outlets. Detected by independent researchers 23 Dec; Supré switched SkyGlue off and notified affected customers. &#x27;More than 30,000&#x27; is from 7News&#x27;s headline (article not read in full). Customers should ask their bank for a new card.&quot;,
+  &quot;sector_slug&quot;: &quot;retail&quot;,
+  &quot;days_to_disclose&quot;: 44,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/supre-skyglue-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/supre-skyglue-2026-12.png&quot;,
   &quot;logo&quot;: null
 }</code></pre>
 
@@ -190,7 +196,7 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 22 Dec 2026 · 133 incidents</span>
+      <span class="upd">Latest disclosure: 24 Dec 2026 · 135 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">

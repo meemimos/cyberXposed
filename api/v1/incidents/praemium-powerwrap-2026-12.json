@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-24",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "praemium-powerwrap-2026-12",
+  "organisation": "Praemium (Powerwrap)",
+  "aliases": [
+   "Praemium",
+   "Powerwrap",
+   "PPS"
+  ],
+  "sector": "Financial services (wealth platforms)",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Unauthorised access (compromised credentials, AWS-hosted environment)",
+  "impact": "Secondary Powerwrap data environment hosted on AWS accessed; may include names, contact details, dates of birth and account information; no direct access to client funds and no evidence funds accessed; primary platform separate",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "Not disclosed",
+  "est_hit_date": null,
+  "date_disclosed": "2026-12-24",
+  "disclosure_time_aedt": null,
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Praemium ASX announcement (via Kalkine Media)",
+    "url": "https://kalkinemedia.com/au/news/announcements/praemium-reports-security-breach-impacting-powerwrap-aws-data-environment"
+   },
+   {
+    "label": "Private Banker International via Yahoo Finance (24 Dec)",
+    "url": "https://finance.yahoo.com/news/australia-praemium-reports-data-security-071553595.html"
+   }
+  ],
+  "updates": [],
+  "notes": "Compromised credentials revoked and environment secured; OAIC notified. Number of clients not stated.",
+  "sector_slug": "financial-services",
+  "days_to_disclose": null,
+  "url": "https://cyberxposed.vercel.app/incident/praemium-powerwrap-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/praemium-powerwrap-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/praemium-powerwrap-2026-12.png",
+  "logo": null
+ }
+}

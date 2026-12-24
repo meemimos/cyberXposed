@@ -15,13 +15,14 @@
   "organisation": "Dicker Data (Microsoft CSP management)",
   "aliases": [
    "Dicker Data",
-   "DDR"
+   "DDR",
+   "Nous Group"
   ],
   "sector": "Technology (IT distribution)",
   "country": "AU",
   "status": "Contained",
   "attack_type": "Stolen credentials / MFA bypass (Temporary Access Passes)",
-  "impact": "Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed",
+  "impact": "Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed. Downstream: Nous Group (consulting) reported unauthorised access to its own IT environment involving Dicker Data (23 Dec)",
   "records_impacted": null,
   "data_exposed": null,
   "date_hit_text": "19–20 Dec 2026",
@@ -42,10 +43,14 @@
    {
     "label": "ARN",
     "url": "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
+   },
+   {
+    "label": "Nous Group operational update (23 Dec)",
+    "url": "https://nousgroup.com/news-media/operational-update-cyber-security"
    }
   ],
   "updates": [],
-  "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full.",
+  "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full. Nous Group says its incident is contained and is contacting affected staff, clients and suppliers; Queensland Health said Nous advised it of a data breach (23 Dec).",
   "sector_slug": "technology",
   "days_to_disclose": 2,
   "url": "https://cyberxposed.vercel.app/incident/dicker-data-2026-12/",

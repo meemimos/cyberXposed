@@ -5,8 +5,27 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.</description>
 <language>en-AU</language>
-<lastBuildDate>Mon, 21 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Supré (Cotton On Group) took 44 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/</guid>
+<pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+<description>Supré (Cotton On Group) (Retail (fashion)): Card skimming (Magecart-style) via third-party script. Malicious code injected through SkyGlue, a third-party website monitoring tool, stole full card numbers, expiry dates, CVVs, names, emails, phones and postal addresses from online checkout; more than 30,000 customers reportedly affected; Apple Pay, Google Pay and PayPal payments showed no sign of theft</description>
+<category>financial</category>
+<category>supply-chain</category>
+</item>
+<item>
+<title>Praemium (Powerwrap) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/praemium-powerwrap-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/praemium-powerwrap-2026-12/</guid>
+<pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+<description>Praemium (Powerwrap) (Financial services (wealth platforms)): Unauthorised access (compromised credentials, AWS-hosted environment). Secondary Powerwrap data environment hosted on AWS accessed; may include names, contact details, dates of birth and account information; no direct access to client funds and no evidence funds accessed; primary platform separate</description>
+<category>credentials</category>
+<category>financial</category>
+<category>policy</category>
+</item>
 <item>
 <title>TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</link>
@@ -61,9 +80,10 @@
 <link>https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/dicker-data-2026-12/</guid>
 <pubDate>Sun, 20 Dec 2026 13:00:00 +0000</pubDate>
-<description>Dicker Data (Microsoft CSP management) (Technology (IT distribution)): Stolen credentials / MFA bypass (Temporary Access Passes). Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed</description>
+<description>Dicker Data (Microsoft CSP management) (Technology (IT distribution)): Stolen credentials / MFA bypass (Temporary Access Passes). Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed. Downstream: Nous Group (consulting) reported unauthorised access to its own IT environment involving Dicker Data (23 Dec)</description>
 <category>credentials</category>
 <category>data-breach</category>
+<category>health</category>
 </item>
 <item>
 <title>Department of Home Affairs cyber incident: hit date not disclosed</title>
@@ -450,25 +470,6 @@
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/</guid>
 <pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
 <description>4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones</description>
-</item>
-<item>
-<title>Mind Australia cyber incident: hit date not disclosed</title>
-<link>https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/mind-australia-2026-12/</guid>
-<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
-<description>Mind Australia (Healthcare / Community mental health &amp; NDIS services): Data theft / extortion (ransomware leak-site claim). Mind confirmed it is responding to a cyber security incident after 2027 Dataleaks claimed theft of client, billing, NDIS and payroll data; services operating normally; extent not yet confirmed</description>
-<category>data-breach</category>
-<category>health</category>
-<category>policy</category>
-<category>ransomware</category>
-</item>
-<item>
-<title>Megaport (Latitude.sh) took 1 day to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/megaport-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/megaport-2026-12/</guid>
-<pubDate>Mon, 07 Dec 2026 13:00:00 +0000</pubDate>
-<description>Megaport (Latitude.sh) (Cloud / Tech): Unauthorised server access. 20 physical servers accessed (5 compromised); back-office DB with limited customer info; Megaport Network unaffected</description>
-<category>software</category>
 </item>
 </channel>
 </rss>

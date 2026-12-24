@@ -5311,7 +5311,7 @@
     "status": "Contained",
     "disclosure_time_aedt": "09:42",
     "attack_type": "Stolen credentials / MFA bypass (Temporary Access Passes)",
-    "impact": "Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed",
+    "impact": "Intruder used stolen credentials to enter environments used to administer partners' Microsoft CSP services; 57 tenancies managed by 48 partners targeted and several accessed (accounts created, admin rights granted, passwords reset). No evidence of data theft so far; Dicker Data's internal systems, billing and website not accessed. Downstream: Nous Group (consulting) reported unauthorised access to its own IT environment involving Dicker Data (23 Dec)",
     "records_impacted": null,
     "unverified": false,
     "sources": [
@@ -5322,13 +5322,18 @@
       {
         "label": "ARN",
         "url": "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html"
+      },
+      {
+        "label": "Nous Group operational update (23 Dec)",
+        "url": "https://nousgroup.com/news-media/operational-update-cyber-security"
       }
     ],
-    "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full.",
+    "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full. Nous Group says its incident is contained and is contacting affected staff, clients and suppliers; Queensland Health said Nous advised it of a data breach (23 Dec).",
     "country": "AU",
     "aliases": [
       "Dicker Data",
-      "DDR"
+      "DDR",
+      "Nous Group"
     ],
     "location": {
       "city": "Sydney",
@@ -5480,6 +5485,86 @@
       "city": "Hobart",
       "lat": -42.88,
       "lon": 147.33
+    }
+  },
+  {
+    "slug": "supre-skyglue-2026-12",
+    "organisation": "Supré (Cotton On Group)",
+    "sector": "Retail (fashion)",
+    "date_hit_text": "10 Nov – 24 Dec 2026 (skimmer active; detected 23 Dec)",
+    "est_hit_date": "2026-11-10",
+    "date_disclosed": "2026-12-24",
+    "status": "Contained",
+    "disclosure_time_aedt": null,
+    "attack_type": "Card skimming (Magecart-style) via third-party script",
+    "impact": "Malicious code injected through SkyGlue, a third-party website monitoring tool, stole full card numbers, expiry dates, CVVs, names, emails, phones and postal addresses from online checkout; more than 30,000 customers reportedly affected; Apple Pay, Google Pay and PayPal payments showed no sign of theft",
+    "records_impacted": null,
+    "unverified": false,
+    "data_exposed": [
+      "name",
+      "email",
+      "phone",
+      "address",
+      "financial"
+    ],
+    "sources": [
+      {
+        "label": "ABC News (24 Dec)",
+        "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+      },
+      {
+        "label": "7News (24 Dec)",
+        "url": "https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727.amp"
+      }
+    ],
+    "notes": "Two reputable outlets. Detected by independent researchers 23 Dec; Supré switched SkyGlue off and notified affected customers. 'More than 30,000' is from 7News's headline (article not read in full). Customers should ask their bank for a new card.",
+    "country": "AU",
+    "aliases": [
+      "Supre",
+      "Supré",
+      "Cotton On",
+      "SkyGlue"
+    ],
+    "location": {
+      "city": "Geelong",
+      "lat": -38.15,
+      "lon": 144.36
+    }
+  },
+  {
+    "slug": "praemium-powerwrap-2026-12",
+    "organisation": "Praemium (Powerwrap)",
+    "sector": "Financial services (wealth platforms)",
+    "date_hit_text": "Not disclosed",
+    "est_hit_date": null,
+    "date_disclosed": "2026-12-24",
+    "status": "Investigating",
+    "disclosure_time_aedt": null,
+    "attack_type": "Unauthorised access (compromised credentials, AWS-hosted environment)",
+    "impact": "Secondary Powerwrap data environment hosted on AWS accessed; may include names, contact details, dates of birth and account information; no direct access to client funds and no evidence funds accessed; primary platform separate",
+    "records_impacted": null,
+    "unverified": false,
+    "sources": [
+      {
+        "label": "Praemium ASX announcement (via Kalkine Media)",
+        "url": "https://kalkinemedia.com/au/news/announcements/praemium-reports-security-breach-impacting-powerwrap-aws-data-environment"
+      },
+      {
+        "label": "Private Banker International via Yahoo Finance (24 Dec)",
+        "url": "https://finance.yahoo.com/news/australia-praemium-reports-data-security-071553595.html"
+      }
+    ],
+    "notes": "Compromised credentials revoked and environment secured; OAIC notified. Number of clients not stated.",
+    "country": "AU",
+    "aliases": [
+      "Praemium",
+      "Powerwrap",
+      "PPS"
+    ],
+    "location": {
+      "city": "Melbourne",
+      "lat": -37.81,
+      "lon": 144.96
     }
   }
 ]

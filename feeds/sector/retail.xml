@@ -5,8 +5,17 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the retail sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Fri, 18 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/retail.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Supré (Cotton On Group) took 44 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/</guid>
+<pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+<description>Supré (Cotton On Group) (Retail (fashion)): Card skimming (Magecart-style) via third-party script. Malicious code injected through SkyGlue, a third-party website monitoring tool, stole full card numbers, expiry dates, CVVs, names, emails, phones and postal addresses from online checkout; more than 30,000 customers reportedly affected; Apple Pay, Google Pay and PayPal payments showed no sign of theft</description>
+<category>financial</category>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</link>
