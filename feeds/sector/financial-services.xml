@@ -5,8 +5,18 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the financial services sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/financial-services.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Praemium (Powerwrap) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/praemium-powerwrap-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/praemium-powerwrap-2026-12/</guid>
+<pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+<description>Praemium (Powerwrap) (Financial services (wealth platforms)): Unauthorised access (compromised credentials, AWS-hosted environment). Secondary Powerwrap data environment hosted on AWS accessed; may include names, contact details, dates of birth and account information; no direct access to client funds and no evidence funds accessed; primary platform separate</description>
+<category>credentials</category>
+<category>financial</category>
+<category>policy</category>
+</item>
 <item>
 <title>AMP Bank (Simpology Loanapp) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/amp-bank-simpology-2026-12/</link>

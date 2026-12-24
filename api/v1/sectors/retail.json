@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-19",
-  "count": 18,
+  "updated": "2026-12-24",
+  "count": 19,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,57 @@
   "sector": "retail"
  },
  "data": [
+  {
+   "slug": "supre-skyglue-2026-12",
+   "organisation": "Supré (Cotton On Group)",
+   "aliases": [
+    "Supre",
+    "Supré",
+    "Cotton On",
+    "SkyGlue"
+   ],
+   "sector": "Retail (fashion)",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Card skimming (Magecart-style) via third-party script",
+   "impact": "Malicious code injected through SkyGlue, a third-party website monitoring tool, stole full card numbers, expiry dates, CVVs, names, emails, phones and postal addresses from online checkout; more than 30,000 customers reportedly affected; Apple Pay, Google Pay and PayPal payments showed no sign of theft",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
+    "financial"
+   ],
+   "date_hit_text": "10 Nov – 24 Dec 2026 (skimmer active; detected 23 Dec)",
+   "est_hit_date": "2026-11-10",
+   "date_disclosed": "2026-12-24",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Geelong",
+    "lat": -38.15,
+    "lon": 144.36
+   },
+   "sources": [
+    {
+     "label": "ABC News (24 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746"
+    },
+    {
+     "label": "7News (24 Dec)",
+     "url": "https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727.amp"
+    }
+   ],
+   "updates": [],
+   "notes": "Two reputable outlets. Detected by independent researchers 23 Dec; Supré switched SkyGlue off and notified affected customers. 'More than 30,000' is from 7News's headline (article not read in full). Customers should ask their bank for a new card.",
+   "sector_slug": "retail",
+   "days_to_disclose": 44,
+   "url": "https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/supre-skyglue-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/supre-skyglue-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "officeworks-bazaarvoice-2026-12",
    "organisation": "Officeworks (via Bazaarvoice)",
