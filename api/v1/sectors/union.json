@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-16",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/",
+  "sector": "union"
+ },
+ "data": [
+  {
+   "slug": "nteu-2026-12",
+   "organisation": "National Tertiary Education Union (NTEU) – third-party provider",
+   "aliases": [
+    "NTEU",
+    "National Tertiary Education Union"
+   ],
+   "sector": "Union / not-for-profit",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party provider breach",
+   "impact": "Cyber incident at an unnamed technology provider that supports several unions; member portal paused as a precaution; NTEU does not believe its membership database was affected but is still investigating",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.8,
+    "lon": 144.97
+   },
+   "sources": [
+    {
+     "label": "NTEU cyber incident FAQ (updated 18 Dec)",
+     "url": "https://www.nteu.au/NTEU/FAQs/Cyber_Incident.aspx"
+    },
+    {
+     "label": "The Guardian (roundup)",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis"
+    }
+   ],
+   "updates": [],
+   "notes": "Provider not named; other unions using it not confirmed. Next update expected in the new year. Guardian roundup not read in full.",
+   "sector_slug": "union",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/nteu-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nteu-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nteu-2026-12.png",
+   "logo": null
+  }
+ ]
+}

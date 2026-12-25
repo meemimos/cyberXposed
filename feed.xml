@@ -27,6 +27,15 @@
 <category>policy</category>
 </item>
 <item>
+<title>Canberra Health Services (Everlight Radiology) took 17 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/</guid>
+<pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+<description>Canberra Health Services (Everlight Radiology) (Healthcare (public hospitals)): Third-party breach (compromised staff account). Unauthorised access to a single Everlight Radiology staff account exposed some personal and clinical information of medical imaging patients at Canberra Hospital and North Canberra Hospital (2019–2025); number of patients not yet known; affected patients to be contacted</description>
+<category>health</category>
+<category>supply-chain</category>
+</item>
+<item>
 <title>TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</guid>
@@ -165,6 +174,14 @@
 <category>policy</category>
 </item>
 <item>
+<title>National Tertiary Education Union (NTEU) – third-party provider cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/nteu-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nteu-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>National Tertiary Education Union (NTEU) – third-party provider (Union / not-for-profit): Third-party provider breach. Cyber incident at an unnamed technology provider that supports several unions; member portal paused as a precaution; NTEU does not believe its membership database was affected but is still investigating</description>
+<category>supply-chain</category>
+</item>
+<item>
 <title>NSW Police Force (third-party website provider) took 3 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/</guid>
@@ -200,6 +217,14 @@
 <description>Alliance Aviation Services (Alliance Airlines) (Aviation): Unauthorised access / data theft. Small amount of employee, former employee and contractor personal information plus commercial data; no passenger or client data identified; flights unaffected</description>
 <category>data-breach</category>
 <category>policy</category>
+</item>
+<item>
+<title>4ZZZ (community radio) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/4zzz-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/4zzz-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>4ZZZ (community radio) (Media / not-for-profit): Database breach (suspected). Suspected breach of the station's database (members/subscribers); no financial data stored; scope and number affected not disclosed</description>
+<category>financial</category>
 </item>
 <item>
 <title>TAFE NSW cyber incident: hit date not disclosed</title>
@@ -445,31 +470,6 @@
 <category>credentials</category>
 <category>financial</category>
 <category>supply-chain</category>
-</item>
-<item>
-<title>Black Dog Institute (Funraisin) took 20 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/</guid>
-<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-<description>Black Dog Institute (Funraisin) (Not-for-profit / health research): Third-party / supply-chain breach (fundraising platform). Donors who gave in the affected windows were told to cancel their bank cards. Funraisin, the third-party fundraising platform, said card details and contact details may have been exposed.</description>
-<category>financial</category>
-<category>health</category>
-<category>supply-chain</category>
-</item>
-<item>
-<title>NAB told the public the same day</title>
-<link>https://cyberxposed.vercel.app/incident/nab-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nab-2026-12/</guid>
-<pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
-<description>NAB (Banking): DDoS. Internet, app &amp; NAB Connect banking down for hours; no data taken</description>
-<category>financial</category>
-</item>
-<item>
-<title>4WD Supacentre took 9 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/</guid>
-<pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
-<description>4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones</description>
 </item>
 </channel>
 </rss>

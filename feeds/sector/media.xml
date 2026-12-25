@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the media sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the media sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Tue, 15 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/media.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>4ZZZ (community radio) cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/4zzz-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/4zzz-2026-12/</guid>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<description>4ZZZ (community radio) (Media / not-for-profit): Database breach (suspected). Suspected breach of the station's database (members/subscribers); no financial data stored; scope and number affected not disclosed</description>
+<category>financial</category>
+</item>
+<item>
+<title>Nine Entertainment took 1 day to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/nine-entertainment-2021-03/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/nine-entertainment-2021-03/</guid>
+<pubDate>Sat, 27 Mar 2021 13:00:00 +0000</pubDate>
+<description>Nine Entertainment (Media / broadcasting): Cyber attack (suspected ransomware, never formally confirmed). Sydney broadcast and corporate networks knocked out, so Weekend Today and other live shows could not air from Sydney; broadcasting moved to Melbourne.</description>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>

@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2021-03-28",
-  "count": 1,
+  "updated": "2026-12-16",
+  "count": 2,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,50 @@
   "sector": "media"
  },
  "data": [
+  {
+   "slug": "4zzz-2026-12",
+   "organisation": "4ZZZ (community radio)",
+   "aliases": [
+    "4ZZZ",
+    "Radio 4ZZZ",
+    "4ZZZ FM"
+   ],
+   "sector": "Media / not-for-profit",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Database breach (suspected)",
+   "impact": "Suspected breach of the station's database (members/subscribers); no financial data stored; scope and number affected not disclosed",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.46,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "4ZZZ website statement",
+     "url": "https://4zzz.org.au/"
+    },
+    {
+     "label": "The Music (17 Dec)",
+     "url": "https://themusic.com/industry/4zzz-hit-with-suspected-data-breach/ZaPbeXh7en0/17-12-26"
+    }
+   ],
+   "updates": [],
+   "notes": "Statement first posted on social media 16 Dec; later website update acknowledges the member database breach. Listeners warned about impersonation.",
+   "sector_slug": "media",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/4zzz-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/4zzz-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/4zzz-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "nine-entertainment-2021-03",
    "organisation": "Nine Entertainment",

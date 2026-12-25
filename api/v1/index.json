@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-24",
-  "count": 135,
+  "count": 138,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -61,6 +61,7 @@
   "telecommunications",
   "transport",
   "transport-and-logistics",
-  "travel"
+  "travel",
+  "union"
  ]
 }
