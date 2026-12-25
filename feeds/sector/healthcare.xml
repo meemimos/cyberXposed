@@ -5,8 +5,17 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the healthcare sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Wed, 09 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/healthcare.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Canberra Health Services (Everlight Radiology) took 17 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/</guid>
+<pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+<description>Canberra Health Services (Everlight Radiology) (Healthcare (public hospitals)): Third-party breach (compromised staff account). Unauthorised access to a single Everlight Radiology staff account exposed some personal and clinical information of medical imaging patients at Canberra Hospital and North Canberra Hospital (2019–2025); number of patients not yet known; affected patients to be contacted</description>
+<category>health</category>
+<category>supply-chain</category>
+</item>
 <item>
 <title>Latrobe Community Health Service cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/</link>

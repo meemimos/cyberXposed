@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1",
   "updated": "2026-12-24",
-  "count": 135,
+  "count": 138,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -104,6 +104,55 @@
    "url": "https://cyberxposed.vercel.app/incident/praemium-powerwrap-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/praemium-powerwrap-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/praemium-powerwrap-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "canberra-health-everlight-2026-12",
+   "organisation": "Canberra Health Services (Everlight Radiology)",
+   "aliases": [
+    "CHS",
+    "Canberra Hospital",
+    "North Canberra Hospital",
+    "Everlight",
+    "Everlight Radiology"
+   ],
+   "sector": "Healthcare (public hospitals)",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party breach (compromised staff account)",
+   "impact": "Unauthorised access to a single Everlight Radiology staff account exposed some personal and clinical information of medical imaging patients at Canberra Hospital and North Canberra Hospital (2019–2025); number of patients not yet known; affected patients to be contacted",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "health"
+   ],
+   "date_hit_text": "7 Dec 2026",
+   "est_hit_date": "2026-12-07",
+   "date_disclosed": "2026-12-24",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Canberra",
+    "lat": -35.35,
+    "lon": 149.1
+   },
+   "sources": [
+    {
+     "label": "Canberra Health Services notice (24 Dec)",
+     "url": "https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident"
+    },
+    {
+     "label": "Canberra Times (24 Dec)",
+     "url": "https://www.canberratimes.com.au/story/9414013/canberra-patients-to-be-contacted-after-medical-imaging-breach/"
+    }
+   ],
+   "updates": [],
+   "notes": "Everlight says the account was secured and the incident contained; it gave CHS details of affected information on 24 Dec. Patient line (02) 5124 1800. Canberra Times article not read in full.",
+   "sector_slug": "healthcare",
+   "days_to_disclose": 17,
+   "url": "https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/canberra-health-everlight-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/canberra-health-everlight-2026-12.png",
    "logo": null
   },
   {
@@ -758,6 +807,49 @@
    "logo": null
   },
   {
+   "slug": "nteu-2026-12",
+   "organisation": "National Tertiary Education Union (NTEU) – third-party provider",
+   "aliases": [
+    "NTEU",
+    "National Tertiary Education Union"
+   ],
+   "sector": "Union / not-for-profit",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Third-party provider breach",
+   "impact": "Cyber incident at an unnamed technology provider that supports several unions; member portal paused as a precaution; NTEU does not believe its membership database was affected but is still investigating",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.8,
+    "lon": 144.97
+   },
+   "sources": [
+    {
+     "label": "NTEU cyber incident FAQ (updated 18 Dec)",
+     "url": "https://www.nteu.au/NTEU/FAQs/Cyber_Incident.aspx"
+    },
+    {
+     "label": "The Guardian (roundup)",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis"
+    }
+   ],
+   "updates": [],
+   "notes": "Provider not named; other unions using it not confirmed. Next update expected in the new year. Guardian roundup not read in full.",
+   "sector_slug": "union",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/nteu-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/nteu-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/nteu-2026-12.png",
+   "logo": null
+  },
+  {
    "slug": "nsw-police-third-party-2026-12",
    "organisation": "NSW Police Force (third-party website provider)",
    "aliases": [
@@ -938,6 +1030,50 @@
    "url": "https://cyberxposed.vercel.app/incident/alliance-aviation-2026-12/",
    "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/alliance-aviation-2026-12.json",
    "image": "https://cyberxposed.vercel.app/og/alliance-aviation-2026-12.png",
+   "logo": null
+  },
+  {
+   "slug": "4zzz-2026-12",
+   "organisation": "4ZZZ (community radio)",
+   "aliases": [
+    "4ZZZ",
+    "Radio 4ZZZ",
+    "4ZZZ FM"
+   ],
+   "sector": "Media / not-for-profit",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Database breach (suspected)",
+   "impact": "Suspected breach of the station's database (members/subscribers); no financial data stored; scope and number affected not disclosed",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Not disclosed",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-16",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.46,
+    "lon": 153.03
+   },
+   "sources": [
+    {
+     "label": "4ZZZ website statement",
+     "url": "https://4zzz.org.au/"
+    },
+    {
+     "label": "The Music (17 Dec)",
+     "url": "https://themusic.com/industry/4zzz-hit-with-suspected-data-breach/ZaPbeXh7en0/17-12-26"
+    }
+   ],
+   "updates": [],
+   "notes": "Statement first posted on social media 16 Dec; later website update acknowledges the member database breach. Listeners warned about impersonation.",
+   "sector_slug": "media",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/4zzz-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/4zzz-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/4zzz-2026-12.png",
    "logo": null
   },
   {

@@ -42,6 +42,23 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/",
+      "title": "Canberra Health Services (Everlight Radiology) took 17 days to tell the public",
+      "summary": "Canberra Health Services (Everlight Radiology) (Healthcare (public hospitals)): Third-party breach (compromised staff account). Unauthorised access to a single Everlight Radiology staff account exposed some personal and clinical information of medical imaging patients at Canberra Hospital and North Canberra Hospital (2019–2025); number of patients not yet known; affected patients to be contacted",
+      "date_published": "2026-12-24T00:00:00+11:00",
+      "tags": [
+        "health",
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "Canberra Health Services (Everlight Radiology)",
+        "sector": "Healthcare (public hospitals)",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/",
       "title": "TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public",
@@ -292,6 +309,22 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/nteu-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/nteu-2026-12/",
+      "title": "National Tertiary Education Union (NTEU) – third-party provider cyber incident: hit date not disclosed",
+      "summary": "National Tertiary Education Union (NTEU) – third-party provider (Union / not-for-profit): Third-party provider breach. Cyber incident at an unnamed technology provider that supports several unions; member portal paused as a precaution; NTEU does not believe its membership database was affected but is still investigating",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "supply-chain"
+      ],
+      "_cyberxposed": {
+        "organisation": "National Tertiary Education Union (NTEU) – third-party provider",
+        "sector": "Union / not-for-profit",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/nsw-police-third-party-2026-12/",
       "title": "NSW Police Force (third-party website provider) took 3 days to tell the public",
@@ -356,6 +389,22 @@
       "_cyberxposed": {
         "organisation": "Alliance Aviation Services (Alliance Airlines)",
         "sector": "Aviation",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/4zzz-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/4zzz-2026-12/",
+      "title": "4ZZZ (community radio) cyber incident: hit date not disclosed",
+      "summary": "4ZZZ (community radio) (Media / not-for-profit): Database breach (suspected). Suspected breach of the station's database (members/subscribers); no financial data stored; scope and number affected not disclosed",
+      "date_published": "2026-12-16T00:00:00+11:00",
+      "tags": [
+        "financial"
+      ],
+      "_cyberxposed": {
+        "organisation": "4ZZZ (community radio)",
+        "sector": "Media / not-for-profit",
         "country": "AU",
         "status": "Investigating"
       }
@@ -818,54 +867,6 @@
         "sector": "Food & beverage retail",
         "country": "AU",
         "status": "Unknown"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/black-dog-institute-2026-12/",
-      "title": "Black Dog Institute (Funraisin) took 20 days to tell the public",
-      "summary": "Black Dog Institute (Funraisin) (Not-for-profit / health research): Third-party / supply-chain breach (fundraising platform). Donors who gave in the affected windows were told to cancel their bank cards. Funraisin, the third-party fundraising platform, said card details and contact details may have been exposed.",
-      "date_published": "2026-12-10T00:00:00+11:00",
-      "tags": [
-        "financial",
-        "health",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Black Dog Institute (Funraisin)",
-        "sector": "Not-for-profit / health research",
-        "country": "AU",
-        "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/nab-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/nab-2026-12/",
-      "title": "NAB told the public the same day",
-      "summary": "NAB (Banking): DDoS. Internet, app & NAB Connect banking down for hours; no data taken",
-      "date_published": "2026-12-09T00:00:00+11:00",
-      "tags": [
-        "financial"
-      ],
-      "_cyberxposed": {
-        "organisation": "NAB",
-        "sector": "Banking",
-        "country": "AU",
-        "status": "Resolved"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/4wd-supacentre-2026-12/",
-      "title": "4WD Supacentre took 9 days to tell the public",
-      "summary": "4WD Supacentre (Retail): Web store compromise. Card details, names, addresses, emails, phones",
-      "date_published": "2026-12-09T00:00:00+11:00",
-      "tags": [],
-      "_cyberxposed": {
-        "organisation": "4WD Supacentre",
-        "sector": "Retail",
-        "country": "AU",
-        "status": "Investigating"
       }
     }
   ]
