@@ -273,6 +273,8 @@ select,input[type=search],input[type=text]{background:#000;color:var(--ink);bord
 .sweep.lock #sweepL{stroke:#ff3d5e;stroke-width:2.5}
 .hmap.lock{border-color:#3a3a40}
 .hm.hit .core{stroke:#fff;stroke-width:.5}.hm.hit .glow{fill:#ff3d5e;opacity:.6}.hm.hit .ring{animation:ping .9s ease-out infinite!important;stroke:#ff3d5e}
+/* the scan alert shares one grid cell with the count, so the header (and the map under it) keeps its size */
+#hmapN{display:grid}#hmapN>*{grid-area:1/1}.hmap.lock .hn{visibility:hidden}
 .hud-tl .det{color:#ff3d5e;text-shadow:0 0 10px rgba(255,61,94,.7)}
 .hm{cursor:pointer;outline:none}
 .hm .core{fill:var(--mc);stroke:#000;stroke-width:.25}
@@ -1468,7 +1470,7 @@ function hitmap() {
     const c = m.r.unverified ? "var(--mag)" : SC[m.r.status] || SC.Unknown;
     return `<g class="hm${m.fresh ? " new" : ""}" data-i="${ALL.indexOf(m.r)}" style="--mc:${c}" transform="translate(${m.x.toFixed(2)} ${m.y.toFixed(2)})" tabindex="0" role="button" aria-label="${esc(m.r.organisation)}, ${esc(m.r.status)}, disclosed ${esc(fmt(m.r.date_disclosed))}"><g class="sc"><circle class="glow" r="2.2"/><circle class="ring" r="1"/><circle class="ring r2" r="1"/><circle class="core" r="${m.fresh ? 1 : 0.75}"/></g></g>`;
   }).join("");
-  $("#hmapN").textContent = `${items.length} hits plotted · ${items.filter((m) => m.fresh).length} in last 30 days`;
+  $("#hmapN").innerHTML = `<span class="hn">${items.length} hits plotted · ${items.filter((m) => m.fresh).length} in last 30 days</span><span class="det" hidden></span>`;
   $("#hleg").innerHTML = [...ORDER.map((s) => [s, SC[s]]), ["Unverified claim", "var(--mag)"]].map(([l, c]) => `<span class="k2" style="--mc:${c}"><i></i>${l}</span>`).join(" ") + ` <span class="k2" style="color:var(--mag)">┅ global attack reaching AU</span>`;
   if (floating.length) $("#hww").innerHTML = `<button type="button" class="ww" title="${esc(floating.map((r) => r.organisation).join(" · "))}">+${floating.length} worldwide, no single location</button>`;
   const show = (el) => {
@@ -1518,15 +1520,14 @@ function hitmap() {
    Pause length grows with how many hits sit under the beam at the current zoom. */
 function scanner() {
   if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.classList.contains("calm")) { $("#sweep").style.display = "none"; return; }
-  const svg = $("#hsvg"), sw = $("#sweep"), R = $("#sweepR"), L = $("#sweepL"), N = $("#hmapN"), box = $("#hmap");
+  const svg = $("#hsvg"), sw = $("#sweep"), R = $("#sweepR"), L = $("#sweepL"), D = $("#hmapN .det"), box = $("#hmap");
   const ms = $$(".hm").map((el) => { const m = /translate\(([-\d.]+) ([-\d.]+)\)/.exec(el.getAttribute("transform")); return { el, x: +m[1], y: +m[2] }; });
   let x = null, last = performance.now(), holdUntil = 0, done = new Set();
-  const base = N.textContent;
   const frame = (t) => {
     const [vx, vy, vw, vh] = svg.getAttribute("viewBox").split(" ").map(Number), dt = Math.max(0, Math.min(64, t - last)); last = t;
     if (x == null || x > vx + vw * 1.02 || x < vx - vw * 0.2) { x = vx - vw * 0.02; done = new Set(); }
     if (t >= holdUntil) {
-      if (holdUntil) { holdUntil = 0; sw.classList.remove("lock"); box.classList.remove("lock"); $$(".hm.hit").forEach((e) => e.classList.remove("hit")); N.textContent = base; R.setAttribute("fill", "url(#hsweep)"); }
+      if (holdUntil) { holdUntil = 0; sw.classList.remove("lock"); box.classList.remove("lock"); $$(".hm.hit").forEach((e) => e.classList.remove("hit")); D.hidden = true; R.setAttribute("fill", "url(#hsweep)"); }
       const nx = x + (vw / 6500) * dt, tol = vw * 0.012;
       const inView = (m) => m.y >= vy && m.y <= vy + vh;
       const hit = ms.filter((m) => !done.has(m) && m.x > x && m.x <= nx + tol && inView(m));
@@ -1537,7 +1538,7 @@ function scanner() {
         x = hit[0].x;
         holdUntil = t + Math.min(3200, 500 + zone.length * 180);
         sw.classList.add("lock"); box.classList.add("lock"); R.setAttribute("fill", "url(#hsweepR)");
-        N.innerHTML = `<span class="det">${ICON.reticle} ${zone.length} HIT${zone.length > 1 ? "S" : ""} DETECTED</span>`;
+        D.innerHTML = `${ICON.reticle} ${zone.length} HIT${zone.length > 1 ? "S" : ""} DETECTED`; D.hidden = false;
       }
     }
     const w = vw * 0.1;
