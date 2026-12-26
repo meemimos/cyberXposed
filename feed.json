@@ -7,6 +7,22 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/",
+      "title": "Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) took 115 days to tell the public",
+      "summary": "Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) (Retail / consumer appliances): Card skimming (Magecart-style) on checkout pages. Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored",
+      "date_published": "2026-12-25T00:00:00+11:00",
+      "tags": [
+        "financial"
+      ],
+      "_cyberxposed": {
+        "organisation": "Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux)",
+        "sector": "Retail / consumer appliances",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/",
       "title": "Supré (Cotton On Group) took 44 days to tell the public",
@@ -849,24 +865,6 @@
         "sector": "Retail",
         "country": "AU",
         "status": "Investigating"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/boost-juice-2026-12/",
-      "title": "Boost Juice (Retail Zoo) cyber incident: hit date not disclosed",
-      "summary": "Boost Juice (Retail Zoo) (Food & beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords",
-      "date_published": "2026-12-10T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "financial",
-        "supply-chain"
-      ],
-      "_cyberxposed": {
-        "organisation": "Boost Juice (Retail Zoo)",
-        "sector": "Food & beverage retail",
-        "country": "AU",
-        "status": "Unknown"
       }
     }
   ]

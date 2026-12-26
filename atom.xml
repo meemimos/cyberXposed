@@ -5,8 +5,16 @@
 <id>https://cyberxposed.vercel.app/atom.xml</id>
 <link href="https://cyberxposed.vercel.app/"/>
 <link rel="self" href="https://cyberxposed.vercel.app/atom.xml" type="application/atom+xml"/>
-<updated>2026-12-23T13:00:00Z</updated>
+<updated>2026-12-24T13:00:00Z</updated>
 <author><name>cyberXposed</name><uri>https://cyberxposed.vercel.app/</uri></author>
+<entry>
+<title>Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) took 115 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/</id>
+<updated>2026-12-24T13:00:00Z</updated>
+<summary>Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) (Retail / consumer appliances): Card skimming (Magecart-style) on checkout pages. Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored</summary>
+<category term="financial"/>
+</entry>
 <entry>
 <title>Supré (Cotton On Group) took 44 days to tell the public</title>
 <link href="https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/"/>
@@ -460,15 +468,5 @@
 <summary>Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords</summary>
 <category term="credentials"/>
 <category term="data-breach"/>
-</entry>
-<entry>
-<title>Boost Juice (Retail Zoo) cyber incident: hit date not disclosed</title>
-<link href="https://cyberxposed.vercel.app/incident/boost-juice-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/boost-juice-2026-12/</id>
-<updated>2026-12-09T13:00:00Z</updated>
-<summary>Boost Juice (Retail Zoo) (Food &amp; beverage retail): Third-party loyalty provider access. ~15,000 Vibe Rewards members: basic contact and profile details; no financial information or passwords</summary>
-<category term="credentials"/>
-<category term="financial"/>
-<category term="supply-chain"/>
 </entry>
 </feed>
