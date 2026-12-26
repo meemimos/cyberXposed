@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-24",
-  "count": 19,
+  "updated": "2026-12-25",
+  "count": 20,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,54 @@
   "sector": "retail"
  },
  "data": [
+  {
+   "slug": "electrolux-skimming-2026-12",
+   "organisation": "Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux)",
+   "aliases": [
+    "Electrolux",
+    "Westinghouse",
+    "AEG Australia",
+    "BeefEater",
+    "Unilux"
+   ],
+   "sector": "Retail / consumer appliances",
+   "country": "AU",
+   "status": "Contained",
+   "attack_type": "Card skimming (Magecart-style) on checkout pages",
+   "impact": "Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored",
+   "records_impacted": null,
+   "data_exposed": [
+    "financial"
+   ],
+   "date_hit_text": "1 Sep – 25 Dec 2026 (skimmer active; found 24–25 Dec)",
+   "est_hit_date": "2026-09-01",
+   "date_disclosed": "2026-12-25",
+   "disclosure_time_aedt": "17:14",
+   "unverified": false,
+   "location": {
+    "city": "Adelaide",
+    "lat": -34.93,
+    "lon": 138.6
+   },
+   "sources": [
+    {
+     "label": "ABC News (25 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006"
+    },
+    {
+     "label": "AAP via Yahoo News (26 Dec)",
+     "url": "https://au.news.yahoo.com/no-evidence-homeware-brand-compromised-042446435.html"
+    }
+   ],
+   "updates": [],
+   "notes": "Two reputable outlets, both quoting Electrolux. Hit date from Electrolux's initial investigation (skimmer active 1 Sep to 25 Dec); researcher Scott Helme saw it live on 8 Sep and documented it on 24 Dec; Dvuln verified it for ABC. Electrolux disabled payment gateways while investigating. Disclosure time is ABC's publish time. Customers should watch card statements for suspicious transactions.",
+   "sector_slug": "retail",
+   "days_to_disclose": 115,
+   "url": "https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/electrolux-skimming-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/electrolux-skimming-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "supre-skyglue-2026-12",
    "organisation": "Supré (Cotton On Group)",

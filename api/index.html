@@ -56,7 +56,7 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 138 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 139 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
   <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (35), e.g. <code>aged-care</code></td></tr>
@@ -81,54 +81,51 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
 
   <h2>One record</h2>
   <pre class="tall"><code>{
-  &quot;slug&quot;: &quot;supre-skyglue-2026-12&quot;,
-  &quot;organisation&quot;: &quot;Supré (Cotton On Group)&quot;,
+  &quot;slug&quot;: &quot;electrolux-skimming-2026-12&quot;,
+  &quot;organisation&quot;: &quot;Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux)&quot;,
   &quot;aliases&quot;: [
-    &quot;Supre&quot;,
-    &quot;Supré&quot;,
-    &quot;Cotton On&quot;,
-    &quot;SkyGlue&quot;
+    &quot;Electrolux&quot;,
+    &quot;Westinghouse&quot;,
+    &quot;AEG Australia&quot;,
+    &quot;BeefEater&quot;,
+    &quot;Unilux&quot;
   ],
-  &quot;sector&quot;: &quot;Retail (fashion)&quot;,
+  &quot;sector&quot;: &quot;Retail / consumer appliances&quot;,
   &quot;country&quot;: &quot;AU&quot;,
   &quot;status&quot;: &quot;Contained&quot;,
-  &quot;attack_type&quot;: &quot;Card skimming (Magecart-style) via third-party script&quot;,
-  &quot;impact&quot;: &quot;Malicious code injected through SkyGlue, a third-party website monitoring tool, stole full card numbers, expiry dates, CVVs, names, emails, phones and postal addresses from online checkout; more than 30,000 customers reportedly affected; Apple Pay, Google Pay and PayPal payments showed no sign of theft&quot;,
+  &quot;attack_type&quot;: &quot;Card skimming (Magecart-style) on checkout pages&quot;,
+  &quot;impact&quot;: &quot;Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored&quot;,
   &quot;records_impacted&quot;: null,
   &quot;data_exposed&quot;: [
-    &quot;name&quot;,
-    &quot;email&quot;,
-    &quot;phone&quot;,
-    &quot;address&quot;,
     &quot;financial&quot;
   ],
-  &quot;date_hit_text&quot;: &quot;10 Nov – 24 Dec 2026 (skimmer active; detected 23 Dec)&quot;,
-  &quot;est_hit_date&quot;: &quot;2026-11-10&quot;,
-  &quot;date_disclosed&quot;: &quot;2026-12-24&quot;,
-  &quot;disclosure_time_aedt&quot;: null,
+  &quot;date_hit_text&quot;: &quot;1 Sep – 25 Dec 2026 (skimmer active; found 24–25 Dec)&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-09-01&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-25&quot;,
+  &quot;disclosure_time_aedt&quot;: &quot;17:14&quot;,
   &quot;unverified&quot;: false,
   &quot;location&quot;: {
-    &quot;city&quot;: &quot;Geelong&quot;,
-    &quot;lat&quot;: -38.15,
-    &quot;lon&quot;: 144.36
+    &quot;city&quot;: &quot;Adelaide&quot;,
+    &quot;lat&quot;: -34.93,
+    &quot;lon&quot;: 138.6
   },
   &quot;sources&quot;: [
     {
-      &quot;label&quot;: &quot;ABC News (24 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746&quot;
+      &quot;label&quot;: &quot;ABC News (25 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006&quot;
     },
     {
-      &quot;label&quot;: &quot;7News (24 Dec)&quot;,
-      &quot;url&quot;: &quot;https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727.amp&quot;
+      &quot;label&quot;: &quot;AAP via Yahoo News (26 Dec)&quot;,
+      &quot;url&quot;: &quot;https://au.news.yahoo.com/no-evidence-homeware-brand-compromised-042446435.html&quot;
     }
   ],
   &quot;updates&quot;: [],
-  &quot;notes&quot;: &quot;Two reputable outlets. Detected by independent researchers 23 Dec; Supré switched SkyGlue off and notified affected customers. &#x27;More than 30,000&#x27; is from 7News&#x27;s headline (article not read in full). Customers should ask their bank for a new card.&quot;,
+  &quot;notes&quot;: &quot;Two reputable outlets, both quoting Electrolux. Hit date from Electrolux&#x27;s initial investigation (skimmer active 1 Sep to 25 Dec); researcher Scott Helme saw it live on 8 Sep and documented it on 24 Dec; Dvuln verified it for ABC. Electrolux disabled payment gateways while investigating. Disclosure time is ABC&#x27;s publish time. Customers should watch card statements for suspicious transactions.&quot;,
   &quot;sector_slug&quot;: &quot;retail&quot;,
-  &quot;days_to_disclose&quot;: 44,
-  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/supre-skyglue-2026-12/&quot;,
-  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/supre-skyglue-2026-12.json&quot;,
-  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/supre-skyglue-2026-12.png&quot;,
+  &quot;days_to_disclose&quot;: 115,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/electrolux-skimming-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/electrolux-skimming-2026-12.png&quot;,
   &quot;logo&quot;: null
 }</code></pre>
 
@@ -196,7 +193,7 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 24 Dec 2026 · 138 incidents</span>
+      <span class="upd">Latest disclosure: 25 Dec 2026 · 139 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">
