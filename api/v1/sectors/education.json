@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-15",
-  "count": 6,
+  "updated": "2026-12-23",
+  "count": 7,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,54 @@
   "sector": "education"
  },
  "data": [
+  {
+   "slug": "university-of-queensland-2026-12",
+   "organisation": "University of Queensland",
+   "aliases": [
+    "UQ",
+    "University of Queensland",
+    "Uni of Queensland"
+   ],
+   "sector": "Education",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Social engineering (fake IT support call on Microsoft Teams)",
+   "impact": "Attackers pretended to be UQ IT staff on a Microsoft Teams call, got into one staff account and took 14,861 records. UQ has blocked direct Teams chats and calls with outside people and told staff to avoid remote-access tools. It says the account is secured and no other systems appear to be affected.",
+   "records_impacted": 14861,
+   "data_exposed": null,
+   "date_hit_text": "On or before 22 December 2026 (UQ became aware on the morning of 22 December)",
+   "est_hit_date": null,
+   "date_disclosed": "2026-12-23",
+   "disclosure_time_aedt": "15:30",
+   "unverified": false,
+   "location": {
+    "city": "Brisbane",
+    "lat": -27.4975,
+    "lon": 153.0137
+   },
+   "sources": [
+    {
+     "label": "University of Queensland – Cyber security incident response",
+     "url": "https://about.uq.edu.au/safety-and-security/incident-response"
+    },
+    {
+     "label": "Cybersixt – University of Queensland data breach began with fake IT call",
+     "url": "https://cybersixt.com/originals/university-of-queensland-data-breach"
+    },
+    {
+     "label": "Sulat AI & Tech News – Australia breach register",
+     "url": "https://news.sulat.com/2026/12/25/australia-breach-register"
+    }
+   ],
+   "updates": [],
+   "notes": "UQ's update is timed 2.30pm on 23 December. This is 14:30 Brisbane time (AEST), which is 15:30 AEDT. UQ first learned of an alleged breach on the morning of 22 December, and one tracker lists 22 December as the disclosure date. The 14,861 figure counts records, not people, and is assumed to be Australian. UQ has not yet said what kinds of data the records hold; it expects that analysis to run into the new year. One tracker says 2027 Dataleaks claimed the attack, but that is unconfirmed. The method is the same as the Qld Department of Justice incident, but this is a separate incident. [auto-added by weekly incident search]",
+   "sector_slug": "education",
+   "days_to_disclose": null,
+   "url": "https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/university-of-queensland-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/university-of-queensland-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "tafe-nsw-2026-12",
    "organisation": "TAFE NSW",

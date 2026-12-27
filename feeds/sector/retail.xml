@@ -25,6 +25,17 @@
 <category>supply-chain</category>
 </item>
 <item>
+<title>Wesfarmers Health (Priceline Pharmacy – Pulse Rewards) took 6 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/wesfarmers-health-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/wesfarmers-health-2026-12/</guid>
+<pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
+<description>Wesfarmers Health (Priceline Pharmacy – Pulse Rewards) (Retail / Pharmacy): Unauthorised access to loyalty program. Someone got unauthorised access to the Pulse Rewards loyalty program. The company says some member records may have been accessed, affecting a small number of members. Pulse Rewards was limited to in-store use and the Priceline Pharmacy app was taken offline. Stores and online ordering on the website kept trading normally.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>health</category>
+<category>policy</category>
+</item>
+<item>
 <title>Officeworks (via Bazaarvoice) cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/officeworks-bazaarvoice-2026-12/</guid>

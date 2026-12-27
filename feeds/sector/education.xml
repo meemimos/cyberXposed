@@ -5,8 +5,17 @@
 <link>https://cyberxposed.vercel.app/</link>
 <description>Verified cyber incidents in the education sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
 <language>en-AU</language>
-<lastBuildDate>Mon, 14 Dec 2026 13:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 13:00:00 +0000</lastBuildDate>
 <atom:link href="https://cyberxposed.vercel.app/feeds/sector/education.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>University of Queensland cyber incident: hit date not disclosed</title>
+<link>https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/</guid>
+<pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
+<description>University of Queensland (Education): Social engineering (fake IT support call on Microsoft Teams). Attackers pretended to be UQ IT staff on a Microsoft Teams call, got into one staff account and took 14,861 records. UQ has blocked direct Teams chats and calls with outside people and told staff to avoid remote-access tools. It says the account is secured and no other systems appear to be affected.</description>
+<category>data-breach</category>
+<category>government</category>
+</item>
 <item>
 <title>TAFE NSW cyber incident: hit date not disclosed</title>
 <link>https://cyberxposed.vercel.app/incident/tafe-nsw-2026-12/</link>

@@ -75,6 +75,42 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/wesfarmers-health-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/wesfarmers-health-2026-12/",
+      "title": "Wesfarmers Health (Priceline Pharmacy – Pulse Rewards) took 6 days to tell the public",
+      "summary": "Wesfarmers Health (Priceline Pharmacy – Pulse Rewards) (Retail / Pharmacy): Unauthorised access to loyalty program. Someone got unauthorised access to the Pulse Rewards loyalty program. The company says some member records may have been accessed, affecting a small number of members. Pulse Rewards was limited to in-store use and the Priceline Pharmacy app was taken offline. Stores and online ordering on the website kept trading normally.",
+      "date_published": "2026-12-23T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "data-breach",
+        "health",
+        "policy"
+      ],
+      "_cyberxposed": {
+        "organisation": "Wesfarmers Health (Priceline Pharmacy – Pulse Rewards)",
+        "sector": "Retail / Pharmacy",
+        "country": "AU",
+        "status": "Contained"
+      }
+    },
+    {
+      "id": "https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/",
+      "title": "University of Queensland cyber incident: hit date not disclosed",
+      "summary": "University of Queensland (Education): Social engineering (fake IT support call on Microsoft Teams). Attackers pretended to be UQ IT staff on a Microsoft Teams call, got into one staff account and took 14,861 records. UQ has blocked direct Teams chats and calls with outside people and told staff to avoid remote-access tools. It says the account is secured and no other systems appear to be affected.",
+      "date_published": "2026-12-23T00:00:00+11:00",
+      "tags": [
+        "data-breach",
+        "government"
+      ],
+      "_cyberxposed": {
+        "organisation": "University of Queensland",
+        "sector": "Education",
+        "country": "AU",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/",
       "title": "TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public",
@@ -830,41 +866,6 @@
         "sector": "Education",
         "country": "AU",
         "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/",
-      "title": "ForHealth Group Australia took 2 days to tell the public",
-      "summary": "ForHealth Group Australia (Healthcare / Primary care (medical & dental centres)): Data theft / extortion. ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).",
-      "date_published": "2026-12-10T00:00:00+11:00",
-      "tags": [
-        "data-breach",
-        "health",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "ForHealth Group Australia",
-        "sector": "Healthcare / Primary care (medical & dental centres)",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/bunnings-2026-12/",
-      "title": "Bunnings (Wesfarmers) cyber incident: hit date not disclosed",
-      "summary": "Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords",
-      "date_published": "2026-12-10T00:00:00+11:00",
-      "tags": [
-        "credentials",
-        "data-breach"
-      ],
-      "_cyberxposed": {
-        "organisation": "Bunnings (Wesfarmers)",
-        "sector": "Retail",
-        "country": "AU",
-        "status": "Investigating"
       }
     }
   ]
