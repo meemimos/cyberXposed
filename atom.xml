@@ -44,6 +44,26 @@
 <category term="supply-chain"/>
 </entry>
 <entry>
+<title>Wesfarmers Health (Priceline Pharmacy – Pulse Rewards) took 6 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/wesfarmers-health-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/wesfarmers-health-2026-12/</id>
+<updated>2026-12-22T13:00:00Z</updated>
+<summary>Wesfarmers Health (Priceline Pharmacy – Pulse Rewards) (Retail / Pharmacy): Unauthorised access to loyalty program. Someone got unauthorised access to the Pulse Rewards loyalty program. The company says some member records may have been accessed, affecting a small number of members. Pulse Rewards was limited to in-store use and the Priceline Pharmacy app was taken offline. Stores and online ordering on the website kept trading normally.</summary>
+<category term="credentials"/>
+<category term="data-breach"/>
+<category term="health"/>
+<category term="policy"/>
+</entry>
+<entry>
+<title>University of Queensland cyber incident: hit date not disclosed</title>
+<link href="https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/</id>
+<updated>2026-12-22T13:00:00Z</updated>
+<summary>University of Queensland (Education): Social engineering (fake IT support call on Microsoft Teams). Attackers pretended to be UQ IT staff on a Microsoft Teams call, got into one staff account and took 14,861 records. UQ has blocked direct Teams chats and calls with outside people and told staff to avoid remote-access tools. It says the account is secured and no other systems appear to be affected.</summary>
+<category term="data-breach"/>
+<category term="government"/>
+</entry>
+<entry>
 <title>TradeWindow (TW Origin certificate-of-origin platform) took 7 days to tell the public</title>
 <link href="https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/tradewindow-origin-2026-12/</id>
@@ -449,24 +469,5 @@
 <id>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</id>
 <updated>2026-12-09T13:00:00Z</updated>
 <summary>James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected</summary>
-</entry>
-<entry>
-<title>ForHealth Group Australia took 2 days to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/forhealth-group-australia-2026-12/</id>
-<updated>2026-12-09T13:00:00Z</updated>
-<summary>ForHealth Group Australia (Healthcare / Primary care (medical &amp; dental centres)): Data theft / extortion. ForHealth confirms some personal information was accessed; nature and extent still being investigated. Clinics operating as normal. 2027 Dataleaks claims staff records (demographics, expense claims, payroll) and clinical data (claim details unverified).</summary>
-<category term="data-breach"/>
-<category term="health"/>
-<category term="ransomware"/>
-</entry>
-<entry>
-<title>Bunnings (Wesfarmers) cyber incident: hit date not disclosed</title>
-<link href="https://cyberxposed.vercel.app/incident/bunnings-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/bunnings-2026-12/</id>
-<updated>2026-12-09T13:00:00Z</updated>
-<summary>Bunnings (Wesfarmers) (Retail): Unauthorised database access. ~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords</summary>
-<category term="credentials"/>
-<category term="data-breach"/>
 </entry>
 </feed>
