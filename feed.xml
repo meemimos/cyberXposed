@@ -35,6 +35,15 @@
 <category>policy</category>
 </item>
 <item>
+<title>HelloFresh (Australian customers) took 3 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/hellofresh-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/hellofresh-2026-12/</guid>
+<pubDate>Wed, 23 Dec 2026 13:00:00 +0000</pubDate>
+<description>HelloFresh (Australian customers) (Retail / meal kits): Unauthorised access (attackers used "AI powered methods"). HelloFresh Group says unauthorised actors accessed some customer information across its brands. Names, order information, email addresses, phone numbers, and mailing and billing addresses may be involved. Full payment information and passwords were not exposed. Australian customers were emailed on 26 December. The number affected has not been disclosed.</description>
+<category>credentials</category>
+<category>financial</category>
+</item>
+<item>
 <title>Canberra Health Services (Everlight Radiology) took 17 days to tell the public</title>
 <link>https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/</guid>
@@ -462,13 +471,6 @@
 <category>financial</category>
 <category>health</category>
 <category>ransomware</category>
-</item>
-<item>
-<title>James Cook University took 16 days to tell the public</title>
-<link>https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</link>
-<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/</guid>
-<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-<description>James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected</description>
 </item>
 </channel>
 </rss>

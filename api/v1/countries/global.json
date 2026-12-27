@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-11",
-  "count": 15,
+  "updated": "2026-12-24",
+  "count": 16,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,6 +12,59 @@
   "country": "GLOBAL"
  },
  "data": [
+  {
+   "slug": "hellofresh-2026-12",
+   "organisation": "HelloFresh (Australian customers)",
+   "aliases": [
+    "HelloFresh",
+    "HelloFresh Australia",
+    "HelloFresh Group"
+   ],
+   "sector": "Retail / meal kits",
+   "country": "GLOBAL",
+   "status": "Investigating",
+   "attack_type": "Unauthorised access (attackers used \"AI powered methods\")",
+   "impact": "HelloFresh Group says unauthorised actors accessed some customer information across its brands. Names, order information, email addresses, phone numbers, and mailing and billing addresses may be involved. Full payment information and passwords were not exposed. Australian customers were emailed on 26 December. The number affected has not been disclosed.",
+   "records_impacted": null,
+   "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address"
+   ],
+   "date_hit_text": "Detected 21 December 2026",
+   "est_hit_date": "2026-12-21",
+   "date_disclosed": "2026-12-24",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": {
+    "city": "Berlin",
+    "lat": 52.52,
+    "lon": 13.4
+   },
+   "sources": [
+    {
+     "label": "HelloFresh Group statement (24 Dec)",
+     "url": "https://assets.ctfassets.net/irplh84t0tdt/5IqvmwH3znoiuCm2Vc7ynj/5ff6ce674dfc5f5de3d575637c4a8c01/Security_Incident_-_Group_Page__3_.pdf"
+    },
+    {
+     "label": "Notebookcheck (27 Dec)",
+     "url": "https://www.notebookcheck.net/HelloFresh-data-breach-What-was-exposed-and-what-to-do-now.1489216.0.html"
+    },
+    {
+     "label": "Gold Coast Magazine (26 Dec)",
+     "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date is the detection date (21 Dec, per Notebookcheck); when access began has not been disclosed. The group statement is dated 24 December in Berlin, so no AEDT time is given. The Australian customer email is reported by Gold Coast Magazine and repeated by Notebookcheck. HelloFresh says there is no sign customer accounts were accessed. Customers should watch for phishing that uses their order details.",
+   "sector_slug": "retail",
+   "days_to_disclose": 3,
+   "url": "https://cyberxposed.vercel.app/incident/hellofresh-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/hellofresh-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/hellofresh-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "yotpo-2026-12",
    "organisation": "Yotpo (Kathmandu, Rip Curl, LSKD, Sportscraft and other retailers)",
