@@ -58,6 +58,23 @@
       }
     },
     {
+      "id": "https://cyberxposed.vercel.app/incident/hellofresh-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/hellofresh-2026-12/",
+      "title": "HelloFresh (Australian customers) took 3 days to tell the public",
+      "summary": "HelloFresh (Australian customers) (Retail / meal kits): Unauthorised access (attackers used \"AI powered methods\"). HelloFresh Group says unauthorised actors accessed some customer information across its brands. Names, order information, email addresses, phone numbers, and mailing and billing addresses may be involved. Full payment information and passwords were not exposed. Australian customers were emailed on 26 December. The number affected has not been disclosed.",
+      "date_published": "2026-12-24T00:00:00+11:00",
+      "tags": [
+        "credentials",
+        "financial"
+      ],
+      "_cyberxposed": {
+        "organisation": "HelloFresh (Australian customers)",
+        "sector": "Retail / meal kits",
+        "country": "GLOBAL",
+        "status": "Investigating"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/canberra-health-everlight-2026-12/",
       "title": "Canberra Health Services (Everlight Radiology) took 17 days to tell the public",
@@ -850,20 +867,6 @@
       "_cyberxposed": {
         "organisation": "Latrobe Community Health Service",
         "sector": "Healthcare / Community health & NDIS",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/james-cook-university-2026-12/",
-      "title": "James Cook University took 16 days to tell the public",
-      "summary": "James Cook University (Education): Unauthorised database access (automated queries). Singapore campus students (current and former): names, contacts, addresses, ID numbers (passport/NRIC/FIN) may be involved; systems in Australia and Singapore affected",
-      "date_published": "2026-12-10T00:00:00+11:00",
-      "tags": [],
-      "_cyberxposed": {
-        "organisation": "James Cook University",
-        "sector": "Education",
         "country": "AU",
         "status": "Contained"
       }
