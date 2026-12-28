@@ -21,12 +21,13 @@
   "country": "AU",
   "status": "Investigating",
   "attack_type": "Unauthorised database access",
-  "impact": "~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords",
+  "impact": "~70,000 customer and supplier records: names, emails, some phone numbers; no card details, DOB, transaction history or passwords. A second breach of customer information on Bunnings' e-commerce platforms followed (names, addresses, emails, phone numbers, order details and Flybuys numbers), and every online shopper was written to over the Boxing Day weekend; no revised total.",
   "records_impacted": 70000,
   "data_exposed": [
    "name",
    "email",
-   "phone"
+   "phone",
+   "address"
   ],
   "date_hit_text": "Not disclosed",
   "est_hit_date": null,
@@ -53,7 +54,25 @@
     "url": "https://au.finance.yahoo.com/news/bunnings-reveals-cyber-attack-to-asx-in-latest-aussie-company-targeted-remain-alert-084821768.html"
    }
   ],
-  "updates": [],
+  "updates": [
+   {
+    "date": "2026-12-18",
+    "summary": "Bunnings confirmed further unauthorised access to customer information on its e-commerce platforms, including addresses and order information; both breaches reported to Australian and NZ regulators.",
+    "source": {
+     "label": "Bunnings data breach page (updated 18 Dec)",
+     "url": "https://www.bunnings.com.au/data-breach"
+    }
+   },
+   {
+    "date": "2026-12-28",
+    "summary": "Bunnings wrote to all customers who have shopped online over the Boxing Day weekend, saying their information may have been accessed; Flybuys numbers may be involved. No revised total; still investigating.",
+    "status": "Investigating",
+    "source": {
+     "label": "ABC News (28 Dec)",
+     "url": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342"
+    }
+   }
+  ],
   "notes": "ASX announcement 'Wesfarmers cyber security update' 10 Dec; hit date not disclosed. No service disruption.",
   "sector_slug": "retail",
   "days_to_disclose": null,
