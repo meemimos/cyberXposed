@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-25",
-  "count": 142,
+  "updated": "2026-12-28",
+  "count": 143,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,6 +11,51 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": [
+  {
+   "slug": "blackboard-2026-12",
+   "organisation": "Blackboard (learning management system, incl. Learn.UQ)",
+   "aliases": [
+    "Blackboard",
+    "Blackboard Learn",
+    "Anthology",
+    "Learn.UQ"
+   ],
+   "sector": "Education technology",
+   "country": "GLOBAL",
+   "status": "Contained",
+   "attack_type": "Unauthorised access via single sign-on (SSO) configuration issue",
+   "impact": "Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "Detected on or before 26 December 2026 (platform taken offline 6:30 PM AEDT 26 Dec)",
+   "est_hit_date": "2026-12-26",
+   "date_disclosed": "2026-12-28",
+   "disclosure_time_aedt": null,
+   "unverified": false,
+   "location": null,
+   "sources": [
+    {
+     "label": "Blackboard outage updates (28 Dec)",
+     "url": "https://www.blackboard.com/outage-updates"
+    },
+    {
+     "label": "BleepingComputer (28 Dec)",
+     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+     "label": "UQ ITS status (26 Dec)",
+     "url": "https://status.its.uq.edu.au/issues/20101/"
+    }
+   ],
+   "updates": [],
+   "notes": "Hit date approximate (date the platform was taken offline, 2:30 AM EST 26 Dec = 6:30 PM AEDT; when access began is not disclosed). Disclosure date is when Blackboard confirmed unauthorised access, reported by BleepingComputer on 28 Dec (US time), so no AEDT time is given. Affected institutions not named; no Australian data impact confirmed. Some customers must change their SAML settings before reconnecting.",
+   "sector_slug": "education-technology",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/blackboard-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/blackboard-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/blackboard-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "electrolux-skimming-2026-12",
    "organisation": "Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux)",
@@ -354,7 +399,7 @@
     }
    ],
    "updates": [],
-   "notes": "UQ's update is timed 2.30pm on 23 December. This is 14:30 Brisbane time (AEST), which is 15:30 AEDT. UQ first learned of an alleged breach on the morning of 22 December, and one tracker lists 22 December as the disclosure date. The 14,861 figure counts records, not people, and is assumed to be Australian. UQ has not yet said what kinds of data the records hold; it expects that analysis to run into the new year. One tracker says 2027 Dataleaks claimed the attack, but that is unconfirmed. The method is the same as the Qld Department of Justice incident, but this is a separate incident. [auto-added by weekly incident search]",
+   "notes": "UQ's update is timed 2.30pm on 23 December. This is 14:30 Brisbane time (AEST), which is 15:30 AEDT. UQ first learned of an alleged breach on the morning of 22 December, and one tracker lists 22 December as the disclosure date. The 14,861 figure counts records, not people, and is assumed to be Australian. UQ has not yet said what kinds of data the records hold; it expects that analysis to run into the new year. One tracker says 2027 Dataleaks claimed the attack, but that is unconfirmed. The method is the same as the Qld Department of Justice incident, but this is a separate incident. [auto-added by weekly incident search] Separately, Learn.UQ and Essentials were offline 26–28 Dec because of the global Blackboard incident (see that record); no UQ data impact from it has been confirmed.",
    "sector_slug": "education",
    "days_to_disclose": null,
    "url": "https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/",
