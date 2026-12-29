@@ -56,7 +56,7 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 142 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 143 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
   <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (35), e.g. <code>aged-care</code></td></tr>
@@ -81,51 +81,48 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
 
   <h2>One record</h2>
   <pre class="tall"><code>{
-  &quot;slug&quot;: &quot;electrolux-skimming-2026-12&quot;,
-  &quot;organisation&quot;: &quot;Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux)&quot;,
+  &quot;slug&quot;: &quot;blackboard-2026-12&quot;,
+  &quot;organisation&quot;: &quot;Blackboard (learning management system, incl. Learn.UQ)&quot;,
   &quot;aliases&quot;: [
-    &quot;Electrolux&quot;,
-    &quot;Westinghouse&quot;,
-    &quot;AEG Australia&quot;,
-    &quot;BeefEater&quot;,
-    &quot;Unilux&quot;
+    &quot;Blackboard&quot;,
+    &quot;Blackboard Learn&quot;,
+    &quot;Anthology&quot;,
+    &quot;Learn.UQ&quot;
   ],
-  &quot;sector&quot;: &quot;Retail / consumer appliances&quot;,
-  &quot;country&quot;: &quot;AU&quot;,
+  &quot;sector&quot;: &quot;Education technology&quot;,
+  &quot;country&quot;: &quot;GLOBAL&quot;,
   &quot;status&quot;: &quot;Contained&quot;,
-  &quot;attack_type&quot;: &quot;Card skimming (Magecart-style) on checkout pages&quot;,
-  &quot;impact&quot;: &quot;Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored&quot;,
+  &quot;attack_type&quot;: &quot;Unauthorised access via single sign-on (SSO) configuration issue&quot;,
+  &quot;impact&quot;: &quot;Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ&#x27;s Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).&quot;,
   &quot;records_impacted&quot;: null,
-  &quot;data_exposed&quot;: [
-    &quot;financial&quot;
-  ],
-  &quot;date_hit_text&quot;: &quot;1 Sep – 25 Dec 2026 (skimmer active; found 24–25 Dec)&quot;,
-  &quot;est_hit_date&quot;: &quot;2026-09-01&quot;,
-  &quot;date_disclosed&quot;: &quot;2026-12-25&quot;,
-  &quot;disclosure_time_aedt&quot;: &quot;17:14&quot;,
+  &quot;data_exposed&quot;: null,
+  &quot;date_hit_text&quot;: &quot;Detected on or before 26 December 2026 (platform taken offline 6:30 PM AEDT 26 Dec)&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-12-26&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-28&quot;,
+  &quot;disclosure_time_aedt&quot;: null,
   &quot;unverified&quot;: false,
-  &quot;location&quot;: {
-    &quot;city&quot;: &quot;Adelaide&quot;,
-    &quot;lat&quot;: -34.93,
-    &quot;lon&quot;: 138.6
-  },
+  &quot;location&quot;: null,
   &quot;sources&quot;: [
     {
-      &quot;label&quot;: &quot;ABC News (25 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006&quot;
+      &quot;label&quot;: &quot;Blackboard outage updates (28 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.blackboard.com/outage-updates&quot;
     },
     {
-      &quot;label&quot;: &quot;AAP via Yahoo News (26 Dec)&quot;,
-      &quot;url&quot;: &quot;https://au.news.yahoo.com/no-evidence-homeware-brand-compromised-042446435.html&quot;
+      &quot;label&quot;: &quot;BleepingComputer (28 Dec)&quot;,
+      &quot;url&quot;: &quot;https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/&quot;
+    },
+    {
+      &quot;label&quot;: &quot;UQ ITS status (26 Dec)&quot;,
+      &quot;url&quot;: &quot;https://status.its.uq.edu.au/issues/20101/&quot;
     }
   ],
   &quot;updates&quot;: [],
-  &quot;notes&quot;: &quot;Two reputable outlets, both quoting Electrolux. Hit date from Electrolux&#x27;s initial investigation (skimmer active 1 Sep to 25 Dec); researcher Scott Helme saw it live on 8 Sep and documented it on 24 Dec; Dvuln verified it for ABC. Electrolux disabled payment gateways while investigating. Disclosure time is ABC&#x27;s publish time. Customers should watch card statements for suspicious transactions.&quot;,
-  &quot;sector_slug&quot;: &quot;retail&quot;,
-  &quot;days_to_disclose&quot;: 115,
-  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/&quot;,
-  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/electrolux-skimming-2026-12.json&quot;,
-  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/electrolux-skimming-2026-12.png&quot;,
+  &quot;notes&quot;: &quot;Hit date approximate (date the platform was taken offline, 2:30 AM EST 26 Dec = 6:30 PM AEDT; when access began is not disclosed). Disclosure date is when Blackboard confirmed unauthorised access, reported by BleepingComputer on 28 Dec (US time), so no AEDT time is given. Affected institutions not named; no Australian data impact confirmed. Some customers must change their SAML settings before reconnecting.&quot;,
+  &quot;sector_slug&quot;: &quot;education-technology&quot;,
+  &quot;days_to_disclose&quot;: 2,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/blackboard-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/blackboard-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/blackboard-2026-12.png&quot;,
   &quot;logo&quot;: null
 }</code></pre>
 
@@ -193,12 +190,12 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 25 Dec 2026 · 142 incidents</span>
+      <span class="upd">Latest disclosure: 28 Dec 2026 · 143 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">
       <span>Dates in AEDT. General information, not legal or financial advice. Not affiliated with any organisation listed; names and logos belong to their owners.</span>
-      <nav class="foot-browse" aria-label="Browse incidents"><b>By year</b><a href="../2026/">2026</a><a href="../2025/">2025</a><a href="../2024/">2024</a><a href="../2023/">2023</a><a href="../2022/">2022</a><a href="../2021/">2021</a><b>By sector</b><a href="../sector/aged-care/">Aged care</a><a href="../sector/automotive/">Automotive</a><a href="../sector/aviation/">Aviation</a><a href="../sector/banking/">Banking</a><a href="../sector/cloud/">Cloud</a><a href="../sector/education/">Education</a><a href="../sector/energy/">Energy</a><a href="../sector/entertainment/">Entertainment</a><a href="../sector/financial-services/">Financial services</a><a href="../sector/government/">Government</a><a href="../sector/healthcare/">Healthcare</a><a href="../sector/hospitality/">Hospitality</a><a href="../sector/insurance/">Insurance</a><a href="../sector/media/">Media</a><a href="../sector/retail/">Retail</a><a href="../sector/software-supply-chain/">Software supply chain</a><a href="../sector/technology/">Technology</a><a href="../sector/telecommunications/">Telecommunications</a></nav>
+      <nav class="foot-browse" aria-label="Browse incidents"><b>By year</b><a href="../2026/">2026</a><a href="../2025/">2025</a><a href="../2024/">2024</a><a href="../2023/">2023</a><a href="../2022/">2022</a><a href="../2021/">2021</a><b>By sector</b><a href="../sector/aged-care/">Aged care</a><a href="../sector/automotive/">Automotive</a><a href="../sector/aviation/">Aviation</a><a href="../sector/banking/">Banking</a><a href="../sector/cloud/">Cloud</a><a href="../sector/education/">Education</a><a href="../sector/education-technology/">Education technology</a><a href="../sector/energy/">Energy</a><a href="../sector/entertainment/">Entertainment</a><a href="../sector/financial-services/">Financial services</a><a href="../sector/government/">Government</a><a href="../sector/healthcare/">Healthcare</a><a href="../sector/hospitality/">Hospitality</a><a href="../sector/insurance/">Insurance</a><a href="../sector/media/">Media</a><a href="../sector/retail/">Retail</a><a href="../sector/software-supply-chain/">Software supply chain</a><a href="../sector/technology/">Technology</a><a href="../sector/telecommunications/">Telecommunications</a></nav>
     </div>
   </div>
 </div></footer>

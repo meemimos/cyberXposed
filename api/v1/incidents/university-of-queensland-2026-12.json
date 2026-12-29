@@ -50,7 +50,7 @@
    }
   ],
   "updates": [],
-  "notes": "UQ's update is timed 2.30pm on 23 December. This is 14:30 Brisbane time (AEST), which is 15:30 AEDT. UQ first learned of an alleged breach on the morning of 22 December, and one tracker lists 22 December as the disclosure date. The 14,861 figure counts records, not people, and is assumed to be Australian. UQ has not yet said what kinds of data the records hold; it expects that analysis to run into the new year. One tracker says 2027 Dataleaks claimed the attack, but that is unconfirmed. The method is the same as the Qld Department of Justice incident, but this is a separate incident. [auto-added by weekly incident search]",
+  "notes": "UQ's update is timed 2.30pm on 23 December. This is 14:30 Brisbane time (AEST), which is 15:30 AEDT. UQ first learned of an alleged breach on the morning of 22 December, and one tracker lists 22 December as the disclosure date. The 14,861 figure counts records, not people, and is assumed to be Australian. UQ has not yet said what kinds of data the records hold; it expects that analysis to run into the new year. One tracker says 2027 Dataleaks claimed the attack, but that is unconfirmed. The method is the same as the Qld Department of Justice incident, but this is a separate incident. [auto-added by weekly incident search] Separately, Learn.UQ and Essentials were offline 26–28 Dec because of the global Blackboard incident (see that record); no UQ data impact from it has been confirmed.",
   "sector_slug": "education",
   "days_to_disclose": null,
   "url": "https://cyberxposed.vercel.app/incident/university-of-queensland-2026-12/",

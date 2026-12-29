@@ -7,6 +7,22 @@
   "description": "Verified Australian and global cyber incidents, with how long each organisation took to disclose. Unverified leak-site claims are left out. Tags use the shared vocabulary in data/tags.json.",
   "items": [
     {
+      "id": "https://cyberxposed.vercel.app/incident/blackboard-2026-12/",
+      "url": "https://cyberxposed.vercel.app/incident/blackboard-2026-12/",
+      "title": "Blackboard (learning management system, incl. Learn.UQ) took 2 days to tell the public",
+      "summary": "Blackboard (learning management system, incl. Learn.UQ) (Education technology): Unauthorised access via single sign-on (SSO) configuration issue. Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).",
+      "date_published": "2026-12-28T00:00:00+11:00",
+      "tags": [
+        "credentials"
+      ],
+      "_cyberxposed": {
+        "organisation": "Blackboard (learning management system, incl. Learn.UQ)",
+        "sector": "Education technology",
+        "country": "GLOBAL",
+        "status": "Contained"
+      }
+    },
+    {
       "id": "https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/",
       "url": "https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/",
       "title": "Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) took 115 days to tell the public",
@@ -848,25 +864,6 @@
       "_cyberxposed": {
         "organisation": "McPherson's",
         "sector": "Consumer goods",
-        "country": "AU",
-        "status": "Contained"
-      }
-    },
-    {
-      "id": "https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/",
-      "url": "https://cyberxposed.vercel.app/incident/latrobe-community-health-service-2026-12/",
-      "title": "Latrobe Community Health Service cyber incident: hit date not disclosed",
-      "summary": "Latrobe Community Health Service (Healthcare / Community health & NDIS): Data theft / extortion. Unauthorised external access to internal information; LCHS says some client and staff data has been published online. No bank or financial institution details found. 2027 Dataleaks claims client health records, staff pay data and booking records (claim details unverified).",
-      "date_published": "2026-12-10T00:00:00+11:00",
-      "tags": [
-        "data-breach",
-        "financial",
-        "health",
-        "ransomware"
-      ],
-      "_cyberxposed": {
-        "organisation": "Latrobe Community Health Service",
-        "sector": "Healthcare / Community health & NDIS",
         "country": "AU",
         "status": "Contained"
       }

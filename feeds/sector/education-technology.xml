@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>cyberXposed: verified cyber incidents in the education technology sector</title>
+<link>https://cyberxposed.vercel.app/</link>
+<description>Verified cyber incidents in the education technology sector, with how long each organisation took to disclose. Unverified leak-site claims are left out.</description>
+<language>en-AU</language>
+<lastBuildDate>Sun, 27 Dec 2026 13:00:00 +0000</lastBuildDate>
+<atom:link href="https://cyberxposed.vercel.app/feeds/sector/education-technology.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Blackboard (learning management system, incl. Learn.UQ) took 2 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/blackboard-2026-12/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/blackboard-2026-12/</guid>
+<pubDate>Sun, 27 Dec 2026 13:00:00 +0000</pubDate>
+<description>Blackboard (learning management system, incl. Learn.UQ) (Education technology): Unauthorised access via single sign-on (SSO) configuration issue. Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).</description>
+<category>credentials</category>
+</item>
+<item>
+<title>PowerSchool took 16 days to tell the public</title>
+<link>https://cyberxposed.vercel.app/incident/powerschool-2025-01/</link>
+<guid isPermaLink="true">https://cyberxposed.vercel.app/incident/powerschool-2025-01/</guid>
+<pubDate>Mon, 06 Jan 2025 13:00:00 +0000</pubDate>
+<description>PowerSchool (Education technology): Data theft using a compromised credential on the PowerSource support portal; extortion. Student and teacher records were taken from school districts across the US and Canada, including names, addresses and, for some, Social Security numbers, medical and grade data. Tens of millions of people were affected.</description>
+<category>credentials</category>
+<category>data-breach</category>
+<category>health</category>
+<category>ransomware</category>
+</item>
+</channel>
+</rss>
