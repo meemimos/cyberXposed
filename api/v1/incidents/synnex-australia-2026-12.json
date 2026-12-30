@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "version": "v1",
+  "updated": "2026-12-29",
+  "count": 1,
+  "licence": {
+   "name": "CC BY 4.0",
+   "url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Data: cyberXposed (cyberxposed.vercel.app), CC BY 4.0. Keep the original sources linked."
+  },
+  "docs": "https://cyberxposed.vercel.app/api/"
+ },
+ "data": {
+  "slug": "synnex-australia-2026-12",
+  "organisation": "Synnex Australia (Microsoft partner administration)",
+  "aliases": [
+   "Synnex",
+   "Synnex Australia",
+   "GDAP"
+  ],
+  "sector": "IT distribution",
+  "country": "AU",
+  "status": "Investigating",
+  "attack_type": "Compromised partner sign-in (Microsoft GDAP delegated access)",
+  "impact": "An unauthorised party used a sign-in to the environments Synnex uses to administer its partners' Microsoft services and accessed some customer tenants, including Azure Key Vault and Azure Resource Manager. Huntress saw the technician login obtain Azure tokens in over 400 of the tenants it protects (Key Vault tokens in 20). Synnex removed Microsoft GDAP access to customer tenancies for all partners and emailed affected resellers. No data loss has been confirmed.",
+  "records_impacted": null,
+  "data_exposed": null,
+  "date_hit_text": "27 December 2026 (identified 28 Dec)",
+  "est_hit_date": "2026-12-27",
+  "date_disclosed": "2026-12-29",
+  "disclosure_time_aedt": "15:29",
+  "unverified": false,
+  "location": {
+   "city": "Melbourne",
+   "lat": -37.81,
+   "lon": 144.96
+  },
+  "sources": [
+   {
+    "label": "Synnex Australia statement (29 Dec)",
+    "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security"
+   },
+   {
+    "label": "Huntress advisory (27 Dec UTC)",
+    "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
+   }
+  ],
+  "updates": [],
+  "notes": "Official statement plus an advisory from security firm Huntress; no mainstream news report found yet. Huntress's tenant counts cover only the tenants it protects and its indicators alone don't confirm malicious activity. Same kind of attack as the Dicker Data incident (Microsoft CSP partner access) but a separate distributor. Downstream customers and data not yet identified. Partners advised to review logs from 27 Dec, admin roles and app registrations.",
+  "sector_slug": "it-distribution",
+  "days_to_disclose": 2,
+  "url": "https://cyberxposed.vercel.app/incident/synnex-australia-2026-12/",
+  "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/synnex-australia-2026-12.json",
+  "image": "https://cyberxposed.vercel.app/og/synnex-australia-2026-12.png",
+  "logo": null
+ }
+}

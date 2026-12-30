@@ -12,7 +12,8 @@
 <link>https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/</guid>
 <pubDate>Thu, 24 Dec 2026 13:00:00 +0000</pubDate>
-<description>Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) (Retail / consumer appliances): Card skimming (Magecart-style) on checkout pages. Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored</description>
+<description>Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) (Retail / consumer appliances): Card skimming (Magecart-style) on checkout pages. Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured details at checkout. Electrolux first said about 18,000 customers' names, contact and postal addresses, phone numbers and card details may have been exposed, then said the final number would likely be significantly lower. It found no evidence its core systems or databases were compromised; sites remediated and checkout restored; customers at risk to be contacted.</description>
+<category>data-breach</category>
 <category>financial</category>
 </item>
 <item>

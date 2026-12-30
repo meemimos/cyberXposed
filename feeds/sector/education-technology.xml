@@ -12,7 +12,7 @@
 <link>https://cyberxposed.vercel.app/incident/blackboard-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/blackboard-2026-12/</guid>
 <pubDate>Sun, 27 Dec 2026 13:00:00 +0000</pubDate>
-<description>Blackboard (learning management system, incl. Learn.UQ) (Education technology): Unauthorised access via single sign-on (SSO) configuration issue. Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).</description>
+<description>Blackboard (learning management system, incl. Learn.UQ) (Education technology): Unauthorised access via single sign-on (SSO) configuration issue. Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says seven customer environments were accessed, in Spain (2), Bahrain, France, the Netherlands, the UK and Ireland, none in Australia, and it has no evidence other environments or customer data were accessed. Credentials were rotated and service restored for all other customers on 28 December (US time).</description>
 <category>credentials</category>
 </item>
 <item>

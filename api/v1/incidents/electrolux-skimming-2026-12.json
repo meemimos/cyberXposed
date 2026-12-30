@@ -24,9 +24,13 @@
   "country": "AU",
   "status": "Contained",
   "attack_type": "Card skimming (Magecart-style) on checkout pages",
-  "impact": "Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored",
+  "impact": "Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured details at checkout. Electrolux first said about 18,000 customers' names, contact and postal addresses, phone numbers and card details may have been exposed, then said the final number would likely be significantly lower. It found no evidence its core systems or databases were compromised; sites remediated and checkout restored; customers at risk to be contacted.",
   "records_impacted": null,
   "data_exposed": [
+   "name",
+   "email",
+   "phone",
+   "address",
    "financial"
   ],
   "date_hit_text": "1 Sep – 25 Dec 2026 (skimmer active; found 24–25 Dec)",
@@ -47,10 +51,31 @@
    {
     "label": "AAP via Yahoo News (26 Dec)",
     "url": "https://au.news.yahoo.com/no-evidence-homeware-brand-compromised-042446435.html"
+   },
+   {
+    "label": "iTWire (27 Dec)",
+    "url": "https://itwire.com/business-it-news/security/electrolux-restores-australian-online-stores-as-18-000-shoppers-face-potential-card-breach"
    }
   ],
-  "updates": [],
-  "notes": "Two reputable outlets, both quoting Electrolux. Hit date from Electrolux's initial investigation (skimmer active 1 Sep to 25 Dec); researcher Scott Helme saw it live on 8 Sep and documented it on 24 Dec; Dvuln verified it for ABC. Electrolux disabled payment gateways while investigating. Disclosure time is ABC's publish time. Customers should watch card statements for suspicious transactions.",
+  "updates": [
+   {
+    "date": "2026-12-27",
+    "summary": "Electrolux said the skimmer may have exposed names, contact details, postal addresses and card details of about 18,000 customers over almost four months.",
+    "source": {
+     "label": "iTWire (27 Dec)",
+     "url": "https://itwire.com/business-it-news/security/electrolux-restores-australian-online-stores-as-18-000-shoppers-face-potential-card-breach"
+    }
+   },
+   {
+    "date": "2026-12-28",
+    "summary": "Electrolux told Bloomberg the final number affected would likely be significantly lower than 18,000; no new figure given. Customers at risk to be contacted in the coming days.",
+    "source": {
+     "label": "The Next Web (28 Dec)",
+     "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
+    }
+   }
+  ],
+  "notes": "Two reputable outlets, both quoting Electrolux. Hit date from Electrolux's initial investigation (skimmer active 1 Sep to 25 Dec); researcher Scott Helme saw it live on 8 Sep and documented it on 24 Dec; Dvuln verified it for ABC. Electrolux disabled payment gateways while investigating. Disclosure time is ABC's publish time. Customers should watch card statements for suspicious transactions. The 18,000 figure is Electrolux's initial upper estimate, so records_impacted is left blank.",
   "sector_slug": "retail",
   "days_to_disclose": 115,
   "url": "https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/",
