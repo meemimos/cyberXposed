@@ -5,14 +5,21 @@
 <id>https://cyberxposed.vercel.app/atom.xml</id>
 <link href="https://cyberxposed.vercel.app/"/>
 <link rel="self" href="https://cyberxposed.vercel.app/atom.xml" type="application/atom+xml"/>
-<updated>2026-12-27T13:00:00Z</updated>
+<updated>2026-12-28T13:00:00Z</updated>
 <author><name>cyberXposed</name><uri>https://cyberxposed.vercel.app/</uri></author>
+<entry>
+<title>Synnex Australia (Microsoft partner administration) took 2 days to tell the public</title>
+<link href="https://cyberxposed.vercel.app/incident/synnex-australia-2026-12/"/>
+<id>https://cyberxposed.vercel.app/incident/synnex-australia-2026-12/</id>
+<updated>2026-12-28T13:00:00Z</updated>
+<summary>Synnex Australia (Microsoft partner administration) (IT distribution): Compromised partner sign-in (Microsoft GDAP delegated access). An unauthorised party used a sign-in to the environments Synnex uses to administer its partners' Microsoft services and accessed some customer tenants, including Azure Key Vault and Azure Resource Manager. Huntress saw the technician login obtain Azure tokens in over 400 of the tenants it protects (Key Vault tokens in 20). Synnex removed Microsoft GDAP access to customer tenancies for all partners and emailed affected resellers. No data loss has been confirmed.</summary>
+</entry>
 <entry>
 <title>Blackboard (learning management system, incl. Learn.UQ) took 2 days to tell the public</title>
 <link href="https://cyberxposed.vercel.app/incident/blackboard-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/blackboard-2026-12/</id>
 <updated>2026-12-27T13:00:00Z</updated>
-<summary>Blackboard (learning management system, incl. Learn.UQ) (Education technology): Unauthorised access via single sign-on (SSO) configuration issue. Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).</summary>
+<summary>Blackboard (learning management system, incl. Learn.UQ) (Education technology): Unauthorised access via single sign-on (SSO) configuration issue. Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says seven customer environments were accessed, in Spain (2), Bahrain, France, the Netherlands, the UK and Ireland, none in Australia, and it has no evidence other environments or customer data were accessed. Credentials were rotated and service restored for all other customers on 28 December (US time).</summary>
 <category term="credentials"/>
 </entry>
 <entry>
@@ -20,7 +27,8 @@
 <link href="https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/"/>
 <id>https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/</id>
 <updated>2026-12-24T13:00:00Z</updated>
-<summary>Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) (Retail / consumer appliances): Card skimming (Magecart-style) on checkout pages. Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored</summary>
+<summary>Electrolux Australia (Westinghouse, AEG, BeefEater, Unilux) (Retail / consumer appliances): Card skimming (Magecart-style) on checkout pages. Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured details at checkout. Electrolux first said about 18,000 customers' names, contact and postal addresses, phone numbers and card details may have been exposed, then said the final number would likely be significantly lower. It found no evidence its core systems or databases were compromised; sites remediated and checkout restored; customers at risk to be contacted.</summary>
+<category term="data-breach"/>
 <category term="financial"/>
 </entry>
 <entry>
@@ -460,13 +468,5 @@
 <category term="credentials"/>
 <category term="government"/>
 <category term="vulnerability"/>
-</entry>
-<entry>
-<title>McPherson's took 1 day to tell the public</title>
-<link href="https://cyberxposed.vercel.app/incident/mcphersons-2026-12/"/>
-<id>https://cyberxposed.vercel.app/incident/mcphersons-2026-12/</id>
-<updated>2026-12-09T13:00:00Z</updated>
-<summary>McPherson's (Consumer goods): Unauthorised IT system access. Unable to fulfil orders placed from 9 Dec; data impact not disclosed; financial impact not yet determined</summary>
-<category term="financial"/>
 </entry>
 </feed>

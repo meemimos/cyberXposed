@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-28",
-  "count": 143,
+  "updated": "2026-12-29",
+  "count": 144,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -11,6 +11,50 @@
   "docs": "https://cyberxposed.vercel.app/api/"
  },
  "data": [
+  {
+   "slug": "synnex-australia-2026-12",
+   "organisation": "Synnex Australia (Microsoft partner administration)",
+   "aliases": [
+    "Synnex",
+    "Synnex Australia",
+    "GDAP"
+   ],
+   "sector": "IT distribution",
+   "country": "AU",
+   "status": "Investigating",
+   "attack_type": "Compromised partner sign-in (Microsoft GDAP delegated access)",
+   "impact": "An unauthorised party used a sign-in to the environments Synnex uses to administer its partners' Microsoft services and accessed some customer tenants, including Azure Key Vault and Azure Resource Manager. Huntress saw the technician login obtain Azure tokens in over 400 of the tenants it protects (Key Vault tokens in 20). Synnex removed Microsoft GDAP access to customer tenancies for all partners and emailed affected resellers. No data loss has been confirmed.",
+   "records_impacted": null,
+   "data_exposed": null,
+   "date_hit_text": "27 December 2026 (identified 28 Dec)",
+   "est_hit_date": "2026-12-27",
+   "date_disclosed": "2026-12-29",
+   "disclosure_time_aedt": "15:29",
+   "unverified": false,
+   "location": {
+    "city": "Melbourne",
+    "lat": -37.81,
+    "lon": 144.96
+   },
+   "sources": [
+    {
+     "label": "Synnex Australia statement (29 Dec)",
+     "url": "https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security"
+    },
+    {
+     "label": "Huntress advisory (27 Dec UTC)",
+     "url": "https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability"
+    }
+   ],
+   "updates": [],
+   "notes": "Official statement plus an advisory from security firm Huntress; no mainstream news report found yet. Huntress's tenant counts cover only the tenants it protects and its indicators alone don't confirm malicious activity. Same kind of attack as the Dicker Data incident (Microsoft CSP partner access) but a separate distributor. Downstream customers and data not yet identified. Partners advised to review logs from 27 Dec, admin roles and app registrations.",
+   "sector_slug": "it-distribution",
+   "days_to_disclose": 2,
+   "url": "https://cyberxposed.vercel.app/incident/synnex-australia-2026-12/",
+   "api_url": "https://cyberxposed.vercel.app/api/v1/incidents/synnex-australia-2026-12.json",
+   "image": "https://cyberxposed.vercel.app/og/synnex-australia-2026-12.png",
+   "logo": null
+  },
   {
    "slug": "blackboard-2026-12",
    "organisation": "Blackboard (learning management system, incl. Learn.UQ)",
@@ -24,7 +68,7 @@
    "country": "GLOBAL",
    "status": "Contained",
    "attack_type": "Unauthorised access via single sign-on (SSO) configuration issue",
-   "impact": "Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).",
+   "impact": "Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ's Learn.UQ and Essentials from 26 to 28 December. Blackboard says seven customer environments were accessed, in Spain (2), Bahrain, France, the Netherlands, the UK and Ireland, none in Australia, and it has no evidence other environments or customer data were accessed. Credentials were rotated and service restored for all other customers on 28 December (US time).",
    "records_impacted": null,
    "data_exposed": null,
    "date_hit_text": "Detected on or before 26 December 2026 (platform taken offline 6:30 PM AEDT 26 Dec)",
@@ -47,8 +91,18 @@
      "url": "https://status.its.uq.edu.au/issues/20101/"
     }
    ],
-   "updates": [],
-   "notes": "Hit date approximate (date the platform was taken offline, 2:30 AM EST 26 Dec = 6:30 PM AEDT; when access began is not disclosed). Disclosure date is when Blackboard confirmed unauthorised access, reported by BleepingComputer on 28 Dec (US time), so no AEDT time is given. Affected institutions not named; no Australian data impact confirmed. Some customers must change their SAML settings before reconnecting.",
+   "updates": [
+    {
+     "date": "2026-12-30",
+     "summary": "Blackboard said unauthorised access was limited to seven customer environments in Spain, Bahrain, France, the Netherlands, the UK and Ireland, with no evidence other environments or data were accessed and no sign of ransomware.",
+     "status": "Contained",
+     "source": {
+      "label": "Blackboard outage updates (29 Dec, 3 PM ET)",
+      "url": "https://www.blackboard.com/outage-updates"
+     }
+    }
+   ],
+   "notes": "Hit date approximate (date the platform was taken offline, 2:30 AM EST 26 Dec = 6:30 PM AEDT; when access began is not disclosed). Disclosure date is when Blackboard confirmed unauthorised access, reported by BleepingComputer on 28 Dec (US time), so no AEDT time is given. Australian impact was loss of access only; no Australian environment was among the seven accessed. Some customers must change their SAML settings before reconnecting.",
    "sector_slug": "education-technology",
    "days_to_disclose": 2,
    "url": "https://cyberxposed.vercel.app/incident/blackboard-2026-12/",
@@ -70,9 +124,13 @@
    "country": "AU",
    "status": "Contained",
    "attack_type": "Card skimming (Magecart-style) on checkout pages",
-   "impact": "Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured card details at checkout; number of customers affected not disclosed; Electrolux says it found no evidence its core systems or databases were compromised, and says all sites are remediated with checkout restored",
+   "impact": "Malicious code on the Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux websites showed a fake payment window that captured details at checkout. Electrolux first said about 18,000 customers' names, contact and postal addresses, phone numbers and card details may have been exposed, then said the final number would likely be significantly lower. It found no evidence its core systems or databases were compromised; sites remediated and checkout restored; customers at risk to be contacted.",
    "records_impacted": null,
    "data_exposed": [
+    "name",
+    "email",
+    "phone",
+    "address",
     "financial"
    ],
    "date_hit_text": "1 Sep – 25 Dec 2026 (skimmer active; found 24–25 Dec)",
@@ -93,10 +151,31 @@
     {
      "label": "AAP via Yahoo News (26 Dec)",
      "url": "https://au.news.yahoo.com/no-evidence-homeware-brand-compromised-042446435.html"
+    },
+    {
+     "label": "iTWire (27 Dec)",
+     "url": "https://itwire.com/business-it-news/security/electrolux-restores-australian-online-stores-as-18-000-shoppers-face-potential-card-breach"
     }
    ],
-   "updates": [],
-   "notes": "Two reputable outlets, both quoting Electrolux. Hit date from Electrolux's initial investigation (skimmer active 1 Sep to 25 Dec); researcher Scott Helme saw it live on 8 Sep and documented it on 24 Dec; Dvuln verified it for ABC. Electrolux disabled payment gateways while investigating. Disclosure time is ABC's publish time. Customers should watch card statements for suspicious transactions.",
+   "updates": [
+    {
+     "date": "2026-12-27",
+     "summary": "Electrolux said the skimmer may have exposed names, contact details, postal addresses and card details of about 18,000 customers over almost four months.",
+     "source": {
+      "label": "iTWire (27 Dec)",
+      "url": "https://itwire.com/business-it-news/security/electrolux-restores-australian-online-stores-as-18-000-shoppers-face-potential-card-breach"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "summary": "Electrolux told Bloomberg the final number affected would likely be significantly lower than 18,000; no new figure given. Customers at risk to be contacted in the coming days.",
+     "source": {
+      "label": "The Next Web (28 Dec)",
+      "url": "https://thenextweb.com/news/electrolux-card-skimmer-australia-shops-fewer-than-18000"
+     }
+    }
+   ],
+   "notes": "Two reputable outlets, both quoting Electrolux. Hit date from Electrolux's initial investigation (skimmer active 1 Sep to 25 Dec); researcher Scott Helme saw it live on 8 Sep and documented it on 24 Dec; Dvuln verified it for ABC. Electrolux disabled payment gateways while investigating. Disclosure time is ABC's publish time. Customers should watch card statements for suspicious transactions. The 18,000 figure is Electrolux's initial upper estimate, so records_impacted is left blank.",
    "sector_slug": "retail",
    "days_to_disclose": 115,
    "url": "https://cyberxposed.vercel.app/incident/electrolux-skimming-2026-12/",
@@ -675,7 +754,7 @@
     }
    ],
    "updates": [],
-   "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full. Nous Group says its incident is contained and is contacting affected staff, clients and suppliers; Queensland Health said Nous advised it of a data breach (23 Dec).",
+   "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full. Nous Group says its incident is contained and is contacting affected staff, clients and suppliers; Queensland Health said Nous advised it of a data breach (23 Dec). See also Synnex Australia (27 Dec), a separate partner-access compromise at another Microsoft distributor.",
    "sector_slug": "technology",
    "days_to_disclose": 2,
    "url": "https://cyberxposed.vercel.app/incident/dicker-data-2026-12/",

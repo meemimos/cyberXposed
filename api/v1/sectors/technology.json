@@ -97,7 +97,7 @@
     }
    ],
    "updates": [],
-   "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full. Nous Group says its incident is contained and is contacting affected staff, clients and suppliers; Queensland Health said Nous advised it of a data breach (23 Dec).",
+   "notes": "Access removed, sessions revoked, credentials rotated. Dicker Data warns affected tenancies may hold independent persistence (extra admin accounts) and should be reviewed. ARN link from a tracker listing; article not read in full. Nous Group says its incident is contained and is contacting affected staff, clients and suppliers; Queensland Health said Nous advised it of a data breach (23 Dec). See also Synnex Australia (27 Dec), a separate partner-access compromise at another Microsoft distributor.",
    "sector_slug": "technology",
    "days_to_disclose": 2,
    "url": "https://cyberxposed.vercel.app/incident/dicker-data-2026-12/",

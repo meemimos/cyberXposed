@@ -1,8 +1,8 @@
 {
  "meta": {
   "version": "v1",
-  "updated": "2026-12-28",
-  "count": 143,
+  "updated": "2026-12-29",
+  "count": 144,
   "licence": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -48,6 +48,7 @@
   "healthcare",
   "hospitality",
   "insurance",
+  "it-distribution",
   "legal-services",
   "logistics",
   "media",

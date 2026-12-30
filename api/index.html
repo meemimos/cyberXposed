@@ -56,10 +56,10 @@
   <p>Base URL <code>https://cyberxposed.vercel.app/api/v1/</code></p>
   <div class="tbl"><table>
   <thead><tr><th>Path</th><th>Returns</th></tr></thead><tbody>
-  <tr><td><code>incidents.json</code></td><td>All 143 incidents, newest disclosure first</td></tr>
+  <tr><td><code>incidents.json</code></td><td>All 144 incidents, newest disclosure first</td></tr>
   <tr><td><code>incidents/{slug}.json</code></td><td>One incident. The slug is in every incident page URL and never changes.</td></tr>
   <tr><td><code>countries/{code}.json</code></td><td>One country: <code>au</code>, <code>ca</code>, <code>global</code>, <code>nz</code>, <code>uk</code>, <code>us</code></td></tr>
-  <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (35), e.g. <code>aged-care</code></td></tr>
+  <tr><td><code>sectors/{slug}.json</code></td><td>One primary sector (36), e.g. <code>aged-care</code></td></tr>
   <tr><td><code>latest.json</code></td><td>Compact list for widgets and tickers</td></tr>
   <tr><td><code>stats.json</code></td><td>Counts and the median days to disclose (verified incidents only)</td></tr>
   <tr><td><code>schema.json</code></td><td>JSON Schema for one incident</td></tr>
@@ -81,48 +81,47 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
 
   <h2>One record</h2>
   <pre class="tall"><code>{
-  &quot;slug&quot;: &quot;blackboard-2026-12&quot;,
-  &quot;organisation&quot;: &quot;Blackboard (learning management system, incl. Learn.UQ)&quot;,
+  &quot;slug&quot;: &quot;synnex-australia-2026-12&quot;,
+  &quot;organisation&quot;: &quot;Synnex Australia (Microsoft partner administration)&quot;,
   &quot;aliases&quot;: [
-    &quot;Blackboard&quot;,
-    &quot;Blackboard Learn&quot;,
-    &quot;Anthology&quot;,
-    &quot;Learn.UQ&quot;
+    &quot;Synnex&quot;,
+    &quot;Synnex Australia&quot;,
+    &quot;GDAP&quot;
   ],
-  &quot;sector&quot;: &quot;Education technology&quot;,
-  &quot;country&quot;: &quot;GLOBAL&quot;,
-  &quot;status&quot;: &quot;Contained&quot;,
-  &quot;attack_type&quot;: &quot;Unauthorised access via single sign-on (SSO) configuration issue&quot;,
-  &quot;impact&quot;: &quot;Blackboard took its learning management system offline worldwide after finding unauthorised access to a limited number of customer environments through an SSO configuration issue. Australian universities lost access, including UQ&#x27;s Learn.UQ and Essentials from 26 to 28 December. Blackboard says a limited number of institutions may have had data affected and were told directly; it has not named them or said what data was involved. Credentials were rotated and service restored for all other customers on 28 December (US time).&quot;,
+  &quot;sector&quot;: &quot;IT distribution&quot;,
+  &quot;country&quot;: &quot;AU&quot;,
+  &quot;status&quot;: &quot;Investigating&quot;,
+  &quot;attack_type&quot;: &quot;Compromised partner sign-in (Microsoft GDAP delegated access)&quot;,
+  &quot;impact&quot;: &quot;An unauthorised party used a sign-in to the environments Synnex uses to administer its partners&#x27; Microsoft services and accessed some customer tenants, including Azure Key Vault and Azure Resource Manager. Huntress saw the technician login obtain Azure tokens in over 400 of the tenants it protects (Key Vault tokens in 20). Synnex removed Microsoft GDAP access to customer tenancies for all partners and emailed affected resellers. No data loss has been confirmed.&quot;,
   &quot;records_impacted&quot;: null,
   &quot;data_exposed&quot;: null,
-  &quot;date_hit_text&quot;: &quot;Detected on or before 26 December 2026 (platform taken offline 6:30 PM AEDT 26 Dec)&quot;,
-  &quot;est_hit_date&quot;: &quot;2026-12-26&quot;,
-  &quot;date_disclosed&quot;: &quot;2026-12-28&quot;,
-  &quot;disclosure_time_aedt&quot;: null,
+  &quot;date_hit_text&quot;: &quot;27 December 2026 (identified 28 Dec)&quot;,
+  &quot;est_hit_date&quot;: &quot;2026-12-27&quot;,
+  &quot;date_disclosed&quot;: &quot;2026-12-29&quot;,
+  &quot;disclosure_time_aedt&quot;: &quot;15:29&quot;,
   &quot;unverified&quot;: false,
-  &quot;location&quot;: null,
+  &quot;location&quot;: {
+    &quot;city&quot;: &quot;Melbourne&quot;,
+    &quot;lat&quot;: -37.81,
+    &quot;lon&quot;: 144.96
+  },
   &quot;sources&quot;: [
     {
-      &quot;label&quot;: &quot;Blackboard outage updates (28 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.blackboard.com/outage-updates&quot;
+      &quot;label&quot;: &quot;Synnex Australia statement (29 Dec)&quot;,
+      &quot;url&quot;: &quot;https://synnex.com.au/en/Public/Menu/News/News--Events/synnex-cyber-security&quot;
     },
     {
-      &quot;label&quot;: &quot;BleepingComputer (28 Dec)&quot;,
-      &quot;url&quot;: &quot;https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/&quot;
-    },
-    {
-      &quot;label&quot;: &quot;UQ ITS status (26 Dec)&quot;,
-      &quot;url&quot;: &quot;https://status.its.uq.edu.au/issues/20101/&quot;
+      &quot;label&quot;: &quot;Huntress advisory (27 Dec UTC)&quot;,
+      &quot;url&quot;: &quot;https://support.huntress.io/hc/en-us/articles/59012511408787-2026-December-Synnex-Vulnerability&quot;
     }
   ],
   &quot;updates&quot;: [],
-  &quot;notes&quot;: &quot;Hit date approximate (date the platform was taken offline, 2:30 AM EST 26 Dec = 6:30 PM AEDT; when access began is not disclosed). Disclosure date is when Blackboard confirmed unauthorised access, reported by BleepingComputer on 28 Dec (US time), so no AEDT time is given. Affected institutions not named; no Australian data impact confirmed. Some customers must change their SAML settings before reconnecting.&quot;,
-  &quot;sector_slug&quot;: &quot;education-technology&quot;,
+  &quot;notes&quot;: &quot;Official statement plus an advisory from security firm Huntress; no mainstream news report found yet. Huntress&#x27;s tenant counts cover only the tenants it protects and its indicators alone don&#x27;t confirm malicious activity. Same kind of attack as the Dicker Data incident (Microsoft CSP partner access) but a separate distributor. Downstream customers and data not yet identified. Partners advised to review logs from 27 Dec, admin roles and app registrations.&quot;,
+  &quot;sector_slug&quot;: &quot;it-distribution&quot;,
   &quot;days_to_disclose&quot;: 2,
-  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/blackboard-2026-12/&quot;,
-  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/blackboard-2026-12.json&quot;,
-  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/blackboard-2026-12.png&quot;,
+  &quot;url&quot;: &quot;https://cyberxposed.vercel.app/incident/synnex-australia-2026-12/&quot;,
+  &quot;api_url&quot;: &quot;https://cyberxposed.vercel.app/api/v1/incidents/synnex-australia-2026-12.json&quot;,
+  &quot;image&quot;: &quot;https://cyberxposed.vercel.app/og/synnex-australia-2026-12.png&quot;,
   &quot;logo&quot;: null
 }</code></pre>
 
@@ -190,7 +189,7 @@ slow = sorted((r for r in rows if r["days_to_disclose"] is not None), key=lambda
   <div class="foot-base">
     <div class="foot-l">
       <span>© 2026 cyberXposed. Code MIT, data CC BY 4.0.</span>
-      <span class="upd">Latest disclosure: 28 Dec 2026 · 143 incidents</span>
+      <span class="upd">Latest disclosure: 29 Dec 2026 · 144 incidents</span>
       <button type="button" class="pwa-inst pwa-link" hidden>Install the app</button>
     </div>
     <div class="foot-r">
