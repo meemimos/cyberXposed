@@ -112,7 +112,7 @@
 <link>https://cyberxposed.vercel.app/incident/woolworths-2026-12/</link>
 <guid isPermaLink="true">https://cyberxposed.vercel.app/incident/woolworths-2026-12/</guid>
 <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
-<description>Woolworths (Retail): Unauthorised database access. Customer database of ~14M records; sample posted on dark web</description>
+<description>Woolworths (Retail): Unauthorised database access. Customer database of ~14M records; sample posted on dark web. A second incident was reported on 8 December. Sales from 8 to 30 December were hit by about $1.0 billion (Australian Food ~$860M, NZ Food ~NZ$90M, BIG W ~$80M); Australian online shopping is expected back by end of January, with full systems restoration in Q3 FY27.</description>
 <category>data-breach</category>
 </item>
 <item>
