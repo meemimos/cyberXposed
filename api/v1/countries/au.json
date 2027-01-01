@@ -2893,7 +2893,7 @@
    "country": "AU",
    "status": "Investigating",
    "attack_type": "Unauthorised database access",
-   "impact": "Customer database of ~14M records; sample posted on dark web",
+   "impact": "Customer database of ~14M records; sample posted on dark web. A second incident was reported on 8 December. Sales from 8 to 30 December were hit by about $1.0 billion (Australian Food ~$860M, NZ Food ~NZ$90M, BIG W ~$80M); Australian online shopping is expected back by end of January, with full systems restoration in Q3 FY27.",
    "records_impacted": 14000000,
    "data_exposed": null,
    "date_hit_text": "3–4 Dec 2026 (update 7 Dec)",
@@ -2915,9 +2915,23 @@
     {
      "label": "Cyber Daily",
      "url": "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted"
+    },
+    {
+     "label": "StockWire X (ASX 'Update on Woolworths Group cyber incidents', 31 Dec)",
+     "url": "https://stockwirex.com/asx-stock-news/consumer-staples/wow-woolworths-group-cyber-incident-impact-december-2026/"
     }
    ],
-   "updates": [],
+   "updates": [
+    {
+     "date": "2026-12-31",
+     "summary": "ASX update: sales from 8 to 30 December down about $1.0 billion from the cyber incidents; online shopping expected back before end of January, core store systems by end of January; website browsing and on-demand delivery via MILKRUN restarted.",
+     "status": "Investigating",
+     "source": {
+      "label": "ABC News (31 Dec)",
+      "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270"
+     }
+    }
+   ],
    "notes": "Unusual activity detected Thu night; 7 Dec update confirmed data exposed",
    "sector_slug": "retail",
    "days_to_disclose": 1,
